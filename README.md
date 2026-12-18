@@ -2,7 +2,7 @@
 
 Ratgeber für Ackerkulturen in Deutschland. Pro Kultur stehen die wichtigsten Anbaudaten in sieben Abschnitten, jeder Wert mit Quelle, Fundstelle, Region, Stand und Prüfstatus. Die App ist fürs Handy gestaltet, läuft ohne Backend und funktioniert nach dem ersten Aufruf auch offline.
 
-**Stand:** Winterweizen ist im Aufbau (Oberfläche fertig, Werte größtenteils noch Platzhalter). Winterraps und Mais sind angelegt, aber noch ohne Daten.
+**Stand:** Sechs Kulturen mit allen sieben Abschnitten: Winterweizen, Winterraps, Mais, Winterroggen, Kartoffel und Zuckerrübe. Alle Werte sind „ungeprüft“, bis sie fachlich geprüft und auf „geprüft“ gesetzt werden; offene Punkte stehen in `OFFENE_FRAGEN.md`.
 
 Nicht enthalten: Login, Ertragsprognose, Pflanzenschutzmittel und Aufwandmengen.
 
@@ -68,13 +68,16 @@ Es ist kein Code nötig. Jede JSON-Datei in `data/` (außer `quellen.json`) wird
 
 ### Generator-Skripte (optional)
 
-Die drei vorhandenen Kulturdateien werden aus Python-Skripten erzeugt, damit Quelle, URL und Stand je Quelle nur an einer Stelle stehen:
+Die vorhandenen Kulturdateien werden aus Python-Skripten erzeugt, damit Quelle, URL und Stand je Quelle nur an einer Stelle stehen:
 
 | Kultur | Skript |
 |---|---|
 | Winterweizen | `python3 scripts/winterweizen-erzeugen.py data/quellen.json data/winterweizen.json` |
 | Winterraps | `python3 scripts/winterraps-erzeugen.py data/quellen.json data/winterraps.json` |
 | Mais | `python3 scripts/mais-erzeugen.py data/quellen.json data/mais.json` |
+| Winterroggen | `python3 scripts/winterroggen-erzeugen.py data/quellen.json data/winterroggen.json` |
+| Kartoffel | `python3 scripts/kartoffel-erzeugen.py data/quellen.json data/kartoffel.json` |
+| Zuckerrübe | `python3 scripts/zuckerruebe-erzeugen.py data/quellen.json data/zuckerruebe.json` |
 
 Gemeinsame Hilfen liegen in `scripts/steckbrief_hilfen.py`. Wer eine Datei von Hand ändert (z. B. einen Wert auf „geprüft“ setzt), sollte das Skript dieser Kultur danach nicht mehr ausführen oder die Änderung auch im Skript nachtragen – sonst wird sie überschrieben.
 

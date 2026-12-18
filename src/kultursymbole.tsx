@@ -78,6 +78,60 @@ export const Mais = ({ groesse = 72 }: P) =>
     </>,
   );
 
+/** Roggenähre: schlanke, leicht geneigte Ähre mit schmalen Körnern und langen Grannen. */
+export const Roggen = ({ groesse = 72 }: P) =>
+  svg(
+    groesse,
+    <>
+      <path d="M30 62C30 46 31 34 35 24" stroke={G} strokeWidth={3} strokeLinecap="round" fill="none" />
+      <path d="M30 54c-7-3-11-9-12-17 6 2 10 7 12 12z" fill={G} />
+      <g transform="rotate(16 38 20)">
+        {[30, 24, 18, 12].map((y) => (
+          <g key={y}>
+            <ellipse cx={35} cy={y} rx={2.6} ry={5.2} transform={`rotate(-22 35 ${y})`} fill={O} />
+            <ellipse cx={41} cy={y} rx={2.6} ry={5.2} transform={`rotate(22 41 ${y})`} fill={O} />
+            <path d={`M33 ${y - 4}l-7-9M43 ${y - 4}l7-9`} stroke={O} strokeWidth={1.2} strokeLinecap="round" />
+          </g>
+        ))}
+        <path d="M38 8V-2" stroke={O} strokeWidth={1.2} strokeLinecap="round" />
+      </g>
+    </>,
+  );
+
+/** Kartoffel: goldene Knolle mit Augen, darüber grünes Kraut. */
+export const Kartoffel = ({ groesse = 72 }: P) =>
+  svg(
+    groesse,
+    <>
+      <path d="M32 30V12M32 22l-10-8M32 18l10-8" stroke={G} strokeWidth={2.6} strokeLinecap="round" fill="none" />
+      <ellipse cx={20} cy={12} rx={6} ry={4} transform="rotate(-30 20 12)" fill={G} />
+      <ellipse cx={44} cy={8} rx={6} ry={4} transform="rotate(30 44 8)" fill={G} />
+      <ellipse cx={32} cy={8} rx={4} ry={6} fill={G} />
+      <path d="M10 44c0-11 9-17 22-17s22 5 22 15-8 17-22 17S10 54 10 44z" fill={O} />
+      {[
+        [20, 40],
+        [33, 36],
+        [44, 45],
+        [27, 50],
+      ].map(([x, y]) => (
+        <path key={`${x}-${y}`} d={`M${x - 2.4} ${y}q2.4 -2.6 4.8 0`} stroke={F} strokeWidth={1.6} strokeLinecap="round" fill="none" />
+      ))}
+    </>,
+  );
+
+/** Zuckerrübe: heller, kegelförmiger Rübenkörper mit grüner Blattrosette. */
+export const Zuckerruebe = ({ groesse = 72 }: P) =>
+  svg(
+    groesse,
+    <>
+      <path d="M31 24c-6-6-14-8-20-6 2 8 10 11 18 10z" fill={G} />
+      <path d="M33 24c6-6 14-8 20-6-2 8-10 11-18 10z" fill={G} />
+      <path d="M30 24c-3-8-2-16 2-21 4 5 5 13 2 21z" fill={G} />
+      <path d="M18 28h28c0 12-6 24-14 34-8-10-14-22-14-34z" fill={O} />
+      <path d="M24 36h8M27 44h6M30 52h4" stroke={F} strokeWidth={1.6} strokeLinecap="round" />
+    </>,
+  );
+
 /** Ersatzsymbol für Kulturen ohne eigenes Symbol: Keimling. */
 export const Keimling = ({ groesse = 72 }: P) =>
   svg(
@@ -94,6 +148,9 @@ const SYMBOLE: Record<string, (p: P) => ReactElement> = {
   winterweizen: Weizen,
   winterraps: Raps,
   mais: Mais,
+  winterroggen: Roggen,
+  kartoffel: Kartoffel,
+  zuckerruebe: Zuckerruebe,
 };
 
 /** Symbol zur Kultur-ID; unbekannte Kulturen bekommen den Keimling. */

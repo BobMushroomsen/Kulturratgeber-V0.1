@@ -1,0 +1,3441 @@
+{
+  "id": "kartoffel",
+  "name": "Kartoffel",
+  "lateinisch": "Solanum tuberosum",
+  "reihenfolge": 5,
+  "bearbeitung": "in Arbeit",
+  "abschnitte": {
+    "standortFruchtfolge": {
+      "einleitung": "Kartoffeln wachsen auf den meisten Böden außer schweren und tonigen; am besten auf sandigem Lehm und lehmigem Sand. Sie sind frostempfindlich, und die Fruchtfolge ist die wichtigste Vorbeugung gegen bodenbürtige Krankheiten.",
+      "angaben": [
+        {
+          "id": "ka.standort.boden",
+          "thema": "Boden",
+          "werte": [
+            {
+              "id": "ka.standort.boden.de",
+              "bezeichnung": "Geeignete Böden",
+              "wert": {
+                "typ": "text",
+                "text": "Mit Ausnahme schwerer und toniger Böden sind die meisten Böden geeignet. Die günstigsten Ertragsvoraussetzungen bieten sandige Lehmböden und lehmige Sandböden."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 149)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.standort.boden.schorf",
+              "bezeichnung": "pH-Wert und Schorf",
+              "wert": {
+                "typ": "text",
+                "text": "Leichte, gut durchlüftete Böden mit einem pH-Wert über 6 fördern Kartoffelschorf. Auf anfälligen Standorten verbessern Humusgaben (Gründüngung oder Stallmist) Wasserhaushalt und Bodenleben."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelschorf",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ka.standort.klima",
+          "thema": "Temperatur und Wasser",
+          "werte": [
+            {
+              "id": "ka.standort.klima.frost",
+              "bezeichnung": "Frostschäden ab etwa",
+              "wert": {
+                "typ": "zahl",
+                "zahl": -1
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 149)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft",
+              "hinweis": "Nach Spätfrösten erholen sich die Pflanzen meist schnell, solange der Vegetationspunkt nicht erfroren ist."
+            },
+            {
+              "id": "ka.standort.klima.hitze",
+              "bezeichnung": "Knollenbildung stark vermindert über",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 30
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 149)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.standort.klima.wasser",
+              "bezeichnung": "Wasserbedarf (Niederschlag)",
+              "wert": {
+                "typ": "spanne",
+                "von": 300,
+                "bis": 400
+              },
+              "einheit": "mm",
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 149)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft",
+              "hinweis": "Hohe Erträge bei guter Qualität nur bei ausreichender Wasserversorgung während des Knollenwachstums."
+            }
+          ]
+        },
+        {
+          "id": "ka.standort.fruchtfolge",
+          "thema": "Fruchtfolge",
+          "werte": [
+            {
+              "id": "ka.standort.fruchtfolge.krebs",
+              "bezeichnung": "Kartoffelanteil in gefährdeten Gebieten",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 25
+              },
+              "einheit": "% der Fruchtfolge",
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelkrebs",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Höchstens anstreben; auf Flächen mit Kartoffelkrebs ist der Kartoffelanbau verboten. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.standort.fruchtfolge.by",
+              "bezeichnung": "Enge Kartoffelfruchtfolgen vermeiden",
+              "wert": {
+                "typ": "text",
+                "text": "Enge Fruchtfolgen fördern Kartoffelkrebs, Pulverschorf, Wurzeltöter (Rhizoctonia) und Verticillium-Welke. Weite Fruchtfolgen sind die wichtigste Vorbeugung gegen diese bodenbürtigen Erreger."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbriefe Kartoffelkrebs, Pulverschorf, Wurzeltöterkrankheit und Verticillium-Welke",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.standort.fruchtfolge.drahtwurm",
+              "bezeichnung": "Drahtwurm-Risiko",
+              "wert": {
+                "typ": "text",
+                "text": "Nach Umbruch von Grünland oder grünlandähnlichen Flächen ist über mehrere Jahre mit starken Drahtwurmschäden zu rechnen. Auch Zwischenfruchtbau, Feldfutter und auf dem Feld verbleibendes Getreidestroh fördern Drahtwürmer."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-drahtwurm-kartoffel",
+              "fundstelle": "Einleitung",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ka.standort.vorfruchtwert",
+          "thema": "Kartoffel als Vorfrucht",
+          "werte": [
+            {
+              "id": "ka.standort.vorfruchtwert.duev",
+              "bezeichnung": "N-Abschlag bei der Folgekultur nach Kartoffeln",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 7",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bodenbearbeitung": {
+      "einleitung": "Ziel ist ein schnelles Auflaufen in erwärmtem Boden und ein Bestand, der rasch abtrocknet. Die Stoppelbearbeitung in der Vorfrucht hilft gegen Drahtwürmer.",
+      "angaben": [
+        {
+          "id": "ka.boden.damm",
+          "thema": "Dämme und Reihen",
+          "werte": [
+            {
+              "id": "ka.boden.damm.by",
+              "bezeichnung": "Ausrichtung",
+              "wert": {
+                "typ": "text",
+                "text": "Weiter Reihenabstand und Dämme (Bifänge) in Hauptwindrichtung, damit die Pflanzen schneller abtrocknen; das mindert Krautfäule."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kraut- und Knollenfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.boden.damm.abstand",
+              "bezeichnung": "Reihenabstand in cm",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine Zahl für den Reihenabstand gefunden."
+              },
+              "einheit": "cm",
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kraut- und Knollenfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ka.boden.stoppel",
+          "thema": "Stoppelbearbeitung in der Vorfrucht",
+          "werte": [
+            {
+              "id": "ka.boden.stoppel.by",
+              "bezeichnung": "Gegen Drahtwürmer",
+              "wert": {
+                "typ": "text",
+                "text": "Mehrfache Stoppelbearbeitung schädigt die trockenheitsempfindlichen Eier und Larven der Drahtwürmer oder tötet sie mechanisch ab."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-drahtwurm-kartoffel",
+              "fundstelle": "Abschnitt ackerbauliche Möglichkeiten",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ka.boden.organisch",
+          "thema": "Organische Substanz",
+          "werte": [
+            {
+              "id": "ka.boden.organisch.by",
+              "bezeichnung": "Keine organische Düngung direkt vor Kartoffeln",
+              "wert": {
+                "typ": "text",
+                "text": "Viel unverrottete organische Masse im Boden fördert den Wurzeltöter (Rhizoctonia); deshalb keine organische Düngung unmittelbar vor Kartoffeln."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Wurzeltöterkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ka.boden.kalk",
+          "thema": "Kalkung",
+          "werte": [
+            {
+              "id": "ka.boden.kalk.by",
+              "bezeichnung": "Nur über Kopf kalken",
+              "wert": {
+                "typ": "text",
+                "text": "Wenn gekalkt werden muss, dann nur über Kopf und nicht vor dem Legen – außer der pH-Wert steigt dadurch deutlich über 7. Physiologisch sauer wirkende Dünger mindern Schorf."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelschorf",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "aussaat": {
+      "einleitung": "Bei Kartoffeln wird gepflanzt (gelegt), nicht gesät. Die Sorte wird nach Reifegruppe und Verwendung (Speise oder Stärke) gewählt; Resistenzen gegen Nematoden, Krebs und Virus Y sind oft entscheidend. Pflanzgutmenge, Legetiefe und Reihenabstand fanden sich in den frei erreichbaren Quellen nicht als Zahl.",
+      "angaben": [
+        {
+          "id": "ka.aussaat.saatzeit",
+          "thema": "Pflanztermin",
+          "werte": [
+            {
+              "id": "ka.aussaat.saatzeit.dwd",
+              "bezeichnung": "Beobachteter Pflanzbeginn (DWD-Sofortmeldungen 2015–2024)",
+              "wert": {
+                "typ": "text",
+                "text": "Median 18. April; die mittlere Hälfte der Meldungen lag zwischen 10. und 24. April."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-ka",
+              "fundstelle": "Sofortmelder Kartoffel, Phase Beginn der Bestellung (BBCH 00)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft",
+              "hinweis": "Sofortmelder melden das erste bepflanzte Feld im Beobachtungsgebiet; die Termine liegen daher eher früh. Beobachtung, keine Empfehlung."
+            },
+            {
+              "id": "ka.aussaat.saatzeit.by",
+              "bezeichnung": "Nicht zu früh legen",
+              "wert": {
+                "typ": "text",
+                "text": "Ein zügiges Auflaufen schützt vor Schwarzbeinigkeit und Wurzeltöter: in erwärmten Boden pflanzen, nicht zu früh und nicht zu tief legen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbriefe Schwarzbeinigkeit und Wurzeltöterkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ka.aussaat.vorkeimen",
+          "thema": "Vorkeimen",
+          "werte": [
+            {
+              "id": "ka.aussaat.vorkeimen.by",
+              "bezeichnung": "Wirkung",
+              "wert": {
+                "typ": "text",
+                "text": "Vorkeimen oder Keimstimulierung verlegt das Wachstum in die befallsfreie Zeit vor der Krautfäule und fördert schnelles Auflaufen (gegen Rhizoctonia)."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbriefe Kraut- und Knollenfäule und Wurzeltöterkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.aussaat.vorkeimen.de",
+              "bezeichnung": "Auflaufdauer",
+              "wert": {
+                "typ": "text",
+                "text": "Vorgekeimte Frühkartoffeln können bei sehr guter Witterung in weniger als 14 Tagen auflaufen; nicht vorgekeimte Knollen in manchen Jahren erst 6 Wochen nach dem Legen."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 150)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ka.aussaat.saatstaerke",
+          "thema": "Pflanzgutmenge",
+          "werte": [
+            {
+              "id": "ka.aussaat.saatstaerke.de",
+              "bezeichnung": "Pflanzgutmenge bzw. Knollen je ha",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen (LfL, LKSH, LTZ, DWD, Bundessortenamt) keine Angabe gefunden."
+              },
+              "einheit": "dt/ha",
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Diagnosehilfe Kartoffelkrankheiten",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ka.aussaat.saattiefe",
+          "thema": "Legetiefe",
+          "werte": [
+            {
+              "id": "ka.aussaat.saattiefe.de",
+              "bezeichnung": "Legetiefe in cm",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die Quellen sagen nur „nicht zu tief legen“, nennen aber keine Zahl."
+              },
+              "einheit": "cm",
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbriefe Schwarzbeinigkeit und Wurzeltöterkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ka.aussaat.pflanzgut",
+          "thema": "Pflanzgut",
+          "werte": [
+            {
+              "id": "ka.aussaat.pflanzgut.by",
+              "bezeichnung": "Gesundes, anerkanntes Pflanzgut",
+              "wert": {
+                "typ": "text",
+                "text": "Nur gesundes, anerkanntes Pflanzgut verwenden. Befallene Pflanzknollen übertragen Schwarzbeinigkeit, Nassfäule, Rhizoctonia (Pusteln), Pulverschorf und Viren."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbriefe Schwarzbeinigkeit, Knollennassfäule, Wurzeltöter, Pulverschorf, Kartoffelkrebs",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.aussaat.pflanzgut.virus",
+              "bezeichnung": "Virusfreies Pflanzgut",
+              "wert": {
+                "typ": "text",
+                "text": "Virusfreies Pflanzgut in allen Verwertungsrichtungen einsetzen und Vermehrungsflächen weit von Konsumkartoffeln trennen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelvirus",
+              "fundstelle": "Abschnitt Reduzierung der Infektionsmöglichkeiten",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ],
+      "sortenkriterien": [
+        {
+          "id": "ka.sorte.reife",
+          "thema": "Reifegruppe",
+          "werte": [
+            {
+              "id": "ka.sorte.reife.de",
+              "bezeichnung": "Einteilung",
+              "wert": {
+                "typ": "text",
+                "text": "Sehr früh, früh, mittelfrüh und mittelspät bis sehr spät. Außer bei sehr frühen Sorten gilt die Reife als erreicht, wenn etwa 80 % der Pflanze abgestorben sind."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Hinweise zu den Reifegruppen (S. 6)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.sorte.reife.dauer",
+              "bezeichnung": "Vegetationszeit",
+              "wert": {
+                "typ": "spanne",
+                "von": 90,
+                "bis": 160
+              },
+              "einheit": "Tage",
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 149)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft",
+              "hinweis": "Von sehr frühen bis sehr späten Sorten. Je früher die Sorte, desto geringer sind Ertrag und Stärkegehalt."
+            }
+          ]
+        },
+        {
+          "id": "ka.sorte.verwendung",
+          "thema": "Verwendung",
+          "werte": [
+            {
+              "id": "ka.sorte.verwendung.de",
+              "bezeichnung": "Speise- und Wirtschaftssorten",
+              "wert": {
+                "typ": "text",
+                "text": "Speisesorten müssen Anforderungen an äußere Knollenqualität sowie Koch- und Speiseeigenschaften erfüllen. Wirtschaftssorten sollen möglichst viel Stärke liefern und dienen vor allem der Stärke- und Brennereiherstellung."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Hinweise zum Verwendungszweck (S. 6)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ka.sorte.resistenz",
+          "thema": "Resistenzen",
+          "werte": [
+            {
+              "id": "ka.sorte.resistenz.nematoden",
+              "bezeichnung": "Nematodenresistenz",
+              "wert": {
+                "typ": "text",
+                "text": "Resistente Sorten begrenzen die Vermehrung der Kartoffelzystennematoden. In amtlichen Bekämpfungsprogrammen dürfen Sorten mit den Resistenznoten 7, 8, 9 oder R angebaut werden (9 = höchste Resistenz)."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Erläuterungen, Nematodenresistenz (S. 27)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.sorte.resistenz.krebs",
+              "bezeichnung": "Krebsresistenz",
+              "wert": {
+                "typ": "text",
+                "text": "Rund 40 % der Sorten sind gegen Pathotyp 1 des Kartoffelkrebses resistent, nur etwa 4 % zusätzlich gegen weitere Pathotypen."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Erläuterungen, Krebsresistenz (S. 26)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.sorte.resistenz.pvy",
+              "bezeichnung": "Virus Y",
+              "wert": {
+                "typ": "text",
+                "text": "Gegen das Kartoffelvirus Y gilt der Anbau gering anfälliger oder resistenter Sorten als wichtigste Maßnahme."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Erläuterungen, Virusanfälligkeit (S. 28)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.sorte.resistenz.krautfaeule",
+              "bezeichnung": "Krautfäule",
+              "wert": {
+                "typ": "text",
+                "text": "Note 1–9; je niedriger die Note, desto geringer die Anfälligkeit für Krautfäule."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Erläuterungen, Krautfäuleanfälligkeit (S. 29)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ],
+      "beispielsortenHinweis": "Beispiele aus der Beschreibenden Sortenliste Kartoffel 2026 – keine Sortenempfehlung. Noten 1–9: niedrige Noten bedeuten eine schwache, hohe eine starke Ausprägung (bei Anfälligkeiten ist niedrig günstig). Nematodenresistenz: 9 = höchste Resistenz, R = resistent (vor 2010 geprüft).",
+      "beispielsorten": [
+        {
+          "name": "Belana",
+          "merkmale": [
+            {
+              "id": "ka.bsp.belana.reife",
+              "bezeichnung": "Reifegruppe und Verwendung",
+              "wert": {
+                "typ": "text",
+                "text": "früh (fr); Speisesorte; zugelassen 2000"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Sortenübersicht (S. 8–10)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.belana.nematoden",
+              "bezeichnung": "Resistenz gegen Nematoden, Pathotyp Ro1",
+              "wert": {
+                "typ": "text",
+                "text": "R (resistent)"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Resistenz und Anfälligkeit, S. 31",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.belana.pvy",
+              "bezeichnung": "Anfälligkeit für Virus Y",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Resistenz und Anfälligkeit, S. 31",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.belana.krautfaeule",
+              "bezeichnung": "Anfälligkeit für Krautfäule",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Resistenz und Anfälligkeit, S. 31",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.belana.schorf",
+              "bezeichnung": "Anfälligkeit für Schorf",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.belana.rhizoctonia",
+              "bezeichnung": "Anfälligkeit für Rhizoctonia",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 2
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.belana.ertrag",
+              "bezeichnung": "Knollenertrag",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.belana.staerke",
+              "bezeichnung": "Stärkegehalt",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Corinna",
+          "merkmale": [
+            {
+              "id": "ka.bsp.corinna.reife",
+              "bezeichnung": "Reifegruppe und Verwendung",
+              "wert": {
+                "typ": "text",
+                "text": "sehr früh (sfr); Speisesorte; zugelassen 2015"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Sortenübersicht (S. 8–10)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.corinna.nematoden",
+              "bezeichnung": "Resistenz gegen Nematoden, Pathotyp Ro1",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 9
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Resistenz und Anfälligkeit, S. 31",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.corinna.pvy",
+              "bezeichnung": "Anfälligkeit für Virus Y",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Resistenz und Anfälligkeit, S. 31",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.corinna.krautfaeule",
+              "bezeichnung": "Anfälligkeit für Krautfäule",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Resistenz und Anfälligkeit, S. 31",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.corinna.schorf",
+              "bezeichnung": "Anfälligkeit für Schorf",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.corinna.rhizoctonia",
+              "bezeichnung": "Anfälligkeit für Rhizoctonia",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.corinna.ertrag",
+              "bezeichnung": "Knollenertrag",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.corinna.staerke",
+              "bezeichnung": "Stärkegehalt",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Jonas",
+          "merkmale": [
+            {
+              "id": "ka.bsp.jonas.reife",
+              "bezeichnung": "Reifegruppe und Verwendung",
+              "wert": {
+                "typ": "text",
+                "text": "mittelspät bis sehr spät (msp-sp); Wirtschaftssorte (Stärke); zugelassen 2020"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Sortenübersicht (S. 8–10)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.jonas.nematoden",
+              "bezeichnung": "Resistenz gegen Nematoden, Pathotyp Ro1",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 8
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Resistenz und Anfälligkeit, S. 33",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.jonas.nematoden.pa",
+              "bezeichnung": "Resistenz gegen Nematoden, Pathotypen Pa2 / Pa3",
+              "wert": {
+                "typ": "text",
+                "text": "Pa2: 9; Pa3: 8"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Resistenz und Anfälligkeit, S. 33",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.jonas.pvy",
+              "bezeichnung": "Anfälligkeit für Virus Y",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Resistenz und Anfälligkeit, S. 33",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.jonas.krautfaeule",
+              "bezeichnung": "Anfälligkeit für Krautfäule",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Resistenz und Anfälligkeit, S. 33",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.jonas.ertrag",
+              "bezeichnung": "Knollenertrag",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 8
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.jonas.staerke",
+              "bezeichnung": "Stärkegehalt",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bsp.jonas.staerkeertrag",
+              "bezeichnung": "Stärkeertrag",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 9
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "naehrstoffe": {
+      "einleitung": "Die Düngeverordnung nennt für Kartoffeln und Frühkartoffeln getrennte N-Bedarfswerte. In Bayern gilt für Veredelungskartoffeln ein höherer Wert. Kartoffeln haben einen geringen Schwefelbedarf; im Pflanzkartoffelbau ist eine verhaltene N-Düngung wichtig gegen Viren.",
+      "nBedarf": {
+        "ausgangswert": {
+          "id": "ka.n.bedarf",
+          "thema": "N-Bedarfswert",
+          "werte": [
+            {
+              "id": "ka.n.bedarf.de",
+              "bezeichnung": "Kartoffel bei 450 dt/ha",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 180
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft",
+              "hinweis": "Ausgangswert bei einem Ertragsniveau von 450 dt/ha – keine Düngeempfehlung."
+            },
+            {
+              "id": "ka.n.bedarf.frueh",
+              "bezeichnung": "Frühkartoffel bei 400 dt/ha",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 220
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft",
+              "hinweis": "Ausgangswert bei einem Ertragsniveau von 400 dt/ha – keine Düngeempfehlung."
+            },
+            {
+              "id": "ka.n.bedarf.by",
+              "bezeichnung": "Kartoffel (Veredelung) bei 450 dt/ha",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 200
+              },
+              "einheit": "kg N/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Basisdaten-Tabelle 9a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft",
+              "hinweis": "Bayerische Basisdaten; Speise- und Stärkekartoffeln dort 180 kg N/ha. Die Düngeverordnung nennt nur „Kartoffel“ mit 180 kg N/ha – siehe OFFENE_FRAGEN.md. Ausgangswert, keine Düngeempfehlung."
+            }
+          ]
+        },
+        "hinweis": "Ausgangswert, keine Düngeempfehlung: Der Düngebedarf ergibt sich erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
+        "zuUndAbschlaege": [
+          {
+            "id": "ka.n.ertrag",
+            "thema": "Abweichendes Ertragsniveau",
+            "werte": [
+              {
+                "id": "ka.n.ertrag.zu",
+                "bezeichnung": "Höchstzuschlag je 50 dt/ha Mehrertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre. Zuschläge über 40 kg N/ha brauchen die Zustimmung der zuständigen Behörde."
+              },
+              {
+                "id": "ka.n.ertrag.ab",
+                "bezeichnung": "Mindestabschlag je 50 dt/ha Minderertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "ka.n.nmin",
+            "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
+            "werte": [
+              {
+                "id": "ka.n.nmin.de",
+                "bezeichnung": "Abschlag",
+                "wert": {
+                  "typ": "text",
+                  "text": "Der im Frühjahr gemessene oder nach Richtwerten angesetzte Nmin-Gehalt wird abgezogen."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "ka.n.nmin.by",
+                "bezeichnung": "Probenahmetiefe",
+                "wert": {
+                  "typ": "text",
+                  "text": "Mindestens 60 cm; bei Kartoffeln wird der Nmin-Wert nicht bis 90 cm berechnet."
+                },
+                "einheit": null,
+                "region": "BY",
+                "quelle": "lfl-leitfaden-duengung",
+                "fundstelle": "Basisdaten-Tabelle 9a",
+                "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+                "stand": "2022-08",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "ka.n.humus",
+            "thema": "Hoher Humusgehalt",
+            "werte": [
+              {
+                "id": "ka.n.humus.de",
+                "bezeichnung": "Mindestabschlag bei mehr als 4 % Humus",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 6",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "ka.n.organisch",
+            "thema": "Organische Düngung im Vorjahr",
+            "werte": [
+              {
+                "id": "ka.n.organisch.de",
+                "bezeichnung": "Abschlag für Nachwirkung",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "% des Gesamt-N",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 5",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
+              }
+            ]
+          },
+          {
+            "id": "ka.n.vorfrucht",
+            "thema": "Vorfrucht und Zwischenfrucht (Mindestabschläge)",
+            "werte": [
+              {
+                "id": "ka.n.vorfrucht.gruenland",
+                "bezeichnung": "Grünland, Dauerbrache, Luzerne, Klee, Kleegras, Rotationsbrache mit Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "ka.n.vorfrucht.raps",
+                "bezeichnung": "Raps, Körnerleguminosen, Kohlgemüse, Feldgras, Zuckerrüben ohne Blattbergung, Rotationsbrache ohne Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "ka.n.vorfrucht.getreide",
+                "bezeichnung": "Getreide, Silo- und Körnermais, Kartoffeln, Gemüse ohne Kohl",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 0
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "ka.n.vorfrucht.zf",
+                "bezeichnung": "Zwischenfrüchte",
+                "wert": {
+                  "typ": "text",
+                  "text": "Nichtleguminosen: abgefroren 0, nicht abgefroren und im Frühjahr eingearbeitet 20, im Herbst eingearbeitet 0. Leguminosen: abgefroren 10, nicht abgefroren im Frühjahr 40, im Herbst 10."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          }
+        ]
+      },
+      "angaben": [
+        {
+          "id": "ka.naehr.pflanzkartoffel",
+          "thema": "Stickstoff im Pflanzkartoffelbau",
+          "werte": [
+            {
+              "id": "ka.naehr.pflanzkartoffel.by",
+              "bezeichnung": "Verhaltene N-Düngung",
+              "wert": {
+                "typ": "text",
+                "text": "Hohe N-Gaben locken Blattläuse an, steigern ihre Vermehrung und erleichtern die Virusvermehrung; verhaltene Düngung beschleunigt Knollenbildung und Abreife. Im Pflanzkartoffelbau muss das Düngungsniveau deshalb deutlich niedriger liegen als in anderen Verwertungsrichtungen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelvirus",
+              "fundstelle": "Abschnitt verhaltene Stickstoffdüngung",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ka.naehr.n",
+          "thema": "Stickstoff im Erntegut",
+          "werte": [
+            {
+              "id": "ka.naehr.n.knolle",
+              "bezeichnung": "Knolle",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.35
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Knolle mit 22 % Trockenmasse."
+            },
+            {
+              "id": "ka.naehr.n.kraut",
+              "bezeichnung": "Kraut",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.2
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ka.naehr.p",
+          "thema": "Phosphat (P₂O₅)",
+          "werte": [
+            {
+              "id": "ka.naehr.p.knolle",
+              "bezeichnung": "Knolle",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.14
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.naehr.p.kraut",
+              "bezeichnung": "Kraut",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.04
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ka.naehr.k",
+          "thema": "Kalium (K₂O)",
+          "werte": [
+            {
+              "id": "ka.naehr.k.knolle",
+              "bezeichnung": "Knolle",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.6
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.naehr.k.kraut",
+              "bezeichnung": "Kraut",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.36
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ka.naehr.mg",
+          "thema": "Magnesium (MgO)",
+          "werte": [
+            {
+              "id": "ka.naehr.mg.knolle",
+              "bezeichnung": "Knolle",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.04
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.naehr.mg.kraut",
+              "bezeichnung": "Kraut",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.08
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ka.naehr.s",
+          "thema": "Schwefel (S)",
+          "werte": [
+            {
+              "id": "ka.naehr.s.leicht",
+              "bezeichnung": "Düngebedarf, leichte Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 10,
+                "bis": 20
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft",
+              "hinweis": "Kartoffeln gehören zu den Kulturen mit geringem Schwefelbedarf."
+            },
+            {
+              "id": "ka.naehr.s.mittel",
+              "bezeichnung": "Düngebedarf, mittlere Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 0,
+                "bis": 10
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.naehr.s.schwer",
+              "bezeichnung": "Düngebedarf, schwere Böden",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ka.naehr.bor",
+          "thema": "Bor (B)",
+          "werte": [
+            {
+              "id": "ka.naehr.bor.entzug",
+              "bezeichnung": "Borentzug mit der Knolle (400 dt/ha)",
+              "wert": {
+                "typ": "spanne",
+                "von": 60,
+                "bis": 160
+              },
+              "einheit": "g B/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 17 (S. 36)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bbch": {
+      "einleitung": "Entwicklungsstadien nach BBCH-Skala mit beobachtetem Zeitraum (DWD-Sofortmelder) und den Maßnahmen, die in diesem Stadium anstehen (ohne Pflanzenschutzmittel und Aufwandmengen). Ab der Knollenbildung gibt es keine DWD-Beobachtungen.",
+      "stadien": [
+        {
+          "code": "00–09",
+          "name": "Austrieb (Keimung)",
+          "beschreibung": {
+            "id": "ka.bbch.00.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Von der ruhenden Knolle (BBCH 00) über erste sichtbare Keime, Ende der Keimruhe und Wurzelbildung bis zum Auflaufen (BBCH 09), wenn die Sprosse die Bodenoberfläche durchbrechen."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Kartoffel, S. 51",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ka.bbch.00.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Beginn der Bestellung",
+            "wert": {
+              "typ": "text",
+              "text": "Beginn der Bestellung (BBCH 00): Median 18.04.; mittlere Hälfte der Meldungen 10.04.–24.04.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ka",
+            "fundstelle": "Sofortmelder Kartoffel, Phase Beginn der Bestellung",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Sofortmeldungen 2015–2024, eigene Auswertung. Sofortmelder melden den frühesten Termin im Gebiet; regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "ka.bbch.00.legen",
+              "bezeichnung": "Legen",
+              "wert": {
+                "typ": "text",
+                "text": "In erwärmten Boden pflanzen, nicht zu früh und nicht zu tief legen; vorgekeimte Knollen laufen schneller auf."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbriefe Schwarzbeinigkeit und Wurzeltöterkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.bbch.00.hygiene",
+              "bezeichnung": "Infektionsquellen beseitigen",
+              "wert": {
+                "typ": "text",
+                "text": "Kartoffelmieten, Abfallhaufen und Durchwuchs rechtzeitig beseitigen (Krautfäule, Viren)."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kraut- und Knollenfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "10–19",
+          "name": "Blattentwicklung",
+          "beschreibung": {
+            "id": "ka.bbch.10.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erste Laubblätter spreizen sich ab (BBCH 10); danach Laubblätter über 4 cm am Hauptspross bis 9 und mehr (BBCH 19)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Kartoffel, S. 52",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ka.bbch.10.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Beginn des Auflaufens",
+            "wert": {
+              "typ": "text",
+              "text": "Beginn des Auflaufens (BBCH 10): Median 14.05.; mittlere Hälfte der Meldungen 08.05.–20.05.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ka",
+            "fundstelle": "Sofortmelder Kartoffel, Phase Beginn des Auflaufens",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Sofortmeldungen 2015–2024, eigene Auswertung. Sofortmelder melden den frühesten Termin im Gebiet; regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "ka.bbch.10.phytophthora",
+              "bezeichnung": "Krautfäule-Prognose",
+              "wert": {
+                "typ": "text",
+                "text": "Ab dem Auflaufen berechnet der DWD wöchentlich, wann die befallsfreie Zeit endet (Phytophthora-Negativprognose); danach Bestände genau kontrollieren."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 150)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bbch.10.kaefer",
+              "bezeichnung": "Kartoffelkäfer",
+              "wert": {
+                "typ": "text",
+                "text": "Die Käfer kommen bei etwa 15 °C Bodentemperatur zur Zeit des Auflaufens aus dem Boden; ab ihrem Auftreten regelmäßig 25 Pflanzen auf der Blattunterseite kontrollieren."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkaefer",
+              "fundstelle": "Abschnitte Schadensentwicklung und Bekämpfungsstrategie",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/072515/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.bbch.10.schwarzbeinig",
+              "bezeichnung": "Schwarzbeinigkeit",
+              "wert": {
+                "typ": "text",
+                "text": "Bestände kontrollieren und befallene Pflanzen samt Knollen entfernen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Schwarzbeinigkeit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "21–39",
+          "name": "Seitentriebe und Bestandesschluss",
+          "beschreibung": {
+            "id": "ka.bbch.30.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Basale Seitentriebe bilden sich (BBCH 21–29); danach schließt sich der Bestand von 10 % (BBCH 31) bis über 90 % (BBCH 39) der Pflanzen, die sich zwischen den Reihen berühren."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Kartoffel, S. 53",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ka.bbch.30.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Bestand geschlossen",
+            "wert": {
+              "typ": "text",
+              "text": "Bestand geschlossen (BBCH 35): Median 09.06.; mittlere Hälfte der Meldungen 03.06.–16.06.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ka",
+            "fundstelle": "Sofortmelder Kartoffel, Phase Bestand geschlossen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Sofortmeldungen 2015–2024, eigene Auswertung. Sofortmelder melden den frühesten Termin im Gebiet; regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "ka.bbch.30.wasser",
+              "bezeichnung": "Wasserversorgung",
+              "wert": {
+                "typ": "text",
+                "text": "Mit dem Bestandesschluss beginnen meist der Knollenansatz und eine Zeit erhöhten Wasserbedarfs."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 150)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.bbch.30.kaefer",
+              "bezeichnung": "Kartoffelkäfer-Larven",
+              "wert": {
+                "typ": "text",
+                "text": "Schwelle: 15 Junglarven je Pflanze. Die jungen Larven (L1/L2) richten kaum Schaden an; den Großteil frisst das letzte Larvenstadium."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkaefer",
+              "fundstelle": "Abschnitte Schadensentwicklung und Bekämpfungsstrategie",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/072515/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "40–49",
+          "name": "Knollenbildung",
+          "beschreibung": {
+            "id": "ka.bbch.40.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Beginn der Knollenanlage, wenn die Stolonenenden doppelt so dick sind (BBCH 40); 10–70 % der Knollenmasse (BBCH 41–47); maximale Masse, Schale noch nicht fest (BBCH 48); schalenfest bei 95 % der Knollen (BBCH 49)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Kartoffel, S. 54",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ka.bbch.40.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Für die Knollenbildung gibt es keine DWD-Phase."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ka",
+            "fundstelle": "Sofortmelder Kartoffel",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ka.bbch.40.schorf",
+              "bezeichnung": "Schorf vorbeugen",
+              "wert": {
+                "typ": "text",
+                "text": "Trockenheit im Juni und Juli während der Knollenbildung fördert Schorf; gezielt beregnen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelschorf",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.bbch.40.drahtwurm",
+              "bezeichnung": "Drahtwurm-Proberodung",
+              "wert": {
+                "typ": "text",
+                "text": "Regelmäßig 15–20 Stauden ausgraben, um den Befall der Tochterknollen zu verfolgen; wird der kritische Wert erreicht, hilft nur sofortiges Ernten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-drahtwurm-kartoffel",
+              "fundstelle": "Abschnitt ackerbauliche Möglichkeiten",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "51–69",
+          "name": "Knospen und Blüte",
+          "beschreibung": {
+            "id": "ka.bbch.60.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Knospen werden sichtbar (BBCH 51–59); erste offene Blüten im Bestand (BBCH 60), Vollblüte mit 50 % offenen Blüten des ersten Blütenstands (BBCH 65), Ende der Blüte (BBCH 69)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Kartoffel, S. 55",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ka.bbch.60.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Für die Blüte gibt es keine DWD-Phase."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ka",
+            "fundstelle": "Sofortmelder Kartoffel",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ka.bbch.60.virus",
+              "bezeichnung": "Pflanzkartoffeln bereinigen",
+              "wert": {
+                "typ": "text",
+                "text": "Viruskranke Pflanzen und Unkräuter, die Virus Y tragen, bei der Begehung entfernen, sobald Symptome sichtbar sind."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelvirus",
+              "fundstelle": "Abschnitt Reduzierung der Infektionsmöglichkeiten",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.bbch.60.verticillium",
+              "bezeichnung": "Welkekrankheiten",
+              "wert": {
+                "typ": "text",
+                "text": "Verticillium-Welke zeigt sich erst an voll entwickelten Pflanzen etwa ab der Blüte."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Verticillium-Welke",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "91–99",
+          "name": "Absterben und Ernte",
+          "beschreibung": {
+            "id": "ka.bbch.90.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Laubblätter beginnen zu vergilben (BBCH 91), die Mehrzahl ist gelb (BBCH 93), 50 % braun (BBCH 95), Blätter und Stängel abgestorben und trocken (BBCH 97); BBCH 99 bezeichnet das Erntegut (Knollen)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Kartoffel, S. 57",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ka.bbch.90.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Für Absterben und Ernte gibt es keine DWD-Sofortmelder-Phase."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ka",
+            "fundstelle": "Sofortmelder Kartoffel",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ka.bbch.90.krautabt",
+              "bezeichnung": "Krautabtötung",
+              "wert": {
+                "typ": "text",
+                "text": "Die Krautabtötung mindert Knolleninfektionen mit Krautfäule; im Pflanzkartoffelbau verhindert sie, dass Viren in die Knollen wandern. Es darf kein Wiederaustrieb entstehen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelvirus",
+              "fundstelle": "Abschnitt frühzeitige Krautabtötung",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.bbch.90.ernte",
+              "bezeichnung": "Erntezeitpunkt",
+              "wert": {
+                "typ": "text",
+                "text": "Erst ernten, wenn die Knollen schalenfest sind, und nicht länger als zwei bis drei Wochen nach der Krautabtötung im Boden lassen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbriefe Kraut- und Knollenfäule und Wurzeltöterkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "krankheitenSchaedlinge": {
+      "einleitung": "Erkennung, typischer Zeitraum und vorbeugende Maßnahmen. Aktuelle Befallslage und Warndienst (z. B. Krautfäule, Kartoffelkäfer) regional bei ISIP und dem Pflanzenschutzdienst prüfen.",
+      "eintraege": [
+        {
+          "id": "krautfaeule",
+          "name": "Kraut- und Knollenfäule",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ka.ks.krautfaeule.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Phytophthora infestans"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PHYTIN",
+            "url": "https://gd.eppo.int/taxon/PHYTIN",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ka.ks.krautfaeule.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Bei feuchtem Wetter gelblich-grüne Blattflecken, die rasch dunkel werden; auf der Blattunterseite am Rand zum gesunden Gewebe ein grauweißer Pilzrasen, der bei Trockenheit verschwindet. Knollen mit bleigrauen, leicht eingesunkenen Flecken, darunter festes, braunes Gewebe."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Kraut- und Knollenfäule",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ka.ks.krautfaeule.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Ausgehend von kranken Knollen; hohe Luftfeuchte und 10–23 °C fördern Pilzwachstum und Sporenbildung. Knollen werden durch abgewaschene Sporen und Verletzungen bei der Ernte infiziert."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Kraut- und Knollenfäule",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ka.ks.krautfaeule.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Gering anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kraut- und Knollenfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.krautfaeule.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Mieten, Abfallhaufen und Durchwuchs rechtzeitig beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kraut- und Knollenfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.krautfaeule.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Vorkeimen, damit das Wachstum früher beginnt."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kraut- und Knollenfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.krautfaeule.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weiter Reihenabstand und Dämme in Hauptwindrichtung."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kraut- und Knollenfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.krautfaeule.vorbeugung.5",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Primärherde im Bestand beseitigen; Krautabtötung vor der Ernte."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kraut- und Knollenfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.krautfaeule.vorbeugung.6",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Erst ernten, wenn die Knollen schalenfest sind."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kraut- und Knollenfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "alternaria",
+          "name": "Dürrfleckenkrankheit",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ka.ks.alternaria.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Alternaria solani"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon ALTESO",
+            "url": "https://gd.eppo.int/taxon/ALTESO",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ka.ks.alternaria.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Ab Juni scharf begrenzte, meist runde braune Flecken mit konzentrischen Ringen auf älteren Blättern; sie können aufreißen und zusammenfließen. An der Knolle eingesunkene Flecken mit fester, bräunlich-schwarzer Trockenfäule darunter."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Dürrfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ka.ks.alternaria.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Nicht jedes Jahr gleich stark; nach mehrfachem Wechsel von Hitze und Regen im Sommer häufiger. Höhere Temperaturansprüche als die Krautfäule; Beregnung erhöht das Risiko. Wirtschaftlich nur bei sehr anfälligen, spät abreifenden Sorten bedeutend."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Dürrfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ka.ks.alternaria.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Wenig anfällige Sorten anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Dürrfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.alternaria.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausgereifte Knollen bei trockenem Boden ernten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Dürrfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.alternaria.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Optimale Nährstoffversorgung."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Dürrfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.alternaria.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Schnellen Abbau des Krauts fördern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Dürrfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "schwarzbeinigkeit",
+          "name": "Schwarzbeinigkeit und Stängelnassfäule",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ka.ks.schwarzbeinigkeit.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Pectobacterium carotovorum (und Dickeya-Arten)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon ERWICA",
+            "url": "https://gd.eppo.int/taxon/ERWICA",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ka.ks.schwarzbeinigkeit.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Meist ab Anfang bis Mitte Juni rollen sich obere Blätter ein oder vergilben und welken. Triebe lassen sich leicht herausziehen; die Stängelbasis ist faul und dunkelbraun bis schwarz. Neuere Form: Welke von unten nach oben bei innen schleimig zersetztem Stängel."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ka.ks.schwarzbeinigkeit.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Befallenes Pflanzgut, frühes Legen und nasskalte Witterung zu Vegetationsbeginn; Ernte mit vielen Verletzungen und feuchte Lagerung."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ka.ks.schwarzbeinigkeit.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Nur gesundes Pflanzgut verwenden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.schwarzbeinigkeit.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Nicht zu früh und nicht zu tief legen, damit die Kartoffeln schnell auflaufen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.schwarzbeinigkeit.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Befallene Pflanzen samt Knollen entfernen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.schwarzbeinigkeit.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Beschädigungsarm ernten, kühl und trocken lagern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.schwarzbeinigkeit.vorbeugung.5",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Maschinen und Lager reinigen und desinfizieren."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "nassfaeule",
+          "name": "Knollennassfäule (Lager)",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ka.ks.nassfaeule.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Pectobacterium carotovorum (und Dickeya-Arten)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon ERWICA",
+            "url": "https://gd.eppo.int/taxon/ERWICA",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ka.ks.nassfaeule.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Knollengewebe wird zu weichem Brei mit dunkler Grenzlinie zum gesunden Gewebe und modrigem Geruch; der Brei dunkelt an der Luft braunschwarz nach."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Knollennassfäule",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ka.ks.nassfaeule.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Bricht unter feuchten, sauerstoffarmen Bedingungen im Lager oder beim Transport aus und kann ganze Partien vernichten; Schalenverletzungen und Wasserfilm auf den Knollen beschleunigen den Ausbruch."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Knollennassfäule",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ka.ks.nassfaeule.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Bei Bodentemperaturen über 10 °C und mit langsamer Siebkette roden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Knollennassfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.nassfaeule.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Sofort nach dem Einlagern abtrocknend belüften; keine Schwitzschichten oben im Stapel."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Knollennassfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.nassfaeule.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Faule Knollen früh auslesen, schonend auslagern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Knollennassfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "rhizoctonia",
+          "name": "Wurzeltöterkrankheit (Rhizoctonia)",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ka.ks.rhizoctonia.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Rhizoctonia solani"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon RHIZSO",
+            "url": "https://gd.eppo.int/taxon/RHIZSO",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ka.ks.rhizoctonia.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Ungleichmäßiger Aufgang mit Fehlstellen; Keime und unterirdische Stängel stellenweise dunkelbraun und eingesunken. Bei feuchtkühlem Sommer grauweißer Belag am Stängelgrund („Weißhosigkeit“), Wipfelrollen, Luftknollen. Auf den Knollen schwarze Pocken (Sklerotien); oft viele kleine, missgestaltete Knollen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Wurzeltöterkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ka.ks.rhizoctonia.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Wichtigste Infektionsquelle ist Pflanzgut mit Pusteln, daneben der Boden. Gefördert durch enge Fruchtfolge, ungünstige Auflaufbedingungen, späte Ernte und viel unverrottete organische Masse."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Wurzeltöterkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ka.ks.rhizoctonia.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Schnelles Auflaufen fördern: vorkeimen, in erwärmten Boden pflanzen, nicht zu tief legen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Wurzeltöterkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.rhizoctonia.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Befallenes Pflanzgut meiden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Wurzeltöterkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.rhizoctonia.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine zu enge Kartoffelfruchtfolge."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Wurzeltöterkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.rhizoctonia.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Wurzeltöterkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.rhizoctonia.vorbeugung.5",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine organische Düngung vor Kartoffeln."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Wurzeltöterkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.rhizoctonia.vorbeugung.6",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Knollen nach der Krautabtötung höchstens zwei bis drei Wochen im Boden lassen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Wurzeltöterkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "schorf",
+          "name": "Kartoffelschorf",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ka.ks.schorf.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Streptomyces scabiei (in der Quelle: S. scabies)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon STRESC",
+            "url": "https://gd.eppo.int/taxon/STRESC",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ka.ks.schorf.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Ungleichmäßig verteilte, korkartige braune Flecken auf der Schale; Formen von flachem Schorf über Netz- und Buckelschorf bis zum Tiefschorf mit Löchern (nicht mit Pulverschorf verwechseln). Mindert den Marktwert von Speiseware, kaum den Ertrag."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Kartoffelschorf",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ka.ks.schorf.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Leichte, gut durchlüftete Böden mit pH über 6; Trockenheit im Juni und Juli während der Knollenbildung; höhere Temperaturen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Kartoffelschorf",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ka.ks.schorf.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Widerstandsfähige Sorten anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelschorf",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.schorf.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Physiologisch sauer wirkende Dünger verwenden; Kalk nur über Kopf."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelschorf",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.schorf.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Auf anfälligen Standorten ausreichend Humus zuführen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelschorf",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.schorf.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Zur Knollenbildung gezielt beregnen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelschorf",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "krebs",
+          "name": "Kartoffelkrebs",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ka.ks.krebs.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Synchytrium endobioticum"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon SYNCEN",
+            "url": "https://gd.eppo.int/taxon/SYNCEN",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ka.ks.krebs.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Blumenkohlartige Wucherungen an den Knollen, meist von einem Auge ausgehend, erst gelblich-weiß, später braun und zerfallend; bei starkem Befall auch am Stängel."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Kartoffelkrebs",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ka.ks.krebs.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Meldepflichtige Quarantänekrankheit. Der Erreger überlebt mehr als 15 Jahre im Boden; gefördert durch sehr enge Fruchtfolge, anfällige Sorten, Pflanzgut unbekannter Herkunft und feuchte Witterung."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Kartoffelkrebs",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ka.ks.krebs.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Gesunde Fruchtfolge; in gefährdeten Gebieten höchstens 25 % Kartoffeln."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelkrebs",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.krebs.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Nur anerkanntes Pflanzgut verwenden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelkrebs",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.krebs.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Resistente Sorten anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelkrebs",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.krebs.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Abfallerde nicht auf Ackerflächen ausbringen; Verschleppung durch Maschinen vermeiden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelkrebs",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "pulverschorf",
+          "name": "Pulverschorf",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ka.ks.pulverschorf.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Spongospora subterranea"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Pulverschorf",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ka.ks.pulverschorf.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Zuerst kleine warzenartige Erhebungen auf der Schale, die dunkel werden und sternförmig aufreißen; zurück bleiben Höhlungen ohne Sporenmasse. Kleine weiße, gallertartige Gebilde an Wurzeln und Stolonen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Pulverschorf",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ka.ks.pulverschorf.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Schäden nur bei feuchten, kühlen Bedingungen, etwa in höheren Lagen und sehr nassen Jahren; gefördert durch enge Kartoffelfruchtfolge."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkrankheiten",
+            "fundstelle": "Steckbrief Pulverschorf",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ka.ks.pulverschorf.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weite Fruchtfolge."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Pulverschorf",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.pulverschorf.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Befallene Knollen beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Pulverschorf",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.pulverschorf.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Wenig anfällige Sorten anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Pulverschorf",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.pulverschorf.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Nur gesundes Pflanzgut verwenden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Pulverschorf",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "virus",
+          "name": "Viruskrankheiten (Blattroll- und Y-Virus)",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ka.ks.virus.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Potato virus Y (Potyvirus yituberosi); außerdem Kartoffelblattrollvirus (PLRV)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PVY000",
+            "url": "https://gd.eppo.int/taxon/PVY000",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ka.ks.virus.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Viruskranke Pflanzen bringen weniger Ertrag und schlechtere Knollen. Ein genaues Schadbild beschreibt die Quelle nicht; Stickstoff kann die Symptome überdecken."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelvirus",
+            "fundstelle": "Einleitung und Abschnitt Virusübertragung",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ka.ks.virus.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Übertragung durch Blattläuse, in blattlausreichen Jahren besonders stark. Das Blattrollvirus braucht etwa 2–3 Tage bis zur Weitergabe; das Y-Virus wird in Sekunden beim Probestich übertragen, deshalb wirken Insektizide dagegen kaum."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelvirus",
+            "fundstelle": "Einleitung und Abschnitt Virusübertragung",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ka.ks.virus.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Wenig anfällige Sorten anbauen – der sicherste Weg."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelvirus",
+              "fundstelle": "Einleitung und Abschnitt Virusübertragung",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.virus.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Verhalten mit Stickstoff düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelvirus",
+              "fundstelle": "Einleitung und Abschnitt Virusübertragung",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.virus.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Durchwuchs, viruskranke Pflanzen und virustragende Unkräuter beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelvirus",
+              "fundstelle": "Einleitung und Abschnitt Virusübertragung",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.virus.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Virusfreies Pflanzgut verwenden; große Vermehrungsschläge weit entfernt von Konsumkartoffeln."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelvirus",
+              "fundstelle": "Einleitung und Abschnitt Virusübertragung",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.virus.vorbeugung.5",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Kraut frühzeitig abtöten, ohne Wiederaustrieb."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelvirus",
+              "fundstelle": "Einleitung und Abschnitt Virusübertragung",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "kaefer",
+          "name": "Kartoffelkäfer",
+          "art": "Schädling",
+          "erreger": {
+            "id": "ka.ks.kaefer.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Leptinotarsa decemlineata"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon LPTNDE",
+            "url": "https://gd.eppo.int/taxon/LPTNDE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ka.ks.kaefer.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Orangerote Eigelege (etwa 20 Eier) auf der Blattunterseite; die Larven fressen an den Fiederblättern, in den letzten beiden Stadien bis zum Kahlfraß, sodass nur dickere Stängelteile übrig bleiben."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkaefer",
+            "fundstelle": "Abschnitt Schadensentwicklung",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/072515/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ka.ks.kaefer.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Käfer ab etwa 15 °C Bodentemperatur zum Auflaufen der Kartoffeln; Larven schlüpfen nach 10–14 Tagen, Larvenzeit drei bis vier Wochen. Meist eine Generation; bei warm-trockener Witterung zwei bis drei. Schwelle: 15 Junglarven je Pflanze."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-kartoffelkaefer",
+            "fundstelle": "Abschnitt Schadensentwicklung",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/072515/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ka.ks.kaefer.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ab dem Auftreten der Käfer regelmäßig 25 Pflanzen auf Larven kontrollieren."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkaefer",
+              "fundstelle": "Abschnitt Schadensentwicklung",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/072515/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.kaefer.vorbeugung.2",
+              "bezeichnung": "Hinweis",
+              "wert": {
+                "typ": "text",
+                "text": "In allen bayerischen Anbaugebieten wirken Pyrethroide gegen die Larven nicht mehr ausreichend (Resistenz)."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkaefer",
+              "fundstelle": "Abschnitt Insektizide gegen den Kartoffelkäfer",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/072515/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "drahtwurm",
+          "name": "Drahtwürmer",
+          "art": "Schädling",
+          "erreger": {
+            "id": "ka.ks.drahtwurm.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Agriotes sp."
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon AGRISP",
+            "url": "https://gd.eppo.int/taxon/AGRISP",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ka.ks.drahtwurm.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Bohrgänge in den Tochterknollen; solche Knollen sind als Speise-, Veredelungs- oder Pflanzkartoffeln nicht mehr vermarktbar und kaum lagerfähig."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-drahtwurm-kartoffel",
+            "fundstelle": "Einleitung",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ka.ks.drahtwurm.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Larven der Schnellkäfer mit drei- bis fünfjähriger Entwicklung. Besonders viele nach Grünlandumbruch; Zwischenfrüchte, Feldfutter und liegendes Getreidestroh fördern sie."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-drahtwurm-kartoffel",
+            "fundstelle": "Einleitung",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ka.ks.drahtwurm.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Mehrfache Stoppelbearbeitung."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-drahtwurm-kartoffel",
+              "fundstelle": "Einleitung",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.drahtwurm.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Regelmäßige Proberodungen von 15–20 Stauden; bei kritischem Befall sofort ernten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-drahtwurm-kartoffel",
+              "fundstelle": "Einleitung",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ks.drahtwurm.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Auf stark befallenen Flächen weniger empfindliche Kulturen oder Stärkekartoffeln anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-drahtwurm-kartoffel",
+              "fundstelle": "Einleitung",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "nematoden",
+          "name": "Kartoffelzystennematoden",
+          "art": "Schädling",
+          "erreger": {
+            "id": "ka.ks.nematoden.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Globodera rostochiensis und Globodera pallida"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "bsa-bsl-kartoffel-2026",
+            "fundstelle": "Erläuterungen, Nematodenresistenz (S. 27)",
+            "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+            "stand": "2026-11-01",
+            "status": "ungeprüft"
+          },
+          "erkennung": {
+            "id": "ka.ks.nematoden.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Die gelesene Quelle beschreibt kein Schadbild."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "bsa-bsl-kartoffel-2026",
+            "fundstelle": "Erläuterungen, Nematodenresistenz (S. 27)",
+            "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+            "stand": "2026-11-01",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ka.ks.nematoden.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Quarantäneschädlinge. Hohe Verseuchungsdichten können auch resistente Sorten schädigen."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "bsa-bsl-kartoffel-2026",
+            "fundstelle": "Erläuterungen, Nematodenresistenz (S. 27)",
+            "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+            "stand": "2026-11-01",
+            "status": "ungeprüft"
+          },
+          "vorbeugung": [
+            {
+              "id": "ka.ks.nematoden.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Resistente Sorten anbauen: Sie begrenzen die Vermehrung und halten die Verseuchungsdichte niedrig. In amtlichen Bekämpfungsprogrammen sind Sorten mit Resistenznote 7, 8, 9 oder R zugelassen."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-kartoffel-2026",
+              "fundstelle": "Erläuterungen, Nematodenresistenz (S. 27)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
+              "stand": "2026-11-01",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "ernteQualitaet": {
+      "einleitung": "Geerntet wird, wenn die Knollen schalenfest sind. Was als Qualität zählt, hängt von der Verwendung ab: Bei Speisekartoffeln Kochtyp, Farbe und Schalenbild, bei Stärkekartoffeln der Stärkegehalt.",
+      "angaben": [
+        {
+          "id": "ka.ernte.zeitpunkt",
+          "thema": "Erntezeitpunkt",
+          "werte": [
+            {
+              "id": "ka.ernte.zeitpunkt.reife",
+              "bezeichnung": "Schalenfestigkeit",
+              "wert": {
+                "typ": "text",
+                "text": "Bei BBCH 48 haben die Knollen ihre maximale Masse, die Schale lässt sich aber noch mit dem Daumen abreiben; bei BBCH 49 sind 95 % der Knollen schalenfest."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "jki-bbch",
+              "fundstelle": "Kartoffel, S. 54",
+              "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+              "stand": "2018",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.ernte.zeitpunkt.dwd",
+              "bezeichnung": "Beobachteter Erntetermin",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Der DWD erhebt für Kartoffeln im Sofortmeldeprogramm keine Erntephase."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-ka",
+              "fundstelle": "Sofortmelder Kartoffel",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ka.ernte.rodung",
+          "thema": "Rodung",
+          "werte": [
+            {
+              "id": "ka.ernte.rodung.by",
+              "bezeichnung": "Beschädigungsarm roden",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 10
+              },
+              "einheit": "°C Bodentemperatur (mindestens)",
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Knollennassfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Bei Bodentemperaturen über 10 °C und langsamer Siebkette roden; Alternaria-Vorbeugung: ausgereifte Knollen bei trockenem Boden ernten. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ka.ernte.qualitaet",
+          "thema": "Qualitätsmerkmale",
+          "werte": [
+            {
+              "id": "ka.ernte.qualitaet.de",
+              "bezeichnung": "Nach Verwendung",
+              "wert": {
+                "typ": "text",
+                "text": "Bei Industrie- und Futterkartoffeln steht der Stärkegehalt im Vordergrund, bei Speisekartoffeln Kochfestigkeit und Farbe."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 149)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ka.ernte.qualitaet.schorf",
+              "bezeichnung": "Schalenbild",
+              "wert": {
+                "typ": "text",
+                "text": "Starker Schorf mindert den Marktwert von Speisekartoffeln erheblich und erhöht die Schälverluste; der Geschmack bleibt unverändert."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Kartoffelschorf",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ernte.qualitaet.tm",
+              "bezeichnung": "Trockenmasse der Knolle",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 22
+              },
+              "einheit": "%",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ka.ernte.lagerung",
+          "thema": "Lagerung",
+          "werte": [
+            {
+              "id": "ka.ernte.lagerung.belueftung",
+              "bezeichnung": "Nach dem Einlagern",
+              "wert": {
+                "typ": "text",
+                "text": "Sofort abtrocknend belüften und keine Schwitzschichten in der oberen Stapelzone entstehen lassen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Knollennassfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ka.ernte.lagerung.temp",
+              "bezeichnung": "Lagertemperatur",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine allgemeine Lagertemperatur gefunden; die LfL nennt nur „kühl und trocken“."
+              },
+              "einheit": "°C",
+              "region": "BY",
+              "quelle": "lfl-kartoffelkrankheiten",
+              "fundstelle": "Steckbrief Schwarzbeinigkeit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

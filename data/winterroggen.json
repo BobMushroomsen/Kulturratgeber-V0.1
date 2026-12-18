@@ -1,0 +1,3430 @@
+{
+  "id": "winterroggen",
+  "name": "Winterroggen",
+  "lateinisch": "Secale cereale",
+  "reihenfolge": 4,
+  "bearbeitung": "in Arbeit",
+  "abschnitte": {
+    "standortFruchtfolge": {
+      "einleitung": "Winterroggen ist die anspruchsloseste Wintergetreideart: sehr winterhart, mit geringem Wärme- und Wasserbedarf und auch auf leichten Sandböden anbauwürdig. Auf nassen, schweren Böden neigt er zu üppigem Wuchs und Lager.",
+      "angaben": [
+        {
+          "id": "wro.standort.winterhaerte",
+          "thema": "Winterhärte",
+          "werte": [
+            {
+              "id": "wro.standort.winterhaerte.de",
+              "bezeichnung": "Verträgliche Kahlfröste ohne Schaden",
+              "wert": {
+                "typ": "zahl",
+                "zahl": -25
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft",
+              "hinweis": "Die größte Winterhärte erreicht Roggen, wenn er vor der Vegetationsruhe in die Bestockung geht."
+            }
+          ]
+        },
+        {
+          "id": "wro.standort.boden",
+          "thema": "Boden und Klima",
+          "werte": [
+            {
+              "id": "wro.standort.boden.de",
+              "bezeichnung": "Ansprüche",
+              "wert": {
+                "typ": "text",
+                "text": "Geringer Wärmebedarf und Wasserverbrauch; auch auf ärmeren Böden mit geringer Wasserkapazität anbauwürdig. Auf nassen, schweren Böden reagiert er mit zu üppigem Wachstum und frühem Lager."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.standort.boden.leicht",
+              "bezeichnung": "Roggen im Vergleich zu Weizen",
+              "wert": {
+                "typ": "text",
+                "text": "Auf leichten Böden bringt Roggen höhere Erträge als Triticale, auf schweren Böden ist Weizen überlegen."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92, Abschnitt Triticale)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.standort.boden.sh",
+              "bezeichnung": "Bodenanspruch",
+              "wert": {
+                "typ": "text",
+                "text": "Sandböden ab 25 Bodenpunkten."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.standort.ph",
+          "thema": "pH-Wert",
+          "werte": [
+            {
+              "id": "wro.standort.ph.sh",
+              "bezeichnung": "Optimaler pH-Wert (je nach Standort)",
+              "wert": {
+                "typ": "spanne",
+                "von": 6.5,
+                "bis": 7.0
+              },
+              "einheit": "pH",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.standort.fruchtfolge",
+          "thema": "Fruchtfolge",
+          "werte": [
+            {
+              "id": "wro.standort.fruchtfolge.sh",
+              "bezeichnung": "Stellung in der Fruchtfolge",
+              "wert": {
+                "typ": "text",
+                "text": "Roggen kann als abtragende Frucht in einer Getreidefruchtfolge stehen. Geeignete Getreide-Vorfrüchte sind Weizen, Gerste und Hafer; gut geeignete Vorfrüchte sind Raps, Mais, Ackerbohne und Erbse."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.standort.fruchtfolge.by",
+              "bezeichnung": "Fruchtfolge und Krankheiten",
+              "wert": {
+                "typ": "text",
+                "text": "Enge Folgen von Wintergetreide fördern Halmbruch; Gerste und Roggen nicht zu eng nacheinander anbauen, weil der Erreger der Rhynchosporium-Blattflecken beide befällt."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Halmbruchkrankheit und Rhynchosporium-Blattfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wro.standort.vorfruchtwert",
+          "thema": "Roggen als Vorfrucht",
+          "werte": [
+            {
+              "id": "wro.standort.vorfruchtwert.duev",
+              "bezeichnung": "N-Abschlag bei der Folgekultur nach Getreide",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 7",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bodenbearbeitung": {
+      "einleitung": "Ernterückstände und Ausfallgetreide gut einzuarbeiten ist beim Roggen die wichtigste ackerbauliche Vorbeugung gegen Schneeschimmel, Halmbruch, Rhynchosporium, Braunrost und Mutterkorn.",
+      "angaben": [
+        {
+          "id": "wro.boden.saatbett",
+          "thema": "Saatbett",
+          "werte": [
+            {
+              "id": "wro.boden.saatbett.sh",
+              "bezeichnung": "Beschaffenheit",
+              "wert": {
+                "typ": "text",
+                "text": "Unten fest, oben locker und feinkrümelig."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.boden.stoppel",
+          "thema": "Stoppel- und Grundbodenbearbeitung",
+          "werte": [
+            {
+              "id": "wro.boden.stoppel.by",
+              "bezeichnung": "Ernterückstände einarbeiten",
+              "wert": {
+                "typ": "text",
+                "text": "Alle Getreideernterückstände und aufgelaufenes Ausfallgetreide sorgfältig einarbeiten und die Stoppelrotte beschleunigen; eine nur flache Stoppelbearbeitung fördert Rhynchosporium."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel, Halmbruch, Rhynchosporium und Roggenbraunrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.boden.stoppel.mutterkorn",
+              "bezeichnung": "Mutterkorn",
+              "wert": {
+                "typ": "text",
+                "text": "Ausgefallene Mutterkörner tief einpflügen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.boden.stoppel.brachfliege",
+              "bezeichnung": "Brachfliege",
+              "wert": {
+                "typ": "text",
+                "text": "Tiefes Pflügen kann Schäden durch die Brachfliege mindern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Brachfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wro.boden.ungras",
+          "thema": "Ungräser",
+          "werte": [
+            {
+              "id": "wro.boden.ungras.by",
+              "bezeichnung": "Ungräser in allen Fruchtfolgegliedern bekämpfen",
+              "wert": {
+                "typ": "text",
+                "text": "Quecken und andere Ungräser sind Wirte für Schneeschimmel, Halmbruch und Mutterkorn; sie sollten deshalb in der ganzen Fruchtfolge bekämpft werden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel, Halmbruch und Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "aussaat": {
+      "einleitung": "Roggen wird früher gesät als Weizen. Die Saatstärke richtet sich nach dem Saattermin: früh gesät dünner, spät gesät dichter. Zu frühe Saat fördert Mehltau, Braunrost, Rhynchosporium und Halmbruch.",
+      "angaben": [
+        {
+          "id": "wro.aussaat.saatzeit",
+          "thema": "Saatzeit",
+          "werte": [
+            {
+              "id": "wro.aussaat.saatzeit.sh",
+              "bezeichnung": "Saattermine",
+              "wert": {
+                "typ": "text",
+                "text": "Früh: 15. September; normal: 1.–15. Oktober; spät: ab 15. Oktober."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.aussaat.saatzeit.de",
+              "bezeichnung": "Übliche Saatzeit",
+              "wert": {
+                "typ": "text",
+                "text": "Winterroggen wird Ende September bis Anfang Oktober gesät, nach der Wintergerste und vor dem Winterweizen."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 94)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.aussaat.saatzeit.dwd",
+              "bezeichnung": "Beobachtete Bestellung (DWD-Meldungen 2015–2024)",
+              "wert": {
+                "typ": "text",
+                "text": "Median 30. September; die mittlere Hälfte der Meldungen lag zwischen 24. September und 7. Oktober."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-wro",
+              "fundstelle": "Jahresmelder Winterroggen, Phase Bestellung (BBCH 00)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft",
+              "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
+            },
+            {
+              "id": "wro.aussaat.saatzeit.by",
+              "bezeichnung": "Nicht zu früh säen",
+              "wert": {
+                "typ": "text",
+                "text": "Zu frühe Saat begünstigt Mehltau, Braunrost, Rhynchosporium und Halmbruch."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Mehltau, Roggenbraunrost, Rhynchosporium und Halmbruch",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wro.aussaat.saatstaerke",
+          "thema": "Saatstärke",
+          "werte": [
+            {
+              "id": "wro.aussaat.saatstaerke.frueh",
+              "bezeichnung": "Früher Saattermin",
+              "wert": {
+                "typ": "spanne",
+                "von": 140,
+                "bis": 160
+              },
+              "einheit": "keimfähige Körner/m²",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.aussaat.saatstaerke.normal",
+              "bezeichnung": "Normaler Saattermin",
+              "wert": {
+                "typ": "spanne",
+                "von": 160,
+                "bis": 220
+              },
+              "einheit": "keimfähige Körner/m²",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.aussaat.saatstaerke.spaet",
+              "bezeichnung": "Spätsaat",
+              "wert": {
+                "typ": "spanne",
+                "von": 220,
+                "bis": 250
+              },
+              "einheit": "keimfähige Körner/m²",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Bei früher Saat und guten Bodenbedingungen eher die niedrige, bei später Saat und ungünstigen Bedingungen die hohe Saatmenge."
+            },
+            {
+              "id": "wro.aussaat.saatmenge",
+              "bezeichnung": "Saatmenge berechnen",
+              "wert": {
+                "typ": "text",
+                "text": "Saatmenge (kg/ha) = keimfähige Körner je m² × Tausendkornmasse × 100 ÷ (Keimfähigkeit in % × Feldaufgang in %)."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.aussaat.saattiefe",
+          "thema": "Saattiefe",
+          "werte": [
+            {
+              "id": "wro.aussaat.saattiefe.sh",
+              "bezeichnung": "Ablagetiefe",
+              "wert": {
+                "typ": "spanne",
+                "von": 1.5,
+                "bis": 2
+              },
+              "einheit": "cm",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.aussaat.saattiefe.by",
+              "bezeichnung": "Nicht zu tief",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergetreide nicht zu tief säen; das senkt das Halmbruchrisiko."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wro.aussaat.beize",
+          "thema": "Saatgut",
+          "werte": [
+            {
+              "id": "wro.aussaat.beize.sh",
+              "bezeichnung": "Ziel der Saatgutbehandlung",
+              "wert": {
+                "typ": "text",
+                "text": "Die Beizung richtet sich beim Roggen vor allem gegen Schneeschimmel und Roggenstängelbrand."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterroggen",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterroggen",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.aussaat.beize.by",
+              "bezeichnung": "Gesundes Saatgut",
+              "wert": {
+                "typ": "text",
+                "text": "Saatgut aus gesund abgereiften, nicht lagernden Beständen verwenden, scharf reinigen, möglichst zertifiziert und frei von Mutterkorn."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel und Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ],
+      "sortenkriterien": [
+        {
+          "id": "wro.sorte.typ",
+          "thema": "Hybrid- oder Populationssorte",
+          "werte": [
+            {
+              "id": "wro.sorte.typ.de",
+              "bezeichnung": "Einmischung von Populationssaatgut",
+              "wert": {
+                "typ": "text",
+                "text": "Das Saatgut einiger Hybridsorten wird nur mit 10 % Beimischung einer Populationssorte verkauft. Das verbessert je nach Sorte die Befruchtung und senkt den Mutterkornbefall."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen, Mutterkorn (S. 23)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.sorte.kriterien",
+          "thema": "Wichtige Merkmale",
+          "werte": [
+            {
+              "id": "wro.sorte.kriterien.by",
+              "bezeichnung": "Auswahlkriterien",
+              "wert": {
+                "typ": "text",
+                "text": "Bei der Sortenwahl zählen vor allem Standfestigkeit, Krankheitsresistenz und die Anfälligkeit für Mutterkorn."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ipz-roggen",
+              "fundstelle": "Abschnitt Landessortenversuche und Sortenberatung",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/021556/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.sorte.kriterien.mutterkorn",
+              "bezeichnung": "Mutterkorn",
+              "wert": {
+                "typ": "text",
+                "text": "Sorten mit guter Pollenschüttung und kurzer, einheitlicher Blüte sind weniger anfällig für Mutterkorn."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wro.sorte.stufen",
+          "thema": "Ertragsnoten lesen",
+          "werte": [
+            {
+              "id": "wro.sorte.stufen.de",
+              "bezeichnung": "Behandlungsstufen",
+              "wert": {
+                "typ": "text",
+                "text": "Stufe 1 ist der Anbau ohne Fungizid und Wachstumsregler, Stufe 2 der praxisübliche Anbau. Ist die Note in Stufe 2 höher als in Stufe 1, reagiert die Sorte überdurchschnittlich auf Pflanzenschutz."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen, Prüfmethodik (S. 20)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ],
+      "beispielsortenHinweis": "Beispiele aus der Beschreibenden Sortenliste 2026 – keine Sortenempfehlung. Noten 1–9: bei Lager und Krankheitsanfälligkeit sind niedrige Noten günstig, beim Kornertrag hohe.",
+      "beispielsorten": [
+        {
+          "name": "Conduct",
+          "merkmale": [
+            {
+              "id": "wro.bsp.conduct.typ",
+              "bezeichnung": "Sortentyp",
+              "wert": {
+                "typ": "text",
+                "text": "Populationssorte"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.conduct.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.conduct.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.conduct.rhynchosporium",
+              "bezeichnung": "Anfälligkeit für Rhynchosporium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.conduct.braunrost",
+              "bezeichnung": "Anfälligkeit für Braunrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.conduct.mutterkorn",
+              "bezeichnung": "Anfälligkeit für Mutterkorn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.conduct.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.conduct.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Inspector",
+          "merkmale": [
+            {
+              "id": "wro.bsp.inspector.typ",
+              "bezeichnung": "Sortentyp",
+              "wert": {
+                "typ": "text",
+                "text": "Populationssorte"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.inspector.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.inspector.rhynchosporium",
+              "bezeichnung": "Anfälligkeit für Rhynchosporium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.inspector.braunrost",
+              "bezeichnung": "Anfälligkeit für Braunrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.inspector.mutterkorn",
+              "bezeichnung": "Anfälligkeit für Mutterkorn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.inspector.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 2
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.inspector.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 2
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "KWS Tayo",
+          "merkmale": [
+            {
+              "id": "wro.bsp.kws-tayo.typ",
+              "bezeichnung": "Sortentyp",
+              "wert": {
+                "typ": "text",
+                "text": "Hybridsorte"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.kws-tayo.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.kws-tayo.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.kws-tayo.rhynchosporium",
+              "bezeichnung": "Anfälligkeit für Rhynchosporium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.kws-tayo.braunrost",
+              "bezeichnung": "Anfälligkeit für Braunrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.kws-tayo.mutterkorn",
+              "bezeichnung": "Anfälligkeit für Mutterkorn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.kws-tayo.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.kws-tayo.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 8
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "SU Performer",
+          "merkmale": [
+            {
+              "id": "wro.bsp.su-performer.typ",
+              "bezeichnung": "Sortentyp",
+              "wert": {
+                "typ": "text",
+                "text": "Hybridsorte"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft",
+              "hinweis": "Wird nur mit 10 % Beimischung einer Populationssorte in Verkehr gebracht."
+            },
+            {
+              "id": "wro.bsp.su-performer.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.su-performer.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.su-performer.rhynchosporium",
+              "bezeichnung": "Anfälligkeit für Rhynchosporium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.su-performer.braunrost",
+              "bezeichnung": "Anfälligkeit für Braunrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.su-performer.mutterkorn",
+              "bezeichnung": "Anfälligkeit für Mutterkorn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.su-performer.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bsp.su-performer.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterroggen, S. 78",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "naehrstoffe": {
+      "einleitung": "Der N-Bedarfswert der Düngeverordnung gilt für ein Ertragsniveau von 70 dt/ha. Roggen gehört zu den Kulturen mit mittlerem Schwefelbedarf. Eine Stickstoffdüngung im Herbst ist für Roggen nicht vorgesehen.",
+      "nBedarf": {
+        "ausgangswert": {
+          "id": "wro.n.bedarf",
+          "thema": "N-Bedarfswert",
+          "werte": [
+            {
+              "id": "wro.n.bedarf.de",
+              "bezeichnung": "Winterroggen bei 70 dt/ha",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 170
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft",
+              "hinweis": "Ausgangswert bei einem Ertragsniveau von 70 dt/ha – keine Düngeempfehlung."
+            }
+          ]
+        },
+        "hinweis": "Ausgangswert, keine Düngeempfehlung: Der Düngebedarf ergibt sich erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
+        "zuUndAbschlaege": [
+          {
+            "id": "wro.n.ertrag",
+            "thema": "Abweichendes Ertragsniveau",
+            "werte": [
+              {
+                "id": "wro.n.ertrag.zu",
+                "bezeichnung": "Höchstzuschlag je 10 dt/ha Mehrertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre. Zuschläge über 40 kg N/ha brauchen die Zustimmung der zuständigen Behörde."
+              },
+              {
+                "id": "wro.n.ertrag.ab",
+                "bezeichnung": "Mindestabschlag je 10 dt/ha Minderertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 15
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wro.n.nmin",
+            "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
+            "werte": [
+              {
+                "id": "wro.n.nmin.de",
+                "bezeichnung": "Abschlag",
+                "wert": {
+                  "typ": "text",
+                  "text": "Der im Frühjahr gemessene oder nach Richtwerten angesetzte Nmin-Gehalt wird abgezogen."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wro.n.nmin.by",
+                "bezeichnung": "Probenahmetiefe",
+                "wert": {
+                  "typ": "text",
+                  "text": "Mindestens 60 cm; der Nmin-Wert wird bis 90 cm berechnet."
+                },
+                "einheit": null,
+                "region": "BY",
+                "quelle": "lfl-leitfaden-duengung",
+                "fundstelle": "Basisdaten-Tabelle 9a",
+                "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+                "stand": "2022-08",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wro.n.humus",
+            "thema": "Hoher Humusgehalt",
+            "werte": [
+              {
+                "id": "wro.n.humus.de",
+                "bezeichnung": "Mindestabschlag bei mehr als 4 % Humus",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 6",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wro.n.organisch",
+            "thema": "Organische Düngung im Vorjahr",
+            "werte": [
+              {
+                "id": "wro.n.organisch.de",
+                "bezeichnung": "Abschlag für Nachwirkung",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "% des Gesamt-N",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 5",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
+              }
+            ]
+          },
+          {
+            "id": "wro.n.vorfrucht",
+            "thema": "Vorfrucht und Zwischenfrucht (Mindestabschläge)",
+            "werte": [
+              {
+                "id": "wro.n.vorfrucht.gruenland",
+                "bezeichnung": "Grünland, Dauerbrache, Luzerne, Klee, Kleegras, Rotationsbrache mit Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wro.n.vorfrucht.raps",
+                "bezeichnung": "Raps, Körnerleguminosen, Kohlgemüse, Feldgras, Zuckerrüben ohne Blattbergung, Rotationsbrache ohne Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wro.n.vorfrucht.getreide",
+                "bezeichnung": "Getreide, Silo- und Körnermais, Kartoffeln, Gemüse ohne Kohl",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 0
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          }
+        ]
+      },
+      "angaben": [
+        {
+          "id": "wro.naehr.herbst",
+          "thema": "Stickstoff im Herbst",
+          "werte": [
+            {
+              "id": "wro.naehr.herbst.de",
+              "bezeichnung": "Herbstdüngung",
+              "wert": {
+                "typ": "text",
+                "text": "Winterroggen gehört nicht zu den Kulturen, die nach der Ernte der Vorfrucht im Herbst noch Stickstoff erhalten dürfen; die Ausnahmen gelten nur für Zwischenfrüchte, Winterraps, Feldfutter und Wintergerste nach Getreide."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "§ 6 Absatz 8 und 9",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.naehr.verteilung",
+          "thema": "Aufteilung der N-Gaben",
+          "werte": [
+            {
+              "id": "wro.naehr.verteilung.sh",
+              "bezeichnung": "Gabenteilung",
+              "wert": {
+                "typ": "text",
+                "text": "1. Gabe zu Vegetationsbeginn etwa 40 %, 2. Gabe zum Schossen (BBCH 30–32) 35–40 %, 3. Gabe (BBCH 39–47) 20–25 % der Gesamtmenge. Bei kleinen N-Mengen 2. und 3. Gabe eventuell zusammenlegen."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Den aktuellen Vegetationsverlauf beachten."
+            }
+          ]
+        },
+        {
+          "id": "wro.naehr.n",
+          "thema": "Stickstoff im Erntegut",
+          "werte": [
+            {
+              "id": "wro.naehr.n.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1.51
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Korn mit 86 % Trockenmasse."
+            },
+            {
+              "id": "wro.naehr.n.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.5
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.naehr.p",
+          "thema": "Phosphat (P₂O₅)",
+          "werte": [
+            {
+              "id": "wro.naehr.p.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.8
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.naehr.p.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.3
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.naehr.k",
+          "thema": "Kalium (K₂O)",
+          "werte": [
+            {
+              "id": "wro.naehr.k.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.6
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.naehr.k.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 2.0
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.naehr.mg",
+          "thema": "Magnesium (MgO)",
+          "werte": [
+            {
+              "id": "wro.naehr.mg.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.1
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.naehr.mg.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.2
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.naehr.s",
+          "thema": "Schwefel (S)",
+          "werte": [
+            {
+              "id": "wro.naehr.s.leicht",
+              "bezeichnung": "Düngebedarf, leichte Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 10,
+                "bis": 30
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft",
+              "hinweis": "Winterroggen gehört zu den Kulturen mit mittlerem Schwefelbedarf."
+            },
+            {
+              "id": "wro.naehr.s.mittel",
+              "bezeichnung": "Düngebedarf, mittlere Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 5,
+                "bis": 20
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.naehr.s.schwer",
+              "bezeichnung": "Düngebedarf, schwere Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 0,
+                "bis": 10
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.naehr.s.pflanze",
+              "bezeichnung": "Ausreichender Gehalt in der Pflanze",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergetreide: mehr als 0,30 % S in der Trockenmasse der ganzen oberirdischen Pflanze zu Schossbeginn bzw. im 1-Knoten-Stadium."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 15 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bbch": {
+      "einleitung": "Entwicklungsstadien nach BBCH-Skala mit beobachtetem Zeitraum (DWD) und den Maßnahmen, die in diesem Stadium anstehen (ohne Pflanzenschutzmittel und Aufwandmengen).",
+      "stadien": [
+        {
+          "code": "00–09",
+          "name": "Keimung",
+          "beschreibung": {
+            "id": "wro.bbch.00.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Vom trockenen Korn über Quellung, Keimwurzel und Keimscheide bis zum Auflaufen (BBCH 09): die Keimscheide durchbricht die Bodenoberfläche."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 18",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wro.bbch.00.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Bestellung",
+            "wert": {
+              "typ": "text",
+              "text": "Bestellung (BBCH 00): Median 30.09.; mittlere Hälfte der Meldungen 24.09.–07.10.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wro",
+            "fundstelle": "Jahresmelder Winterroggen, Phase Bestellung",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wro.bbch.00.saat",
+              "bezeichnung": "Aussaat",
+              "wert": {
+                "typ": "text",
+                "text": "Normaler Saattermin 1.–15. Oktober mit 160–220 keimfähigen Körnern/m² in 1,5–2 cm Tiefe."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "10–19",
+          "name": "Blattentwicklung",
+          "beschreibung": {
+            "id": "wro.bbch.10.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erstes Blatt tritt aus der Keimscheide (BBCH 10); danach je ein entfaltetes Laubblatt pro Stufe bis 9 und mehr Blätter (BBCH 19)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 18",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wro.bbch.10.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Auflaufen",
+            "wert": {
+              "typ": "text",
+              "text": "Auflaufen (BBCH 10): Median 12.10.; mittlere Hälfte der Meldungen 05.10.–20.10.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wro",
+            "fundstelle": "Jahresmelder Winterroggen, Phase Auflaufen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wro.bbch.10.fritfliege",
+              "bezeichnung": "Fritfliege",
+              "wert": {
+                "typ": "text",
+                "text": "Frühe Herbstsaaten sind durch die Fritfliege gefährdet; die Eiablage erfolgt bis zum 3-Blatt-Stadium."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "20–29",
+          "name": "Bestockung",
+          "beschreibung": {
+            "id": "wro.bbch.20.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Vom ersten sichtbaren Bestockungstrieb (BBCH 21) bis zur maximalen Zahl der Bestockungstriebe (BBCH 29)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 19",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wro.bbch.20.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Für die Bestockung gibt es keine eigene DWD-Phase."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wro",
+            "fundstelle": "Jahresmelder Winterroggen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "wro.bbch.20.winter",
+              "bezeichnung": "Winterhärte",
+              "wert": {
+                "typ": "text",
+                "text": "Vor der Vegetationsruhe geht Roggen in die Bestockung und erreicht dann seine größte Winterhärte."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bbch.20.n1",
+              "bezeichnung": "1. N-Gabe",
+              "wert": {
+                "typ": "text",
+                "text": "Zu Vegetationsbeginn etwa 40 % der geplanten N-Menge."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bbch.20.schneeschimmel",
+              "bezeichnung": "Nach der Schneeschmelze",
+              "wert": {
+                "typ": "text",
+                "text": "Bestände auf Schneeschimmel kontrollieren. Geschädigte Bestände früh mit Stickstoff versorgen; umbrechen nur bei weniger als 40 % des Sollbestands oder großen Lücken."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "30–39",
+          "name": "Schossen",
+          "beschreibung": {
+            "id": "wro.bbch.30.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Halme strecken sich (BBCH 30), Knoten werden sichtbar (BBCH 31–33). Mit BBCH 37 erscheint das Fahnenblatt, bei BBCH 39 ist es voll entwickelt."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 19",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wro.bbch.30.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Schossen",
+            "wert": {
+              "typ": "text",
+              "text": "Schossen (BBCH 31): Median 13.04.; mittlere Hälfte der Meldungen 06.04.–20.04.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wro",
+            "fundstelle": "Jahresmelder Winterroggen, Phase Schossen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wro.bbch.30.n2",
+              "bezeichnung": "2. N-Gabe",
+              "wert": {
+                "typ": "text",
+                "text": "Zu BBCH 30–32 etwa 35–40 % der geplanten N-Menge."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bbch.30.mehltau",
+              "bezeichnung": "Mehltau kontrollieren",
+              "wert": {
+                "typ": "text",
+                "text": "In der Schossphase kann sich Mehltau beim Roggen gefährlich ausbreiten. Schwelle in Anlehnung an das Weizenmodell Bayern: 60 % Befallshäufigkeit auf den Indikationsblättern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.bbch.30.blatt",
+              "bezeichnung": "Blattkrankheiten",
+              "wert": {
+                "typ": "text",
+                "text": "Rhynchosporium und Braunrost beobachten; Warndiensthinweise beachten."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterroggen",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterroggen",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "41–49",
+          "name": "Ähren- und Rispenschwellen",
+          "beschreibung": {
+            "id": "wro.bbch.40.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Blattscheide des Fahnenblattes verlängert sich und schwillt an (BBCH 41–45), öffnet sich (BBCH 47); bei BBCH 49 werden Grannenspitzen sichtbar."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 20",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wro.bbch.40.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Für dieses Stadium gibt es keine eigene DWD-Phase."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wro",
+            "fundstelle": "Jahresmelder Winterroggen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "wro.bbch.40.n3",
+              "bezeichnung": "3. N-Gabe",
+              "wert": {
+                "typ": "text",
+                "text": "Zu BBCH 39–47 etwa 20–25 % der geplanten N-Menge."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-roggen",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "51–59",
+          "name": "Ährenschieben",
+          "beschreibung": {
+            "id": "wro.bbch.50.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Ährenspitze tritt aus der Blattscheide (BBCH 51); bei BBCH 59 ist die Ähre vollständig sichtbar."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 20",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wro.bbch.50.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Ährenschieben",
+            "wert": {
+              "typ": "text",
+              "text": "Ährenschieben (BBCH 51): Median 12.05.; mittlere Hälfte der Meldungen 07.05.–17.05.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wro",
+            "fundstelle": "Jahresmelder Winterroggen, Phase Ährenschieben",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wro.bbch.50.wasser",
+              "bezeichnung": "Wasserversorgung",
+              "wert": {
+                "typ": "text",
+                "text": "Zwischen Schossen und Blüte ist der Wasserbedarf des Getreides am höchsten."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 95–96)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bbch.50.raine",
+              "bezeichnung": "Mutterkorn vorbeugen",
+              "wert": {
+                "typ": "text",
+                "text": "Feldraine vor der Getreideblüte mähen, damit frühblühende Gräser nicht zur Infektionsquelle werden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.bbch.50.haehnchen",
+              "bezeichnung": "Getreidehähnchen",
+              "wert": {
+                "typ": "text",
+                "text": "Schwelle beim Roggen: 0,5–1,5 Eier oder Larven je Fahnenblatt."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreidehähnchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "61–69",
+          "name": "Blüte",
+          "beschreibung": {
+            "id": "wro.bbch.60.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erste Staubgefäße sichtbar (BBCH 61), Mitte der Blüte (BBCH 65), Ende der Blüte (BBCH 69)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 21",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wro.bbch.60.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Beginn der Blüte",
+            "wert": {
+              "typ": "text",
+              "text": "Beginn der Blüte (BBCH 61): Median 27.05.; mittlere Hälfte der Meldungen 22.05.–02.06.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wro",
+            "fundstelle": "Jahresmelder Winterroggen, Phase Beginn der Blüte",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wro.bbch.60.voll",
+              "bezeichnung": "Vollblüte (DWD)",
+              "wert": {
+                "typ": "text",
+                "text": "Vollblüte (BBCH 65): Median 01.06., mittlere Hälfte der Meldungen 27.05.–08.06."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-wro",
+              "fundstelle": "Jahresmelder Winterroggen, Phase Vollblüte",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bbch.60.bestaeubung",
+              "bezeichnung": "Bestäubung",
+              "wert": {
+                "typ": "text",
+                "text": "Roggen ist Fremdbefruchter. Nässe, Kälte und frühes Lager verzögern die Bestäubung; der Kornansatz wird dann geringer."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 95–96)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.bbch.60.mutterkorn",
+              "bezeichnung": "Mutterkorn-Risiko",
+              "wert": {
+                "typ": "text",
+                "text": "Infektion nur über offene Blüten. Regnerisches oder sehr heißes, trockenes Wetter zur Blüte und lange Blühdauer in lückigen Beständen erhöhen das Risiko."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "71–77",
+          "name": "Fruchtentwicklung",
+          "beschreibung": {
+            "id": "wro.bbch.70.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Körner wachsen von wässrigem Inhalt (BBCH 71) zur Milchreife; bei BBCH 75 haben alle Körner ihre endgültige Größe, Inhalt milchig."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 21",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wro.bbch.70.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Beim Winterroggen meldet der DWD keine Milchreife."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wro",
+            "fundstelle": "Jahresmelder Winterroggen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "wro.bbch.70.thripse",
+              "bezeichnung": "Thripse",
+              "wert": {
+                "typ": "text",
+                "text": "Schwelle: mehr als 30 Larven oder Thripse je Ähre zu Beginn der Kornentwicklung."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Blasenfüße – Thripse",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.bbch.70.thripse.sh",
+              "bezeichnung": "Thripse in Schleswig-Holstein",
+              "wert": {
+                "typ": "text",
+                "text": "Die LKSH nennt Thripse als besonders bedeutenden Schädling im Winterroggen; die LfL Bayern stuft die Gruppe allgemein als wenig bedeutend ein."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterroggen",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterroggen",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "83–89",
+          "name": "Reife",
+          "beschreibung": {
+            "id": "wro.bbch.80.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Teigreife (BBCH 85): Fingernageleindruck geht zurück. Gelbreife (BBCH 87): Eindruck bleibt. Vollreife (BBCH 89): Korn hart."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 22",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wro.bbch.80.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Gelbreife",
+            "wert": {
+              "typ": "text",
+              "text": "Gelbreife (BBCH 87): Median 09.07.; mittlere Hälfte der Meldungen 01.07.–16.07.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wro",
+            "fundstelle": "Jahresmelder Winterroggen, Phase Gelbreife",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wro.bbch.80.rand",
+              "bezeichnung": "Ränder getrennt ernten",
+              "wert": {
+                "typ": "text",
+                "text": "Stärker mit Mutterkorn befallene Randstreifen getrennt ernten und aufbereiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "92–99",
+          "name": "Absterben und Ernte",
+          "beschreibung": {
+            "id": "wro.bbch.90.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Totreife (BBCH 92): Korn lässt sich mit dem Daumennagel nicht mehr eindrücken. BBCH 99 bezeichnet das Erntegut."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 22",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wro.bbch.90.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Ernte",
+            "wert": {
+              "typ": "text",
+              "text": "Ernte: Median 28.07.; mittlere Hälfte der Meldungen 20.07.–07.08.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wro",
+            "fundstelle": "Jahresmelder Winterroggen, Phase Ernte",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wro.bbch.90.stoppel",
+              "bezeichnung": "Nach der Ernte",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallgetreide sorgfältig einarbeiten; ausgefallene Mutterkörner tief einpflügen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel, Roggenbraunrost und Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "krankheitenSchaedlinge": {
+      "einleitung": "Erkennung, typischer Zeitraum und vorbeugende Maßnahmen. Aktuelle Befallslage regional bei ISIP und dem Pflanzenschutzdienst prüfen.",
+      "eintraege": [
+        {
+          "id": "braunrost",
+          "name": "Roggenbraunrost",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wro.ks.braunrost.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Puccinia recondita"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PUCCRE",
+            "url": "https://gd.eppo.int/taxon/PUCCRE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wro.ks.braunrost.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Rostbraune, ovale Pusteln auf der Blattoberseite, nesterweise oder verstreut; später schwärzliche, von der Oberhaut bedeckte Lager auf der Blattunterseite. Stark befallene Blätter sterben vorzeitig ab."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Roggenbraunrost",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wro.ks.braunrost.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Wichtigste Krankheit im Roggenanbau, vor allem in warmen Lagen. Tritt meist erst im späteren Frühjahr und Sommer auf; günstig sind 15–20 °C mit nassen Blättern, etwa durch Tau. Übersommerung meist auf Ausfallroggen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Roggenbraunrost",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wro.ks.braunrost.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallgetreide sorgfältig beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Roggenbraunrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.braunrost.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten bevorzugen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Roggenbraunrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.braunrost.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Winterroggen nicht zu früh säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Roggenbraunrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.braunrost.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Stickstoff nach Bedarf düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Roggenbraunrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "rhynchosporium",
+          "name": "Rhynchosporium-Blattflecken",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wro.ks.rhynchosporium.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Rhynchosporium secalis"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon RHYNSE",
+            "url": "https://gd.eppo.int/taxon/RHYNSE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wro.ks.rhynchosporium.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Erst wässrig graugrüne, dann fahlgraue große Flecken auf Blattspreite und Blattgrund – anders als bei Gerste ohne dunkelbraunen Rand. Die Flecken wachsen zu unregelmäßigen abgestorbenen Flächen zusammen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wro.ks.rhynchosporium.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Schon im Herbst, verstärkt im Frühjahr; begünstigt durch 10–20 °C und häufigen Regen. Schäden vor allem, wenn die oberen Blattetagen befallen sind."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wro.ks.rhynchosporium.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Gerste und Roggen nicht in zu enger Fruchtfolge."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.rhynchosporium.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallgetreide sorgfältig einarbeiten, Stoppelrotte fördern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.rhynchosporium.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "mehltau",
+          "name": "Echter Mehltau",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wro.ks.mehltau.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Blumeria graminis f. sp. secalis"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon ERYSGS",
+            "url": "https://gd.eppo.int/taxon/ERYSGS",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wro.ks.mehltau.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Watteartige weiße Pusteln auf Blattspreiten und Blattscheiden, später schmutzig-bräunliche, abwischbare Beläge mit kleinen schwarzen Fruchtkörpern. Befallene Flächen vergilben."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Mehltau",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wro.ks.mehltau.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Gefährliche Ausbreitung vor allem in der Schossphase; danach gewisse Altersresistenz. Günstig sind 15–22 °C ohne heftige Niederschläge, mastige Bestände und windgeschützte, luftfeuchte Lagen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Mehltau",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wro.ks.mehltau.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallgetreide sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.mehltau.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.mehltau.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Roggen nicht zu früh säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.mehltau.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Stickstoff bedarfsgerecht in mehreren Teilgaben düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "mutterkorn",
+          "name": "Mutterkorn",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wro.ks.mutterkorn.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Claviceps purpurea"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon CLAVPU",
+            "url": "https://gd.eppo.int/taxon/CLAVPU",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wro.ks.mutterkorn.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Während der Blüte gelbliche Schleimtropfen an einzelnen Blüten (Honigtau); später statt Körnern dunkelviolette, hornartige Mutterkörner mit hartem, weißem Inneren. Die Alkaloide sind giftig für Mensch und Tier."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Mutterkorn",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wro.ks.mutterkorn.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Infektion nur über geöffnete Blüten, ausgehend von gekeimten Mutterkörnern am Boden. Risiko bei regnerischer oder sehr heißer, trockener Blühwitterung, langer Blühdauer in lückigen Beständen und am Feldrand."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Mutterkorn",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wro.ks.mutterkorn.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausgefallene Mutterkörner tief einpflügen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.mutterkorn.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Für eine frühe, einheitliche und kurze Blüte sorgen (Sorte, Saatstärke, Saattiefe, Düngung)."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.mutterkorn.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten mit guter Pollenschüttung wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.mutterkorn.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Feldraine vor der Getreideblüte mähen, Ungräser bekämpfen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.mutterkorn.vorbeugung.5",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Mutterkornfreies Saatgut verwenden; stark befallene Randstreifen getrennt ernten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.mutterkorn.vorbeugung.6",
+              "bezeichnung": "Hybridsorten mit Populationsanteil",
+              "wert": {
+                "typ": "text",
+                "text": "Die 10-%-Beimischung einer Populationssorte bei einigen Hybridsorten verbessert die Befruchtung und senkt den Mutterkornbefall."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen, Mutterkorn (S. 23)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "schneeschimmel",
+          "name": "Schneeschimmel",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wro.ks.schneeschimmel.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Microdochium nivale"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon MONGNI",
+            "url": "https://gd.eppo.int/taxon/MONGNI",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wro.ks.schneeschimmel.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Nach der Schneeschmelze liegen Pflanzen reihen- oder nesterweise am Boden, zuerst mit weißlich-rötlichem Pilzgeflecht überzogen, abgetrocknet schmutzig-weiß. Auch Keimlings-, Halmbasis-, Blatt- und Ährensymptome sind möglich."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Schneeschimmel",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wro.ks.schneeschimmel.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Herbst und Winter: begünstigt durch dichte, üppige Herbstentwicklung, Stress wie Sauerstoffmangel unter verharschtem Schnee oder Kahlfrost und lange Schneedecke auf ungefrorenem Boden. Blattbefall nach nasskaltem Mai/Juni."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Schneeschimmel",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wro.ks.schneeschimmel.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Getreideernterückstände sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.schneeschimmel.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Saatgut aus gesunden, nicht lagernden Beständen, scharf gereinigt, möglichst zertifiziert."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.schneeschimmel.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine zu üppige Herbstentwicklung."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.schneeschimmel.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Quecken und andere Ungräser bekämpfen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "halmbruch",
+          "name": "Halmbruchkrankheit",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wro.ks.halmbruch.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Oculimacula yallundae"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PSDCHE",
+            "url": "https://gd.eppo.int/taxon/PSDCHE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wro.ks.halmbruch.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Im zeitigen Frühjahr eng begrenzte Verbräunungen an den Blattscheiden über dem Boden. Zur Milchreife unscharf begrenzte Verbräunung und Vermorschung der Halmbasis; Weißährigkeit und Umknicken der Halme."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Halmbruchkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wro.ks.halmbruch.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Bei intensivem Roggenanbau und in feuchtkühlen Jahren; günstig sind lange Abschnitte mit 4–15 °C. Über 20 °C wird der Pilz gehemmt. Überdauert mehrere Jahre an Stoppelresten."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Halmbruchkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wro.ks.halmbruch.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Stoppeln sorgfältig einarbeiten und die Rotte beschleunigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.halmbruch.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergetreide nicht zu früh, zu dicht und zu tief säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.halmbruch.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ungräser in allen Fruchtfolgegliedern bekämpfen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "brachfliege",
+          "name": "Brachfliege",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wro.ks.brachfliege.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Delia coarctata"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon HYLECO",
+            "url": "https://gd.eppo.int/taxon/HYLECO",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wro.ks.brachfliege.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Von Februar bis April vergilben bei Winterweizen und Winterroggen reihenweise die Herztriebe. An der Triebbasis sitzen bis 8 mm große, weißliche, beinlose Larven mit schwarzen Mundhaken; eine Larve kann mehrere Triebe vernichten. Verwechslung mit Fritfliegen- oder Drahtwurmschaden möglich."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Brachfliege",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wro.ks.brachfliege.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Eiablage im Juli und August in lockere Böden, vor allem auf Brach- und Hackfruchtflächen; die Larven bohren sich im zeitigen Frühjahr ein. Viel Regen im Mai/Juni nach dem Fliegenschlupf und Trockenheit nach der Eiablage mindern den Befall."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Brachfliege",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wro.ks.brachfliege.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Eier durch eine tiefe Pflugfurche vergraben."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Brachfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.brachfliege.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Schnelles Auflaufen und gute Bestockung fördern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Brachfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.brachfliege.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Geschädigte Bestände im Frühjahr durch Walzen rückverfestigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Brachfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "haehnchen",
+          "name": "Getreidehähnchen",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wro.ks.haehnchen.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Oulema melanopus (Rothalsiges Getreidehähnchen)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon LEMAME",
+            "url": "https://gd.eppo.int/taxon/LEMAME",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wro.ks.haehnchen.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Ab Anfang Mai Streifenfraß der 4–6 mm großen, blauen Käfer in den Blättern; danach großflächiger Fensterfraß der Larven, bei dem nur die untere Blatthaut stehen bleibt. Die gelblichen Larven sind meist von einer schleimigen Kothülle bedeckt."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreidehähnchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wro.ks.haehnchen.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Zuflug der Käfer im Frühjahr ab etwa 12 °C; Eiablage auf die obersten Blätter, Larvenfraß zwei bis drei Wochen. Warmes, trockenes Wetter fördert die Vermehrung. Schwelle beim Roggen: 0,5–1,5 Eier oder Larven je Fahnenblatt. Am häufigsten sind Weizen und Hafer befallen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreidehähnchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wro.ks.haehnchen.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die Quelle nennt keine vorbeugenden ackerbaulichen Maßnahmen, nur Kontrolle und Schadschwelle."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreidehähnchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "thripse",
+          "name": "Thripse (Blasenfüße)",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wro.ks.thripse.erreger",
+            "bezeichnung": "Erreger",
+            "wert": {
+              "typ": "text",
+              "text": "Verschiedene Arten der Gattungen Limothrips, Haplothrips, Stenothrips und weitere"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Blasenfüße – Thripse",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wro.ks.thripse.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Befall wird meist übersehen: Die 1–2 mm großen, schlanken, dunklen Tiere und ihre hellen bis roten Larven leben verborgen. Silbrig glänzende Saugflecken mit Kotpünktchen an Blättern, in der Fahnenblattscheide, an Spelzen und Kornanlagen; bei Ährenbefall schlecht ausgebildete Körner."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Blasenfüße – Thripse",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wro.ks.thripse.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Zuflug bei warmem (mindestens 21 °C), fast windstillem Wetter; warmes, trockenes Frühjahr und Frühsommer fördern die Vermehrung. Schwelle: mehr als 30 Larven oder Thripse je Ähre zu Beginn der Kornentwicklung. Die LfL schreibt der Gruppe allgemein geringe Bedeutung zu."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Blasenfüße – Thripse",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wro.ks.thripse.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die Quellen nennen keine vorbeugenden ackerbaulichen Maßnahmen, nur Kontrolle und Schadschwelle."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Blasenfüße – Thripse",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "fritfliege",
+          "name": "Fritfliege",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wro.ks.fritfliege.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Oscinella frit"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon OSCIFR",
+            "url": "https://gd.eppo.int/taxon/OSCIFR",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wro.ks.fritfliege.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Im Herbst und Frühjahr vergilben die Herztriebe, die Hüllblätter bleiben zunächst grün; schließlich sterben Trieb oder Pflanze ab. An der Triebbasis eine glasig-weiße, bis 5 mm große, beinlose Larve."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Fritfliege",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wro.ks.fritfliege.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Drei Generationen im Jahr; im Herbst Eiablage an die Blattscheiden bis zum 3-Blatt-Stadium. Frühe Herbstsaaten sind besonders gefährdet; Massenauftreten nach überwiegend trocken-warmer Witterung."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Fritfliege",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wro.ks.fritfliege.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergetreide nicht zu früh säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wro.ks.fritfliege.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Das Pflanzenwachstum fördern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "ernteQualitaet": {
+      "einleitung": "Roggen wird überwiegend als Futter und zur Energiegewinnung genutzt. Für Brotroggen zählen Hektolitergewicht, Fallzahl und Amylogramm; bei jeder Verwendung ist der Mutterkornbesatz entscheidend.",
+      "angaben": [
+        {
+          "id": "wro.ernte.zeitpunkt",
+          "thema": "Erntezeitpunkt (beobachtet)",
+          "werte": [
+            {
+              "id": "wro.ernte.zeitpunkt.de",
+              "bezeichnung": "Beobachteter Erntetermin (DWD 2015–2024)",
+              "wert": {
+                "typ": "text",
+                "text": "Median 28. Juli; die mittlere Hälfte der Meldungen lag zwischen 20. Juli und 7. August."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-wro",
+              "fundstelle": "Jahresmelder Winterroggen, Phase Ernte",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft",
+              "hinweis": "Beobachtete Termine, eigene Auswertung."
+            }
+          ]
+        },
+        {
+          "id": "wro.ernte.nutzung",
+          "thema": "Verwendung",
+          "werte": [
+            {
+              "id": "wro.ernte.nutzung.de",
+              "bezeichnung": "Anteile",
+              "wert": {
+                "typ": "text",
+                "text": "Über 80 % des Roggens werden als Futter und zur Energiegewinnung (auch als Ganzpflanzensilage) genutzt."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 92)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.ernte.mutterkorn",
+          "thema": "Mutterkorn im Erntegut (Höchstwerte)",
+          "werte": [
+            {
+              "id": "wro.ernte.mutterkorn.de",
+              "bezeichnung": "Grenzwerte im Handel (Bundessortenamt)",
+              "wert": {
+                "typ": "text",
+                "text": "Lebensmittel: 0,02 Gewichtsprozent (entspricht 0,2 g/kg); Futtermittel: 0,1 Gewichtsprozent (1 g/kg)."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen, Mutterkorn (S. 23)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.ernte.mutterkorn.by",
+              "bezeichnung": "Zulässige Höchstwerte (LfL Bayern)",
+              "wert": {
+                "typ": "text",
+                "text": "Konsumgetreide: 0,5 g je kg; Futtergetreide: 1 g je kg."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Widerspricht beim Konsumgetreide der Angabe des Bundessortenamts (0,2 g/kg). Möglicherweise unterschiedlicher Rechtsstand; siehe OFFENE_FRAGEN.md. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wro.ernte.hlg",
+          "thema": "Hektolitergewicht",
+          "werte": [
+            {
+              "id": "wro.ernte.hlg.de",
+              "bezeichnung": "Spanne der Sorten",
+              "wert": {
+                "typ": "spanne",
+                "von": 74,
+                "bis": 80
+              },
+              "einheit": "kg/hl",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 92)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft",
+              "hinweis": "Mittel über Orte und Jahre. Nur in kritischen Jahren werden die Mindestwerte von Handel und Verarbeitung nicht erreicht."
+            }
+          ]
+        },
+        {
+          "id": "wro.ernte.backqualitaet",
+          "thema": "Backqualität (Brotroggen)",
+          "werte": [
+            {
+              "id": "wro.ernte.backqualitaet.fallzahl",
+              "bezeichnung": "Fallzahl",
+              "wert": {
+                "typ": "text",
+                "text": "Eine hohe Fallzahl zeigt eine geringe Alpha-Amylase-Aktivität an und umgekehrt; sie ist eine wichtige Schnellmethode in der Roggenverarbeitung."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 92)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.ernte.backqualitaet.amylo",
+              "bezeichnung": "Amylogramm: ungünstig hohe Werte",
+              "wert": {
+                "typ": "text",
+                "text": "Viskosität über 800 Amylogrammeinheiten oder Verkleisterungstemperatur über 72 °C deuten auf enzymarmes Mehl hin; zu niedrige Werte auf schlechtes Backverhalten."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 93)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.ernte.backqualitaet.protein",
+              "bezeichnung": "Rohprotein",
+              "wert": {
+                "typ": "text",
+                "text": "Für Futter ist ein hoher Proteingehalt günstig; bei Brotroggen kann er die Mehlausbeute senken."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 92)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.ernte.backqualitaet.rp",
+              "bezeichnung": "Rohprotein im Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 11
+              },
+              "einheit": "% der Trockenmasse",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.ernte.lagerung",
+          "thema": "Lagerfeuchte",
+          "werte": [
+            {
+              "id": "wro.ernte.lagerung.de",
+              "bezeichnung": "Maximale Kornfeuchte für die Lagerung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine Angabe für Roggen gefunden."
+              },
+              "einheit": "%",
+              "region": "BY",
+              "quelle": "lfl-ipz-roggen",
+              "fundstelle": "Seite Winterroggen",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/021556/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

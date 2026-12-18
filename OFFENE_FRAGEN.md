@@ -70,3 +70,64 @@ Jeder Eintrag nennt die `id` des Fachwerts in `/data`, damit er sich leicht find
 - Bodenbearbeitung nach der Ernte: LKSH (SH) empfiehlt nur flache Bearbeitung zum Gewässer- und Erosionsschutz, die LfL (BY) tiefes Unterpflügen befallener Stoppeln gegen Maiszünsler. Beide stehen nebeneinander; die Ziele unterscheiden sich.
 - Die LKSH-Empfehlungen zum Maisanbau stammen von 2011, das LTZ-Merkblatt Maiswurzelbohrer von 2014.
 - Die Maiszünsler-Bekämpfung mit Trichogramma-Schlupfwespen ist biologisch (Nützlinge, keine Pflanzenschutzmittel im Sinne des Ausschlusses); bitte prüfen, ob das so in der App bleiben soll.
+
+## Winterroggen – Werte ohne belegte Quelle („Keine Angabe“)
+
+| id | Frage | Status |
+|---|---|---|
+| `wro.bbch.20.zeitraum` | Zeitraum der Bestockung – der DWD erhebt dafür keine eigene Phase. | offen |
+| `wro.bbch.40.zeitraum` | Zeitraum der Ähren-/Rispenschwellung – keine DWD-Phase. | offen |
+| `wro.bbch.70.zeitraum` | Zeitraum der Milchreife – der DWD meldet sie beim Roggen nicht. | offen |
+| `wro.ks.haehnchen.vorbeugung.1` | Vorbeugung gegen Getreidehähnchen – Quelle nennt nur Kontrolle und Schadschwelle. | offen |
+| `wro.ks.thripse.vorbeugung.1` | Vorbeugung gegen Thripse – Quellen nennen nur Kontrolle und Schadschwelle. | offen |
+| `wro.ernte.lagerung.de` | Maximale Kornfeuchte für die Lagerung von Roggen – Quelle gesucht. | offen |
+
+## Winterroggen – Hinweise zur Prüfung
+
+- Mutterkorn-Grenzwerte: Bundessortenamt (S. 23) nennt 0,02 % für Lebensmittel und 0,1 % für Futter; die LfL (BY) nennt 0,5 g/kg bzw. 1 g/kg. Die Werte stehen nebeneinander; sie beziehen sich vermutlich auf unterschiedliche Rechtsstände bzw. Verwendungen. Bitte am Original prüfen. Die MRI-Broschüre zu Mutterkorn (mri.bund.de) ist hier nicht freigegeben.
+- Thripse: Die LKSH nennt sie für Schleswig-Holstein besonders bedeutend, die LfL für Bayern von geringer Bedeutung. Beides steht in der App (SH-Hinweis bei BBCH 70).
+- Ährenfusarium wurde nicht aufgenommen, weil keine gelesene Quelle es für Roggen beschreibt.
+- Das LKSH-Anbautelegramm Winterroggen stammt von 2018 (Überarbeitung 03/2022).
+- Bei SU Performer ist laut Sortenliste eine Populationssorte (10 %) als Pollenspender beigemischt.
+
+## Kartoffel – Werte ohne belegte Quelle („Keine Angabe“)
+
+| id | Frage | Status |
+|---|---|---|
+| `ka.boden.damm.abstand` | Reihen-/Dammabstand in cm – Quelle gesucht. | offen |
+| `ka.aussaat.saatstaerke.de` | Pflanzgutmenge bzw. Pflanzen/ha – in LfL, LKSH, LTZ, DWD und Bundessortenamt nicht gefunden. | offen |
+| `ka.aussaat.saattiefe.de` | Legetiefe in cm – Quellen sagen nur „nicht zu tief legen“. | offen |
+| `ka.bbch.40.zeitraum` | Zeitraum der Knollenbildung – keine DWD-Phase. | offen |
+| `ka.bbch.60.zeitraum` | Zeitraum der Blüte – keine DWD-Phase. | offen |
+| `ka.bbch.90.zeitraum` | Zeitraum von Absterben und Ernte – keine DWD-Sofortmelder-Phase. | offen |
+| `ka.ks.nematoden.erkennung` | Schadbild der Kartoffelzystennematoden – die gelesene Quelle beschreibt keins. | offen |
+| `ka.ernte.zeitpunkt.dwd` | Erntezeitraum – der DWD erhebt im Sofortmeldeprogramm keine Erntephase. | offen |
+| `ka.ernte.lagerung.temp` | Lagertemperatur – die LfL nennt nur „kühl und trocken“. | offen |
+
+Mögliche Quellen (nicht freigegeben): Landwirtschaftskammer Niedersachsen, Kartoffelberatung der Länder. Die LKSH-Kartoffelseiten lieferten 404.
+
+## Kartoffel – Hinweise zur Prüfung
+
+- N-Bedarfswert: DüV nennt 180 kg N/ha bei 450 dt/ha; die LfL-Basisdaten (BY) nennen für Veredelungskartoffeln 200 kg N/ha. Beide stehen nebeneinander, bitte die Bezugsgröße der LfL-Angabe prüfen.
+- Die DWD-Daten stammen aus dem Sofortmeldeprogramm (weniger Stationen als die Jahresmelder) und liegen tendenziell früh.
+- Der Stand der Beschreibenden Sortenliste Kartoffel 2026 (01.11.2026) ist der Downloadseite entnommen.
+- Beispielsorten Belana und Corinna haben laut Sortenliste PVY-Note 1; die Notenskala steht in den Erläuterungen der Sortenliste.
+
+## Zuckerrübe – Werte ohne belegte Quelle („Keine Angabe“)
+
+| id | Frage | Status |
+|---|---|---|
+| `zr.aussaat.saatstaerke.de` | Saatstärke (Pillen/ha bzw. Ablageabstand) – die LKSH verweist auf ARGE Nord und liz-online.de (beide nicht freigegeben). | offen |
+| `zr.aussaat.saattiefe.de` | Saattiefe – Quelle gesucht. | offen |
+| `zr.ks.cercospora.erkennung` | Schadbild der Cercospora-Blattflecken – Quelle gesucht. | offen |
+| `zr.ks.cercospora.zeitraum` | Befallszeitraum Cercospora – die LfL-Warndienstseite nennt nur Termine. | offen |
+| `zr.ks.mehltau.erkennung` | Schadbild des Rübenmehltaus – Quelle gesucht. | offen |
+| `zr.ks.mehltau.zeitraum` | Befallszeitraum Rübenmehltau – Quelle gesucht. | offen |
+| `zr.ernte.lagerung.de` | Mietenlagerung (Temperatur, Dauer) – Quelle gesucht. | offen |
+
+## Zuckerrübe – Hinweise zur Prüfung
+
+- Rübenmehltau: Laut Bundessortenamt tritt er relativ häufig auf, laut LKSH in Schleswig-Holstein nur selten stark. Beide stehen in der App.
+- Vorfruchtwert: Die DüV nennt 10 kg N/ha für Zuckerrüben ohne Blattbergung; die LfL-Basisdaten (BY) 0 kg N/ha mit Blattbergung. Die Werte schließen sich nicht aus, gelten aber für unterschiedliche Fälle.
+- Nematodentolerante Sorten bringen laut LfL bei geringem Befall bis zu 20 % weniger Ertrag; das steht als Hinweis bei der Sortenwahl.
+- Für Saatstärke, Saattiefe und Lagerung wäre liz-online.de (Liz – Landwirtschaftliche Informationsdienst Zuckerrübe) die naheliegende Fachquelle; der Host ist nicht freigegeben.
