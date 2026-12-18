@@ -70,33 +70,55 @@ describe('Fachwerte', () => {
   });
 });
 
-describe('Winterweizen', () => {
-  const ww = kulturen.find((k) => k.id === 'winterweizen');
+const KULTUREN_V1 = [
+  ['winterweizen', 'Winterweizen'],
+  ['winterraps', 'Winterraps'],
+  ['mais', 'Mais'],
+] as const;
+
+describe.each(KULTUREN_V1)('%s', (id, name) => {
+  const k = kulturen.find((x) => x.id === id);
+  const daten = () => {
+    if (!k || k.bearbeitung === 'in Vorbereitung') throw new Error(`${name} fehlt`);
+    return k;
+  };
 
   it('ist vorhanden und hat Daten', () => {
-    expect(ww).toBeDefined();
-    expect(ww?.bearbeitung).not.toBe('in Vorbereitung');
+    expect(k).toBeDefined();
+    expect(k?.bearbeitung).not.toBe('in Vorbereitung');
   });
 
   it('hat alle 7 Abschnitte mit Inhalt', () => {
-    if (!ww || ww.bearbeitung === 'in Vorbereitung') throw new Error('Winterweizen fehlt');
+    const kultur = daten();
     expect(ABSCHNITTE).toHaveLength(7);
     for (const a of ABSCHNITTE) {
-      const inhalt = ww.abschnitte[a.key];
+      const inhalt = kultur.abschnitte[a.key];
       expect(inhalt, a.titel).toBeDefined();
       expect(sammleFachwerte(inhalt).length, a.titel).toBeGreaterThan(0);
     }
   });
 
   it('enthält keine Platzhalter mehr', () => {
-    if (!ww || ww.bearbeitung === 'in Vorbereitung') throw new Error('Winterweizen fehlt');
-    const offen = sammleFachwerte(ww.abschnitte).filter((f) => f.wert.typ === 'platzhalter').map((f) => f.id);
+    const offen = sammleFachwerte(daten().abschnitte).filter((f) => f.wert.typ === 'platzhalter').map((f) => f.id);
     expect(offen).toEqual([]);
   });
 
   it('enthält N, P, K, Mg und S im Nährstoffabschnitt', () => {
-    if (!ww || ww.bearbeitung === 'in Vorbereitung') throw new Error('Winterweizen fehlt');
-    const themen = [ww.abschnitte.naehrstoffe.nBedarf.ausgangswert.thema, ...ww.abschnitte.naehrstoffe.angaben.map((a) => a.thema)].join(' ');
-    for (const n of ['N-Bedarf', 'P₂O₅', 'K₂O', 'MgO', 'Schwefel']) expect(themen).toContain(n);
+    const n = daten().abschnitte.naehrstoffe;
+    const themen = [n.nBedarf.ausgangswert.thema, ...n.angaben.map((a) => a.thema)].join(' ');
+    for (const t of ['N-Bedarf', 'P₂O₅', 'K₂O', 'MgO', 'Schwefel']) expect(themen).toContain(t);
+  });
+
+  it('beschreibt mindestens 10 Krankheiten und Schädlinge, beide Arten vertreten', () => {
+    const e = daten().abschnitte.krankheitenSchaedlinge.eintraege;
+    expect(e.length).toBeGreaterThanOrEqual(10);
+    expect(e.some((x) => x.art === 'Krankheit')).toBe(true);
+    expect(e.some((x) => x.art === 'Schädling')).toBe(true);
+  });
+
+  it('hat 3 bis 5 Beispielsorten', () => {
+    const n = daten().abschnitte.aussaat.beispielsorten.length;
+    expect(n).toBeGreaterThanOrEqual(3);
+    expect(n).toBeLessThanOrEqual(5);
   });
 });

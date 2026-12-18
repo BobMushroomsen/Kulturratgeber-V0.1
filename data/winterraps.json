@@ -1,1 +1,3376 @@
-{ "id": "winterraps", "name": "Winterraps", "lateinisch": "Brassica napus", "reihenfolge": 2, "bearbeitung": "in Vorbereitung" }
+{
+  "id": "winterraps",
+  "name": "Winterraps",
+  "lateinisch": "Brassica napus",
+  "reihenfolge": 2,
+  "bearbeitung": "in Arbeit",
+  "abschnitte": {
+    "standortFruchtfolge": {
+      "einleitung": "Welche Böden und Lagen Winterraps braucht, wie winterhart er ist und welche Anbaupausen die Fruchtfolgekrankheiten verlangen.",
+      "angaben": [
+        {
+          "id": "wr.standort.boden",
+          "thema": "Bodenansprüche",
+          "werte": [
+            {
+              "id": "wr.standort.boden.de",
+              "bezeichnung": "Geeignete Böden",
+              "wert": {
+                "typ": "text",
+                "text": "Anspruchsvolle Kultur: am besten tiefgründige, schwere, aber nicht zu tonige Böden. Raps braucht viele Nährstoffe und vom Vegetationsbeginn bis zur Blüte reichlich Stickstoff."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.standort.boden.sh",
+              "bezeichnung": "Geeignete Böden",
+              "wert": {
+                "typ": "text",
+                "text": "Mittlere bis schwere Standorte; leichte Böden nur bei guter Wasserversorgung."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Bodenansprüche",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.standort.klima",
+          "thema": "Winterhärte und Klima",
+          "werte": [
+            {
+              "id": "wr.standort.klima.de",
+              "bezeichnung": "Winterfestigkeit",
+              "wert": {
+                "typ": "spanne",
+                "von": -19,
+                "bis": -17
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft",
+              "hinweis": "Am winterhärtesten ist die Rosette mit 8–10 Laubblättern. Schossen die Pflanzen schon im Herbst, steigt das Auswinterungsrisiko stark. Feuchtmildes, küstennahes Klima begünstigt Raps."
+            },
+            {
+              "id": "wr.standort.klima.by",
+              "bezeichnung": "Kahlfrost als Schadursache",
+              "wert": {
+                "typ": "zahl",
+                "zahl": -15
+              },
+              "einheit": "°C",
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Auswinterung und Frost",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Schäden bei Kahlfrösten unter −15 °C; zusätzlich bei raschem Kälteeinbruch ohne Abhärtung und bei weichem Gewebe nach zu viel Stickstoff. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.standort.klima.vegetation",
+              "bezeichnung": "Vegetationszeit",
+              "wert": {
+                "typ": "text",
+                "text": "Von der Saat bis zum Drusch vergeht fast ein Jahr – die längste Vegetationszeit unter den einjährigen überwinternden Kulturen."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.standort.ph",
+          "thema": "pH-Wert und Kalkung",
+          "werte": [
+            {
+              "id": "wr.standort.ph.sh",
+              "bezeichnung": "pH-Wert",
+              "wert": {
+                "typ": "text",
+                "text": "pH im standortbedingt optimalen Bereich halten. Auf Flächen mit Kohlhernie Branntkalk in das Saatbett einarbeiten."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile pH-Wert",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.standort.ph.by",
+              "bezeichnung": "pH und Kohlhernie",
+              "wert": {
+                "typ": "text",
+                "text": "Saure Bodenreaktion fördert Kohlhernie; den pH-Wert durch Kalkung auf einen standortgerechten Wert anheben."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Kohlhernie",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wr.standort.fruchtfolge",
+          "thema": "Fruchtfolge und Anbaupause",
+          "werte": [
+            {
+              "id": "wr.standort.fruchtfolge.sh",
+              "bezeichnung": "Anbauabstand",
+              "wert": {
+                "typ": "text",
+                "text": "Keine besonderen Ansprüche an die Vorfrucht. Wegen Fruchtfolgekrankheiten wie Kohlhernie mindestens 4 Jahre Abstand, auf Befallsflächen mindestens 5 Jahre."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Fruchtfolge",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.standort.fruchtfolge.by",
+              "bezeichnung": "Kreuzblütler und andere Wirtspflanzen",
+              "wert": {
+                "typ": "text",
+                "text": "Kreuzblütler nicht eng in der Fruchtfolge anbauen (Kohlhernie). Gegen Weißstängeligkeit weiter Rapsabstand und keine weiteren Wirtspflanzen wie Erbsen, Sonnenblumen oder Kartoffeln."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbriefe Kohlhernie und Weißstängeligkeit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wr.standort.vorfruchtwert",
+          "thema": "Vorfruchtwirkung",
+          "werte": [
+            {
+              "id": "wr.standort.vorfruchtwert.de",
+              "bezeichnung": "Raps als Vorfrucht",
+              "wert": {
+                "typ": "text",
+                "text": "Sehr gute Vorfrucht, besonders für Winterweizen. Die stark verzweigte Pfahlwurzel durchwurzelt den Boden intensiv und fördert die Bodengare."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.standort.vorfruchtwert.duev",
+              "bezeichnung": "N-Abschlag bei der Folgekultur nach Raps",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 10
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 7",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft",
+              "hinweis": "Mindestabschlag im N-Düngebedarf der folgenden Kultur."
+            }
+          ]
+        }
+      ]
+    },
+    "bodenbearbeitung": {
+      "einleitung": "Saatbett, Sätechnik und Umgang mit Rapsstoppeln, die als Infektionsquelle für Krankheiten gelten.",
+      "angaben": [
+        {
+          "id": "wr.boden.saatbett",
+          "thema": "Saatbett",
+          "werte": [
+            {
+              "id": "wr.boden.saatbett.by",
+              "bezeichnung": "Anforderung",
+              "wert": {
+                "typ": "text",
+                "text": "Das Saatbett muss eine gute Wurzelentwicklung zulassen – wichtig für die Winterfestigkeit."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Auswinterung und Frost",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.boden.saatbett.sh",
+              "bezeichnung": "Kohlhernie-Flächen",
+              "wert": {
+                "typ": "text",
+                "text": "Branntkalk in das Saatbett einarbeiten."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile pH-Wert",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.boden.saettechnik",
+          "thema": "Sätechnik und Reihenabstand",
+          "werte": [
+            {
+              "id": "wr.boden.saettechnik.sh",
+              "bezeichnung": "Sätechnik",
+              "wert": {
+                "typ": "text",
+                "text": "Konventionelle Drillmaschine oder Einzelkornsaat. Reihenabstand wie bei Getreide; doppelter Getreideabstand bei niedriger Saatstärke oder Einzelkornsaat."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeilen Reihenabstand und Sätechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.boden.stoppeln",
+          "thema": "Rapsstoppeln und Ernterückstände",
+          "werte": [
+            {
+              "id": "wr.boden.stoppeln.by",
+              "bezeichnung": "Infektionsquelle",
+              "wert": {
+                "typ": "text",
+                "text": "Rapsstoppeln sind im Herbst die wichtigste Infektionsquelle für die Wurzelhals- und Stängelfäule (Phoma). Stoppelreste sorgfältig einarbeiten, um die Infektionskette von Sommer zu Herbst bei Grauschimmel zu unterbrechen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbriefe Wurzelhals- und Stängelfäule, Grauschimmelfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wr.boden.staunaesse",
+          "thema": "Staunässe vermeiden",
+          "werte": [
+            {
+              "id": "wr.boden.staunaesse.by",
+              "bezeichnung": "Bodenstruktur",
+              "wert": {
+                "typ": "text",
+                "text": "Staunässe vermeiden; sie fördert Kohlhernie. Feuchte Standorte begünstigen außerdem Weißstängeligkeit, Rapsschwärze und Grauschimmel."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbriefe Kohlhernie, Weißstängeligkeit, Rapsschwärze",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "aussaat": {
+      "einleitung": "Saatzeit und Saatstärke steuern, wie kräftig der Raps in den Winter geht: weder zu schwach noch überwachsen.",
+      "angaben": [
+        {
+          "id": "wr.aussaat.saatzeit",
+          "thema": "Saatzeit",
+          "werte": [
+            {
+              "id": "wr.aussaat.saatzeit.by",
+              "bezeichnung": "Optimale Saatzeit",
+              "wert": {
+                "typ": "text",
+                "text": "20. bis 25. August. Frühe Saat mit hoher Saatstärke birgt die Gefahr des Überwachsens und der Auswinterung; Saaten im September bilden vor Winter zu wenige Blätter."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ipz-raps",
+              "fundstelle": "Abschnitt Winterraps, Saatzeit",
+              "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.aussaat.saatzeit.sh",
+              "bezeichnung": "Optimale Saatzeit",
+              "wert": {
+                "typ": "text",
+                "text": "Optimal 20. bis 30. August, möglich bis 10. September."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Saatzeit",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.aussaat.saatzeit.de",
+              "bezeichnung": "Beobachtete Bestellung (DWD-Meldungen 2015–2024)",
+              "wert": {
+                "typ": "text",
+                "text": "Median 26. August; die mittlere Hälfte der Meldungen lag zwischen 22. und 31. August."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-wr",
+              "fundstelle": "Phase Bestellung (BBCH 00)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft",
+              "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
+            }
+          ]
+        },
+        {
+          "id": "wr.aussaat.saatstaerke",
+          "thema": "Saatstärke",
+          "werte": [
+            {
+              "id": "wr.aussaat.saatstaerke.by",
+              "bezeichnung": "Normale Saatbedingungen, Saat um den 25. August",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 50
+              },
+              "einheit": "keimf. Körner/m²",
+              "region": "BY",
+              "quelle": "lfl-ipz-raps",
+              "fundstelle": "Abschnitt Winterraps, Saatstärke",
+              "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Bei optimalen Saatbedingungen und guter Sätechnik deutlich weniger möglich. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.aussaat.saatstaerke.sh.mittel",
+              "bezeichnung": "Hybridraps, mittlere Saatzeit",
+              "wert": {
+                "typ": "spanne",
+                "von": 35,
+                "bis": 45
+              },
+              "einheit": "keimf. Körner/m²",
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Saatstärke",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft",
+              "hinweis": "Ohne insektiziden Beizschutz."
+            },
+            {
+              "id": "wr.aussaat.saatstaerke.sh.spaet",
+              "bezeichnung": "Hybridraps, späte Saatzeit",
+              "wert": {
+                "typ": "spanne",
+                "von": 50,
+                "bis": 60
+              },
+              "einheit": "keimf. Körner/m²",
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Saatstärke",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft",
+              "hinweis": "Ohne insektiziden Beizschutz."
+            }
+          ]
+        },
+        {
+          "id": "wr.aussaat.bestand",
+          "thema": "Bestandesdichte zur Ernte",
+          "werte": [
+            {
+              "id": "wr.aussaat.bestand.by",
+              "bezeichnung": "Ausreichende Pflanzenzahl",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 20
+              },
+              "einheit": "Pflanzen/m²",
+              "region": "BY",
+              "quelle": "lfl-ipz-raps",
+              "fundstelle": "Abschnitt Winterraps, Saatstärke",
+              "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Mit etwa 20 gleichmäßig verteilten Pflanzen je m² sind noch Spitzenerträge möglich. Zu dichte Bestände bilden kleinere Pflanzen mit weniger Seitentrieben. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wr.aussaat.saattiefe",
+          "thema": "Saattiefe",
+          "werte": [
+            {
+              "id": "wr.aussaat.saattiefe.de",
+              "bezeichnung": "Ablagetiefe",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen (LfL, LKSH, DWD, Bundessortenamt) keine Saattiefe für Raps gefunden."
+              },
+              "einheit": "cm",
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Anbautelegramm Winterraps",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ],
+      "sortenkriterien": [
+        {
+          "id": "wr.sorte.winterhaerte",
+          "thema": "Winterhärte",
+          "werte": [
+            {
+              "id": "wr.sorte.winterhaerte.de",
+              "bezeichnung": "Sortenunterschiede",
+              "wert": {
+                "typ": "text",
+                "text": "Über Jahre und Orte lassen sich derzeit keine Sortenunterschiede in der Winterhärte beschreiben. Auch winterharte Sorten überleben nicht, wenn sie zu früh oder zu spät gesät werden."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps, Auswinterung (S. 239)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.sorte.phoma",
+          "thema": "Phoma-Resistenz",
+          "werte": [
+            {
+              "id": "wr.sorte.phoma.de",
+              "bezeichnung": "Resistenzgene",
+              "wert": {
+                "typ": "text",
+                "text": "Mehrere Resistenzgene sind in Sorten vorhanden. Als besonders wirksam schätzen die Züchter Rlm3, Rlm7, Rlm12, RlmS und LepR1 ein. Eine amtliche Prüfung der Wirksamkeit gibt es nicht. Anfälligkeit für Phoma und Sclerotinia wird nicht beschrieben, weil zu wenige Bonituren vorliegen."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps (S. 240)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.sorte.phoma.by",
+              "bezeichnung": "Bedeutung",
+              "wert": {
+                "typ": "text",
+                "text": "Der Anbau widerstandsfähiger Sorten ist die erfolgversprechendste Maßnahme gegen die Wurzelhals- und Stängelfäule."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Wurzelhals- und Stängelfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wr.sorte.tuyv",
+          "thema": "Resistenz gegen Wasserrübenvergilbungsvirus (TuYV)",
+          "werte": [
+            {
+              "id": "wr.sorte.tuyv.de",
+              "bezeichnung": "Wirkung",
+              "wert": {
+                "typ": "text",
+                "text": "Resistenzen wie R54 sind in vielen Sorten vorhanden. Sie senken die Befallsrate und die Vermehrung des Virus in der Pflanze."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps (S. 240–241)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.sorte.kohlhernie",
+          "thema": "Kohlhernie-Resistenz",
+          "werte": [
+            {
+              "id": "wr.sorte.kohlhernie.de",
+              "bezeichnung": "Rassenspezifische Resistenz",
+              "wert": {
+                "typ": "text",
+                "text": "Geprüft wird mit den derzeit häufigsten Erregerrassen P1 und P3. Die Resistenz schützt stark, aber nicht vollständig; auf manchen Feldern haben sich Erregertypen etabliert, die sie überwinden."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps, Resistenz gegen Kohlhernie (S. 242)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.sorte.kohlhernie.by",
+              "bezeichnung": "Empfehlung bei Kohlhernieverdacht",
+              "wert": {
+                "typ": "text",
+                "text": "Beste kohlhernieresistente Sorte im bayerischen Sortiment ist Crossfit (mehrjährig geprüft)."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ipz-raps",
+              "fundstelle": "Empfohlene Sorten 2026/27",
+              "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wr.sorte.stroh",
+          "thema": "Reifeverzögerung des Strohs",
+          "werte": [
+            {
+              "id": "wr.sorte.stroh.de",
+              "bezeichnung": "Bedeutung",
+              "wert": {
+                "typ": "text",
+                "text": "Raps reift von oben nach unten ab. Günstig ist, wenn der Stängel zur Samenreife ebenfalls reif ist (Note 1). Bei hoher Note sind die Schoten druschreif, der Stängel aber noch grün: mehr Druschverluste, mehr Treibstoff, feuchteres Erntegut."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps (S. 240)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.sorte.lsv",
+          "thema": "Regionale Prüfung",
+          "werte": [
+            {
+              "id": "wr.sorte.lsv.by",
+              "bezeichnung": "Landessortenversuche Bayern",
+              "wert": {
+                "typ": "text",
+                "text": "Empfehlungen getrennt nach Anbaugebieten, u. a. Fränkische Platten/Jura, Tertiärhügelland/Gäu und Verwitterungsstandorte Südost."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ipz-raps",
+              "fundstelle": "Empfohlene Sorten 2026/27",
+              "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.sorte.lsv.sh",
+              "bezeichnung": "Landessortenversuche Schleswig-Holstein",
+              "wert": {
+                "typ": "text",
+                "text": "Ergebnisse und Empfehlungen getrennt nach Marsch, Geest und Hügelland, mit gesonderter Auswertung für kohlhernieresistente Sorten."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterraps",
+              "fundstelle": "Seite Winterraps, Versuchsergebnisse",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterraps/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ],
+      "beispielsortenHinweis": "Beispiele aus der Beschreibenden Sortenliste 2026 – keine Sortenempfehlung. Noten 1–9: bei Blühbeginn 1 = sehr früh; bei Lager und Reifeverzögerung des Strohs sind niedrige Noten günstig; bei Kornertrag und Ölgehalt sind hohe Noten günstig.",
+      "beispielsorten": [
+        {
+          "name": "Picard",
+          "merkmale": [
+            {
+              "id": "wr.bsp.picard.typ",
+              "bezeichnung": "Sortentyp",
+              "wert": {
+                "typ": "text",
+                "text": "Hybride"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.picard.resistenz",
+              "bezeichnung": "Resistenzgene (Phoma, TuYV) laut Züchter",
+              "wert": {
+                "typ": "text",
+                "text": "R54"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Resistenzübersicht, S. 241–242",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft",
+              "hinweis": "Angaben der Züchter; das Bundessortenamt prüft die Wirksamkeit nicht."
+            },
+            {
+              "id": "wr.bsp.picard.bluete",
+              "bezeichnung": "Blühbeginn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.picard.stroh",
+              "bezeichnung": "Reifeverzögerung des Strohs",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.picard.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.picard.korn",
+              "bezeichnung": "Kornertrag",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 8
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.picard.oel",
+              "bezeichnung": "Ölgehalt",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "LG Aberdeen",
+          "merkmale": [
+            {
+              "id": "wr.bsp.lg-aberdeen.typ",
+              "bezeichnung": "Sortentyp",
+              "wert": {
+                "typ": "text",
+                "text": "Hybride"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.lg-aberdeen.resistenz",
+              "bezeichnung": "Resistenzgene (Phoma, TuYV) laut Züchter",
+              "wert": {
+                "typ": "text",
+                "text": "Rlm7, R54"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Resistenzübersicht, S. 241–242",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft",
+              "hinweis": "Angaben der Züchter; das Bundessortenamt prüft die Wirksamkeit nicht."
+            },
+            {
+              "id": "wr.bsp.lg-aberdeen.bluete",
+              "bezeichnung": "Blühbeginn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.lg-aberdeen.stroh",
+              "bezeichnung": "Reifeverzögerung des Strohs",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.lg-aberdeen.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.lg-aberdeen.korn",
+              "bezeichnung": "Kornertrag",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 8
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.lg-aberdeen.oel",
+              "bezeichnung": "Ölgehalt",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 8
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "KWS Vamos",
+          "merkmale": [
+            {
+              "id": "wr.bsp.kws-vamos.typ",
+              "bezeichnung": "Sortentyp",
+              "wert": {
+                "typ": "text",
+                "text": "Hybride"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.kws-vamos.resistenz",
+              "bezeichnung": "Resistenzgene (Phoma, TuYV) laut Züchter",
+              "wert": {
+                "typ": "text",
+                "text": "keine Angabe des Züchters"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Resistenzübersicht, S. 241–242",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft",
+              "hinweis": "Angaben der Züchter; das Bundessortenamt prüft die Wirksamkeit nicht."
+            },
+            {
+              "id": "wr.bsp.kws-vamos.bluete",
+              "bezeichnung": "Blühbeginn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.kws-vamos.stroh",
+              "bezeichnung": "Reifeverzögerung des Strohs",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.kws-vamos.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.kws-vamos.korn",
+              "bezeichnung": "Kornertrag",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 9
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.kws-vamos.oel",
+              "bezeichnung": "Ölgehalt",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 8
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 228",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Crossfit",
+          "merkmale": [
+            {
+              "id": "wr.bsp.crossfit.typ",
+              "bezeichnung": "Sortentyp",
+              "wert": {
+                "typ": "text",
+                "text": "Hybride"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 226",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.bsp.crossfit.resistenz",
+              "bezeichnung": "Resistenzgene (Phoma, TuYV) laut Züchter",
+              "wert": {
+                "typ": "text",
+                "text": "Rlm7, R54"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Resistenzübersicht, S. 241–242",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft",
+              "hinweis": "Angaben der Züchter; das Bundessortenamt prüft die Wirksamkeit nicht."
+            },
+            {
+              "id": "wr.bsp.crossfit.kohlhernie",
+              "bezeichnung": "Kohlhernie",
+              "wert": {
+                "typ": "text",
+                "text": "Rassenspezifische Kohlhernieresistenz. Weitere Merkmale sind in der Liste nicht beschrieben."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterraps, S. 226, Fußnote 1",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "naehrstoffe": {
+      "einleitung": "Der N-Bedarfswert der Düngeverordnung ist der Ausgangspunkt der Düngebedarfsermittlung. Raps nimmt schon im Herbst viel Stickstoff auf; diese Menge wird im Frühjahr angerechnet. Schwefel und Bor braucht Raps mehr als Getreide.",
+      "nBedarf": {
+        "ausgangswert": {
+          "id": "wr.n.bedarf",
+          "thema": "N-Bedarfswert bei 40 dt/ha",
+          "werte": [
+            {
+              "id": "wr.n.bedarf.de",
+              "bezeichnung": "Winterraps",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 200
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft",
+              "hinweis": "Ausgangswert bei einem Ertragsniveau von 40 dt/ha – keine Düngeempfehlung."
+            }
+          ]
+        },
+        "hinweis": "Ausgangswert, keine Düngeempfehlung: Der Düngebedarf ergibt sich erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
+        "zuUndAbschlaege": [
+          {
+            "id": "wr.n.ertrag",
+            "thema": "Abweichendes Ertragsniveau",
+            "werte": [
+              {
+                "id": "wr.n.ertrag.zu",
+                "bezeichnung": "Höchstzuschlag je 5 dt/ha Mehrertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre."
+              },
+              {
+                "id": "wr.n.ertrag.ab",
+                "bezeichnung": "Mindestabschlag je 5 dt/ha Minderertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 15
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wr.n.nmin",
+            "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
+            "werte": [
+              {
+                "id": "wr.n.nmin.de",
+                "bezeichnung": "Abschlag",
+                "wert": {
+                  "typ": "text",
+                  "text": "Der im Frühjahr gemessene oder nach Richtwerten angesetzte Nmin-Gehalt wird abgezogen."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wr.n.nmin.by",
+                "bezeichnung": "Probenahmetiefe",
+                "wert": {
+                  "typ": "text",
+                  "text": "Mindestens 60 cm; der Nmin-Wert wird bis 90 cm berechnet."
+                },
+                "einheit": null,
+                "region": "BY",
+                "quelle": "lfl-leitfaden-duengung",
+                "fundstelle": "Basisdaten-Tabelle 9a",
+                "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+                "stand": "2022-08",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wr.n.herbst",
+            "thema": "Im Herbst aufgenommener oder gedüngter Stickstoff",
+            "werte": [
+              {
+                "id": "wr.n.herbst.de",
+                "bezeichnung": "Anrechnung im Frühjahr",
+                "wert": {
+                  "typ": "text",
+                  "text": "Stickstoff, der im Herbst zu Winterraps gedüngt wurde, wird beim Düngebedarf im Frühjahr berücksichtigt."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wr.n.herbst.sh",
+                "bezeichnung": "Frischmassemethode",
+                "wert": {
+                  "typ": "text",
+                  "text": "Mit der Frischmassemethode lässt sich die N-Aufnahme im Herbst schätzen und anteilig im Frühjahr anrechnen."
+                },
+                "einheit": null,
+                "region": "SH",
+                "quelle": "lksh-anbautelegramm-raps",
+                "fundstelle": "Zeile N",
+                "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+                "stand": "2018-01",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wr.n.humus",
+            "thema": "Hoher Humusgehalt",
+            "werte": [
+              {
+                "id": "wr.n.humus.de",
+                "bezeichnung": "Mindestabschlag bei mehr als 4 % Humus",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 6",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wr.n.organisch",
+            "thema": "Organische Düngung im Vorjahr",
+            "werte": [
+              {
+                "id": "wr.n.organisch.de",
+                "bezeichnung": "Abschlag für Nachwirkung",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "% des Gesamt-N",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 5",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
+              }
+            ]
+          },
+          {
+            "id": "wr.n.vorfrucht",
+            "thema": "Vorfrucht und Zwischenfrucht (Mindestabschläge)",
+            "werte": [
+              {
+                "id": "wr.n.vorfrucht.gruenland",
+                "bezeichnung": "Grünland, Dauerbrache, Luzerne, Klee, Kleegras, Rotationsbrache mit Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wr.n.vorfrucht.raps",
+                "bezeichnung": "Raps, Körnerleguminosen, Kohlgemüse, Feldgras, Zuckerrüben ohne Blattbergung, Rotationsbrache ohne Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wr.n.vorfrucht.getreide",
+                "bezeichnung": "Getreide, Silo- und Körnermais, Kartoffeln, Gemüse ohne Kohl",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 0
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          }
+        ]
+      },
+      "angaben": [
+        {
+          "id": "wr.naehr.herbstn",
+          "thema": "N-Düngung im Herbst",
+          "werte": [
+            {
+              "id": "wr.naehr.herbstn.de",
+              "bezeichnung": "Zulässige Herbstdüngung",
+              "wert": {
+                "typ": "text",
+                "text": "Nach der Ernte der Hauptfrucht bis Ende 1. Oktober erlaubt, wenn der Raps bis 15. September gesät wurde: höchstens 30 kg Ammonium-N oder 60 kg Gesamt-N je Hektar."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "§ 6 Absatz 9 Nr. 1",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.naehr.herbstn.rot",
+              "bezeichnung": "In nitratbelasteten Gebieten",
+              "wert": {
+                "typ": "text",
+                "text": "Keine Herbstdüngung zu Winterraps, außer eine Bodenprobe zeigt höchstens 45 kg verfügbaren N je Hektar."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "§ 13a Absatz 2 Nr. 5",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.naehr.herbstn.by",
+              "bezeichnung": "Frosthärte",
+              "wert": {
+                "typ": "text",
+                "text": "Im Herbst nur mäßig Stickstoff geben, sonst bleibt das Gewebe zu wenig frosthart; Jauche und Gülle behutsam ausbringen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Auswinterung und Frost",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wr.naehr.n",
+          "thema": "Stickstoff im Korn",
+          "werte": [
+            {
+              "id": "wr.naehr.n.by",
+              "bezeichnung": "N-Gehalt Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3.35
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Korn mit 91 % Trockenmasse."
+            }
+          ]
+        },
+        {
+          "id": "wr.naehr.p",
+          "thema": "Phosphat (P₂O₅)",
+          "werte": [
+            {
+              "id": "wr.naehr.p.by",
+              "bezeichnung": "Gehalt im Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1.8
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.naehr.p.sh",
+              "bezeichnung": "Grober Richtwert, durchschnittlich versorgte Böden",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 70
+              },
+              "einheit": "kg P₂O₅/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Grundnährstoffe",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft",
+              "hinweis": "Für die standortgenaue Planung verweist die Kammer auf ihre Richtwerte für die Düngung."
+            }
+          ]
+        },
+        {
+          "id": "wr.naehr.k",
+          "thema": "Kalium (K₂O)",
+          "werte": [
+            {
+              "id": "wr.naehr.k.by",
+              "bezeichnung": "Gehalt im Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1.0
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.naehr.k.sh",
+              "bezeichnung": "Grober Richtwert, durchschnittlich versorgte Böden",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 200
+              },
+              "einheit": "kg K₂O/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Grundnährstoffe",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.naehr.mg",
+          "thema": "Magnesium (MgO)",
+          "werte": [
+            {
+              "id": "wr.naehr.mg.by",
+              "bezeichnung": "Gehalt im Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.5
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.naehr.mg.sh",
+              "bezeichnung": "Grober Richtwert, durchschnittlich versorgte Böden",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 50
+              },
+              "einheit": "kg MgO/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Grundnährstoffe",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.naehr.s",
+          "thema": "Schwefel (S)",
+          "werte": [
+            {
+              "id": "wr.naehr.s.leicht",
+              "bezeichnung": "Düngebedarf, leichte Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 30,
+                "bis": 60
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft",
+              "hinweis": "Raps gehört zu den Kulturen mit hohem Schwefelbedarf; meist reicht der untere Bereich."
+            },
+            {
+              "id": "wr.naehr.s.mittel",
+              "bezeichnung": "Düngebedarf, mittlere Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 25,
+                "bis": 50
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.naehr.s.schwer",
+              "bezeichnung": "Düngebedarf, schwere Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 20,
+                "bis": 40
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft",
+              "hinweis": "Schwefel wegen Auswaschungsgefahr im Frühjahr düngen."
+            },
+            {
+              "id": "wr.naehr.s.sh",
+              "bezeichnung": "Grober Richtwert",
+              "wert": {
+                "typ": "spanne",
+                "von": 30,
+                "bis": 40
+              },
+              "einheit": "kg S/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Grundnährstoffe",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.naehr.s.pflanze",
+          "thema": "Schwefel: ausreichende Versorgung der Pflanze",
+          "werte": [
+            {
+              "id": "wr.naehr.s.pflanze.by",
+              "bezeichnung": "S-Gehalt in gerade voll entwickelten Blättern kurz vor dem Knospenstadium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.55
+              },
+              "einheit": "% S i. TM",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 15",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft",
+              "hinweis": "Werte über 0,55 % gelten als ausreichend."
+            }
+          ]
+        },
+        {
+          "id": "wr.naehr.bor",
+          "thema": "Bor (B)",
+          "werte": [
+            {
+              "id": "wr.naehr.bor.leicht.a",
+              "bezeichnung": "Bordüngung, leichte Böden, Gehaltsklasse A",
+              "wert": {
+                "typ": "spanne",
+                "von": 0.4,
+                "bis": 0.8
+              },
+              "einheit": "kg B/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 19 (S. 37)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft",
+              "hinweis": "Raps hat einen hohen Borbedarf. Gehaltsklasse C: 0,5 kg B/ha; Klasse E: keine Bordüngung. Gefahr der Überdüngung beachten."
+            },
+            {
+              "id": "wr.naehr.bor.schwer.a",
+              "bezeichnung": "Bordüngung, mittlere und schwere Böden, Gehaltsklasse A",
+              "wert": {
+                "typ": "spanne",
+                "von": 0.5,
+                "bis": 1.0
+              },
+              "einheit": "kg B/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 19 (S. 37)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft",
+              "hinweis": "Gehaltsklasse C: 0,5–1,0 kg B/ha; Klasse E: keine Bordüngung."
+            },
+            {
+              "id": "wr.naehr.bor.sh",
+              "bezeichnung": "Grober Richtwert",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.35
+              },
+              "einheit": "kg B/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Grundnährstoffe",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.naehr.organisch",
+          "thema": "Organische Düngung",
+          "werte": [
+            {
+              "id": "wr.naehr.organisch.sh",
+              "bezeichnung": "Gülle zu Raps",
+              "wert": {
+                "typ": "text",
+                "text": "Raps verwertet Gülle gut. Die hohe N-Aufnahme im Herbst und zeitigen Frühjahr schützt Stickstoff vor Auswaschung."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Organische Nährstoffe",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bbch": {
+      "einleitung": "Entwicklungsstadien nach BBCH-Skala mit beobachtetem Zeitraum (DWD) und den Maßnahmen, die in diesem Stadium anstehen (ohne Pflanzenschutzmittel und Aufwandmengen).",
+      "stadien": [
+        {
+          "code": "00–09",
+          "name": "Keimung",
+          "beschreibung": {
+            "id": "wr.bbch.00.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Vom trockenen Samen über Quellung und Keimwurzel bis zum Auflaufen (BBCH 09): Keimblätter durchbrechen die Bodenoberfläche."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Raps, S. 32",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wr.bbch.00.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Bestellung",
+            "wert": {
+              "typ": "text",
+              "text": "Bestellung (BBCH 00): Median 26.08.; mittlere Hälfte der Meldungen 22.08.–31.08.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wr",
+            "fundstelle": "Jahresmelder Winterraps, Phase Bestellung",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wr.bbch.00.saat",
+              "bezeichnung": "Aussaat",
+              "wert": {
+                "typ": "text",
+                "text": "Saat um den 20.–25. August; bei normalen Bedingungen reichen etwa 50 keimfähige Körner/m²."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ipz-raps",
+              "fundstelle": "Abschnitt Winterraps",
+              "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "10–19",
+          "name": "Blattentwicklung",
+          "beschreibung": {
+            "id": "wr.bbch.10.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Keimblätter voll entfaltet (BBCH 10); danach je ein Laubblatt pro Stufe bis 9 und mehr Laubblätter (BBCH 19)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Raps, S. 32",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wr.bbch.10.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Auflaufen",
+            "wert": {
+              "typ": "text",
+              "text": "Auflaufen (BBCH 10): Median 07.09.; mittlere Hälfte der Meldungen 02.09.–13.09.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wr",
+            "fundstelle": "Jahresmelder Winterraps, Phase Auflaufen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wr.bbch.10.erdfloh",
+              "bezeichnung": "Rapserdfloh überwachen",
+              "wert": {
+                "typ": "text",
+                "text": "Gelbschalen aufstellen. Schwelle: 50 (schwacher Bestand) bis 100 (guter Bestand) Rapserdflöhe je Gelbschale bis Anfang Oktober."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapsschaedlinge",
+              "fundstelle": "Steckbrief Erdflöhe",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.bbch.10.rosette",
+              "bezeichnung": "Rosette beobachten (DWD)",
+              "wert": {
+                "typ": "text",
+                "text": "Beginn der Rosettenbildung (4. Laubblatt, BBCH 14): Median 28.09., mittlere Hälfte der Meldungen 20.09.–08.10."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-wr",
+              "fundstelle": "Jahresmelder Winterraps, Phase Rosettenbildung",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "20–29",
+          "name": "Bildung von Seitensprossen",
+          "beschreibung": {
+            "id": "wr.bbch.20.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erster Seitenspross sichtbar (BBCH 21) bis 9 und mehr Seitensprosse (BBCH 29)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Raps, S. 33",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wr.bbch.20.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Die DWD-Jahresmelder erfassen bei Winterraps keine Phase für die Seitensprossbildung."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wr",
+            "fundstelle": "Jahresmelder Winterraps",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "wr.bbch.20.winter",
+              "bezeichnung": "Vor Winter",
+              "wert": {
+                "typ": "text",
+                "text": "Ziel ist eine kräftige Rosette ohne Längenwachstum im Herbst. Im Herbst nur mäßig Stickstoff geben."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Auswinterung und Frost",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "30–39",
+          "name": "Längenwachstum (Streckung)",
+          "beschreibung": {
+            "id": "wr.bbch.30.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Beginn des Längenwachstums (BBCH 30); die Stufen zählen sichtbar gestreckte Internodien bis 9 und mehr (BBCH 39)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Raps, S. 33",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wr.bbch.30.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Beginn des Längenwachstums",
+            "wert": {
+              "typ": "text",
+              "text": "Beginn des Längenwachstums (BBCH 31): Median 25.03.; mittlere Hälfte der Meldungen 16.03.–02.04.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wr",
+            "fundstelle": "Jahresmelder Winterraps, Phase Beginn des Längenwachstums",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wr.bbch.30.ruessler",
+              "bezeichnung": "Stängelrüssler überwachen",
+              "wert": {
+                "typ": "text",
+                "text": "Erstanflug Ende Februar/Anfang März ab über 6 °C Bodentemperatur in 5 cm Tiefe. Gelbschalen zweimal pro Woche leeren. Schwelle Großer Rapsstängelrüssler: 10–15 Käfer je Schale in drei Tagen; Gefleckter Kohltriebrüssler wie dieser."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapsschaedlinge",
+              "fundstelle": "Steckbriefe Großer Rapsstängelrüssler und Gefleckter Kohltriebrüssler",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "50–59",
+          "name": "Entwicklung der Blütenanlagen",
+          "beschreibung": {
+            "id": "wr.bbch.50.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Blütenanlagen noch von Blättern umschlossen (BBCH 50), von oben sichtbar (BBCH 51), Einzelblüten sichtbar und noch geschlossen (BBCH 57); bei BBCH 59 erste Blütenblätter sichtbar."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Raps, S. 34",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wr.bbch.50.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Beginn der Knospenbildung",
+            "wert": {
+              "typ": "text",
+              "text": "Beginn der Knospenbildung (BBCH 50): Median 03.04.; mittlere Hälfte der Meldungen 26.03.–10.04.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wr",
+            "fundstelle": "Jahresmelder Winterraps, Phase Beginn der Knospenbildung",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wr.bbch.50.glanzkaefer",
+              "bezeichnung": "Rapsglanzkäfer zählen",
+              "wert": {
+                "typ": "text",
+                "text": "Schüttelprobe der Knospenstände innerhalb der ersten 10 m am Feldrand, am besten mittags. Schwelle Winterraps: mehr als 5 Käfer je Pflanze. Nur im Knospenstadium sinnvoll; ab Blühbeginn verursacht der Käfer keinen Knospenverlust mehr."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapsschaedlinge",
+              "fundstelle": "Steckbrief Rapsglanzkäfer",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "60–69",
+          "name": "Blüte",
+          "beschreibung": {
+            "id": "wr.bbch.60.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erste Blüten offen (BBCH 60), etwa 10 % offen (BBCH 61), Vollblüte mit etwa 50 % offenen Blüten (BBCH 65), abgehende Blüte (BBCH 67), Ende der Blüte (BBCH 69)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Raps, S. 34",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wr.bbch.60.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Beginn der Blüte",
+            "wert": {
+              "typ": "text",
+              "text": "Beginn der Blüte (BBCH 61): Median 20.04.; mittlere Hälfte der Meldungen 14.04.–26.04.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wr",
+            "fundstelle": "Jahresmelder Winterraps, Phase Beginn der Blüte",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wr.bbch.60.sclerotinia",
+              "bezeichnung": "Weißstängeligkeit: Risiko prüfen",
+              "wert": {
+                "typ": "text",
+                "text": "Entscheidend ist die Witterung zum Blütenblattfall; optimaler Zeitpunkt für Maßnahmen ist BBCH 64. Sklerotiendepots und Prognosemodelle wie SkleroPro geben Hinweise auf das Risiko."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Weißstängeligkeit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.bbch.60.schotenruessler",
+              "bezeichnung": "Kohlschotenrüssler und Kohlschotenmücke",
+              "wert": {
+                "typ": "text",
+                "text": "Kohlschotenrüssler: etwa 1–2 Käfer je Pflanze. Kohlschotenmücke: ab Blühbeginn bis Vollblüte durchschnittlich 1 Mücke auf 3–4 Pflanzen. Bienenschutz beachten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapsschaedlinge",
+              "fundstelle": "Steckbriefe Kohlschotenrüssler und Kohlschotenmücke",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "71–79",
+          "name": "Fruchtentwicklung",
+          "beschreibung": {
+            "id": "wr.bbch.70.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Die Schoten erreichen nach und nach ihre typische Größe: von 10 % (BBCH 71) bis fast alle Schoten (BBCH 79)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Raps, S. 35",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wr.bbch.70.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Die DWD-Jahresmelder erfassen bei Winterraps keine Phase für die Schotenentwicklung."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wr",
+            "fundstelle": "Jahresmelder Winterraps",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "wr.bbch.70.alternaria",
+              "bezeichnung": "Rapsschwärze beobachten",
+              "wert": {
+                "typ": "text",
+                "text": "Schwarze Flecken an Stängeln und Schoten frühestens Ende Mai, meist im Juni und Juli; begünstigt durch feuchtwarmes Wetter."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Rapsschwärze",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "80–89",
+          "name": "Frucht- und Samenreife",
+          "beschreibung": {
+            "id": "wr.bbch.80.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Samen noch grün (BBCH 80); dann steigt der Anteil reifer Schoten mit schwarzen, harten Samen bis zur Vollreife (BBCH 89), bei der fast alle Samen schwarz und hart sind."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Raps, S. 35",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wr.bbch.80.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Vollreife",
+            "wert": {
+              "typ": "text",
+              "text": "Vollreife (BBCH 87): Median 10.07.; mittlere Hälfte der Meldungen 03.07.–17.07.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wr",
+            "fundstelle": "Jahresmelder Winterraps, Phase Vollreife",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wr.bbch.80.drusch",
+              "bezeichnung": "Druschtermin",
+              "wert": {
+                "typ": "text",
+                "text": "Bei starkem Befall mit Rapsschwärze mindert ein frühestmöglicher Drusch Ertragsverluste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Rapsschwärze",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "97–99",
+          "name": "Absterben und Ernte",
+          "beschreibung": {
+            "id": "wr.bbch.90.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Pflanze abgestorben und trocken (BBCH 97); BBCH 99 bezeichnet das Erntegut."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Raps, S. 36",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wr.bbch.90.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Ernte",
+            "wert": {
+              "typ": "text",
+              "text": "Ernte: Median 23.07.; mittlere Hälfte der Meldungen 17.07.–29.07.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wr",
+            "fundstelle": "Jahresmelder Winterraps, Phase Ernte",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wr.bbch.90.stoppel",
+              "bezeichnung": "Nach der Ernte",
+              "wert": {
+                "typ": "text",
+                "text": "Stoppelreste sorgfältig einarbeiten; Rapsstoppeln sind Infektionsquelle für Phoma und Grauschimmel."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbriefe Wurzelhals- und Stängelfäule, Grauschimmelfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "krankheitenSchaedlinge": {
+      "einleitung": "Erkennung, typischer Zeitraum und vorbeugende Maßnahmen. Schwellenwerte für Schädlinge stehen bei den BBCH-Stadien. Aktuelle Befallslage regional bei ISIP und dem Pflanzenschutzdienst prüfen.",
+      "eintraege": [
+        {
+          "id": "phoma",
+          "name": "Wurzelhals- und Stängelfäule (Phoma)",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wr.ks.phoma.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Plenodomus lingam (Synonyme: Leptosphaeria maculans, Phoma lingam)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon LEPTMA",
+            "url": "https://gd.eppo.int/taxon/LEPTMA",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wr.ks.phoma.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Im Herbst scharf begrenzte Blattflecken mit gelbem, später braunem Rand und weißem Zentrum, darin kleine schwarze Fruchtkörper. Am Wurzelhals Einschnürung und rotviolette Verfärbung; später schwarze, faulende Wurzel, die Pflanze lässt sich ab Ende Juni leicht herausziehen. Ab der Blüte längliche, dunkel umrandete Flecken an Stängel und Schoten."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapskrankheiten",
+            "fundstelle": "Steckbrief Wurzelhals- und Stängelfäule",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wr.ks.phoma.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Infektionen vor allem im Herbst nach dem Auflaufen bei feuchtwarmer Witterung, ausgehend von Rapsstoppeln. Neue Blattinfektionen im Frühjahr erst ab Mai bei feuchtwarmem Wetter; sie mindern den Ertrag wenig."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapskrankheiten",
+            "fundstelle": "Steckbrief Wurzelhals- und Stängelfäule",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wr.ks.phoma.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Widerstandsfähige Sorten anbauen – die erfolgversprechendste Maßnahme."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Wurzelhals- und Stängelfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.phoma.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Sorten mit Resistenzgenen wählen (z. B. Rlm7, RlmS, LepR1; Angaben der Züchter)."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps (S. 240–242)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "sclerotinia",
+          "name": "Weißstängeligkeit (Sclerotinia)",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wr.ks.sclerotinia.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Sclerotinia sclerotiorum"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon SCLESC",
+            "url": "https://gd.eppo.int/taxon/SCLESC",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wr.ks.sclerotinia.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Nach dem Blütenblattfall handbreite, beige bis weißgraue, unscharf begrenzte Zonen am Stängel, oft an Verzweigungen. Die Rinde lässt sich bastartig abziehen; innen weißes Pilzgeflecht und schwarze Dauerkörper (Sklerotien). Befallene Pflanzen reifen notreif und ragen aus dem Bestand."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapskrankheiten",
+            "fundstelle": "Steckbrief Weißstängeligkeit",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wr.ks.sclerotinia.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Infektion zum Blütenblattfall bei Wechsel von Schauern und Sonne; warmfeuchte Abschnitte vor der Blüte fördern die Sporenträger. Trockenheit oder Dauerregen verhindern Infektionen. Sklerotien überdauern mehrere Jahre im Boden."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapskrankheiten",
+            "fundstelle": "Steckbrief Weißstängeligkeit",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wr.ks.sclerotinia.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weiten Rapsabstand in der Fruchtfolge einhalten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Weißstängeligkeit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.sclerotinia.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine anderen Wirtspflanzen wie Erbsen, Sonnenblumen oder Kartoffeln anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Weißstängeligkeit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.sclerotinia.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Unkräuter in allen Kulturen sorgfältig bekämpfen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Weißstängeligkeit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.sclerotinia.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Feuchte Standorte meiden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Weißstängeligkeit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.sclerotinia.vorbeugung.5",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "In Hauptbefallsgebieten Sortenunterschiede nutzen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Weißstängeligkeit",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "kohlhernie",
+          "name": "Kohlhernie",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wr.ks.kohlhernie.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Plasmodiophora brassicae"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PLADBR",
+            "url": "https://gd.eppo.int/taxon/PLADBR",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wr.ks.kohlhernie.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Im Herbst welken Pflanzen nesterweise bei trockenwarmem Wetter; Blätter vergilben und färben sich rot. An Haupt- und Seitenwurzeln unregelmäßige Wucherungen mit gefurchter Oberfläche. Verwechslung mit Gallen des Kohlgallenrüsslers: diese sitzen nur an der Hauptwurzel, sind glatt und enthalten eine Larve."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapskrankheiten",
+            "fundstelle": "Steckbrief Kohlhernie",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wr.ks.kohlhernie.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Infektion im Herbst, gefördert durch warmen, feuchten Boden und saure Bodenreaktion. Die Dauersporen bleiben viele Jahre im Boden lebensfähig."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapskrankheiten",
+            "fundstelle": "Steckbrief Kohlhernie",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wr.ks.kohlhernie.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Kreuzblütler nicht eng in der Fruchtfolge anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Kohlhernie",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.kohlhernie.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Kreuzblütige Unkräuter sorgfältig beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Kohlhernie",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.kohlhernie.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Staunässe vermeiden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Kohlhernie",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.kohlhernie.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "pH-Wert durch Kalkung auf einen standortgerechten Wert anheben."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Kohlhernie",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.kohlhernie.vorbeugung.5",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Als Zwischenfrucht Leguminosen statt Kreuzblütler wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Kohlhernie",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.kohlhernie.vorbeugung.6",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Resistente Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Kohlhernie",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.kohlhernie.vorbeugung.7",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Anbauabstand mindestens 4 Jahre, auf Befallsflächen mindestens 5 Jahre."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Fruchtfolge",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "alternaria",
+          "name": "Rapsschwärze (Alternaria)",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wr.ks.alternaria.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Alternaria brassicae"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon ALTEBA",
+            "url": "https://gd.eppo.int/taxon/ALTEBA",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wr.ks.alternaria.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Kleine, tiefschwarze Flecken an Stängeln und Schoten, am Stängel länglich mit hellem Zentrum. Bei starkem Befall fließen sie zusammen; Schoten schrumpfen, werden dürr und platzen vorzeitig auf."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapskrankheiten",
+            "fundstelle": "Steckbrief Rapsschwärze",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wr.ks.alternaria.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Frühestens Ende Mai, meist Juni und Juli bei feuchtwarmer Witterung; stärker in windgeschützten Tallagen mit hoher Luftfeuchte."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapskrankheiten",
+            "fundstelle": "Steckbrief Rapsschwärze",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wr.ks.alternaria.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Feuchte Anbaulagen möglichst meiden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Rapsschwärze",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.alternaria.vorbeugung.2",
+              "bezeichnung": "Grenzen der Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Die Fruchtfolge hat keinen Einfluss, weil Sporen von weit her anfliegen; eine nutzbare Sortenresistenz ist nicht bekannt."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Rapsschwärze",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "grauschimmel",
+          "name": "Grauschimmelfäule (Botrytis)",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wr.ks.grauschimmel.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Botrytis cinerea"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon BOTRCI",
+            "url": "https://gd.eppo.int/taxon/BOTRCI",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wr.ks.grauschimmel.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Grauer Pilzrasen am unteren Stängel schon während der Streckung; befallene Pflanzen bleiben zurück. Später grauer, abwischbarer Belag an Schoten. Anders als bei Weißstängeligkeit keine Sklerotien im Stängel und keine bastartig ablösbare Rinde."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapskrankheiten",
+            "fundstelle": "Steckbrief Grauschimmelfäule",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wr.ks.grauschimmel.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Spätbefall bei viel Feuchtigkeit und Wärme, besonders nach frühem Lager und in windgeschützten Lagen mit lange nassen Pflanzen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapskrankheiten",
+            "fundstelle": "Steckbrief Grauschimmelfäule",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wr.ks.grauschimmel.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Feuchte Anbaulagen meiden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Grauschimmelfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.grauschimmel.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Stoppelreste sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Grauschimmelfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wr.ks.grauschimmel.vorbeugung.3",
+              "bezeichnung": "Sortenwahl",
+              "wert": {
+                "typ": "text",
+                "text": "Nutzbare Unterschiede in der Sortenresistenz sind nicht bekannt."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Grauschimmelfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "erdfloh",
+          "name": "Rapserdfloh",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wr.ks.erdfloh.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Psylliodes chrysocephala"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PSYICH",
+            "url": "https://gd.eppo.int/taxon/PSYICH",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wr.ks.erdfloh.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Lochfraß an den Blättern im Herbst, von einzelnen Löchern bis siebartig durchlöchert. Fraßgänge in Stängeln und Blattstielen mit meist schwarzköpfigen Larven. Die etwa 2 mm großen Käfer springen bei Störung weit weg."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapsschaedlinge",
+            "fundstelle": "Steckbrief Erdflöhe",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wr.ks.erdfloh.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Im Herbst nach dem Auflaufen, bevorzugt bei trockenwarmer Witterung, und im Frühjahr nach dem Ergrünen. Bei Trockenheit und stockendem Wachstum nimmt der Schaden rasch zu. Starker Herbstbefall kann die Winterhärte mindern."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapsschaedlinge",
+            "fundstelle": "Steckbrief Erdflöhe",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wr.ks.erdfloh.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die gelesene Quelle nennt keine vorbeugenden Maßnahmen, nur Kontrolle und Schadensschwelle."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapsschaedlinge",
+              "fundstelle": "Steckbrief Erdflöhe",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "staengelruessler",
+          "name": "Großer Rapsstängelrüssler",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wr.ks.staengelruessler.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Ceutorhynchus napi"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon CEUTNA",
+            "url": "https://gd.eppo.int/taxon/CEUTNA",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wr.ks.staengelruessler.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Größter Rüsselkäfer am Raps. Bohrlöcher am Stängel für die Eiablage; der Stängel reißt nach Frost oder Regen nach Trockenheit auf und verkrümmt sich oft S-förmig. Im Stängelmark fressen braunköpfige Larven."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapsschaedlinge",
+            "fundstelle": "Steckbrief Großer Rapsstängelrüssler",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wr.ks.staengelruessler.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Erstanflug Ende Februar/Anfang März ab über 6 °C Bodentemperatur in 5 cm Tiefe; nach etwa vier Wochen verschwinden die Käfer. Besonders gefährdet sind Lagen mit Spätfrost oder rasch austrocknenden Böden."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapsschaedlinge",
+            "fundstelle": "Steckbrief Großer Rapsstängelrüssler",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wr.ks.staengelruessler.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die gelesene Quelle nennt keine vorbeugenden Maßnahmen, nur Kontrolle und Schadensschwelle."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapsschaedlinge",
+              "fundstelle": "Steckbrief Großer Rapsstängelrüssler",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "kohltriebruessler",
+          "name": "Gefleckter Kohltriebrüssler",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wr.ks.kohltriebruessler.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Ceutorhynchus pallidactylus"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon CEUTQU",
+            "url": "https://gd.eppo.int/taxon/CEUTQU",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wr.ks.kohltriebruessler.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Rüsselkäfer mit rotbraunen Fußgliedern und weiß beschuppten Flügeldecken. Schaden ähnlich wie beim Stängelrüssler, aber ohne S-förmige Verkrümmung; Larven fressen auch in der Blattmittelrippe. Ausbohrlöcher sind Eintrittspforten für Krankheiten."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapsschaedlinge",
+            "fundstelle": "Steckbrief Gefleckter Kohltriebrüssler",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wr.ks.kohltriebruessler.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Anflug und Fraß wie beim Großen Rapsstängelrüssler, ab Ende Februar/Anfang März; Käfer bis zur Ernte im Bestand. Schaden geringer als beim Großen Rapsstängelrüssler."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapsschaedlinge",
+            "fundstelle": "Steckbrief Gefleckter Kohltriebrüssler",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wr.ks.kohltriebruessler.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die gelesene Quelle nennt keine vorbeugenden Maßnahmen, nur Kontrolle und Schadensschwelle."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapsschaedlinge",
+              "fundstelle": "Steckbrief Gefleckter Kohltriebrüssler",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "glanzkaefer",
+          "name": "Rapsglanzkäfer",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wr.ks.glanzkaefer.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Brassicogethes aeneus (Synonym: Meligethes aeneus)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon MELIAE",
+            "url": "https://gd.eppo.int/taxon/MELIAE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wr.ks.glanzkaefer.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Häufigster Käfer am Raps, klein und metallisch glänzend. Knospen über den ganzen Knospenstand verteilt an- und ausgefressen, sie vertrocknen und fallen ab. Bei Trockenheit fallen Knospen dagegen meist von unten nach oben ab."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapsschaedlinge",
+            "fundstelle": "Steckbrief Rapsglanzkäfer",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wr.ks.glanzkaefer.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Erstanflug am Feldrand ab über 10 °C Lufttemperatur, Höhepunkt bei frei liegenden Knospenständen, höchste Aktivität bei schwülwarmem Wetter. Schaden nur im Knospenstadium; besonders gefährdet bei Trockenheit und Wachstumsstillstand."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapsschaedlinge",
+            "fundstelle": "Steckbrief Rapsglanzkäfer",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wr.ks.glanzkaefer.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die gelesene Quelle nennt keine vorbeugenden Maßnahmen, nur Kontrolle und Schadensschwelle."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapsschaedlinge",
+              "fundstelle": "Steckbrief Rapsglanzkäfer",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "schotenruessler",
+          "name": "Kohlschotenrüssler",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wr.ks.schotenruessler.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Ceutorhynchus obstrictus (Synonym: C. assimilis)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon CEUTAS",
+            "url": "https://gd.eppo.int/taxon/CEUTAS",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wr.ks.schotenruessler.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Außen an der Schote zunächst nichts zu sehen; innen frisst eine braunköpfige Larve 3–5 Körner aus. Später ein Ausbohrloch, durch das Kohlschotenmücke, Grauschimmel und Regenwasser eindringen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapsschaedlinge",
+            "fundstelle": "Steckbrief Kohlschotenrüssler",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wr.ks.schotenruessler.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Erstanflug vereinzelt bis Mitte April, Höhepunkt zu Blühbeginn; bleibt bis zur Ernte. Wirtschaftlich nur örtlich und zusammen mit der Kohlschotenmücke wichtig."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapsschaedlinge",
+            "fundstelle": "Steckbrief Kohlschotenrüssler",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wr.ks.schotenruessler.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die gelesene Quelle nennt keine vorbeugenden Maßnahmen, nur Kontrolle und Schadensschwelle."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapsschaedlinge",
+              "fundstelle": "Steckbrief Kohlschotenrüssler",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "schotenmuecke",
+          "name": "Kohlschotenmücke",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wr.ks.schotenmuecke.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Dasineura napi (Synonym: D. brassicae)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon DASYBR",
+            "url": "https://gd.eppo.int/taxon/DASYBR",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wr.ks.schotenmuecke.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Noch vor Blühende vergilben einzelne Schoten vorzeitig, verkrümmen und schrumpfen; innen saugen viele weiße, kopflose Larven. Befallene Schoten platzen vorzeitig auf."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapsschaedlinge",
+            "fundstelle": "Steckbrief Kohlschotenmücke",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wr.ks.schotenmuecke.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Erste Generation bei beginnender Schotenbildung und feuchter Bodenoberfläche, bei Trockenheit kein Anflug; zweite Generation zwei bis drei Wochen später. Bevorzugt windgeschützte Lagen und Waldränder."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapsschaedlinge",
+            "fundstelle": "Steckbrief Kohlschotenmücke",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wr.ks.schotenmuecke.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die gelesene Quelle nennt keine vorbeugenden Maßnahmen, nur Kontrolle und Schadensschwelle."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapsschaedlinge",
+              "fundstelle": "Steckbrief Kohlschotenmücke",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "ernteQualitaet": {
+      "einleitung": "Erntezeitpunkt, Ernteverfahren und die Qualitätsmerkmale, nach denen Rapssaat beschrieben wird.",
+      "angaben": [
+        {
+          "id": "wr.ernte.zeitpunkt",
+          "thema": "Erntezeitpunkt",
+          "werte": [
+            {
+              "id": "wr.ernte.zeitpunkt.de",
+              "bezeichnung": "Beobachteter Erntetermin (DWD 2015–2024)",
+              "wert": {
+                "typ": "text",
+                "text": "Median 23. Juli; die mittlere Hälfte der Meldungen lag zwischen 17. und 29. Juli."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-wr",
+              "fundstelle": "Phase Ernte",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft",
+              "hinweis": "Beobachtete Termine, eigene Auswertung; regional und je Jahr verschieden."
+            },
+            {
+              "id": "wr.ernte.zeitpunkt.stroh",
+              "bezeichnung": "Abreife von Schoten und Stängel",
+              "wert": {
+                "typ": "text",
+                "text": "Sind die Schoten druschreif, der Stängel aber noch grün, drohen Druschverluste und feuchteres Erntegut. Späteres Ernten gleicht das nicht aus, weil die Schoten dann aufplatzen."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps, Reifeverzögerung des Strohs (S. 240)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.ernte.verfahren",
+          "thema": "Ernteverfahren",
+          "werte": [
+            {
+              "id": "wr.ernte.verfahren.sh",
+              "bezeichnung": "Drusch",
+              "wert": {
+                "typ": "text",
+                "text": "In der Regel Standdrusch mit Rapsschneidwerk, in Einzelfällen Schwaddrusch."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile Ernte",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.ernte.feuchte",
+          "thema": "Kornfeuchte für die Lagerung",
+          "werte": [
+            {
+              "id": "wr.ernte.feuchte.de",
+              "bezeichnung": "Maximale Kornfeuchte für die Lagerung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine Angabe gefunden."
+              },
+              "einheit": "%",
+              "region": "SH",
+              "quelle": "lksh-winterraps",
+              "fundstelle": "Seite Winterraps",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterraps/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wr.ernte.oel",
+          "thema": "Ölgehalt",
+          "werte": [
+            {
+              "id": "wr.ernte.oel.bsl",
+              "bezeichnung": "Ölgehalt jüngerer Spitzensorten",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 45
+              },
+              "einheit": "%",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps, Ölgehalt (S. 244)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft",
+              "hinweis": "Im lufttrockenen Korn, dreijähriges Mittel über alle Standorte; vor 20 Jahren oft unter 40 %."
+            },
+            {
+              "id": "wr.ernte.oel.dwd",
+              "bezeichnung": "Ölgehalt der Samen",
+              "wert": {
+                "typ": "text",
+                "text": "Bis über 46 % Öl, dazu ein hoher Eiweißanteil (etwa 40 %)."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft",
+              "hinweis": "Allgemeine Pflanzenbeschreibung; Bezugsbasis nicht angegeben."
+            }
+          ]
+        },
+        {
+          "id": "wr.ernte.protein",
+          "thema": "Rohprotein",
+          "werte": [
+            {
+              "id": "wr.ernte.protein.mehl",
+              "bezeichnung": "Rohproteingehalt im entfetteten Mehl",
+              "wert": {
+                "typ": "spanne",
+                "von": 29,
+                "bis": 33
+              },
+              "einheit": "%",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps, Rohproteingehalt (S. 244)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.ernte.protein.korn",
+              "bezeichnung": "Rohproteingehalt im Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 23
+              },
+              "einheit": "% der Trockenmasse",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Angabe in der LfL-Tabelle als Rohprotein in % der TM; Korn mit 91 % TM."
+            }
+          ]
+        },
+        {
+          "id": "wr.ernte.eruca",
+          "thema": "Erucasäure",
+          "werte": [
+            {
+              "id": "wr.ernte.eruca.de",
+              "bezeichnung": "Grenze für „erucasäurefrei“",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 2
+              },
+              "einheit": "% der Gesamtfettsäuren",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps, Erucasäuregehalt (S. 243)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft",
+              "hinweis": "In Deutschland sind derzeit keine erucasäurehaltigen Sorten zugelassen."
+            }
+          ]
+        },
+        {
+          "id": "wr.ernte.glucosinolat",
+          "thema": "Glucosinolate",
+          "werte": [
+            {
+              "id": "wr.ernte.glucosinolat.de",
+              "bezeichnung": "Grenze für „glucosinolatfrei“",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 25
+              },
+              "einheit": "µmol/g Korn",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps, Glucosinolatgehalt (S. 243–244)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft",
+              "hinweis": "Bei 9 % Feuchte und 40 % Ölgehalt, Mittel über die Wertprüfungsjahre. Hohe Gehalte im Rapsschrot senken die Futteraufnahme."
+            }
+          ]
+        },
+        {
+          "id": "wr.ernte.holli",
+          "thema": "Sorten mit besonderem Fettsäuremuster (HOLLi)",
+          "werte": [
+            {
+              "id": "wr.ernte.holli.de",
+              "bezeichnung": "Fettsäuremuster",
+              "wert": {
+                "typ": "text",
+                "text": "Mehr als 75 % Ölsäure und weniger als 5 % Linolensäure im Öl; besonders hitzestabil, z. B. zum Braten und Frittieren."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps (S. 244)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

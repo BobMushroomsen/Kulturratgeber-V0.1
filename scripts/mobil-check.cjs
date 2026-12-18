@@ -9,7 +9,8 @@ const { chromium } = require('playwright');
 const PORT = 4173;
 const BASIS = `http://localhost:${PORT}/`;
 const ABSCHNITTE = ['standort', 'boden', 'aussaat', 'naehrstoffe', 'bbch', 'krankheiten', 'ernte'];
-const SEITEN = ['#/', '#/?q=rost', '#/quellen', '#/info', ...ABSCHNITTE.map((a) => `#/kultur/winterweizen/${a}`)];
+const KULTUREN = ['winterweizen', 'winterraps', 'mais'];
+const SEITEN = ['#/', '#/?q=rost', '#/quellen', '#/info', ...KULTUREN.flatMap((k) => ABSCHNITTE.map((a) => `#/kultur/${k}/${a}`))];
 
 async function warteAufServer(url, versuche = 50) {
   for (let i = 0; i < versuche; i++) {

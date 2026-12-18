@@ -39,7 +39,7 @@ src/daten.ts          lädt und prüft alle Dateien aus data/ automatisch
 src/seiten/           Startseite, Kulturseite, Quellen, Info
 src/components/       Anzeige von Werten, Angaben, Abschnitten
 tests/                Vitest-Tests
-scripts/              375-px-Prüfung, Prüflisten-Erzeugung
+scripts/              375-px-Prüfung, Prüflisten-Erzeugung, Generatoren der Kulturdateien
 OFFENE_FRAGEN.md      Werte ohne belegte Quelle und offene Punkte
 PRUEFLISTE.md         erzeugte Liste aller Werte zum Abhaken
 ```
@@ -65,6 +65,18 @@ Es ist kein Code nötig. Jede JSON-Datei in `data/` (außer `quellen.json`) wird
 4. **Prüfen:** `npm test`. Fehler nennen Datei und Feld, z. B. `naehrstoffe.angaben.0.werte.0.stand: Stand muss JJJJ, JJJJ-MM oder JJJJ-MM-TT sein`. Auch die laufende App zeigt Datenfehler oben rot an.
 
 5. `npm run pruefliste` ausführen und die Werte fachlich prüfen.
+
+### Generator-Skripte (optional)
+
+Die drei vorhandenen Kulturdateien werden aus Python-Skripten erzeugt, damit Quelle, URL und Stand je Quelle nur an einer Stelle stehen:
+
+| Kultur | Skript |
+|---|---|
+| Winterweizen | `python3 scripts/winterweizen-erzeugen.py data/quellen.json data/winterweizen.json` |
+| Winterraps | `python3 scripts/winterraps-erzeugen.py data/quellen.json data/winterraps.json` |
+| Mais | `python3 scripts/mais-erzeugen.py data/quellen.json data/mais.json` |
+
+Gemeinsame Hilfen liegen in `scripts/steckbrief_hilfen.py`. Wer eine Datei von Hand ändert (z. B. einen Wert auf „geprüft“ setzt), sollte das Skript dieser Kultur danach nicht mehr ausführen oder die Änderung auch im Skript nachtragen – sonst wird sie überschrieben.
 
 ### Ein Fachwert
 
