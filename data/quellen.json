@@ -466,5 +466,26 @@
     "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
     "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintergerste/",
     "art": "Kammer"
+  },
+  {
+    "id": "lksh-anbautechnik-sg",
+    "titel": "Sommergerste – Anbautechnik",
+    "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
+    "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+    "art": "Kammer"
+  },
+  {
+    "id": "lksh-sommergerste",
+    "titel": "Ackerkulturen: Sommergerste",
+    "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
+    "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommergerste/",
+    "art": "Kammer"
+  },
+  {
+    "id": "lfl-ipz-sommergerste",
+    "titel": "Sommergerste – Landessortenversuche und Sortenberatung",
+    "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+    "url": "https://www.lfl.bayern.de/ipz/getreide/022507/index.php",
+    "art": "Landesanstalt"
   }
 ]

@@ -116,6 +116,24 @@ export const Gerste = ({ groesse = 72 }: P) =>
     </>,
   );
 
+/** Sommergerste: nickende Gerstenähre an gebogenem Halm, lange Grannen. */
+export const Sommergerste = ({ groesse = 72 }: P) =>
+  svg(
+    groesse,
+    <>
+      <path d="M22 62C22 44 28 30 40 22" stroke={G} strokeWidth={3} strokeLinecap="round" fill="none" />
+      <path d="M23 50c-7-2-11-8-12-15 6 2 10 6 12 11z" fill={G} />
+      <g transform="rotate(115 40 22)">
+        {[30, 23, 16].map((y, i) => (
+          <g key={y}>
+            <ellipse cx={i % 2 ? 43 : 37} cy={y} rx={4.2} ry={5.4} fill={O} />
+            <path d={`M${i % 2 ? 44 : 36} ${y + 5}V${y + 18}`} stroke={O} strokeWidth={1.5} strokeLinecap="round" />
+          </g>
+        ))}
+      </g>
+    </>,
+  );
+
 /** Kartoffel: goldene Knolle mit Augen, darüber grünes Kraut. */
 export const Kartoffel = ({ groesse = 72 }: P) =>
   svg(
@@ -168,6 +186,7 @@ const SYMBOLE: Record<string, (p: P) => ReactElement> = {
   mais: Mais,
   winterroggen: Roggen,
   wintergerste: Gerste,
+  sommergerste: Sommergerste,
   kartoffel: Kartoffel,
   zuckerruebe: Zuckerruebe,
 };

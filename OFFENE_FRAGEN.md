@@ -153,3 +153,22 @@ Mögliche Quellen (nicht freigegeben): Landwirtschaftskammer Niedersachsen, Kart
 - Hektolitergewicht, Tausendkornmasse und Sortierung sind bayerische Praxismittel (LfL-Erntebericht), keine Mindestwerte.
 - Die Schwellen des Gerstenmodells Bayern stehen als Kontrollhilfe in der App; Mittel und Aufwandmengen sind bewusst nicht enthalten. Den LKSH-Hinweis auf Wachstumsregler gegen Lager habe ich deshalb weggelassen.
 - Die Virusresistenz-Spalten der Sortenliste verwenden APS 1 = resistent und APS 9 = nicht resistent (Erläuterungen S. 24). Bitte an der Tabelle S. 26/36 gegenprüfen.
+
+## Sommergerste – Werte ohne belegte Quelle („Keine Angabe“)
+
+| id | Frage | Status |
+|---|---|---|
+| `sg.bbch.20.zeitraum` | Zeitraum der Bestockung – keine DWD-Phase. | offen |
+| `sg.bbch.40.zeitraum` | Zeitraum des Ährenschwellens – keine DWD-Phase. | offen |
+| `sg.bbch.60.zeitraum` | Zeitraum der Blüte – der DWD meldet die Blüte nur beim Roggen. | offen |
+| `sg.bbch.70.zeitraum` | Zeitraum der Milchreife – keine DWD-Phase für Sommergerste. | offen |
+| `sg.ks.haehnchen.vorbeugung.1` | Vorbeugung gegen Getreidehähnchen – Quelle nennt nur Kontrolle und Schadschwelle. | offen |
+| `sg.ernte.brau.grenze` | Höchster Eiweißgehalt für Braugerste im Handel – Quelle gesucht. | offen |
+| `sg.ernte.lagerung.de` | Maximale Kornfeuchte für die Lagerung – Quelle gesucht. | offen |
+
+## Sommergerste – Hinweise zur Prüfung
+
+- N für Braugerste: DüV 140 kg N/ha (Sommergerste allgemein, 50 dt/ha), LfL-Basisdaten 120 kg N/ha für Sommerbraugerste, LKSH rät zu einer Begrenzung auf 80–100 kg N/ha. Die LKSH-Spanne ist eine Düngungsobergrenze, kein Bedarfswert; alle drei stehen nebeneinander.
+- Schwefel: LfL (BY) nennt für Sommergetreide 0–20 kg S/ha je nach Boden, das LKSH-Beispiel 10–20 kg „SO4“/ha. Die Einheit der LKSH-Angabe ist unklar (SO₄ oder S); bitte am Original prüfen.
+- Die LKSH-Anbautechnik Sommergerste hat den Stand März 2022. Die dort genannten Mittel und Aufwandmengen sind bewusst nicht übernommen.
+- Bei den Beispielsorten bedeutet beim Eiweißgehalt eine niedrige Note wenig Eiweiß (für Braugerste günstig). Bitte die Notenrichtung an den Erläuterungen der Sortenliste prüfen.

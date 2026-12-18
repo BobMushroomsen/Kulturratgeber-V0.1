@@ -1,0 +1,3494 @@
+{
+  "id": "sommergerste",
+  "name": "Sommergerste",
+  "lateinisch": "Hordeum vulgare",
+  "reihenfolge": 8,
+  "bearbeitung": "in Arbeit",
+  "abschnitte": {
+    "standortFruchtfolge": {
+      "einleitung": "Sommergerste wird vor allem als Braugerste angebaut. Für Braugerste zählt ein niedriger Eiweißgehalt; der gelingt nur auf passenden Böden mit geringer Stickstoff-Nachlieferung und sich früh erwärmendem Boden.",
+      "angaben": [
+        {
+          "id": "sg.standort.boden",
+          "thema": "Boden und Klima",
+          "werte": [
+            {
+              "id": "sg.standort.boden.de",
+              "bezeichnung": "Braugerste",
+              "wert": {
+                "typ": "text",
+                "text": "Geeignet sind gut mit Nährstoffen versorgte, leichte Böden mit geringer Stickstoff-Nachlieferung. Der Boden sollte sich im zeitigen Frühjahr schnell erwärmen, damit die Gerste zügig und gleichmäßig aufläuft."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.standort.boden.sh.brau",
+              "bezeichnung": "Braugerste in Schleswig-Holstein",
+              "wert": {
+                "typ": "text",
+                "text": "Auf besseren Geestböden ohne hohe Stickstoff-Nachlieferung empfohlen."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.standort.boden.sh.futter",
+              "bezeichnung": "Futtergerste",
+              "wert": {
+                "typ": "text",
+                "text": "Gute Erträge in der Regel ab mehr als 30 Bodenpunkten."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "sg.standort.ph",
+          "thema": "pH-Wert",
+          "werte": [
+            {
+              "id": "sg.standort.ph.sh",
+              "bezeichnung": "Standortoptimaler pH-Wert",
+              "wert": {
+                "typ": "spanne",
+                "von": 5.5,
+                "bis": 7.0
+              },
+              "einheit": "pH",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Bei sehr niedrigen pH-Werten ist eine Kalkung in der Fruchtfolge vor der Sommergerste sinnvoll."
+            }
+          ]
+        },
+        {
+          "id": "sg.standort.nutzung",
+          "thema": "Sommer- oder Wintergerste",
+          "werte": [
+            {
+              "id": "sg.standort.nutzung.de",
+              "bezeichnung": "Sommergerste als Futter",
+              "wert": {
+                "typ": "text",
+                "text": "Weil Wintergerste deutlich mehr Ertrag bringt, wird Sommergerste nur in Ausnahmefällen als Futter angebaut, etwa nach Auswinterung der Wintergerste oder wenn die Braugerstenqualität nicht erreicht wird."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "sg.standort.fruchtfolge",
+          "thema": "Fruchtfolge",
+          "werte": [
+            {
+              "id": "sg.standort.fruchtfolge.sh.hafer",
+              "bezeichnung": "Nicht nach Hafer",
+              "wert": {
+                "typ": "text",
+                "text": "Nach Hafer drohen Ertragseinbußen durch Nematoden."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.standort.fruchtfolge.sh.brau",
+              "bezeichnung": "Braugerste",
+              "wert": {
+                "typ": "text",
+                "text": "Nicht nach Vorfrüchten, die viel Stickstoff nachliefern."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.standort.fruchtfolge.by.nematoden",
+              "bezeichnung": "Getreidezystenälchen",
+              "wert": {
+                "typ": "text",
+                "text": "Sommergetreide nur alle fünf bis sechs Jahre anbauen; Hackfrüchte, Ölfrüchte und Hülsenfrüchte senken die Zahl der Nematoden im Boden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.standort.fruchtfolge.by.nachbar",
+              "bezeichnung": "Abstand zur Wintergerste",
+              "wert": {
+                "typ": "text",
+                "text": "Keine Gerste nach Gerste und Sommergerste möglichst nicht neben Wintergerste anbauen; das fördert Netzflecken, Rhynchosporium, Mehltau, Zwerg- und Gelbrost."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Netzflecken, Rhynchosporium, Mehltau, Zwergrost und Gelbrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "sg.standort.vorfruchtwert",
+          "thema": "Gerste als Vorfrucht",
+          "werte": [
+            {
+              "id": "sg.standort.vorfruchtwert.duev",
+              "bezeichnung": "N-Abschlag bei der Folgekultur nach Getreide",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 7",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bodenbearbeitung": {
+      "einleitung": "Ernterückstände und Ausfallgetreide gut einzuarbeiten mindert Blattkrankheiten und Schädlinge. Die Frühjahrssaat braucht einen abgetrockneten, erwärmten Boden.",
+      "angaben": [
+        {
+          "id": "sg.boden.stoppel",
+          "thema": "Stoppelbearbeitung",
+          "werte": [
+            {
+              "id": "sg.boden.stoppel.by",
+              "bezeichnung": "Ernterückstände und Ausfallgetreide",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände sorgfältig einarbeiten, die Stoppelrotte fördern und Ausfallgetreide früh beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Netzflecken, Rhynchosporium, Mehltau und Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.boden.stoppel.minierfliege",
+              "bezeichnung": "Minierfliegen",
+              "wert": {
+                "typ": "text",
+                "text": "Tiefgründige Bodenbearbeitung und Unterpflügen befallener Strohreste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Minierfliegen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.boden.stoppel.sattelmuecke",
+              "bezeichnung": "Sattelmücke",
+              "wert": {
+                "typ": "text",
+                "text": "Tiefe Pflugfurche im Herbst und Queckenbekämpfung."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Sattelmücke",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "sg.boden.saat",
+          "thema": "Bodenzustand zur Saat",
+          "werte": [
+            {
+              "id": "sg.boden.saat.de",
+              "bezeichnung": "Mindesttemperatur",
+              "wert": {
+                "typ": "text",
+                "text": "Sommergetreide braucht zur Keimung Bodentemperaturen von mindestens 2–4 °C. Nässe verhindert manchmal die Saat zum besten Zeitpunkt."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91) und S. 94",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "sg.boden.ungras",
+          "thema": "Unkraut und Ungras",
+          "werte": [
+            {
+              "id": "sg.boden.ungras.sh",
+              "bezeichnung": "Zeitpunkt",
+              "wert": {
+                "typ": "text",
+                "text": "Die Unkraut- und Ungrasbekämpfung sollte vom Dreiblattstadium bis zum Ende der Bestockung erfolgen."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-sommergerste",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommergerste/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "aussaat": {
+      "einleitung": "Sommergerste wird so früh gesät, wie der Boden es zulässt. Je später die Saat, desto mehr Körner je Quadratmeter. Eine späte Saat fördert Virusübertragung, Mehltau, Zwergrost und Flugbrand.",
+      "angaben": [
+        {
+          "id": "sg.aussaat.saatzeit",
+          "thema": "Saatzeit",
+          "werte": [
+            {
+              "id": "sg.aussaat.saatzeit.de",
+              "bezeichnung": "Saatzeit",
+              "wert": {
+                "typ": "text",
+                "text": "Im phänologischen Erstfrühling, etwa zur Forsythienblüte."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 94)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.aussaat.saatzeit.sh",
+              "bezeichnung": "Optimaler Saattermin",
+              "wert": {
+                "typ": "text",
+                "text": "Zu Vegetationsbeginn; als spätere Saat gilt Ende März bis Mitte April."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.aussaat.saatzeit.dwd",
+              "bezeichnung": "Beobachtete Bestellung (DWD-Meldungen 2015–2024)",
+              "wert": {
+                "typ": "text",
+                "text": "Median 26. März; die mittlere Hälfte der Meldungen lag zwischen 19. März und 5. April."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-sg",
+              "fundstelle": "Jahresmelder Sommergerste, Phase Bestellung (BBCH 00)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft",
+              "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
+            },
+            {
+              "id": "sg.aussaat.saatzeit.by",
+              "bezeichnung": "Früh säen",
+              "wert": {
+                "typ": "text",
+                "text": "Eine frühe Sommergerstensaat beugt Verzwergungsviren, Mehltau, Zwergrost und Flugbrand vor; eine verspätete Saat fördert sie."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Gerstenkrankheiten",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "sg.aussaat.saatstaerke",
+          "thema": "Saatstärke",
+          "werte": [
+            {
+              "id": "sg.aussaat.saatstaerke.optimal",
+              "bezeichnung": "Saat zu Vegetationsbeginn",
+              "wert": {
+                "typ": "spanne",
+                "von": 280,
+                "bis": 320
+              },
+              "einheit": "keimfähige Körner/m²",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.aussaat.saatstaerke.spaet",
+              "bezeichnung": "Spätere Saat (Ende März bis Mitte April)",
+              "wert": {
+                "typ": "spanne",
+                "von": 350,
+                "bis": 450
+              },
+              "einheit": "keimfähige Körner/m²",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.aussaat.saatmenge",
+              "bezeichnung": "Saatmenge berechnen",
+              "wert": {
+                "typ": "text",
+                "text": "Saatmenge (kg/ha) = keimfähige Körner je m² × Tausendkornmasse × 100 ÷ (Keimfähigkeit in % × Feldaufgang in %)."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "sg.aussaat.saattiefe",
+          "thema": "Saattiefe",
+          "werte": [
+            {
+              "id": "sg.aussaat.saattiefe.sh",
+              "bezeichnung": "Ablagetiefe",
+              "wert": {
+                "typ": "spanne",
+                "von": 2,
+                "bis": 3
+              },
+              "einheit": "cm",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "sg.aussaat.saatgut",
+          "thema": "Saatgut",
+          "werte": [
+            {
+              "id": "sg.aussaat.saatgut.sh",
+              "bezeichnung": "Ziel der Beizung",
+              "wert": {
+                "typ": "text",
+                "text": "Gegen Flugbrand und Streifenkrankheit."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.aussaat.saatgut.by",
+              "bezeichnung": "Gesundes Saatgut",
+              "wert": {
+                "typ": "text",
+                "text": "Zertifiziertes Saatgut verwenden; beim Nachbau nicht aus flugbrandbefallenen Beständen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gerstenflugbrand",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ],
+      "sortenkriterien": [
+        {
+          "id": "sg.sorte.handel",
+          "thema": "Braugerste",
+          "werte": [
+            {
+              "id": "sg.sorte.handel.sh",
+              "bezeichnung": "Mit dem Handel abstimmen",
+              "wert": {
+                "typ": "text",
+                "text": "Die Sorte für Braugerste mit dem aufnehmenden Handel abstimmen, damit die Ware vermarktet werden kann."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "sg.sorte.kriterien",
+          "thema": "Wichtige Merkmale",
+          "werte": [
+            {
+              "id": "sg.sorte.kriterien.by",
+              "bezeichnung": "Kriterien der Sortenempfehlung",
+              "wert": {
+                "typ": "text",
+                "text": "Neben dem Ertrag zählen Lagerneigung, Krankheitsresistenzen, Qualität und die Anforderungen der aufnehmenden Hand. Empfohlen wird eine Sorte erst nach mindestens zwei Jahren im Landessortenversuch."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ipz-sommergerste",
+              "fundstelle": "Abschnitt Landessortenversuche und Sortenberatung",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/022507/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.sorte.kriterien.zwergrost",
+              "bezeichnung": "Frühreife bei Sommergerste",
+              "wert": {
+                "typ": "text",
+                "text": "Besonders bei Sommergerste wenig anfällige, zumindest frühreife Sorten wählen (Zwergrost)."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "sg.sorte.stufen",
+          "thema": "Ertragsnoten lesen",
+          "werte": [
+            {
+              "id": "sg.sorte.stufen.de",
+              "bezeichnung": "Behandlungsstufen",
+              "wert": {
+                "typ": "text",
+                "text": "Stufe 1 ist der Anbau ohne Fungizid und Wachstumsregler, Stufe 2 der praxisübliche Anbau."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen, Prüfmethodik (S. 20)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ],
+      "beispielsortenHinweis": "Beispiele aus der Beschreibenden Sortenliste 2026 – keine Sortenempfehlung. Noten 1–9: bei Lager und Krankheitsanfälligkeit sind niedrige Noten günstig, beim Kornertrag und Vollgersteanteil hohe; beim Eiweißgehalt bedeutet eine niedrige Note wenig Eiweiß.",
+      "beispielsorten": [
+        {
+          "name": "Applaus",
+          "merkmale": [
+            {
+              "id": "sg.bsp.applaus.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.applaus.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 2
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.applaus.netzflecken",
+              "bezeichnung": "Anfälligkeit für Netzflecken",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.applaus.rhynchosporium",
+              "bezeichnung": "Anfälligkeit für Rhynchosporium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.applaus.ramularia",
+              "bezeichnung": "Anfälligkeit für Ramularia",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.applaus.zwergrost",
+              "bezeichnung": "Anfälligkeit für Zwergrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.applaus.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.applaus.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.applaus.vollgerste",
+              "bezeichnung": "Vollgersteanteil",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, Qualität, S. 47",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.applaus.eiweiss",
+              "bezeichnung": "Eiweißgehalt",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, Qualität, S. 47",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Belladonna",
+          "merkmale": [
+            {
+              "id": "sg.bsp.belladonna.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.belladonna.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.belladonna.netzflecken",
+              "bezeichnung": "Anfälligkeit für Netzflecken",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.belladonna.rhynchosporium",
+              "bezeichnung": "Anfälligkeit für Rhynchosporium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.belladonna.ramularia",
+              "bezeichnung": "Anfälligkeit für Ramularia",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.belladonna.zwergrost",
+              "bezeichnung": "Anfälligkeit für Zwergrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.belladonna.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.belladonna.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.belladonna.vollgerste",
+              "bezeichnung": "Vollgersteanteil",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, Qualität, S. 47",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.belladonna.eiweiss",
+              "bezeichnung": "Eiweißgehalt",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, Qualität, S. 47",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Bounty",
+          "merkmale": [
+            {
+              "id": "sg.bsp.bounty.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.bounty.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 2
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.bounty.netzflecken",
+              "bezeichnung": "Anfälligkeit für Netzflecken",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.bounty.rhynchosporium",
+              "bezeichnung": "Anfälligkeit für Rhynchosporium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.bounty.ramularia",
+              "bezeichnung": "Anfälligkeit für Ramularia",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.bounty.zwergrost",
+              "bezeichnung": "Anfälligkeit für Zwergrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.bounty.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.bounty.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, S. 46",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.bounty.vollgerste",
+              "bezeichnung": "Vollgersteanteil",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, Qualität, S. 47",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bsp.bounty.eiweiss",
+              "bezeichnung": "Eiweißgehalt",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, Qualität, S. 47",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "naehrstoffe": {
+      "einleitung": "Der N-Bedarfswert der Düngeverordnung gilt für 50 dt/ha. Für Braugerste wird Stickstoff bewusst knapp bemessen, damit der Eiweißgehalt niedrig bleibt. Sommergetreide hat einen geringen Schwefelbedarf.",
+      "nBedarf": {
+        "ausgangswert": {
+          "id": "sg.n.bedarf",
+          "thema": "N-Bedarfswert",
+          "werte": [
+            {
+              "id": "sg.n.bedarf.de",
+              "bezeichnung": "Sommergerste bei 50 dt/ha",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 140
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft",
+              "hinweis": "Ausgangswert bei einem Ertragsniveau von 50 dt/ha – keine Düngeempfehlung."
+            },
+            {
+              "id": "sg.n.bedarf.brau.by",
+              "bezeichnung": "Sommerbraugerste bei 50 dt/ha",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 120
+              },
+              "einheit": "kg N/ha",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 9a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Eigene Zeile der LfL-Basisdaten für Braugerste; Sommerfuttergerste dort 140 kg N/ha. Ausgangswert, keine Düngeempfehlung."
+            },
+            {
+              "id": "sg.n.bedarf.brau.sh",
+              "bezeichnung": "Sommerbraugerste in Schleswig-Holstein",
+              "wert": {
+                "typ": "spanne",
+                "von": 80,
+                "bis": 100
+              },
+              "einheit": "kg N/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Die Kammer rät, die N-Menge für Braugerste je nach Standort und Nachlieferung in diesem Rahmen zu begrenzen. Das ist eine Obergrenze für die Düngung, kein Bedarfswert."
+            }
+          ]
+        },
+        "hinweis": "Ausgangswert, keine Düngeempfehlung: Der Düngebedarf ergibt sich erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
+        "zuUndAbschlaege": [
+          {
+            "id": "sg.n.ertrag",
+            "thema": "Abweichendes Ertragsniveau",
+            "werte": [
+              {
+                "id": "sg.n.ertrag.zu",
+                "bezeichnung": "Höchstzuschlag je 10 dt/ha Mehrertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre. Zuschläge über 40 kg N/ha brauchen die Zustimmung der zuständigen Behörde."
+              },
+              {
+                "id": "sg.n.ertrag.ab",
+                "bezeichnung": "Mindestabschlag je 10 dt/ha Minderertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 15
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "sg.n.nmin",
+            "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
+            "werte": [
+              {
+                "id": "sg.n.nmin.de",
+                "bezeichnung": "Abschlag",
+                "wert": {
+                  "typ": "text",
+                  "text": "Der im Frühjahr gemessene oder nach Richtwerten angesetzte Nmin-Gehalt wird abgezogen."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "sg.n.nmin.by",
+                "bezeichnung": "Probenahmetiefe",
+                "wert": {
+                  "typ": "text",
+                  "text": "Mindestens 60 cm; anders als beim Wintergetreide wird der Nmin-Wert nicht bis 90 cm hochgerechnet."
+                },
+                "einheit": null,
+                "region": "BY",
+                "quelle": "lfl-basisdaten",
+                "fundstelle": "Tabelle 9a",
+                "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+                "stand": "2024-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "sg.n.humus",
+            "thema": "Hoher Humusgehalt",
+            "werte": [
+              {
+                "id": "sg.n.humus.de",
+                "bezeichnung": "Mindestabschlag bei mehr als 4 % Humus",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 6",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "sg.n.organisch",
+            "thema": "Organische Düngung im Vorjahr",
+            "werte": [
+              {
+                "id": "sg.n.organisch.de",
+                "bezeichnung": "Abschlag für Nachwirkung",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "% des Gesamt-N",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 5",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
+              }
+            ]
+          },
+          {
+            "id": "sg.n.vorfrucht",
+            "thema": "Vorfrucht und Zwischenfrucht (Mindestabschläge)",
+            "werte": [
+              {
+                "id": "sg.n.vorfrucht.gruenland",
+                "bezeichnung": "Grünland, Dauerbrache, Luzerne, Klee, Kleegras, Rotationsbrache mit Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "sg.n.vorfrucht.raps",
+                "bezeichnung": "Raps, Körnerleguminosen, Kohlgemüse, Feldgras, Zuckerrüben ohne Blattbergung, Rotationsbrache ohne Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "sg.n.vorfrucht.getreide",
+                "bezeichnung": "Getreide, Silo- und Körnermais, Kartoffeln, Gemüse ohne Kohl",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 0
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "sg.n.vorfrucht.zwischen",
+                "bezeichnung": "Zwischenfrüchte",
+                "wert": {
+                  "typ": "text",
+                  "text": "Je nach Art und ob die Zwischenfrucht abgefroren ist, gelten eigene Abschläge."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          }
+        ]
+      },
+      "angaben": [
+        {
+          "id": "sg.naehr.verteilung",
+          "thema": "Aufteilung der N-Gaben",
+          "werte": [
+            {
+              "id": "sg.naehr.verteilung.sh",
+              "bezeichnung": "Gabenteilung",
+              "wert": {
+                "typ": "text",
+                "text": "1. Gabe zur Saat bzw. zu Vegetationsbeginn 60–70 %, 2. Gabe zum Schossen (BBCH 30–32) 30–40 % der Gesamtmenge."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Den aktuellen Vegetationsverlauf beachten."
+            }
+          ]
+        },
+        {
+          "id": "sg.naehr.n",
+          "thema": "Stickstoff im Erntegut",
+          "werte": [
+            {
+              "id": "sg.naehr.n.futter",
+              "bezeichnung": "Korn, Sommerfuttergerste",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1.65
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Korn mit 86 % Trockenmasse, 12 % Rohprotein."
+            },
+            {
+              "id": "sg.naehr.n.brau",
+              "bezeichnung": "Korn, Sommerbraugerste",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1.38
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "10 % Rohprotein."
+            },
+            {
+              "id": "sg.naehr.n.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.5
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "sg.naehr.p",
+          "thema": "Phosphat (P₂O₅)",
+          "werte": [
+            {
+              "id": "sg.naehr.p.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.8
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.naehr.p.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.3
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.naehr.p.sh",
+              "bezeichnung": "Beispiel Schleswig-Holstein",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 40
+              },
+              "einheit": "kg P₂O₅/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Beispiel für Bodengruppe 2 (Sl2), Gehaltsklasse C, 60 dt/ha. Der eigene Bedarf richtet sich nach DüV, Bodenanalyse und Ertrag; bei mehr als 25 mg P₂O₅/100 g Boden nur in Höhe der Abfuhr."
+            }
+          ]
+        },
+        {
+          "id": "sg.naehr.k",
+          "thema": "Kalium (K₂O)",
+          "werte": [
+            {
+              "id": "sg.naehr.k.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.6
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.naehr.k.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1.7
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.naehr.k.sh",
+              "bezeichnung": "Beispiel Schleswig-Holstein",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 110
+              },
+              "einheit": "kg K₂O/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Gleiches Beispiel wie beim Phosphat."
+            }
+          ]
+        },
+        {
+          "id": "sg.naehr.mg",
+          "thema": "Magnesium (MgO)",
+          "werte": [
+            {
+              "id": "sg.naehr.mg.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.2
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.naehr.mg.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.1
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.naehr.mg.sh",
+              "bezeichnung": "Beispiel Schleswig-Holstein",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 30
+              },
+              "einheit": "kg MgO/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Gleiches Beispiel wie beim Phosphat."
+            }
+          ]
+        },
+        {
+          "id": "sg.naehr.s",
+          "thema": "Schwefel (S)",
+          "werte": [
+            {
+              "id": "sg.naehr.s.leicht",
+              "bezeichnung": "Düngebedarf, leichte Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 10,
+                "bis": 20
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft",
+              "hinweis": "Sommergetreide gehört zu den Kulturen mit geringem Schwefelbedarf."
+            },
+            {
+              "id": "sg.naehr.s.mittel",
+              "bezeichnung": "Düngebedarf, mittlere Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 0,
+                "bis": 10
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.naehr.s.schwer",
+              "bezeichnung": "Düngebedarf, schwere Böden",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.naehr.s.sh",
+              "bezeichnung": "Beispiel Schleswig-Holstein",
+              "wert": {
+                "typ": "spanne",
+                "von": 10,
+                "bis": 20
+              },
+              "einheit": "kg SO₄/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "In der Quelle als „SO4“ angegeben; die Einheit weicht von der LfL-Angabe in kg S ab."
+            }
+          ]
+        }
+      ]
+    },
+    "bbch": {
+      "einleitung": "Entwicklungsstadien nach BBCH-Skala mit beobachtetem Zeitraum (DWD) und den Maßnahmen, die in diesem Stadium anstehen (ohne Pflanzenschutzmittel und Aufwandmengen).",
+      "stadien": [
+        {
+          "code": "00–09",
+          "name": "Keimung",
+          "beschreibung": {
+            "id": "sg.bbch.00.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Vom trockenen Korn über Quellung, Keimwurzel und Keimscheide bis zum Auflaufen (BBCH 09): die Keimscheide durchbricht die Bodenoberfläche."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 18",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "sg.bbch.00.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Bestellung",
+            "wert": {
+              "typ": "text",
+              "text": "Bestellung (BBCH 00): Median 26.03.; mittlere Hälfte der Meldungen 19.03.–05.04.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-sg",
+            "fundstelle": "Jahresmelder Sommergerste, Phase Bestellung",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "sg.bbch.00.saat",
+              "bezeichnung": "Aussaat",
+              "wert": {
+                "typ": "text",
+                "text": "Zu Vegetationsbeginn mit 280–320 keimfähigen Körnern/m² in 2–3 cm Tiefe; spätere Saat mit 350–450 Körnern/m²."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bbch.00.n1",
+              "bezeichnung": "1. N-Gabe",
+              "wert": {
+                "typ": "text",
+                "text": "Zur Saat bzw. zu Vegetationsbeginn 60–70 % der geplanten N-Menge."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "10–19",
+          "name": "Blattentwicklung",
+          "beschreibung": {
+            "id": "sg.bbch.10.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erstes Blatt tritt aus der Keimscheide (BBCH 10); danach je ein entfaltetes Laubblatt pro Stufe bis 9 und mehr Blätter (BBCH 19)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 18",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "sg.bbch.10.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Auflaufen",
+            "wert": {
+              "typ": "text",
+              "text": "Auflaufen (BBCH 10): Median 11.04.; mittlere Hälfte der Meldungen 04.04.–18.04.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-sg",
+            "fundstelle": "Jahresmelder Sommergerste, Phase Auflaufen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "sg.bbch.10.unkraut",
+              "bezeichnung": "Unkraut und Ungras",
+              "wert": {
+                "typ": "text",
+                "text": "Bekämpfung ab dem Dreiblattstadium bis zum Ende der Bestockung."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-sommergerste",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommergerste/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.bbch.10.nematoden",
+              "bezeichnung": "Zystenälchen",
+              "wert": {
+                "typ": "text",
+                "text": "Die Larven schlüpfen von März bis Mai; auf leichten, lockeren Böden und bei kühlfeuchtem Wetter ist das Risiko am größten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "20–29",
+          "name": "Bestockung",
+          "beschreibung": {
+            "id": "sg.bbch.20.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Vom ersten sichtbaren Bestockungstrieb (BBCH 21) bis zur maximalen Zahl der Bestockungstriebe (BBCH 29)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 19",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "sg.bbch.20.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Für die Bestockung gibt es keine eigene DWD-Phase."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-sg",
+            "fundstelle": "Jahresmelder Sommergerste",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "sg.bbch.20.laeuse",
+              "bezeichnung": "Blattläuse beobachten",
+              "wert": {
+                "typ": "text",
+                "text": "Blattläuse übertragen das Gelbverzwergungsvirus; spät gesäte Sommergerste ist besonders gefährdet. Warndiensthinweise beachten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "30–39",
+          "name": "Schossen",
+          "beschreibung": {
+            "id": "sg.bbch.30.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Halme strecken sich (BBCH 30), Knoten werden sichtbar (BBCH 31–33). Mit BBCH 37 erscheint das Fahnenblatt, bei BBCH 39 ist es voll entwickelt."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 19",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "sg.bbch.30.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Schossen",
+            "wert": {
+              "typ": "text",
+              "text": "Schossen (BBCH 31): Median 15.05.; mittlere Hälfte der Meldungen 07.05.–22.05.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-sg",
+            "fundstelle": "Jahresmelder Sommergerste, Phase Schossen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "sg.bbch.30.n2",
+              "bezeichnung": "2. N-Gabe",
+              "wert": {
+                "typ": "text",
+                "text": "Zum Schossen (BBCH 30–32) 30–40 % der geplanten N-Menge."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bbch.30.schwellen",
+              "bezeichnung": "Blattkrankheiten kontrollieren",
+              "wert": {
+                "typ": "text",
+                "text": "Schwellen im Gerstenmodell Bayern (Befallshäufigkeit auf den Indikationsblättern): Netzflecken 20 %, Mehltau und Rhynchosporium 50 %, Zwergrost 30 % der Haupttriebe."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Netzflecken, Mehltau, Rhynchosporium und Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.bbch.30.sattelmuecke",
+              "bezeichnung": "Sattelmücke",
+              "wert": {
+                "typ": "text",
+                "text": "Ab Mitte Mai schlüpfen die Mücken; Eiablage auf den obersten beiden Blattetagen mit der Lupe kontrollieren. Schwelle: Eigelege auf 20–30 % der Pflanzen bei ausreichend hoher Luftfeuchte."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Sattelmücke",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "41–49",
+          "name": "Ähren- und Rispenschwellen",
+          "beschreibung": {
+            "id": "sg.bbch.40.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Blattscheide des Fahnenblattes verlängert sich und schwillt an (BBCH 41–45), öffnet sich (BBCH 47); bei BBCH 49 werden Grannenspitzen sichtbar."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 20",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "sg.bbch.40.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Für dieses Stadium gibt es keine eigene DWD-Phase."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-sg",
+            "fundstelle": "Jahresmelder Sommergerste",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "sg.bbch.40.minierfliege",
+              "bezeichnung": "Minierfliegen",
+              "wert": {
+                "typ": "text",
+                "text": "Ab der zweiten Maihälfte auf Eigrübchen und Gangminen achten. Schwelle an Sommergerste: etwa zehn Eier oder Junglarven je Halm."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Minierfliegen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "51–59",
+          "name": "Ährenschieben",
+          "beschreibung": {
+            "id": "sg.bbch.50.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Ährenspitze tritt aus der Blattscheide (BBCH 51); bei BBCH 59 ist die Ähre vollständig sichtbar."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 20",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "sg.bbch.50.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Ährenschieben",
+            "wert": {
+              "typ": "text",
+              "text": "Ährenschieben (BBCH 51): Median 06.06.; mittlere Hälfte der Meldungen 31.05.–12.06.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-sg",
+            "fundstelle": "Jahresmelder Sommergerste, Phase Ährenschieben",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "sg.bbch.50.wasser",
+              "bezeichnung": "Wasserversorgung",
+              "wert": {
+                "typ": "text",
+                "text": "Zwischen Schossen und Blüte ist der Wasserbedarf des Getreides am höchsten."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 95)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.bbch.50.haehnchen",
+              "bezeichnung": "Getreidehähnchen",
+              "wert": {
+                "typ": "text",
+                "text": "Schwelle bei Gerste: 0,5–1,0 Eier oder Larven je Halm (alle Blätter zählen)."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreidehähnchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.bbch.50.flugbrand",
+              "bezeichnung": "Flugbrand",
+              "wert": {
+                "typ": "text",
+                "text": "Nach dem Ährenschieben auf Ähren mit schwarzbraunen Sporenmassen achten; solche Bestände nicht für den Nachbau verwenden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gerstenflugbrand",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "61–69",
+          "name": "Blüte",
+          "beschreibung": {
+            "id": "sg.bbch.60.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erste Staubgefäße sichtbar (BBCH 61), Mitte der Blüte (BBCH 65), Ende der Blüte (BBCH 69)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 21",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "sg.bbch.60.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Die Blüte meldet der DWD nur beim Winterroggen."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-sg",
+            "fundstelle": "Jahresmelder Sommergerste",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "sg.bbch.60.ramularia",
+              "bezeichnung": "Ramularia",
+              "wert": {
+                "typ": "text",
+                "text": "Ramularia-Flecken erscheinen nach dem Ährenschieben; Stress durch starke Sonne fördert sie."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Ramularia-Sprenkelkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "71–77",
+          "name": "Fruchtentwicklung",
+          "beschreibung": {
+            "id": "sg.bbch.70.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Körner wachsen von wässrigem Inhalt (BBCH 71) zur Milchreife; bei BBCH 75 haben alle Körner ihre endgültige Größe, Inhalt milchig."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 21",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "sg.bbch.70.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Bei der Sommergerste meldet der DWD keine Milchreife."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-sg",
+            "fundstelle": "Jahresmelder Sommergerste",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "sg.bbch.70.zystenaelchen",
+              "bezeichnung": "Zystenälchen kontrollieren",
+              "wert": {
+                "typ": "text",
+                "text": "Im Juni und Juli an kümmernden Pflanzen die Wurzeln auf weiße bis braune, zitronenförmige Zysten prüfen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "83–89",
+          "name": "Reife",
+          "beschreibung": {
+            "id": "sg.bbch.80.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Teigreife (BBCH 85): Fingernageleindruck geht zurück. Gelbreife (BBCH 87): Eindruck bleibt. Vollreife (BBCH 89): Korn hart."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 22",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "sg.bbch.80.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Gelbreife",
+            "wert": {
+              "typ": "text",
+              "text": "Gelbreife (BBCH 87): Median 12.07.; mittlere Hälfte der Meldungen 03.07.–19.07.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-sg",
+            "fundstelle": "Jahresmelder Sommergerste, Phase Gelbreife",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": []
+        },
+        {
+          "code": "92–99",
+          "name": "Absterben und Ernte",
+          "beschreibung": {
+            "id": "sg.bbch.90.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Totreife (BBCH 92): Korn lässt sich mit dem Daumennagel nicht mehr eindrücken. BBCH 99 bezeichnet das Erntegut."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 22",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "sg.bbch.90.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Ernte",
+            "wert": {
+              "typ": "text",
+              "text": "Ernte: Median 31.07.; mittlere Hälfte der Meldungen 22.07.–08.08.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-sg",
+            "fundstelle": "Jahresmelder Sommergerste, Phase Ernte",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "sg.bbch.90.stoppel",
+              "bezeichnung": "Nach der Ernte",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände einarbeiten, die Stoppelrotte fördern und Ausfallgetreide früh beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Netzflecken, Rhynchosporium und Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "krankheitenSchaedlinge": {
+      "einleitung": "Erkennung, typischer Zeitraum und vorbeugende Maßnahmen. Aktuelle Befallslage regional bei ISIP und dem Pflanzenschutzdienst prüfen.",
+      "eintraege": [
+        {
+          "id": "mehltau",
+          "name": "Echter Mehltau",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "sg.ks.mehltau.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Blumeria graminis f. sp. hordei"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon ERYSGH",
+            "url": "https://gd.eppo.int/taxon/ERYSGH",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "sg.ks.mehltau.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Zuerst spinnwebartig zarte weiße Pusteln auf Blattspreiten und -scheiden, später filzige Beläge; die Flächen vergilben und werden braun."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Mehltau",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "sg.ks.mehltau.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Frühe Erwärmung im Frühjahr, hohe Luftfeuchte ohne starken Regen, leichte warme Böden und windgeschützte Lagen. Gefördert durch Sommergerste neben Wintergerste und späte Saat. Nach dem Schossen gewisse Altersresistenz. Schwelle im Gerstenmodell Bayern: 50 %."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Mehltau",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "sg.ks.mehltau.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallgetreide sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.mehltau.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Sommergerste früh säen und wenig anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.mehltau.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Möglichst keine Sommergerste neben Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.mehltau.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Stickstoff bedarfsgerecht düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "netzflecken",
+          "name": "Netzfleckenkrankheit",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "sg.ks.netzflecken.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Pyrenophora teres"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PYRNTE",
+            "url": "https://gd.eppo.int/taxon/PYRNTE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "sg.ks.netzflecken.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Braune, netzartig gezeichnete oder fleckige Blattsymptome unregelmäßiger Form, meist mit gelbem Hof; die Bräunung bleibt auch in vergilbtem Gewebe sichtbar."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Netzfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "sg.ks.netzflecken.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Wechsel von Regenperioden und Sonnentagen über 20 °C; Taunächte reichen für Infektionen. Quellen sind Ernterückstände, Ausfallgetreide und Saatgut. Schwelle im Gerstenmodell Bayern: 20 % ab Schossbeginn."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Netzfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "sg.ks.netzflecken.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände sorgfältig einarbeiten, Ausfallgetreide früh beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Netzfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.netzflecken.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine Gerste nach Gerste und keine Sommergerste neben Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Netzfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.netzflecken.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Netzfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "rhynchosporium",
+          "name": "Rhynchosporium-Blattflecken",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "sg.ks.rhynchosporium.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Rhynchosporium secalis"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon RHYNSE",
+            "url": "https://gd.eppo.int/taxon/RHYNSE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "sg.ks.rhynchosporium.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Anfangs ovale, wässrig graugrüne Flecken (1–2 cm) auf Blattspreiten und in den Blattachseln, später mit fahlgrauem Zentrum und dunkelbraunem Rand; zuerst nesterweise."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "sg.ks.rhynchosporium.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Häufige Blattnässe bei 10–20 °C; enge Gerstenfolgen, flache Stoppelbearbeitung und feuchte Standorte fördern den Befall. Schwelle im Gerstenmodell Bayern: 50 %."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "sg.ks.rhynchosporium.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallgetreide sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.rhynchosporium.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine Gerste nach Gerste und keine Sommergerste neben Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.rhynchosporium.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "zwergrost",
+          "name": "Zwergrost",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "sg.ks.zwergrost.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Puccinia hordei"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PUCCHD",
+            "url": "https://gd.eppo.int/taxon/PUCCHD",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "sg.ks.zwergrost.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Kleine, punktförmige, orangebraune Rostpusteln mit hellem Hof, verstreut auf den Blattspreiten; später auch auf Blattscheiden und Ähren."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Zwergrost",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "sg.ks.zwergrost.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Warmer Frühsommer (18–25 °C) mit Taunächten; gefördert durch verspätete Saat der Sommergerste und Wintergerste in der Nachbarschaft. Schwelle im Gerstenmodell Bayern: 30 % befallene Haupttriebe."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Zwergrost",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "sg.ks.zwergrost.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausfallgetreide beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.zwergrost.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Sommergerste früh säen, nicht direkt neben Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.zwergrost.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Wenig anfällige, zumindest frühreife Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.zwergrost.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine reifeverzögernde Stickstoff-Spätdüngung."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "gelbrost",
+          "name": "Gelbrost",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "sg.ks.gelbrost.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Puccinia striiformis"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PUCCST",
+            "url": "https://gd.eppo.int/taxon/PUCCST",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "sg.ks.gelbrost.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Gelb-orange Rostlager ohne deutlichen Hof, streifenförmig zwischen den Blattnerven; befallene Teile vergilben erst in Streifen, dann großflächig. Bei Weizen und Triticale häufiger als bei Gerste."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gelbrost",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "sg.ks.gelbrost.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Feuchtes Frühjahr und feuchter Frühsommer mit 10–15 °C; über 20 °C wird der Pilz gehemmt. Gefördert durch Befall im Vorjahr und die Nachbarschaft von Sommer- und Wintergerste."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gelbrost",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "sg.ks.gelbrost.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausfallgetreide sorgfältig beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelbrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.gelbrost.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Sommerung räumlich von der Winterung trennen, möglichst nicht in Hauptwindrichtung von Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelbrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.gelbrost.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Stickstoff bedarfsgerecht düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelbrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ramularia",
+          "name": "Ramularia-Sprenkelkrankheit",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "sg.ks.ramularia.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Ramularia collo-cygni"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon RAMUCC",
+            "url": "https://gd.eppo.int/taxon/RAMUCC",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "sg.ks.ramularia.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Nach dem Ährenschieben schokoladenbraune, 1–2 mm² große, von den Blattadern begrenzte Flecken mit meist gelbem Hof; später wirken Blätter, Halme und Grannen gesprenkelt."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Ramularia-Sprenkelkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "sg.ks.ramularia.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Symptome nach dem Ährenschieben. Der Pilz breitet sich als Schwächeparasit in Gewebe aus, das durch Stress, etwa starke Sonne, vorgeschädigt ist."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Ramularia-Sprenkelkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "sg.ks.ramularia.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Physiologischem Stress vorbeugen: ausgewogene Düngung, passende Bestandesdichte, Lager vermeiden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Ramularia-Sprenkelkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "flugbrand",
+          "name": "Gerstenflugbrand",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "sg.ks.flugbrand.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Ustilago nuda"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon USTINH",
+            "url": "https://gd.eppo.int/taxon/USTINH",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "sg.ks.flugbrand.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Nach dem Ährenschieben Ähren voller schwarzbrauner Brandsporen, anfangs von einem silbrigen Häutchen bedeckt; nach dem Verwehen bleiben leere Ährenspindeln."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gerstenflugbrand",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "sg.ks.flugbrand.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Übertragung über unsichtbar infiziertes Saatgut. Kühles Wetter während einer langen, offenen Blüte und verspätete Saat der Sommergerste begünstigen den Befall."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gerstenflugbrand",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "sg.ks.flugbrand.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Zertifiziertes Saatgut verwenden; beim Nachbau nicht aus befallenen Beständen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gerstenflugbrand",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.flugbrand.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Sommergerste früh säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gerstenflugbrand",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "blattlaeuse",
+          "name": "Blattläuse (Gelbverzwergungsvirus)",
+          "art": "Schädling",
+          "erreger": {
+            "id": "sg.ks.blattlaeuse.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Barley yellow dwarf virus (übertragen von Blattläusen)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon BYDV00",
+            "url": "https://gd.eppo.int/taxon/BYDV00",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "sg.ks.blattlaeuse.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Nach Frühjahrsinfektion gelbes Fahnenblatt, vorzeitige Reife mit schlechter Kornausbildung und früher Befall mit Schwärzepilzen. Verwechslung mit Pilzbefall, Nährstoffmangel, Kälte oder Nässe möglich."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "sg.ks.blattlaeuse.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Infektion im Frühjahr beim Flug der Blattläuse, auch von befallenem Wintergetreide aus. Verspätete Saat der Sommergerste und warmes Frühjahr fördern die Übertragung."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "sg.ks.blattlaeuse.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Sommergerste früh säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.blattlaeuse.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausfallgetreide beseitigen, Wegraine während des Blattlausflugs kurz halten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.blattlaeuse.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Frühreife Sorten und dichte Bestände wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "haehnchen",
+          "name": "Getreidehähnchen",
+          "art": "Schädling",
+          "erreger": {
+            "id": "sg.ks.haehnchen.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Oulema melanopus (Rothalsiges Getreidehähnchen)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon LEMAME",
+            "url": "https://gd.eppo.int/taxon/LEMAME",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "sg.ks.haehnchen.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Ab Anfang Mai Streifenfraß der 4–6 mm großen, blauen Käfer; danach Fensterfraß der Larven, bei dem nur die untere Blatthaut bleibt. Die gelblichen Larven tragen meist eine schleimige Kothülle."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreidehähnchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "sg.ks.haehnchen.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Zuflug der Käfer ab etwa 12 °C; Larvenfraß zwei bis drei Wochen. Warmes, trockenes Wetter fördert die Vermehrung. Schwelle bei Gerste: 0,5–1,0 Eier oder Larven je Halm."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreidehähnchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "sg.ks.haehnchen.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die Quelle nennt keine vorbeugenden ackerbaulichen Maßnahmen, nur Kontrolle und Schadschwelle."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreidehähnchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "minierfliegen",
+          "name": "Minierfliegen",
+          "art": "Schädling",
+          "erreger": {
+            "id": "sg.ks.minierfliegen.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Hydrellia griseola (dazu Agromyza-Arten)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon HYDRGR",
+            "url": "https://gd.eppo.int/taxon/HYDRGR",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "sg.ks.minierfliegen.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Im Frühsommer feine, parallel zu den Blattadern laufende Fraßrinnen, dann längliche bis birnenförmige, silbrig durchscheinende Blattminen mit weißlichen, beinlosen Larven bis 5 mm. Später vertrocknen die Minen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Minierfliegen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "sg.ks.minierfliegen.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Ab der zweiten Maihälfte; hohe Luftfeuchte fördert den Befall. Schäden nur bei Massenbefall an Sommergerste. Schwelle: etwa zehn Eier oder Junglarven je Halm."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Minierfliegen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "sg.ks.minierfliegen.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Tiefgründige Bodenbearbeitung, befallene Strohreste unterpflügen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Minierfliegen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "zystenaelchen",
+          "name": "Getreidezystenälchen",
+          "art": "Schädling",
+          "erreger": {
+            "id": "sg.ks.zystenaelchen.erreger",
+            "bezeichnung": "Erreger",
+            "wert": {
+              "typ": "text",
+              "text": "Heterodera avenae"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "sg.ks.zystenaelchen.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Anfangs nesterweise, später großflächig schlecht bestocktes, kümmerndes, verfärbtes Getreide; kurzes, dicht verzweigtes Wurzelwerk. Ab Mitte Juni weiße, später dunkelbraune, zitronenförmige Zysten von etwa 1 mm an den Wurzeln."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "sg.ks.zystenaelchen.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Larven schlüpfen von März bis Mai, besonders auf leichten, lockeren Böden bei kühlfeuchtem Wetter; folgt Trockenheit, steigt der Schaden. Sommergerste gehört zu den besonders geschädigten Arten."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "sg.ks.zystenaelchen.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.zystenaelchen.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Sommergetreide nur alle fünf bis sechs Jahre."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.zystenaelchen.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Hack-, Öl- und Hülsenfrüchte in die Fruchtfolge nehmen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "sattelmuecke",
+          "name": "Sattelmücke",
+          "art": "Schädling",
+          "erreger": {
+            "id": "sg.ks.sattelmuecke.erreger",
+            "bezeichnung": "Erreger",
+            "wert": {
+              "typ": "text",
+              "text": "Haplodiplosis marginata"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Sattelmücke",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "sg.ks.sattelmuecke.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Wuchshemmung, angeschwollene Blattscheiden und steckenbleibende Ähren; in sattelförmigen Vertiefungen am Halm erst glasig-weiße, später ziegelrote Larven bis 5 mm. Halme knicken unter Last um."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Sattelmücke",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "sg.ks.sattelmuecke.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Mückenschlupf und Eiablage ab Mitte Mai, bei kühlem oder trockenem Wetter bis Anfang Juli; vor allem auf schweren, wasserhaltigen Böden und bei engen Getreidefolgen. Gefährdet sind vor allem Sommergerste und Weizen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Sattelmücke",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "sg.ks.sattelmuecke.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weite Fruchtfolge."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Sattelmücke",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.sattelmuecke.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Quecken bekämpfen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Sattelmücke",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "sg.ks.sattelmuecke.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Tiefe Pflugfurche im Herbst."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Sattelmücke",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "ernteQualitaet": {
+      "einleitung": "Bei Braugerste entscheidet ein niedriger Eiweißgehalt über die Qualität; dazu kommen Vollgersteanteil und die Mälzungseigenschaften der Sorte. Futtergerste wird vor allem nach Ertrag bewertet.",
+      "angaben": [
+        {
+          "id": "sg.ernte.zeitpunkt",
+          "thema": "Erntezeitpunkt (beobachtet)",
+          "werte": [
+            {
+              "id": "sg.ernte.zeitpunkt.de",
+              "bezeichnung": "Beobachteter Erntetermin (DWD 2015–2024)",
+              "wert": {
+                "typ": "text",
+                "text": "Median 31. Juli; die mittlere Hälfte der Meldungen lag zwischen 22. Juli und 8. August."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-sg",
+              "fundstelle": "Jahresmelder Sommergerste, Phase Ernte",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft",
+              "hinweis": "Beobachtete Termine, eigene Auswertung."
+            }
+          ]
+        },
+        {
+          "id": "sg.ernte.brau",
+          "thema": "Braugerste",
+          "werte": [
+            {
+              "id": "sg.ernte.brau.de",
+              "bezeichnung": "Qualitätsbestimmend",
+              "wert": {
+                "typ": "text",
+                "text": "Die Anforderungen an Braugerste sind hoch; entscheidend ist ein niedriger Rohproteingehalt."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "sg.ernte.brau.protein",
+              "bezeichnung": "Rohprotein im Korn, Sommerbraugerste",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 10
+              },
+              "einheit": "% der Trockenmasse",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Durchschnittswert für die Nährstoffbilanz, kein Grenzwert des Handels."
+            },
+            {
+              "id": "sg.ernte.brau.grenze",
+              "bezeichnung": "Höchstwert für Eiweiß im Handel",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine Zahl gefunden; die Kammer verweist auf die Abstimmung mit dem aufnehmenden Handel."
+              },
+              "einheit": "%",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-sg",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "sg.ernte.futter",
+          "thema": "Futtergerste",
+          "werte": [
+            {
+              "id": "sg.ernte.futter.protein",
+              "bezeichnung": "Rohprotein im Korn, Sommerfuttergerste",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 12
+              },
+              "einheit": "% der Trockenmasse",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "sg.ernte.merkmale",
+          "thema": "Qualitätsmerkmale der Sortenliste",
+          "werte": [
+            {
+              "id": "sg.ernte.merkmale.de",
+              "bezeichnung": "Beschriebene Merkmale",
+              "wert": {
+                "typ": "text",
+                "text": "Die Sortenliste beschreibt Marktwareanteil, Vollgersteanteil, Hektolitergewicht und Eiweißgehalt sowie Mälzungseigenschaften wie Extraktgehalt, Endvergärungsgrad, Friabilimeterwert, Viskosität und Beta-Glucan-Gehalt."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommergerste, Qualität, S. 47",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "sg.ernte.lagerung",
+          "thema": "Lagerfeuchte",
+          "werte": [
+            {
+              "id": "sg.ernte.lagerung.de",
+              "bezeichnung": "Maximale Kornfeuchte für die Lagerung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine Angabe für Gerste gefunden."
+              },
+              "einheit": "%",
+              "region": "BY",
+              "quelle": "lfl-ipz-sommergerste",
+              "fundstelle": "Seite Sommergerste",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/022507/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
