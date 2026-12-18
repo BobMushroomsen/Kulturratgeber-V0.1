@@ -156,6 +156,24 @@ export const Hafer = ({ groesse = 72 }: P) =>
     </>,
   );
 
+/** Triticale: aufrechte, kräftige Ähre mit Kornpaaren und kurzen, schräg abstehenden Grannen. */
+export const Triticale = ({ groesse = 72 }: P) =>
+  svg(
+    groesse,
+    <>
+      <path d="M32 62V30" stroke={G} strokeWidth={3} strokeLinecap="round" />
+      <path d="M32 50c-8-1-13-6-15-13 7 1 12 5 15 10z" fill={G} />
+      {[34, 27, 20, 13].map((y) => (
+        <g key={y}>
+          <ellipse cx={27.5} cy={y} rx={3.6} ry={5} transform={`rotate(-22 27.5 ${y})`} fill={O} />
+          <ellipse cx={36.5} cy={y} rx={3.6} ry={5} transform={`rotate(22 36.5 ${y})`} fill={O} />
+          <path d={`M25 ${y - 4}l-7 -8M39 ${y - 4}l7 -8`} stroke={O} strokeWidth={1.4} strokeLinecap="round" />
+        </g>
+      ))}
+      <ellipse cx={32} cy={7} rx={3.2} ry={4.6} fill={O} />
+    </>,
+  );
+
 /** Kartoffel: goldene Knolle mit Augen, darüber grünes Kraut. */
 export const Kartoffel = ({ groesse = 72 }: P) =>
   svg(
@@ -210,6 +228,7 @@ const SYMBOLE: Record<string, (p: P) => ReactElement> = {
   wintergerste: Gerste,
   sommergerste: Sommergerste,
   hafer: Hafer,
+  wintertriticale: Triticale,
   kartoffel: Kartoffel,
   zuckerruebe: Zuckerruebe,
 };

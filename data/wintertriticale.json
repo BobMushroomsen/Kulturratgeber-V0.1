@@ -1,0 +1,3279 @@
+{
+  "id": "wintertriticale",
+  "name": "Wintertriticale",
+  "lateinisch": "× Triticosecale",
+  "reihenfolge": 10,
+  "bearbeitung": "in Arbeit",
+  "abschnitte": {
+    "standortFruchtfolge": {
+      "einleitung": "Triticale ist eine Kreuzung aus Weizen und Roggen. Sie wird vor allem als Futtergetreide und zunehmend als Ganzpflanzensilage für Biogas angebaut. Für Boden- und Klimaansprüche fehlt bisher eine belegte Quelle.",
+      "angaben": [
+        {
+          "id": "wt.standort.boden",
+          "thema": "Boden und Klima",
+          "werte": [
+            {
+              "id": "wt.standort.boden.de",
+              "bezeichnung": "Ansprüche an Boden und Klima",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine eigene Angabe für Triticale gefunden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ipz-triticale",
+              "fundstelle": "Seite Triticale",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/022324/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wt.standort.nutzung",
+          "thema": "Nutzung",
+          "werte": [
+            {
+              "id": "wt.standort.nutzung.by",
+              "bezeichnung": "Korn und Ganzpflanzensilage",
+              "wert": {
+                "typ": "text",
+                "text": "In Bayern stand 2026 etwa ein Drittel der Wintertriticale für Ganzpflanzensilage; Sommertriticale hat nur geringe Bedeutung."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-triticale-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/049713/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.standort.nutzung.gps",
+              "bezeichnung": "Getreide-GPS in Maisfruchtfolgen",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergetreide als Ganzpflanzensilage bedeckt den Boden im Winter, mindert Auswaschung und Erosion und lockert maisbetonte Fruchtfolgen auf."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gps-getreide",
+              "fundstelle": "Einleitung",
+              "url": "https://www.lfl.bayern.de/ipz/biogas/081517/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wt.standort.fruchtfolge",
+          "thema": "Fruchtfolge",
+          "werte": [
+            {
+              "id": "wt.standort.fruchtfolge.halmbruch",
+              "bezeichnung": "Anbaupause gegen Halmbruch",
+              "wert": {
+                "typ": "text",
+                "text": "Nach mindestens zweijähriger Pause der anfälligen Arten Weizen und Triticale sinkt das Befallsrisiko deutlich; enge Wintergetreidefolgen fördern die Krankheit."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-weizenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/118001/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.standort.fruchtfolge.fusarium",
+              "bezeichnung": "Mais als Vorfrucht",
+              "wert": {
+                "typ": "text",
+                "text": "Maisstoppeln auf der Bodenoberfläche erhöhen bei feucht-warmer Witterung zur Blüte das Risiko für Ährenfusarium und Pilzgifte."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-triticale-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/049713/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.standort.fruchtfolge.schneeschimmel",
+              "bezeichnung": "Schneeschimmel-Lagen",
+              "wert": {
+                "typ": "text",
+                "text": "In Lagen mit alljährlichem Schneeschimmel Sommer- statt Wintergetreide anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wt.standort.vorfruchtwert",
+          "thema": "N-Abschlag bei der Folgekultur",
+          "werte": [
+            {
+              "id": "wt.standort.vorfruchtwert.duev",
+              "bezeichnung": "Nach Getreide",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 7",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bodenbearbeitung": {
+      "einleitung": "Stoppeln und Ausfallgetreide sorgfältig einzuarbeiten ist die wichtigste vorbeugende Maßnahme gegen Halmbruch, Schneeschimmel, Rhynchosporium, Mehltau und Verzwergungsviren.",
+      "angaben": [
+        {
+          "id": "wt.boden.stoppel",
+          "thema": "Stoppelbearbeitung",
+          "werte": [
+            {
+              "id": "wt.boden.stoppel.by",
+              "bezeichnung": "Ernterückstände",
+              "wert": {
+                "typ": "text",
+                "text": "Stoppeln sorgfältig einarbeiten und die Stoppelrotte beschleunigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Halmbruchkrankheit und Rhynchosporium",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.boden.stoppel.ausfall",
+              "bezeichnung": "Ausfallgetreide",
+              "wert": {
+                "typ": "text",
+                "text": "Aufgelaufenes Ausfallgetreide vernichten und benachbarte Grasraine im Herbst mähen; beides mindert Verzwergungsviren."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-wdv",
+              "fundstelle": "Abschnitte Schadbild, Epidemiologie und Bekämpfung",
+              "url": "https://www.lfl.bayern.de/ips/getreide/018686/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.boden.stoppel.mutterkorn",
+              "bezeichnung": "Mutterkorn",
+              "wert": {
+                "typ": "text",
+                "text": "Ausgefallene Mutterkörner tief einpflügen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wt.boden.ungras",
+          "thema": "Unkraut und Ungras",
+          "werte": [
+            {
+              "id": "wt.boden.ungras.sh",
+              "bezeichnung": "Wichtigste Arten",
+              "wert": {
+                "typ": "text",
+                "text": "Unter den Ungräsern hat der Windhalm die größte Bedeutung, auf besseren Standorten auch Ackerfuchsschwanz. Bei den Unkräutern stehen Kamille, Vogelmiere, Ehrenpreis, Ackerstiefmütterchen und Klettenlabkraut im Vordergrund."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-wintertriticale",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintertriticale/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.boden.ungras.by",
+              "bezeichnung": "Quecken und Ungräser",
+              "wert": {
+                "typ": "text",
+                "text": "Quecken und andere Ungräser in allen Gliedern der Fruchtfolge bekämpfen (Schneeschimmel, Halmbruch, Mutterkorn)."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel, Halmbruchkrankheit und Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "aussaat": {
+      "einleitung": "Triticale nicht zu früh säen: frühe Saaten fördern Mehltau, Halmbruch, Schneeschimmel, Fritfliege und Verzwergungsviren. Für Saatstärke und Saattiefe fehlt bisher eine belegte Quelle.",
+      "angaben": [
+        {
+          "id": "wt.aussaat.saatzeit",
+          "thema": "Saatzeit",
+          "werte": [
+            {
+              "id": "wt.aussaat.saatzeit.by",
+              "bezeichnung": "Nicht zu früh säen",
+              "wert": {
+                "typ": "text",
+                "text": "Keine zu frühe Triticalesaat; Wintergetreide nicht zu früh, zu dicht und zu tief säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Mehltau und Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.aussaat.saatzeit.gps",
+              "bezeichnung": "Saattermin in den GPS-Sortenversuchen",
+              "wert": {
+                "typ": "text",
+                "text": "In den bayerischen GPS-Sortenversuchen wird in der Regel Ende September bis Anfang Oktober gesät."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gps-getreide",
+              "fundstelle": "Abschnitt Anbau und Ernte der Sortenversuche",
+              "url": "https://www.lfl.bayern.de/ipz/biogas/081517/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Versuchspraxis, keine allgemeine Empfehlung. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.aussaat.saatzeit.dwd",
+              "bezeichnung": "Beobachtete Bestellung (DWD)",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Der DWD beobachtet Triticale nicht."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaenologie",
+              "fundstelle": "Jahresmelder Kulturpflanzen",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wt.aussaat.saatstaerke",
+          "thema": "Saatstärke",
+          "werte": [
+            {
+              "id": "wt.aussaat.saatstaerke.de",
+              "bezeichnung": "Saatstärke",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine Angabe für Triticale gefunden."
+              },
+              "einheit": "keimfähige Körner/m²",
+              "region": "BY",
+              "quelle": "lfl-ipz-triticale",
+              "fundstelle": "Seite Triticale",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/022324/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wt.aussaat.saattiefe",
+          "thema": "Saattiefe",
+          "werte": [
+            {
+              "id": "wt.aussaat.saattiefe.de",
+              "bezeichnung": "Ablagetiefe",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine Angabe für Triticale gefunden."
+              },
+              "einheit": "cm",
+              "region": "BY",
+              "quelle": "lfl-ipz-triticale",
+              "fundstelle": "Seite Triticale",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/022324/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wt.aussaat.saatgut",
+          "thema": "Saatgut",
+          "werte": [
+            {
+              "id": "wt.aussaat.saatgut.sh",
+              "bezeichnung": "Ziel der Beizung",
+              "wert": {
+                "typ": "text",
+                "text": "Die Beizung richtet sich bei Triticale vor allem gegen Schneeschimmel."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-wintertriticale",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintertriticale/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.aussaat.saatgut.by",
+              "bezeichnung": "Gesundes Saatgut",
+              "wert": {
+                "typ": "text",
+                "text": "Saatgut aus gesund abgereiften, nicht lagernden Beständen, scharf gereinigt und möglichst zertifiziert; frei von Mutterkorn."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel und Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ],
+      "sortenkriterien": [
+        {
+          "id": "wt.sorte.kriterien",
+          "thema": "Wichtige Merkmale",
+          "werte": [
+            {
+              "id": "wt.sorte.kriterien.by",
+              "bezeichnung": "Ertrag beider Stufen, Standfestigkeit, Resistenz",
+              "wert": {
+                "typ": "text",
+                "text": "Neben dem Ertrag der intensiven Stufe auch das Ergebnis der extensiven Stufe, die Standfestigkeit und die Resistenzen berücksichtigen. In Jahren mit wenig Krankheit und Lager ist der Anbau ohne Wachstumsregler und Fungizide oft wirtschaftlicher, besonders mit gesunden, standfesten Sorten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-triticale-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/049713/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wt.sorte.fusarium",
+          "thema": "Fusariumresistenz",
+          "werte": [
+            {
+              "id": "wt.sorte.fusarium.by",
+              "bezeichnung": "Weniger Pilzgift durch Sortenwahl",
+              "wert": {
+                "typ": "text",
+                "text": "Mittel bis gering anfällige Sorten halbierten in Versuchen des Bundessortenamts den DON-Gehalt nahezu; Bicross und Cedrico mit guter Resistenz senkten ihn um etwa zwei Drittel. Schweinehalter sollten fusariumresistentere Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-triticale-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/049713/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wt.sorte.krankheit",
+          "thema": "Krankheiten und Sorte",
+          "werte": [
+            {
+              "id": "wt.sorte.krankheit.sh",
+              "bezeichnung": "Schleswig-Holstein",
+              "wert": {
+                "typ": "text",
+                "text": "Wichtig sind vor allem Echter Mehltau und Gelbrost; der Befall hängt stark von der Sorte ab."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-wintertriticale",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintertriticale/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wt.sorte.stufen",
+          "thema": "Ertragsnoten lesen",
+          "werte": [
+            {
+              "id": "wt.sorte.stufen.de",
+              "bezeichnung": "Behandlungsstufen",
+              "wert": {
+                "typ": "text",
+                "text": "Stufe 1 ist der Anbau ohne Fungizid und Wachstumsregler, Stufe 2 der praxisübliche Anbau."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen, Prüfmethodik (S. 20)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.sorte.stufen.sh",
+              "bezeichnung": "Landessortenversuche Schleswig-Holstein",
+              "wert": {
+                "typ": "text",
+                "text": "Die Kammer veröffentlicht jährlich Relativerträge und Sortenempfehlungen für Geest und Hügelland."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-lsv-triticale-2026",
+              "fundstelle": "Relativerträge und Sortenempfehlung 2026",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Triticale/Ergebnisse___Sortenempfehlungen_LSV_Wintertriticale_SH_2026.pdf",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ],
+      "beispielsortenHinweis": "Beispiele aus der Beschreibenden Sortenliste 2026 – keine Sortenempfehlung. Noten 1–9: bei Lager und Krankheitsanfälligkeit sind niedrige Noten günstig, beim Kornertrag hohe.",
+      "beispielsorten": [
+        {
+          "name": "Bicross",
+          "merkmale": [
+            {
+              "id": "wt.bsp.bicross.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.bicross.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.bicross.septoria",
+              "bezeichnung": "Anfälligkeit für Blattseptoria",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.bicross.gelbrost",
+              "bezeichnung": "Anfälligkeit für Gelbrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 2
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.bicross.braunrost",
+              "bezeichnung": "Anfälligkeit für Braunrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 2
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.bicross.fusarium",
+              "bezeichnung": "Anfälligkeit für Ährenfusarium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.bicross.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.bicross.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Lombardo",
+          "merkmale": [
+            {
+              "id": "wt.bsp.lombardo.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lombardo.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lombardo.septoria",
+              "bezeichnung": "Anfälligkeit für Blattseptoria",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lombardo.gelbrost",
+              "bezeichnung": "Anfälligkeit für Gelbrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lombardo.braunrost",
+              "bezeichnung": "Anfälligkeit für Braunrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 8
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lombardo.fusarium",
+              "bezeichnung": "Anfälligkeit für Ährenfusarium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lombardo.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lombardo.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Lumaco",
+          "merkmale": [
+            {
+              "id": "wt.bsp.lumaco.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lumaco.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 2
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lumaco.septoria",
+              "bezeichnung": "Anfälligkeit für Blattseptoria",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lumaco.gelbrost",
+              "bezeichnung": "Anfälligkeit für Gelbrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 2
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lumaco.braunrost",
+              "bezeichnung": "Anfälligkeit für Braunrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lumaco.fusarium",
+              "bezeichnung": "Anfälligkeit für Ährenfusarium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lumaco.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.lumaco.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "RGT Comebac",
+          "merkmale": [
+            {
+              "id": "wt.bsp.rgt-comebac.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.rgt-comebac.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.rgt-comebac.septoria",
+              "bezeichnung": "Anfälligkeit für Blattseptoria",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.rgt-comebac.gelbrost",
+              "bezeichnung": "Anfälligkeit für Gelbrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.rgt-comebac.braunrost",
+              "bezeichnung": "Anfälligkeit für Braunrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 2
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.rgt-comebac.fusarium",
+              "bezeichnung": "Anfälligkeit für Ährenfusarium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.rgt-comebac.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 9
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bsp.rgt-comebac.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 8
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "naehrstoffe": {
+      "einleitung": "Der N-Bedarfswert der Düngeverordnung gilt für 70 dt/ha Korn. Für Triticale als Ganzpflanzensilage nennt die LfL einen eigenen Wert.",
+      "nBedarf": {
+        "ausgangswert": {
+          "id": "wt.n.bedarf",
+          "thema": "N-Bedarfswert",
+          "werte": [
+            {
+              "id": "wt.n.bedarf.de",
+              "bezeichnung": "Wintertriticale bei 70 dt/ha",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 190
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft",
+              "hinweis": "Ausgangswert bei einem Ertragsniveau von 70 dt/ha – keine Düngeempfehlung."
+            },
+            {
+              "id": "wt.n.bedarf.gps.by",
+              "bezeichnung": "Triticale-GPS bei 350 dt/ha (35 % TM)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 180
+              },
+              "einheit": "kg N/ha",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 9a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Ausgangswert für Ganzpflanzensilage – keine Düngeempfehlung."
+            }
+          ]
+        },
+        "hinweis": "Ausgangswert, keine Düngeempfehlung: Der Düngebedarf ergibt sich erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
+        "zuUndAbschlaege": [
+          {
+            "id": "wt.n.ertrag",
+            "thema": "Abweichendes Ertragsniveau",
+            "werte": [
+              {
+                "id": "wt.n.ertrag.zu",
+                "bezeichnung": "Höchstzuschlag je 10 dt/ha Mehrertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre. Zuschläge über 40 kg N/ha brauchen die Zustimmung der zuständigen Behörde."
+              },
+              {
+                "id": "wt.n.ertrag.ab",
+                "bezeichnung": "Mindestabschlag je 10 dt/ha Minderertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 15
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wt.n.nmin",
+            "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
+            "werte": [
+              {
+                "id": "wt.n.nmin.de",
+                "bezeichnung": "Abschlag",
+                "wert": {
+                  "typ": "text",
+                  "text": "Der im Frühjahr gemessene oder nach Richtwerten angesetzte Nmin-Gehalt wird abgezogen."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wt.n.nmin.by",
+                "bezeichnung": "Probenahmetiefe",
+                "wert": {
+                  "typ": "text",
+                  "text": "Mindestens 60 cm; der Nmin-Wert wird bis 90 cm berechnet."
+                },
+                "einheit": null,
+                "region": "BY",
+                "quelle": "lfl-basisdaten",
+                "fundstelle": "Tabelle 9a",
+                "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+                "stand": "2024-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wt.n.humus",
+            "thema": "Hoher Humusgehalt",
+            "werte": [
+              {
+                "id": "wt.n.humus.de",
+                "bezeichnung": "Mindestabschlag bei mehr als 4 % Humus",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 6",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wt.n.organisch",
+            "thema": "Organische Düngung im Vorjahr",
+            "werte": [
+              {
+                "id": "wt.n.organisch.de",
+                "bezeichnung": "Abschlag für Nachwirkung",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "% des Gesamt-N",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 5",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
+              }
+            ]
+          },
+          {
+            "id": "wt.n.vorfrucht",
+            "thema": "Vorfrucht und Zwischenfrucht (Mindestabschläge)",
+            "werte": [
+              {
+                "id": "wt.n.vorfrucht.gruenland",
+                "bezeichnung": "Grünland, Dauerbrache, Luzerne, Klee, Kleegras, Rotationsbrache mit Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wt.n.vorfrucht.raps",
+                "bezeichnung": "Raps, Körnerleguminosen, Kohlgemüse, Feldgras, Zuckerrüben ohne Blattbergung, Rotationsbrache ohne Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wt.n.vorfrucht.getreide",
+                "bezeichnung": "Getreide, Silo- und Körnermais, Kartoffeln, Gemüse ohne Kohl",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 0
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wt.n.vorfrucht.zwischen",
+                "bezeichnung": "Zwischenfrüchte",
+                "wert": {
+                  "typ": "text",
+                  "text": "Je nach Art und ob die Zwischenfrucht abgefroren ist, gelten eigene Abschläge."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          }
+        ]
+      },
+      "angaben": [
+        {
+          "id": "wt.naehr.herbst",
+          "thema": "Stickstoff im Herbst",
+          "werte": [
+            {
+              "id": "wt.naehr.herbst.de",
+              "bezeichnung": "Herbstdüngung",
+              "wert": {
+                "typ": "text",
+                "text": "Triticale gehört nicht zu den Kulturen, die nach der Ernte der Vorfrucht im Herbst noch Stickstoff erhalten dürfen; die Ausnahmen gelten nur für Zwischenfrüchte, Winterraps, Feldfutter und Wintergerste nach Getreide."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "§ 6 Absatz 8 und 9",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wt.naehr.verteilung",
+          "thema": "Aufteilung der N-Gaben",
+          "werte": [
+            {
+              "id": "wt.naehr.verteilung.gps",
+              "bezeichnung": "GPS-Sortenversuche",
+              "wert": {
+                "typ": "text",
+                "text": "Die N-Menge wird meist in zwei Gaben geteilt; der Schwerpunkt liegt auf der ersten Gabe zu Vegetationsbeginn, um die Bestockung anzuregen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gps-getreide",
+              "fundstelle": "Abschnitt Anbau und Ernte der Sortenversuche",
+              "url": "https://www.lfl.bayern.de/ipz/biogas/081517/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Versuchspraxis für Ganzpflanzensilage. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.naehr.verteilung.korn",
+              "bezeichnung": "Körnernutzung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine Gabenteilung für Triticale zur Körnernutzung gefunden."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-wintertriticale",
+              "fundstelle": "Seite Wintertriticale",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintertriticale/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wt.naehr.n",
+          "thema": "Stickstoff im Erntegut",
+          "werte": [
+            {
+              "id": "wt.naehr.n.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1.65
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Korn mit 86 % Trockenmasse, 12 % Rohprotein."
+            },
+            {
+              "id": "wt.naehr.n.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.5
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wt.naehr.p",
+          "thema": "Phosphat (P₂O₅)",
+          "werte": [
+            {
+              "id": "wt.naehr.p.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.8
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.naehr.p.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.3
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wt.naehr.k",
+          "thema": "Kalium (K₂O)",
+          "werte": [
+            {
+              "id": "wt.naehr.k.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.6
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.naehr.k.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1.7
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wt.naehr.mg",
+          "thema": "Magnesium (MgO)",
+          "werte": [
+            {
+              "id": "wt.naehr.mg.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.2
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.naehr.mg.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.2
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wt.naehr.s",
+          "thema": "Schwefel (S)",
+          "werte": [
+            {
+              "id": "wt.naehr.s.allg",
+              "bezeichnung": "Düngebedarf auf Mangelstandorten",
+              "wert": {
+                "typ": "spanne",
+                "von": 10,
+                "bis": 30
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Abschnitt Schwefel (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft",
+              "hinweis": "Allgemeiner Wert für alle Kulturen, etwa in Höhe der Abfuhr. In Tabelle 16 ist Triticale nicht eigens genannt."
+            },
+            {
+              "id": "wt.naehr.s.pflanze",
+              "bezeichnung": "Ausreichender Gehalt in der Pflanze",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergetreide: mehr als 0,30 % S in der Trockenmasse der ganzen oberirdischen Pflanze zu Schossbeginn bzw. im 1-Knoten-Stadium."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 15 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bbch": {
+      "einleitung": "Entwicklungsstadien nach BBCH-Skala mit den Maßnahmen, die in diesem Stadium anstehen (ohne Pflanzenschutzmittel und Aufwandmengen). Der DWD beobachtet Triticale nicht, daher fehlen die Zeiträume.",
+      "stadien": [
+        {
+          "code": "00–09",
+          "name": "Keimung",
+          "beschreibung": {
+            "id": "wt.bbch.00.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Vom trockenen Korn über Quellung, Keimwurzel und Keimscheide bis zum Auflaufen (BBCH 09): die Keimscheide durchbricht die Bodenoberfläche."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 18",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wt.bbch.00.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Der DWD beobachtet Triticale nicht; eine andere Quelle für Zeiträume wurde nicht gefunden."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Jahresmelder Kulturpflanzen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "massnahmen": [
+            {
+              "id": "wt.bbch.00.saat",
+              "bezeichnung": "Aussaat",
+              "wert": {
+                "typ": "text",
+                "text": "Nicht zu früh, zu dicht und zu tief säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Mehltau und Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "10–19",
+          "name": "Blattentwicklung",
+          "beschreibung": {
+            "id": "wt.bbch.10.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erstes Blatt tritt aus der Keimscheide (BBCH 10); danach je ein entfaltetes Laubblatt pro Stufe bis 9 und mehr Blätter (BBCH 19)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 18",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wt.bbch.10.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Der DWD beobachtet Triticale nicht; eine andere Quelle für Zeiträume wurde nicht gefunden."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Jahresmelder Kulturpflanzen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "massnahmen": [
+            {
+              "id": "wt.bbch.10.zikaden",
+              "bezeichnung": "Verzwergungsviren",
+              "wert": {
+                "typ": "text",
+                "text": "Ein warmer Herbst fördert die Zwergzikaden und damit Infektionen der jungen Saat; Monitoring-Hinweise im Herbst beachten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-wdv",
+              "fundstelle": "Abschnitte Schadbild, Epidemiologie und Bekämpfung",
+              "url": "https://www.lfl.bayern.de/ips/getreide/018686/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.bbch.10.blattlaeuse",
+              "bezeichnung": "Blattläuse im Herbst",
+              "wert": {
+                "typ": "text",
+                "text": "Richtwert für Wintertriticale: 10 % befallene Pflanzen bei Saat bis 15. Oktober, 20 % bei späterer Saat."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "isip-blattlaus",
+              "fundstelle": "Bekämpfungsrichtwerte Winterweizen und Wintertriticale",
+              "url": "https://www.isip.de/isip/ackerbau/getreide/blattlaus",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.bbch.10.fritfliege",
+              "bezeichnung": "Fritfliege",
+              "wert": {
+                "typ": "text",
+                "text": "Eiablage im Herbst an den Blattscheiden vom Keimblatt- bis zum Dreiblattstadium; frühe Herbstsaaten sind besonders gefährdet."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "20–29",
+          "name": "Bestockung",
+          "beschreibung": {
+            "id": "wt.bbch.20.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Vom ersten sichtbaren Bestockungstrieb (BBCH 21) bis zur maximalen Zahl der Bestockungstriebe (BBCH 29)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 19",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wt.bbch.20.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Der DWD beobachtet Triticale nicht; eine andere Quelle für Zeiträume wurde nicht gefunden."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Jahresmelder Kulturpflanzen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "massnahmen": [
+            {
+              "id": "wt.bbch.20.schneeschimmel",
+              "bezeichnung": "Nach der Schneeschmelze",
+              "wert": {
+                "typ": "text",
+                "text": "Auf reihen- oder nesterweise am Boden liegende, weißlich-rötlich überzogene Pflanzen achten (Schneeschimmel)."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.bbch.20.n1",
+              "bezeichnung": "1. N-Gabe",
+              "wert": {
+                "typ": "text",
+                "text": "In den GPS-Sortenversuchen liegt der Schwerpunkt auf der ersten Gabe zu Vegetationsbeginn."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gps-getreide",
+              "fundstelle": "Abschnitt Anbau und Ernte der Sortenversuche",
+              "url": "https://www.lfl.bayern.de/ipz/biogas/081517/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "30–39",
+          "name": "Schossen",
+          "beschreibung": {
+            "id": "wt.bbch.30.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Halme strecken sich (BBCH 30), Knoten werden sichtbar (BBCH 31–33). Mit BBCH 37 erscheint das Fahnenblatt, bei BBCH 39 ist es voll entwickelt."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 19",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wt.bbch.30.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Der DWD beobachtet Triticale nicht; eine andere Quelle für Zeiträume wurde nicht gefunden."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Jahresmelder Kulturpflanzen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "massnahmen": [
+            {
+              "id": "wt.bbch.30.mehltau",
+              "bezeichnung": "Mehltau",
+              "wert": {
+                "typ": "text",
+                "text": "Bei Triticale ist in der Schossphase eine gefährliche Ausbreitung möglich. Kontrollschwelle in Anlehnung an das Weizenmodell Bayern: 60 % Befallshäufigkeit auf den Indikationsblättern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.bbch.30.schwefel",
+              "bezeichnung": "Schwefelversorgung prüfen",
+              "wert": {
+                "typ": "text",
+                "text": "Richtwert für Wintergetreide zu Schossbeginn: mehr als 0,30 % S in der Trockenmasse der ganzen Pflanze."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 15 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bbch.30.halmbruch",
+              "bezeichnung": "Halmbruch",
+              "wert": {
+                "typ": "text",
+                "text": "Nach lange feuchtkühler Frühjahrswitterung auf eng begrenzte Verbräunungen an den Blattscheiden über dem Boden achten; Warndienst beachten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "41–49",
+          "name": "Ährenschwellen",
+          "beschreibung": {
+            "id": "wt.bbch.40.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Blattscheide des Fahnenblattes verlängert sich und schwillt an (BBCH 41–45), öffnet sich (BBCH 47); bei BBCH 49 werden die ersten Grannen sichtbar."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 20",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wt.bbch.40.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Der DWD beobachtet Triticale nicht; eine andere Quelle für Zeiträume wurde nicht gefunden."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Jahresmelder Kulturpflanzen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "massnahmen": []
+        },
+        {
+          "code": "51–59",
+          "name": "Ährenschieben",
+          "beschreibung": {
+            "id": "wt.bbch.50.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Ährenspitze tritt aus der Blattscheide (BBCH 51); bei BBCH 59 ist die Ähre vollständig sichtbar."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 20",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wt.bbch.50.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Der DWD beobachtet Triticale nicht; eine andere Quelle für Zeiträume wurde nicht gefunden."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Jahresmelder Kulturpflanzen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "massnahmen": [
+            {
+              "id": "wt.bbch.50.raine",
+              "bezeichnung": "Feldraine",
+              "wert": {
+                "typ": "text",
+                "text": "Feldraine vor der Getreideblüte mähen, um Mutterkorn-Infektionen von Gräsern zu mindern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "61–69",
+          "name": "Blüte",
+          "beschreibung": {
+            "id": "wt.bbch.60.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erste Staubgefäße sichtbar (BBCH 61), Mitte der Blüte (BBCH 65), Ende der Blüte (BBCH 69)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 21",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wt.bbch.60.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Der DWD beobachtet Triticale nicht; eine andere Quelle für Zeiträume wurde nicht gefunden."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Jahresmelder Kulturpflanzen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "massnahmen": [
+            {
+              "id": "wt.bbch.60.fusarium",
+              "bezeichnung": "Ährenfusarium",
+              "wert": {
+                "typ": "text",
+                "text": "Feucht-warme Witterung zur Blüte, besonders mit Maisstoppeln an der Oberfläche, erhöht das Risiko für Ährenfusarium und Pilzgifte; Warndienst beachten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-triticale-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/049713/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wt.bbch.60.mutterkorn",
+              "bezeichnung": "Mutterkorn",
+              "wert": {
+                "typ": "text",
+                "text": "Während der Blüte auf gelbliche Schleimtropfen an einzelnen Blüten achten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "71–77",
+          "name": "Fruchtentwicklung",
+          "beschreibung": {
+            "id": "wt.bbch.70.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Körner wachsen von wässrigem Inhalt (BBCH 71) zur Milchreife; bei BBCH 75 haben alle Körner ihre endgültige Größe, Inhalt milchig."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 21",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wt.bbch.70.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Der DWD beobachtet Triticale nicht; eine andere Quelle für Zeiträume wurde nicht gefunden."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Jahresmelder Kulturpflanzen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "massnahmen": [
+            {
+              "id": "wt.bbch.70.gps",
+              "bezeichnung": "GPS-Ernte vorbereiten",
+              "wert": {
+                "typ": "text",
+                "text": "Der richtige Silierzeitpunkt liegt je nach Witterung zwischen früher Milchreife und mittlerer Teigreife; in den Wochen davor regelmäßig den Trockensubstanzgehalt bestimmen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gps-getreide",
+              "fundstelle": "Abschnitt Anbau und Ernte der Sortenversuche",
+              "url": "https://www.lfl.bayern.de/ipz/biogas/081517/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "83–89",
+          "name": "Reife",
+          "beschreibung": {
+            "id": "wt.bbch.80.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Teigreife (BBCH 85): Fingernageleindruck geht zurück. Gelbreife (BBCH 87): Eindruck bleibt. Vollreife (BBCH 89): Korn hart."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 22",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wt.bbch.80.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Der DWD beobachtet Triticale nicht; eine andere Quelle für Zeiträume wurde nicht gefunden."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Jahresmelder Kulturpflanzen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "massnahmen": [
+            {
+              "id": "wt.bbch.80.mutterkorn",
+              "bezeichnung": "Mutterkorn trennen",
+              "wert": {
+                "typ": "text",
+                "text": "Stärker befallene Feldränder getrennt ernten und aufbereiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "92–99",
+          "name": "Absterben und Ernte",
+          "beschreibung": {
+            "id": "wt.bbch.90.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Totreife (BBCH 92): Korn lässt sich mit dem Daumennagel nicht mehr eindrücken. BBCH 99 bezeichnet das Erntegut."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 22",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wt.bbch.90.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Der DWD beobachtet Triticale nicht; eine andere Quelle für Zeiträume wurde nicht gefunden."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Jahresmelder Kulturpflanzen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "massnahmen": [
+            {
+              "id": "wt.bbch.90.stoppel",
+              "bezeichnung": "Nach der Ernte",
+              "wert": {
+                "typ": "text",
+                "text": "Stoppeln sorgfältig einarbeiten, die Stoppelrotte beschleunigen und Ausfallgetreide beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Halmbruchkrankheit und Rhynchosporium",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "krankheitenSchaedlinge": {
+      "einleitung": "Erkennung, typischer Zeitraum und vorbeugende Maßnahmen. Aktuelle Befallslage regional bei ISIP und dem Pflanzenschutzdienst prüfen.",
+      "eintraege": [
+        {
+          "id": "mehltau",
+          "name": "Echter Mehltau",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wt.ks.mehltau.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Blumeria graminis"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon ERYSGR",
+            "url": "https://gd.eppo.int/taxon/ERYSGR",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wt.ks.mehltau.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Watteartige weiße Pusteln auf Blattspreiten und -scheiden, später schmutzig bräunliche, abwischbare Beläge mit kleinen schwarzen Fruchtkörpern; befallene Flächen vergilben, stark befallene Blätter sterben ab."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Mehltau",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wt.ks.mehltau.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Bei Triticale gefährliche Ausbreitung vor allem in der Schossphase. Frühe Saat, mastige Bestände mit viel Stickstoff, windgeschützte feuchte Lagen und 15–22 °C ohne Starkregen fördern den Pilz."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Mehltau",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wt.ks.mehltau.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallgetreide sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.mehltau.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.mehltau.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Triticale nicht zu früh säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.mehltau.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Stickstoff bedarfsgerecht in mehreren Gaben düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "gelbrost",
+          "name": "Gelbrost",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wt.ks.gelbrost.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Puccinia striiformis"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PUCCST",
+            "url": "https://gd.eppo.int/taxon/PUCCST",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wt.ks.gelbrost.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Gelb-orange Rostlager ohne deutlichen Hof, streifenförmig zwischen den Blattnerven, später auch auf Blattscheiden, Halmen, Spelzen und Grannen; befallene Teile vergilben erst in Streifen, dann großflächig. Bei Weizen und Triticale häufiger als bei Gerste."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gelbrost",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wt.ks.gelbrost.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Befall im Vorjahr, Übersommerung auf Ausfallgetreide und ein milder Herbst und Winter begünstigen den Start. Feuchtes Frühjahr und feuchter Frühsommer mit 10–15 °C fördern ihn; über 20 °C wird der Pilz gehemmt."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gelbrost",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wt.ks.gelbrost.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausfallgetreide sorgfältig beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelbrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.gelbrost.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Stickstoff bedarfsgerecht düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelbrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "rhynchosporium",
+          "name": "Rhynchosporium-Blattflecken",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wt.ks.rhynchosporium.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Rhynchosporium secalis"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon RHYNSE",
+            "url": "https://gd.eppo.int/taxon/RHYNSE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wt.ks.rhynchosporium.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Schon im Herbst, verstärkt im Frühjahr anfangs wässrig graugrüne, dann fahlgraue, große Flecken ohne dunklen Rand, die zu unregelmäßigen abgestorbenen Flächen zusammenwachsen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wt.ks.rhynchosporium.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Bei Roggen und Triticale vor allem nach längeren feuchtkühlen Abschnitten; 10–20 °C und häufiger Regen. Frühe Saat, flache Stoppelbearbeitung und hohe Intensität fördern den Befall. Spürbare Schäden nur bei Befall der oberen Blätter."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wt.ks.rhynchosporium.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallgetreide sorgfältig einarbeiten, für schnelle Stoppelrotte sorgen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.rhynchosporium.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "halmbruch",
+          "name": "Halmbruchkrankheit",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wt.ks.halmbruch.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Oculimacula yallundae"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PSDCHE",
+            "url": "https://gd.eppo.int/taxon/PSDCHE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wt.ks.halmbruch.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Im zeitigen Frühjahr eng begrenzte Verbräunungen an den Blattscheiden über dem Boden; zur Milchreife unscharf begrenzte Verbräunungen und Vermorschung an der Halmbasis, Notreife (Weißährigkeit) und umbrechende Halme."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Halmbruchkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wt.ks.halmbruch.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Enge Wintergetreidefolgen, feuchte mittlere bis schwere Böden, frühe Saat, dichte üppige Bestände und lange feuchtkühle Abschnitte (4–15 °C) fördern den Befall; über 20 °C im Bestand wird der Pilz gehemmt."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Halmbruchkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wt.ks.halmbruch.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Stoppeln sorgfältig einarbeiten, Stoppelrotte beschleunigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.halmbruch.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Nicht zu früh, zu dicht und zu tief säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.halmbruch.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ungräser in allen Fruchtfolgegliedern bekämpfen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "schneeschimmel",
+          "name": "Schneeschimmel",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wt.ks.schneeschimmel.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Microdochium nivale"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon MONGNI",
+            "url": "https://gd.eppo.int/taxon/MONGNI",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wt.ks.schneeschimmel.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Nach der Schneeschmelze liegen Pflanzen reihen- oder nesterweise am Boden, zuerst weißlich-rötlich überzogen, nach dem Abtrocknen schmutzig weiß. Der Erreger verursacht auch Keimlings-, Halmbasis-, Blatt- und Ährenerkrankungen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Schneeschimmel",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wt.ks.schneeschimmel.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Auswinterungsschäden bei allen Wintergetreidearten, je nach Standort und Winter. Üppige Herbstentwicklung, Stress im Winter (verharschte Schneedecke, Kahlfrost) und lange Schneedecke auf ungefrorenem Boden fördern ihn."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Schneeschimmel",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wt.ks.schneeschimmel.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Alle Getreideernterückstände sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.schneeschimmel.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "In Befallslagen Sommer- statt Wintergetreide."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.schneeschimmel.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Saatgut aus gesund abgereiften, nicht lagernden Beständen, möglichst zertifiziert."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.schneeschimmel.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine zu üppige Herbstentwicklung."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.schneeschimmel.vorbeugung.5",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Quecken und Ungräser bekämpfen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "fusarium",
+          "name": "Ährenfusarium",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wt.ks.fusarium.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Fusarium graminearum (und weitere Fusarium-Arten)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon GIBBZE",
+            "url": "https://gd.eppo.int/taxon/GIBBZE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wt.ks.fusarium.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Einzelne Ährchen taub, mit Schmachtkorn oder unsichtbar befallen; bei Feuchte rosa Sporenschleim, später Schwärzepilze. Taube Ährenteile haben auch andere Ursachen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wt.ks.fusarium.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Ab dem Ährenschieben bei warmer, zeitweise feuchter Witterung; es entstehen Pilzgifte wie DON. Enge Getreide- und Maisfolgen, Stress, kurzstrohige Sorten und starke Halmverkürzung fördern den Befall."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wt.ks.fusarium.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine zu engen Getreide- und Maisfolgen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.fusarium.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.fusarium.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.fusarium.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine zu starke Halmverkürzung, Bestände nicht schwächen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.fusarium.vorbeugung.5",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Rechtzeitig ernten und schnell trocknen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "mutterkorn",
+          "name": "Mutterkorn",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wt.ks.mutterkorn.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Claviceps purpurea"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon CLAVPU",
+            "url": "https://gd.eppo.int/taxon/CLAVPU",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wt.ks.mutterkorn.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Während der Blüte gelbliche Schleimtropfen an einzelnen Blüten, später statt Körnern dunkelviolette, hornartige Mutterkörner mit hartem, weißem Inneren."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Mutterkorn",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wt.ks.mutterkorn.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Sporen von keimenden Mutterkörnern infizieren nur offene Blüten. Lange Blühdauer in lückigen, ungleichen Beständen, frühblühende Gräser und Feldränder fördern den Befall. Kommt außer auf Roggen auch auf Triticale vor."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Mutterkorn",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wt.ks.mutterkorn.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausgefallene Mutterkörner tief einpflügen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.mutterkorn.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Kurze, einheitliche Blüte durch Sortenwahl, Saat und Düngung anstreben."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.mutterkorn.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ungräser bekämpfen und Feldraine vor der Blüte mähen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.mutterkorn.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Befallene Ränder getrennt ernten; mutterkornfreies Saatgut verwenden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "verzwergung",
+          "name": "Verzwergungsviren (Zwergzikade)",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wt.ks.verzwergung.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Psammotettix alienus (Wandersandzirpe), überträgt das Weizenverzwergungsvirus"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PSAMAL",
+            "url": "https://gd.eppo.int/taxon/PSAMAL",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wt.ks.verzwergung.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Verzwergte Pflanzen einzeln, in Nestern, Reihen oder großflächig; Vergilbung, grüne bis gelbe Flecken, verstärkte Bestockung, Ähren bilden sich teils nicht aus, Pflanzen sterben ab."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-wdv",
+            "fundstelle": "Abschnitte Schadbild, Epidemiologie und Bekämpfung",
+            "url": "https://www.lfl.bayern.de/ips/getreide/018686/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wt.ks.verzwergung.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Zikaden infizieren die junge Saat im Herbst oder Frühjahr; ein warmer Herbst fördert ihre Aktivität. Frühe Herbstsaat scheint das Risiko zu erhöhen. Befallen werden vor allem Wintergerste, Winterweizen, Triticale und Hafer. Herbstinfektionen können zum Absterben über Winter führen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-wdv",
+            "fundstelle": "Abschnitte Schadbild, Epidemiologie und Bekämpfung",
+            "url": "https://www.lfl.bayern.de/ips/getreide/018686/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wt.ks.verzwergung.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Aufgelaufenes Ausfallgetreide vernichten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-wdv",
+              "fundstelle": "Abschnitte Schadbild, Epidemiologie und Bekämpfung",
+              "url": "https://www.lfl.bayern.de/ips/getreide/018686/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.verzwergung.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Benachbarte Grasraine im Herbst mähen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-wdv",
+              "fundstelle": "Abschnitte Schadbild, Epidemiologie und Bekämpfung",
+              "url": "https://www.lfl.bayern.de/ips/getreide/018686/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "blattlaeuse",
+          "name": "Blattläuse (Gelbverzwergungsvirus)",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wt.ks.blattlaeuse.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Barley yellow dwarf virus (übertragen von Blattläusen)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon BYDV00",
+            "url": "https://gd.eppo.int/taxon/BYDV00",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wt.ks.blattlaeuse.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Nach Herbstinfektion leuchtend gelbe ältere Blätter von der Spitze her, gestauchte, grasartig stark bestockte Pflanzen, nesterweise und vermehrt am Feldrand. Gelbfärbung kann auch andere Ursachen haben."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wt.ks.blattlaeuse.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Die Pflanzenschutzdienste kontrollieren im Herbst. Richtwert für Wintertriticale: 10 % befallene Pflanzen bei Saat bis 15. Oktober, 20 % bei späterer Saat; die Pflanzen sollten dann möglichst zwei bis drei Blätter haben."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "isip-blattlaus",
+            "fundstelle": "Bekämpfungsrichtwerte Winterweizen und Wintertriticale",
+            "url": "https://www.isip.de/isip/ackerbau/getreide/blattlaus",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wt.ks.blattlaeuse.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausfallgetreide beseitigen und Wegraine während des Blattlausflugs kurz halten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "fritfliege",
+          "name": "Fritfliege",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wt.ks.fritfliege.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Oscinella frit"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon OSCIFR",
+            "url": "https://gd.eppo.int/taxon/OSCIFR",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wt.ks.fritfliege.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Im Herbst und Frühjahr vergilbende Herztriebe bei noch grünen Hüllblättern; an der Triebbasis eine glasig-weiße, beinlose Larve bis 5 mm."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Fritfliege",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wt.ks.fritfliege.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Drei Generationen im Jahr; Eiablage im Herbst vom Keim- bis Dreiblattstadium. Ausfälle in Einzeljahren bei allen Getreidearten; frühe Herbstsaaten sind besonders gefährdet, Massenauftreten nach trocken-warmer Witterung."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Fritfliege",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wt.ks.fritfliege.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergetreide nicht zu früh säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ks.fritfliege.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Das Pflanzenwachstum fördern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "ernteQualitaet": {
+      "einleitung": "Triticale wird als Futtergetreide geerntet oder früher als Ganzpflanzensilage. Bei Körnern zählen vor allem geringe Belastung mit Pilzgiften und Mutterkorn.",
+      "angaben": [
+        {
+          "id": "wt.ernte.zeitpunkt",
+          "thema": "Erntezeitpunkt",
+          "werte": [
+            {
+              "id": "wt.ernte.zeitpunkt.korn",
+              "bezeichnung": "Körnerernte",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Der DWD beobachtet Triticale nicht; keine andere Quelle für den Erntezeitraum gefunden."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaenologie",
+              "fundstelle": "Jahresmelder Kulturpflanzen",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wt.ernte.zeitpunkt.gps",
+              "bezeichnung": "Ganzpflanzensilage",
+              "wert": {
+                "typ": "text",
+                "text": "In den bayerischen GPS-Versuchen meist Mitte bis Ende Juni, in sehr trockenen Jahren schon Anfang Juni. Roggen ist etwa ein bis zwei Wochen vor Triticale erntereif."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gps-getreide",
+              "fundstelle": "Abschnitt Anbau und Ernte der Sortenversuche",
+              "url": "https://www.lfl.bayern.de/ipz/biogas/081517/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wt.ernte.gps",
+          "thema": "Trockensubstanz bei GPS",
+          "werte": [
+            {
+              "id": "wt.ernte.gps.ts",
+              "bezeichnung": "Ziel-TS-Gehalt zur Ernte",
+              "wert": {
+                "typ": "spanne",
+                "von": 28,
+                "bis": 40
+              },
+              "einheit": "% TS",
+              "region": "BY",
+              "quelle": "lfl-gps-getreide",
+              "fundstelle": "Abschnitt Anbau und Ernte der Sortenversuche",
+              "url": "https://www.lfl.bayern.de/ipz/biogas/081517/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Darunter viel Sickersaft und Fehlgärung, darüber schlechte Verdichtung und Nacherwärmung. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wt.ernte.mutterkorn",
+          "thema": "Mutterkorn",
+          "werte": [
+            {
+              "id": "wt.ernte.mutterkorn.by",
+              "bezeichnung": "Höchstwerte",
+              "wert": {
+                "typ": "text",
+                "text": "0,5 g je kg Konsumgetreide und 1 g je kg Futtergetreide."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Wie in der Quelle angegeben; aktuelle Rechtslage bitte prüfen. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wt.ernte.fusarium",
+          "thema": "Pilzgifte",
+          "werte": [
+            {
+              "id": "wt.ernte.fusarium.by",
+              "bezeichnung": "DON",
+              "wert": {
+                "typ": "text",
+                "text": "Fusariumtoxine wie DON verursachen vor allem in der Schweinefütterung Probleme; für Getreide zur Lebensmittelherstellung gelten EU-Grenzwerte."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-triticale-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/049713/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wt.ernte.protein",
+          "thema": "Rohprotein",
+          "werte": [
+            {
+              "id": "wt.ernte.protein.by",
+              "bezeichnung": "Rohprotein im Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 12
+              },
+              "einheit": "% der Trockenmasse",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Durchschnittswert für die Nährstoffbilanz."
+            }
+          ]
+        },
+        {
+          "id": "wt.ernte.merkmale",
+          "thema": "Qualitätsmerkmale der Sortenliste",
+          "werte": [
+            {
+              "id": "wt.ernte.merkmale.de",
+              "bezeichnung": "Beschriebene Merkmale",
+              "wert": {
+                "typ": "text",
+                "text": "Die Sortenliste beschreibt für Triticale Hektolitergewicht und Rohproteingehalt."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintertriticale, S. 102",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wt.ernte.lagerung",
+          "thema": "Lagerfeuchte",
+          "werte": [
+            {
+              "id": "wt.ernte.lagerung.de",
+              "bezeichnung": "Maximale Kornfeuchte für die Lagerung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine Angabe für Triticale gefunden."
+              },
+              "einheit": "%",
+              "region": "BY",
+              "quelle": "lfl-ipz-triticale",
+              "fundstelle": "Seite Triticale",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/022324/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

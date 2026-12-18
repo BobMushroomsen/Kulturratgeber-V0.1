@@ -190,3 +190,26 @@ Mögliche Quellen (nicht freigegeben): Landwirtschaftskammer Niedersachsen, Kart
 - N-Bedarf: DüV und LKSH nennen 130 kg N/ha bei 55 dt/ha; die LfL führt Winterhafer mit demselben Wert. Für Winterhafer gibt es sonst keine eigenen Anbauwerte in der App.
 - Der Blattlaus-Steckbrief der LfL nennt keine eigene Vorbeugung; die beiden Punkte „keine hohen späten N-Gaben“ und „Nützlinge schonen“ sind aus den dort genannten befallsfördernden Umständen abgeleitet. Bitte prüfen, ob das so stehen bleiben soll.
 - EPPO-Code für Septoria des Hafers: PHSPAV (Parastagonospora avenae); bitte den Namen prüfen.
+
+## Wintertriticale – Werte ohne belegte Quelle („Keine Angabe“)
+
+| id | Frage | Status |
+|---|---|---|
+| `wt.standort.boden.de` | Ansprüche an Boden und Klima – keine Triticale-spezifische Quelle gefunden. | offen |
+| `wt.aussaat.saatzeit.dwd` | Beobachtete Saattermine – der DWD beobachtet Triticale nicht. | offen |
+| `wt.aussaat.saatstaerke.de` | Saatstärke (keimfähige Körner/m²) – Quelle gesucht. | offen |
+| `wt.aussaat.saattiefe.de` | Saattiefe – Quelle gesucht. | offen |
+| `wt.naehr.verteilung.korn` | Aufteilung der N-Gaben bei Körnernutzung – Quelle gesucht. | offen |
+| `wt.bbch.00.zeitraum` bis `wt.bbch.90.zeitraum` | Zeiträume aller zehn BBCH-Abschnitte – keine DWD-Beobachtung für Triticale. | offen |
+| `wt.ernte.zeitpunkt.korn` | Zeitraum der Körnerernte – Quelle gesucht. | offen |
+| `wt.ernte.lagerung.de` | Maximale Kornfeuchte für die Lagerung – Quelle gesucht. | offen |
+
+## Wintertriticale – Hinweise zur Prüfung
+
+- Für Triticale gibt es weder bei der LfL noch bei der LKSH ein Anbautechnik-Blatt wie bei Roggen oder Gerste; die LKSH-Datei „Wintertriticale_Anbautechnik.pdf“ liefert eine Fehlerseite. Saatstärke, Saattiefe, Gabenteilung und Lagerfeuchte bleiben daher offen. Mögliche Quellen: LTZ Augustenberg oder andere Landwirtschaftskammern (noch nicht freigegeben bzw. nicht gefunden).
+- Der DWD führt Triticale weder bei den Jahres- noch bei den Sofortmeldern. Die Zeiträume von Roggen oder Weizen habe ich bewusst nicht übernommen.
+- Schwefel: Tabelle 16 des LfL-Leitfadens nennt Triticale nicht. Die App zeigt den allgemeinen Wert für Mangelstandorte (10–30 kg S/ha) und den Wintergetreide-Richtwert aus Tabelle 15. Ob Triticale in die Spalte „mittel“ (wie Weizen und Roggen) gehört, bitte fachlich klären.
+- Braunrost und Blattseptoria stehen in der Sortenliste, haben aber keinen eigenen Steckbrief: Die LfL-Steckbriefe beschreiben Braunrost nur für Roggen bzw. Weizen und Septoria nur für Weizen. Die LfL nennt Gelb- und Braunrost unter den häufigsten Krankheiten bei Triticale-GPS.
+- Die Saatzeit „Ende September bis Anfang Oktober“ und die Gabenteilung stammen aus der Beschreibung der bayerischen GPS-Sortenversuche; sie sind Versuchspraxis, keine Empfehlung.
+- Mutterkorn-Höchstwerte (0,5 g/kg Konsum-, 1 g/kg Futtergetreide) stehen so im LfL-Steckbrief; beim Roggen nennt das Bundessortenamt abweichende Werte. Aktuelle Rechtslage bitte prüfen.
+- EPPO: Für den Triticale-Mehltau ist der allgemeine Code ERYSGR (Blumeria graminis) eingetragen.

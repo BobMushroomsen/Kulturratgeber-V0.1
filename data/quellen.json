@@ -515,5 +515,47 @@
     "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
     "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommerhafer/",
     "art": "Kammer"
+  },
+  {
+    "id": "lfl-ipz-triticale",
+    "titel": "Triticale – Landessortenversuche und Sortenberatung",
+    "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+    "url": "https://www.lfl.bayern.de/ipz/getreide/022324/index.php",
+    "art": "Landesanstalt"
+  },
+  {
+    "id": "lfl-triticale-ueberblick",
+    "titel": "Triticale – Überblick aus der Praxis und den Landessortenversuchen",
+    "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+    "url": "https://www.lfl.bayern.de/ipz/getreide/049713/index.php",
+    "art": "Landesanstalt"
+  },
+  {
+    "id": "lfl-gps-getreide",
+    "titel": "GPS – Winterroggen und Wintertriticale",
+    "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+    "url": "https://www.lfl.bayern.de/ipz/biogas/081517/index.php",
+    "art": "Landesanstalt"
+  },
+  {
+    "id": "lfl-wdv",
+    "titel": "Weizenverzwergungsvirus (WDV)",
+    "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+    "url": "https://www.lfl.bayern.de/ips/getreide/018686/index.php",
+    "art": "Landesanstalt"
+  },
+  {
+    "id": "lksh-wintertriticale",
+    "titel": "Ackerkulturen: Wintertriticale",
+    "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
+    "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintertriticale/",
+    "art": "Kammer"
+  },
+  {
+    "id": "lksh-lsv-triticale-2026",
+    "titel": "Ergebnisse und Sortenempfehlungen LSV Wintertriticale Schleswig-Holstein 2026",
+    "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
+    "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Triticale/Ergebnisse___Sortenempfehlungen_LSV_Wintertriticale_SH_2026.pdf",
+    "art": "Kammer"
   }
 ]
