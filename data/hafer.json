@@ -1,0 +1,3570 @@
+{
+  "id": "hafer",
+  "name": "Hafer",
+  "lateinisch": "Avena sativa",
+  "reihenfolge": 9,
+  "bearbeitung": "in Arbeit",
+  "abschnitte": {
+    "standortFruchtfolge": {
+      "einleitung": "Hafer ist anspruchslos an den Boden, braucht aber Wasser. Er wird fast nur im Frühjahr gesät und gilt in Getreidefruchtfolgen als Gesundungsfrucht.",
+      "angaben": [
+        {
+          "id": "ha.standort.boden",
+          "thema": "Boden und Wasser",
+          "werte": [
+            {
+              "id": "ha.standort.boden.de",
+              "bezeichnung": "Ansprüche",
+              "wert": {
+                "typ": "text",
+                "text": "Geringe Ansprüche an den Boden, für trockene Standorte aber wenig geeignet."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.standort.boden.sh",
+              "bezeichnung": "Ertragssichere Standorte",
+              "wert": {
+                "typ": "text",
+                "text": "Gute Erträge in der Regel ab mehr als 30 Bodenpunkten bei ausreichender Wasserversorgung."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.standort.boden.by",
+              "bezeichnung": "Schälhafer",
+              "wert": {
+                "typ": "text",
+                "text": "Die Qualität für Schälmühlen gelingt am ehesten auf Standorten mit gesicherter Wasserversorgung, ohne große Hitze während der Kornfüllung und bei trockener Abreife."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-hafer-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ha.standort.ph",
+          "thema": "pH-Wert",
+          "werte": [
+            {
+              "id": "ha.standort.ph.sh",
+              "bezeichnung": "Standortoptimaler pH-Wert",
+              "wert": {
+                "typ": "spanne",
+                "von": 6.0,
+                "bis": 7.0
+              },
+              "einheit": "pH",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ha.standort.winter",
+          "thema": "Sommer- oder Winterhafer",
+          "werte": [
+            {
+              "id": "ha.standort.winter.de",
+              "bezeichnung": "Kälteempfindlich",
+              "wert": {
+                "typ": "text",
+                "text": "Wegen seiner geringen Kältetoleranz wird Hafer überwiegend als Sommergetreide angebaut; Winterhafer kommt nur vereinzelt vor."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.standort.winter.by",
+              "bezeichnung": "Winterhafer",
+              "wert": {
+                "typ": "text",
+                "text": "Wird wie Winterweizen im Herbst gesät; die längere Vegetationszeit bringt mehr Ertragspotenzial, der Anbau bleibt wegen nicht immer ausreichender Winterhärte aber riskant."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-hafer-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ha.standort.fruchtfolge",
+          "thema": "Fruchtfolge",
+          "werte": [
+            {
+              "id": "ha.standort.fruchtfolge.sh",
+              "bezeichnung": "Gesundungsfrucht mit Anbaupause",
+              "wert": {
+                "typ": "text",
+                "text": "Hafer unterbricht in Getreidefruchtfolgen die Fußkrankheiten; er selbst braucht aber eine Anbaupause von mehr als vier Jahren."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.standort.fruchtfolge.by.vorfrucht",
+              "bezeichnung": "Vorfruchtwirkung",
+              "wert": {
+                "typ": "text",
+                "text": "Hafer braucht vergleichsweise wenig Dünger und Pflanzenschutz und hat eine gute Vorfruchtwirkung."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-hafer-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.standort.fruchtfolge.by.nematoden",
+              "bezeichnung": "Getreidezystenälchen",
+              "wert": {
+                "typ": "text",
+                "text": "Sommergetreide nur alle fünf bis sechs Jahre anbauen; Hackfrüchte, Ölfrüchte und Hülsenfrüchte senken die Zahl der Nematoden im Boden. Hafer gehört zu den besonders geschädigten Arten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.standort.fruchtfolge.by.fusarium",
+              "bezeichnung": "Fusarium-Befallslagen",
+              "wert": {
+                "typ": "text",
+                "text": "Keine engen Getreide- und Maisfolgen; in Lagen mit alljährlichem Rispenfusarium auf Hafer verzichten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ha.standort.vorfruchtwert",
+          "thema": "N-Abschlag bei der Folgekultur",
+          "werte": [
+            {
+              "id": "ha.standort.vorfruchtwert.duev",
+              "bezeichnung": "Nach Getreide",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 7",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bodenbearbeitung": {
+      "einleitung": "Ernterückstände einarbeiten mindert Blattkrankheiten und Rost. Hafer braucht zur Keimung viel Wasser und ein Saatbett, das zügiges Auflaufen erlaubt.",
+      "angaben": [
+        {
+          "id": "ha.boden.stoppel",
+          "thema": "Stoppelbearbeitung",
+          "werte": [
+            {
+              "id": "ha.boden.stoppel.by",
+              "bezeichnung": "Ernterückstände und Ausfallgetreide",
+              "wert": {
+                "typ": "text",
+                "text": "Haferstroh und Ausfallgetreide sorgfältig einarbeiten; das mindert Septoria-Blattflecken, Kronenrost und Rispenfusarium."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Septoria-Blattflecken, Haferkronenrost und Rispenfusariosen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ha.boden.saat",
+          "thema": "Saatbett",
+          "werte": [
+            {
+              "id": "ha.boden.saat.de",
+              "bezeichnung": "Mindesttemperatur",
+              "wert": {
+                "typ": "text",
+                "text": "Sommergetreide braucht zur Keimung Bodentemperaturen von mindestens 2–4 °C."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.boden.saat.by",
+              "bezeichnung": "Zügiges Auflaufen",
+              "wert": {
+                "typ": "text",
+                "text": "Das Saatbett so vorbereiten, dass die Saat schnell aufläuft; das beugt der Streifenkrankheit vor."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ha.boden.ungras",
+          "thema": "Unkraut und Flughafer",
+          "werte": [
+            {
+              "id": "ha.boden.ungras.sh",
+              "bezeichnung": "Zeitpunkt",
+              "wert": {
+                "typ": "text",
+                "text": "Unkraut und Ungras vom Dreiblattstadium bis zum Ende der Bestockung bekämpfen."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-sommerhafer",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommerhafer/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.boden.ungras.by",
+              "bezeichnung": "Flughafer",
+              "wert": {
+                "typ": "text",
+                "text": "Flughafer in allen Gliedern der Fruchtfolge bekämpfen; er ist Nebenwirt für Septoria, Streifenkrankheit und Kronenrost."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Streifenkrankheit, Septoria-Blattflecken und Haferkronenrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "aussaat": {
+      "einleitung": "Hafer wird so früh gesät, wie der Boden es zulässt, und tiefer als Gerste, weil er zum Keimen viel Wasser braucht. Späte Saat fördert Mehltau, Kronenrost, Flugbrand und die Fritfliege.",
+      "angaben": [
+        {
+          "id": "ha.aussaat.saatzeit",
+          "thema": "Saatzeit",
+          "werte": [
+            {
+              "id": "ha.aussaat.saatzeit.de",
+              "bezeichnung": "Saatzeit",
+              "wert": {
+                "typ": "text",
+                "text": "Sommergetreide wird im phänologischen Erstfrühling gedrillt."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.aussaat.saatzeit.sh",
+              "bezeichnung": "Optimaler Saattermin",
+              "wert": {
+                "typ": "text",
+                "text": "Zu Vegetationsbeginn; als spätere Saat gilt Ende März bis Anfang April."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.aussaat.saatzeit.dwd",
+              "bezeichnung": "Beobachtete Bestellung (DWD-Meldungen 2015–2024)",
+              "wert": {
+                "typ": "text",
+                "text": "Median 27. März; die mittlere Hälfte der Meldungen lag zwischen 19. März und 5. April."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-ha",
+              "fundstelle": "Jahresmelder Hafer, Phase Bestellung (BBCH 00)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft",
+              "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
+            },
+            {
+              "id": "ha.aussaat.saatzeit.by",
+              "bezeichnung": "Früh säen",
+              "wert": {
+                "typ": "text",
+                "text": "Frühe Saat beugt Kronenrost, Flugbrand und Mehltau vor."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Haferkronenrost, Haferflugbrand und Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.aussaat.saatzeit.by.streifen",
+              "bezeichnung": "Aber nicht in kalten, trockenen Boden",
+              "wert": {
+                "typ": "text",
+                "text": "Frühe Saat in kalten, trockenen Boden fördert den Keimlingsbefall mit der Streifenkrankheit."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ha.aussaat.saatstaerke",
+          "thema": "Saatstärke",
+          "werte": [
+            {
+              "id": "ha.aussaat.saatstaerke.optimal",
+              "bezeichnung": "Saat zu Vegetationsbeginn",
+              "wert": {
+                "typ": "spanne",
+                "von": 280,
+                "bis": 320
+              },
+              "einheit": "keimfähige Körner/m²",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.aussaat.saatstaerke.spaet",
+              "bezeichnung": "Spätere Saat (Ende März bis Anfang April)",
+              "wert": {
+                "typ": "spanne",
+                "von": 350,
+                "bis": 380
+              },
+              "einheit": "keimfähige Körner/m²",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.aussaat.saatmenge",
+              "bezeichnung": "Saatmenge berechnen",
+              "wert": {
+                "typ": "text",
+                "text": "Saatmenge (kg/ha) = keimfähige Körner je m² × Tausendkornmasse × 100 ÷ (Keimfähigkeit in % × Feldaufgang in %)."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ha.aussaat.saattiefe",
+          "thema": "Saattiefe",
+          "werte": [
+            {
+              "id": "ha.aussaat.saattiefe.sh",
+              "bezeichnung": "Ablagetiefe",
+              "wert": {
+                "typ": "spanne",
+                "von": 3,
+                "bis": 5
+              },
+              "einheit": "cm",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Begründet mit dem hohen Wasserbedarf zur Keimung."
+            },
+            {
+              "id": "ha.aussaat.saattiefe.by",
+              "bezeichnung": "Streifenkrankheit",
+              "wert": {
+                "typ": "text",
+                "text": "Flache Saat fördert zügiges Auflaufen und beugt der Streifenkrankheit vor."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Steht neben der Tiefenangabe der Kammer; beide Ziele (Keimwasser, schneller Aufgang) gegeneinander abwägen. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ha.aussaat.saatgut",
+          "thema": "Saatgut",
+          "werte": [
+            {
+              "id": "ha.aussaat.saatgut.sh",
+              "bezeichnung": "Ziel der Beizung",
+              "wert": {
+                "typ": "text",
+                "text": "Gegen Haferflugbrand."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.aussaat.saatgut.by",
+              "bezeichnung": "Gesundes Saatgut",
+              "wert": {
+                "typ": "text",
+                "text": "Zertifiziertes Saatgut verwenden; beim Nachbau nicht aus flugbrand- oder septoriabefallenen Beständen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Haferflugbrand und Septoria-Blattflecken",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ],
+      "sortenkriterien": [
+        {
+          "id": "ha.sorte.kriterien",
+          "thema": "Wichtige Merkmale",
+          "werte": [
+            {
+              "id": "ha.sorte.kriterien.by",
+              "bezeichnung": "Mehr als nur Ertrag",
+              "wert": {
+                "typ": "text",
+                "text": "Neben dem Kornertrag zählen Standfestigkeit, Neigung zu Halmknicken und gleichzeitige Reife von Korn und Stroh; feuchtes Stroh verzögert die Ernte. Für den Verkauf geben Sorten mit hohem Hektolitergewicht mehr Sicherheit."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-hafer-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.sorte.kriterien.by.lsv",
+              "bezeichnung": "Landessortenversuche",
+              "wert": {
+                "typ": "text",
+                "text": "Auf hohe, stabile Erträge, Standfestigkeit und Strohstabilität achten; für die Vermarktung zählt das Hektolitergewicht."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ipz-hafer",
+              "fundstelle": "Einleitung",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/022912/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ha.sorte.krankheit",
+          "thema": "Bedeutung der Krankheitsresistenz",
+          "werte": [
+            {
+              "id": "ha.sorte.krankheit.by",
+              "bezeichnung": "Bayern",
+              "wert": {
+                "typ": "text",
+                "text": "Krankheiten treten bei Hafer kaum nennenswert auf, Mehltau ist normalerweise kein Problem; Resistenzen spielen daher eine untergeordnete Rolle."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-hafer-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.sorte.krankheit.sh",
+              "bezeichnung": "Schleswig-Holstein",
+              "wert": {
+                "typ": "text",
+                "text": "Unter den Pilzkrankheiten hat besonders der Mehltau eine größere Bedeutung; vereinzelt tritt Kronenrost auf."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-sommerhafer",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommerhafer/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ha.sorte.spelzen",
+          "thema": "Spelzenfarbe",
+          "werte": [
+            {
+              "id": "ha.sorte.spelzen.by",
+              "bezeichnung": "Gelb-, Weiß- und Schwarzhafer",
+              "wert": {
+                "typ": "text",
+                "text": "Fast alle neuen Sorten sind Gelbhafer. Schwarzhafer ist bei Pferdehaltern beliebt, bringt etwas weniger Ertrag und wird von Schälmühlen nicht abgenommen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-hafer-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ha.sorte.stufen",
+          "thema": "Ertragsnoten lesen",
+          "werte": [
+            {
+              "id": "ha.sorte.stufen.de",
+              "bezeichnung": "Behandlungsstufen",
+              "wert": {
+                "typ": "text",
+                "text": "Stufe 1 ist der Anbau ohne Fungizid und Wachstumsregler, Stufe 2 der praxisübliche Anbau."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen, Prüfmethodik (S. 20)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ],
+      "beispielsortenHinweis": "Beispiele aus der Beschreibenden Sortenliste 2026 (Sommerhafer, Gelbhafer) – keine Sortenempfehlung. Noten 1–9: bei Lager, Halmknicken und Mehltau sind niedrige Noten günstig, bei Kornertrag und Hektolitergewicht hohe; Reife 1 = sehr früh; Spelzenanteil 1 = sehr niedrig.",
+      "beispielsorten": [
+        {
+          "name": "Apollon",
+          "merkmale": [
+            {
+              "id": "ha.bsp.apollon.reife",
+              "bezeichnung": "Reife (früh bis spät)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.apollon.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.apollon.halmknicken",
+              "bezeichnung": "Neigung zu Halmknicken",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.apollon.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.apollon.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.apollon.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.apollon.hl",
+              "bezeichnung": "Hektolitergewicht",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.apollon.spelzen",
+              "bezeichnung": "Spelzenanteil",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Caledon",
+          "merkmale": [
+            {
+              "id": "ha.bsp.caledon.reife",
+              "bezeichnung": "Reife (früh bis spät)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.caledon.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.caledon.halmknicken",
+              "bezeichnung": "Neigung zu Halmknicken",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.caledon.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.caledon.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.caledon.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.caledon.hl",
+              "bezeichnung": "Hektolitergewicht",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.caledon.spelzen",
+              "bezeichnung": "Spelzenanteil",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Karl",
+          "merkmale": [
+            {
+              "id": "ha.bsp.karl.reife",
+              "bezeichnung": "Reife (früh bis spät)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.karl.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.karl.halmknicken",
+              "bezeichnung": "Neigung zu Halmknicken",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.karl.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.karl.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.karl.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.karl.hl",
+              "bezeichnung": "Hektolitergewicht",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.karl.spelzen",
+              "bezeichnung": "Spelzenanteil",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Lion",
+          "merkmale": [
+            {
+              "id": "ha.bsp.lion.reife",
+              "bezeichnung": "Reife (früh bis spät)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.lion.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.lion.halmknicken",
+              "bezeichnung": "Neigung zu Halmknicken",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.lion.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.lion.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.lion.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.lion.hl",
+              "bezeichnung": "Hektolitergewicht",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bsp.lion.spelzen",
+              "bezeichnung": "Spelzenanteil",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "naehrstoffe": {
+      "einleitung": "Der N-Bedarfswert der Düngeverordnung gilt für 55 dt/ha. Hafer braucht vergleichsweise wenig Dünger; zu viel Stickstoff fördert Lager und Kronenrost. Sommergetreide hat einen geringen Schwefelbedarf.",
+      "nBedarf": {
+        "ausgangswert": {
+          "id": "ha.n.bedarf",
+          "thema": "N-Bedarfswert",
+          "werte": [
+            {
+              "id": "ha.n.bedarf.de",
+              "bezeichnung": "Hafer bei 55 dt/ha",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 130
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft",
+              "hinweis": "Ausgangswert bei einem Ertragsniveau von 55 dt/ha – keine Düngeempfehlung."
+            },
+            {
+              "id": "ha.n.bedarf.winter.by",
+              "bezeichnung": "Winterhafer",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 130
+              },
+              "einheit": "kg N/ha",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 9a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Eigene Zeile der LfL-Basisdaten; gleicher Wert wie Sommerhafer. Ausgangswert, keine Düngeempfehlung."
+            }
+          ]
+        },
+        "hinweis": "Ausgangswert, keine Düngeempfehlung: Der Düngebedarf ergibt sich erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
+        "zuUndAbschlaege": [
+          {
+            "id": "ha.n.ertrag",
+            "thema": "Abweichendes Ertragsniveau",
+            "werte": [
+              {
+                "id": "ha.n.ertrag.zu",
+                "bezeichnung": "Höchstzuschlag je 10 dt/ha Mehrertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre. Zuschläge über 40 kg N/ha brauchen die Zustimmung der zuständigen Behörde."
+              },
+              {
+                "id": "ha.n.ertrag.ab",
+                "bezeichnung": "Mindestabschlag je 10 dt/ha Minderertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 15
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "ha.n.nmin",
+            "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
+            "werte": [
+              {
+                "id": "ha.n.nmin.de",
+                "bezeichnung": "Abschlag",
+                "wert": {
+                  "typ": "text",
+                  "text": "Der im Frühjahr gemessene oder nach Richtwerten angesetzte Nmin-Gehalt wird abgezogen."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "ha.n.nmin.by",
+                "bezeichnung": "Probenahmetiefe",
+                "wert": {
+                  "typ": "text",
+                  "text": "Mindestens 60 cm; anders als beim Wintergetreide wird der Nmin-Wert beim Sommerhafer nicht bis 90 cm hochgerechnet."
+                },
+                "einheit": null,
+                "region": "BY",
+                "quelle": "lfl-basisdaten",
+                "fundstelle": "Tabelle 9a",
+                "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+                "stand": "2024-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "ha.n.humus",
+            "thema": "Hoher Humusgehalt",
+            "werte": [
+              {
+                "id": "ha.n.humus.de",
+                "bezeichnung": "Mindestabschlag bei mehr als 4 % Humus",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 6",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "ha.n.organisch",
+            "thema": "Organische Düngung im Vorjahr",
+            "werte": [
+              {
+                "id": "ha.n.organisch.de",
+                "bezeichnung": "Abschlag für Nachwirkung",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "% des Gesamt-N",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 5",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
+              }
+            ]
+          },
+          {
+            "id": "ha.n.vorfrucht",
+            "thema": "Vorfrucht und Zwischenfrucht (Mindestabschläge)",
+            "werte": [
+              {
+                "id": "ha.n.vorfrucht.gruenland",
+                "bezeichnung": "Grünland, Dauerbrache, Luzerne, Klee, Kleegras, Rotationsbrache mit Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "ha.n.vorfrucht.raps",
+                "bezeichnung": "Raps, Körnerleguminosen, Kohlgemüse, Feldgras, Zuckerrüben ohne Blattbergung, Rotationsbrache ohne Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "ha.n.vorfrucht.getreide",
+                "bezeichnung": "Getreide, Silo- und Körnermais, Kartoffeln, Gemüse ohne Kohl",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 0
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "ha.n.vorfrucht.zwischen",
+                "bezeichnung": "Zwischenfrüchte",
+                "wert": {
+                  "typ": "text",
+                  "text": "Je nach Art und ob die Zwischenfrucht abgefroren ist, gelten eigene Abschläge."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          }
+        ]
+      },
+      "angaben": [
+        {
+          "id": "ha.naehr.verteilung",
+          "thema": "Aufteilung der N-Gaben",
+          "werte": [
+            {
+              "id": "ha.naehr.verteilung.sh",
+              "bezeichnung": "Gabenteilung",
+              "wert": {
+                "typ": "text",
+                "text": "1. Gabe zur Saat bzw. zu Vegetationsbeginn 70–80 %, 2. Gabe zum Schossen (BBCH 30–32) 20–30 % der Gesamtmenge."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Den aktuellen Vegetationsverlauf beachten."
+            },
+            {
+              "id": "ha.naehr.verteilung.by",
+              "bezeichnung": "Nicht überdüngen",
+              "wert": {
+                "typ": "text",
+                "text": "Überhöhte Stickstoffdüngung fördert Kronenrost; ausgewogen düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Haferkronenrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ha.naehr.n",
+          "thema": "Stickstoff im Erntegut",
+          "werte": [
+            {
+              "id": "ha.naehr.n.korn",
+              "bezeichnung": "Korn, Sommerhafer",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1.51
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Korn mit 86 % Trockenmasse, 11 % Rohprotein."
+            },
+            {
+              "id": "ha.naehr.n.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.5
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ha.naehr.p",
+          "thema": "Phosphat (P₂O₅)",
+          "werte": [
+            {
+              "id": "ha.naehr.p.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.8
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.naehr.p.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.3
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.naehr.p.sh",
+              "bezeichnung": "Beispiel Schleswig-Holstein",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 40
+              },
+              "einheit": "kg P₂O₅/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Beispiel für Bodengruppe 2 (Sl2), Gehaltsklasse C, 60 dt/ha. Der eigene Bedarf richtet sich nach DüV, Bodenanalyse und Ertrag; bei mehr als 25 mg P₂O₅/100 g Boden nur in Höhe der Abfuhr."
+            }
+          ]
+        },
+        {
+          "id": "ha.naehr.k",
+          "thema": "Kalium (K₂O)",
+          "werte": [
+            {
+              "id": "ha.naehr.k.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.6
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.naehr.k.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1.7
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.naehr.k.sh",
+              "bezeichnung": "Beispiel Schleswig-Holstein",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 110
+              },
+              "einheit": "kg K₂O/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Gleiches Beispiel wie beim Phosphat."
+            }
+          ]
+        },
+        {
+          "id": "ha.naehr.mg",
+          "thema": "Magnesium (MgO)",
+          "werte": [
+            {
+              "id": "ha.naehr.mg.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.2
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.naehr.mg.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.2
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.naehr.mg.sh",
+              "bezeichnung": "Beispiel Schleswig-Holstein",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 30
+              },
+              "einheit": "kg MgO/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "Gleiches Beispiel wie beim Phosphat."
+            }
+          ]
+        },
+        {
+          "id": "ha.naehr.s",
+          "thema": "Schwefel (S)",
+          "werte": [
+            {
+              "id": "ha.naehr.s.leicht",
+              "bezeichnung": "Düngebedarf, leichte Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 10,
+                "bis": 20
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft",
+              "hinweis": "Sommergetreide gehört zu den Kulturen mit geringem Schwefelbedarf."
+            },
+            {
+              "id": "ha.naehr.s.mittel",
+              "bezeichnung": "Düngebedarf, mittlere Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 0,
+                "bis": 10
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.naehr.s.schwer",
+              "bezeichnung": "Düngebedarf, schwere Böden",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.naehr.s.sh",
+              "bezeichnung": "Beispiel Schleswig-Holstein",
+              "wert": {
+                "typ": "spanne",
+                "von": 10,
+                "bis": 20
+              },
+              "einheit": "kg SO₄/ha",
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft",
+              "hinweis": "In der Quelle als „SO4“ angegeben; die Einheit weicht von der LfL-Angabe in kg S ab."
+            }
+          ]
+        }
+      ]
+    },
+    "bbch": {
+      "einleitung": "Entwicklungsstadien nach BBCH-Skala mit beobachtetem Zeitraum (DWD) und den Maßnahmen, die in diesem Stadium anstehen (ohne Pflanzenschutzmittel und Aufwandmengen).",
+      "stadien": [
+        {
+          "code": "00–09",
+          "name": "Keimung",
+          "beschreibung": {
+            "id": "ha.bbch.00.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Vom trockenen Korn über Quellung, Keimwurzel und Keimscheide bis zum Auflaufen (BBCH 09): die Keimscheide durchbricht die Bodenoberfläche."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 18",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ha.bbch.00.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Bestellung",
+            "wert": {
+              "typ": "text",
+              "text": "Bestellung (BBCH 00): Median 27.03.; mittlere Hälfte der Meldungen 19.03.–05.04.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ha",
+            "fundstelle": "Jahresmelder Hafer, Phase Bestellung",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "ha.bbch.00.saat",
+              "bezeichnung": "Aussaat",
+              "wert": {
+                "typ": "text",
+                "text": "Zu Vegetationsbeginn mit 280–320 keimfähigen Körnern/m² in 3–5 cm Tiefe; spätere Saat mit 350–380 Körnern/m²."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bbch.00.n1",
+              "bezeichnung": "1. N-Gabe",
+              "wert": {
+                "typ": "text",
+                "text": "Zur Saat bzw. zu Vegetationsbeginn 70–80 % der geplanten N-Menge."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "10–19",
+          "name": "Blattentwicklung",
+          "beschreibung": {
+            "id": "ha.bbch.10.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erstes Blatt tritt aus der Keimscheide (BBCH 10); danach je ein entfaltetes Laubblatt pro Stufe bis 9 und mehr Blätter (BBCH 19)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 18",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ha.bbch.10.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Auflaufen",
+            "wert": {
+              "typ": "text",
+              "text": "Auflaufen (BBCH 10): Median 12.04.; mittlere Hälfte der Meldungen 06.04.–19.04.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ha",
+            "fundstelle": "Jahresmelder Hafer, Phase Auflaufen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "ha.bbch.10.erkennen",
+              "bezeichnung": "Hafer erkennen",
+              "wert": {
+                "typ": "text",
+                "text": "Hafer lässt sich gleich nach dem Auflaufen an den rechts gedrehten Blättern erkennen; die anderen Getreidearten drehen links."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Phasenbeschreibung Getreide (S. 94)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bbch.10.unkraut",
+              "bezeichnung": "Unkraut und Ungras",
+              "wert": {
+                "typ": "text",
+                "text": "Bekämpfung ab dem Dreiblattstadium bis zum Ende der Bestockung."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-sommerhafer",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommerhafer/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.bbch.10.fritfliege",
+              "bezeichnung": "Fritfliege",
+              "wert": {
+                "typ": "text",
+                "text": "Eiablage im Frühjahr an den Blattscheiden vom Keimblatt- bis zum Dreiblattstadium; spät gesäter Hafer ist besonders gefährdet."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "20–29",
+          "name": "Bestockung",
+          "beschreibung": {
+            "id": "ha.bbch.20.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Vom ersten sichtbaren Bestockungstrieb (BBCH 21) bis zur maximalen Zahl der Bestockungstriebe (BBCH 29)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 19",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ha.bbch.20.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Für die Bestockung gibt es keine eigene DWD-Phase."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ha",
+            "fundstelle": "Jahresmelder Hafer",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ha.bbch.20.laeuse",
+              "bezeichnung": "Blattläuse kontrollieren",
+              "wert": {
+                "typ": "text",
+                "text": "Bestände häufig auf Blattläuse kontrollieren; sie übertragen die Haferröte."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bbch.20.haferroete",
+              "bezeichnung": "Haferröte erkennen",
+              "wert": {
+                "typ": "text",
+                "text": "Das von Blattläusen übertragene Gelbverzwergungsvirus färbt die Haferblätter rötlich."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-sommerhafer",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommerhafer/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "30–39",
+          "name": "Schossen",
+          "beschreibung": {
+            "id": "ha.bbch.30.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Halme strecken sich (BBCH 30), Knoten werden sichtbar (BBCH 31–33). Mit BBCH 37 erscheint das Fahnenblatt, bei BBCH 39 ist es voll entwickelt."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 19",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ha.bbch.30.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Schossen",
+            "wert": {
+              "typ": "text",
+              "text": "Schossen (BBCH 31): Median 15.05.; mittlere Hälfte der Meldungen 08.05.–22.05.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ha",
+            "fundstelle": "Jahresmelder Hafer, Phase Schossen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "ha.bbch.30.n2",
+              "bezeichnung": "2. N-Gabe",
+              "wert": {
+                "typ": "text",
+                "text": "Zum Schossen (BBCH 30–32) 20–30 % der geplanten N-Menge."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bbch.30.mehltau",
+              "bezeichnung": "Mehltau beobachten",
+              "wert": {
+                "typ": "text",
+                "text": "Auf weiße, watteartige Pusteln an Blattspreiten und -scheiden achten; warme Witterung (15–22 °C) ohne Starkregen fördert den Pilz."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "41–49",
+          "name": "Rispenschwellen",
+          "beschreibung": {
+            "id": "ha.bbch.40.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Blattscheide des Fahnenblattes verlängert sich und schwillt an (BBCH 41–45) und öffnet sich (BBCH 47)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 20",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ha.bbch.40.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Für dieses Stadium gibt es keine eigene DWD-Phase."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ha",
+            "fundstelle": "Jahresmelder Hafer",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ha.bbch.40.kronenrost",
+              "bezeichnung": "Kronenrost",
+              "wert": {
+                "typ": "text",
+                "text": "Kronenrost braucht Wärme und tritt erst später im Jahr auf; auf leuchtend orangerote, pulvrige Rostlager achten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Haferkronenrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "51–59",
+          "name": "Rispenschieben",
+          "beschreibung": {
+            "id": "ha.bbch.50.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Spitze der Rispe tritt aus der Blattscheide (BBCH 51); bei BBCH 59 ist die Rispe vollständig sichtbar."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 20",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ha.bbch.50.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Rispenschieben",
+            "wert": {
+              "typ": "text",
+              "text": "Rispenschieben (BBCH 51): Median 09.06.; mittlere Hälfte der Meldungen 04.06.–15.06.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ha",
+            "fundstelle": "Jahresmelder Hafer, Phase Rispenschieben",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "ha.bbch.50.haehnchen",
+              "bezeichnung": "Getreidehähnchen",
+              "wert": {
+                "typ": "text",
+                "text": "Schwelle bei Hafer: 0,75–1,5 Eier oder Larven je Fahnenblatt."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreidehähnchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.bbch.50.flugbrand",
+              "bezeichnung": "Flugbrand",
+              "wert": {
+                "typ": "text",
+                "text": "Nach dem Rispenschieben auf schwarze, verstäubende Sporenmassen zwischen den Spelzen achten; solche Bestände nicht für den Nachbau verwenden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Haferflugbrand",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.bbch.50.septoria",
+              "bezeichnung": "Septoria und Streifenkrankheit",
+              "wert": {
+                "typ": "text",
+                "text": "Nach dem Rispenschieben auf rotbraune Blattflecken an den oberen Blättern achten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Streifenkrankheit und Septoria-Blattflecken",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "61–69",
+          "name": "Blüte",
+          "beschreibung": {
+            "id": "ha.bbch.60.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erste Staubgefäße sichtbar (BBCH 61), Mitte der Blüte (BBCH 65), Ende der Blüte (BBCH 69)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 21",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ha.bbch.60.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Die Blüte meldet der DWD nur beim Winterroggen."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ha",
+            "fundstelle": "Jahresmelder Hafer",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ha.bbch.60.selbst",
+              "bezeichnung": "Selbstbefruchter",
+              "wert": {
+                "typ": "text",
+                "text": "Hafer befruchtet sich überwiegend selbst; die Blüte hängt daher wenig von der Witterung ab."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "71–77",
+          "name": "Fruchtentwicklung",
+          "beschreibung": {
+            "id": "ha.bbch.70.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Körner wachsen von wässrigem Inhalt (BBCH 71) zur Milchreife; bei BBCH 75 haben alle Körner ihre endgültige Größe, Inhalt milchig."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 21",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ha.bbch.70.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Milchreife",
+            "wert": {
+              "typ": "text",
+              "text": "Milchreife (BBCH 75): Median 02.07.; mittlere Hälfte der Meldungen 25.06.–09.07.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ha",
+            "fundstelle": "Jahresmelder Hafer, Phase Milchreife",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "ha.bbch.70.reife",
+              "bezeichnung": "Reife ansprechen",
+              "wert": {
+                "typ": "text",
+                "text": "Hafer reift in Bestand und Rispe ungleichmäßig; zur Bestimmung die am weitesten entwickelten Körner in der Rispenmitte ansehen."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Phasenbeschreibung Getreide (S. 96)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ha.bbch.70.zystenaelchen",
+              "bezeichnung": "Zystenälchen kontrollieren",
+              "wert": {
+                "typ": "text",
+                "text": "Ab Mitte Juni an kümmernden Pflanzen die Wurzeln auf weiße bis braune, zitronenförmige Zysten prüfen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "83–89",
+          "name": "Reife",
+          "beschreibung": {
+            "id": "ha.bbch.80.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Teigreife (BBCH 85): Fingernageleindruck geht zurück. Gelbreife (BBCH 87): Eindruck bleibt. Vollreife (BBCH 89): Korn hart."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 22",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ha.bbch.80.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Gelbreife",
+            "wert": {
+              "typ": "text",
+              "text": "Gelbreife (BBCH 87): Median 18.07.; mittlere Hälfte der Meldungen 11.07.–25.07.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ha",
+            "fundstelle": "Jahresmelder Hafer, Phase Gelbreife",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "ha.bbch.80.ernte",
+              "bezeichnung": "Ernte vorbereiten",
+              "wert": {
+                "typ": "text",
+                "text": "Lager vermeiden und rechtzeitig ernten; die Kornfeuchte rasch auf höchstens 14 % bringen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-hafer-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "92–99",
+          "name": "Absterben und Ernte",
+          "beschreibung": {
+            "id": "ha.bbch.90.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Totreife (BBCH 92): Korn lässt sich mit dem Daumennagel nicht mehr eindrücken. BBCH 99 bezeichnet das Erntegut."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 22",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ha.bbch.90.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Ernte",
+            "wert": {
+              "typ": "text",
+              "text": "Ernte: Median 05.08.; mittlere Hälfte der Meldungen 28.07.–13.08.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-ha",
+            "fundstelle": "Jahresmelder Hafer, Phase Ernte",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "ha.bbch.90.stoppel",
+              "bezeichnung": "Nach der Ernte",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallhafer einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Septoria-Blattflecken und Haferkronenrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "krankheitenSchaedlinge": {
+      "einleitung": "Erkennung, typischer Zeitraum und vorbeugende Maßnahmen. Aktuelle Befallslage regional bei ISIP und dem Pflanzenschutzdienst prüfen.",
+      "eintraege": [
+        {
+          "id": "mehltau",
+          "name": "Echter Mehltau",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ha.ks.mehltau.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Blumeria graminis f. sp. avenae"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon ERYSGA",
+            "url": "https://gd.eppo.int/taxon/ERYSGA",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ha.ks.mehltau.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Watteartige weiße Pusteln auf Blattspreiten und -scheiden, später schmutzig bräunliche, abwischbare Beläge mit kleinen schwarzen Fruchtkörpern; befallene Flächen vergilben."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Mehltau",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ha.ks.mehltau.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Beim Hafer vor allem Befall der Blätter. Der Pilz überwintert auf Glatthafer; späte Saat, mastige Bestände, windgeschützte feuchte Lagen und 15–22 °C ohne Starkregen fördern ihn. Zur wirtschaftlichen Bedeutung beim Hafer gibt es wenig Erfahrung."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Mehltau",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ha.ks.mehltau.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallgetreide sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.mehltau.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Hafer früh säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.mehltau.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.mehltau.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Stickstoff bedarfsgerecht in mehreren Gaben düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "kronenrost",
+          "name": "Haferkronenrost",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ha.ks.kronenrost.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Puccinia coronata"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PUCCCO",
+            "url": "https://gd.eppo.int/taxon/PUCCCO",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ha.ks.kronenrost.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Rundliche bis ovale Rostlager mit pulvrigem, leuchtend orangerotem Inhalt auf Blattspreiten und -scheiden; später ringförmig darum schwarze, von der Blatthaut bedeckte Lager. Starker Befall führt zur Notreife."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Haferkronenrost",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ha.ks.kronenrost.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Braucht Wärme und tritt erst später im Jahr auf; rasche Vermehrung bei 15–25 °C und kurzer Blattnässe, etwa Tau. Zwischenwirt ist der Kreuzdorn. Gefährdet sind spät reifende Bestände; überhöhte N-Düngung fördert den Befall."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Haferkronenrost",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ha.ks.kronenrost.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "In Befallslagen weniger anfällige, frühreife Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Haferkronenrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.kronenrost.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Hafer früh säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Haferkronenrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.kronenrost.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausgewogen mit Stickstoff düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Haferkronenrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.kronenrost.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallgetreide einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Haferkronenrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.kronenrost.vorbeugung.5",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Flughafer bekämpfen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Haferkronenrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.kronenrost.vorbeugung.6",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "In Feldnähe keinen Kreuzdorn neu pflanzen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Haferkronenrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "streifen",
+          "name": "Streifenkrankheit des Hafers",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ha.ks.streifen.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Pyrenophora avenae (Drechslera avenae)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PYRNAV",
+            "url": "https://gd.eppo.int/taxon/PYRNAV",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ha.ks.streifen.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Stark befallene Keimlinge sterben vor dem Auflaufen. Später ist das älteste Blatt vom Grund her streifig verfärbt, die folgenden Blätter zeigen längliche, violettrote Flecken mit hellem Zentrum; Pflanzen bleiben zurück. Nach dem Rispenschieben langgestreckte rotbraune Flecken zwischen den Blattadern."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ha.ks.streifen.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Wird mit dem Saatgut übertragen. Frühe Saat in kalten, trockenen Boden fördert den Keimlingsbefall; später breitet sich der Pilz bei Wärme und Feuchte aus. Spätere Blattflecken haben meist keine wirtschaftliche Bedeutung."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ha.ks.streifen.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Gesundes Saatgut verwenden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.streifen.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Saatbett für zügiges Auflaufen vorbereiten, flach säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.streifen.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Flughafer in allen Fruchtfolgegliedern bekämpfen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "septoria",
+          "name": "Septoria-Blattflecken des Hafers",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ha.ks.septoria.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Parastagonospora avenae (Septoria avenae)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PHSPAV",
+            "url": "https://gd.eppo.int/taxon/PHSPAV",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ha.ks.septoria.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Zuerst kleine, rotviolette, meist spindelförmige Flecken, daraus unregelmäßige rotbraune bis braungraue Flecken, auch auf Blattscheiden und Halm. Bei Feuchte dunkle Fruchtkörper mit rosa Sporenschleim. An verbräunten Stellen knickt der Halm vor der Reife um („Hoher Halmbruch“)."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Septoria-Blattfleckenkrankheit des Hafers",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ha.ks.septoria.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "In einzelnen feuchtkühlen Jahren und Lagen gefährlich; regenreiche, kühle Sommer beschleunigen die Ausbreitung. Nebenwirte sind Flughafer, Glatthafer und weitere Gräser."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Septoria-Blattfleckenkrankheit des Hafers",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ha.ks.septoria.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Haferernterückstände sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Septoria-Blattfleckenkrankheit des Hafers",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.septoria.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "In Befallslagen standfeste, strohstabile und frühreife Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Septoria-Blattfleckenkrankheit des Hafers",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.septoria.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Flughafer bekämpfen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Septoria-Blattfleckenkrankheit des Hafers",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.septoria.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Saatgut möglichst aus gesunden Beständen, gebeizt."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Septoria-Blattfleckenkrankheit des Hafers",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "fusarium",
+          "name": "Rispenfusariosen",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ha.ks.fusarium.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Fusarium graminearum (und weitere Fusarium-Arten)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon GIBBZE",
+            "url": "https://gd.eppo.int/taxon/GIBBZE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ha.ks.fusarium.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Einzelne Ährchen oder Rispenäste taub oder mit Schmachtkorn, oft auch unsichtbar befallen; bei Feuchte rosa Sporenschleim, später Schwärzepilze. Taube Rispenteile haben auch andere Ursachen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ha.ks.fusarium.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Ab dem Rispenschieben bei warmer, zeitweise feuchter Witterung. Der spät abreifende Hafer ist besonders gefährdet; es entstehen auch Pilzgifte. Enge Getreide- und Maisfolgen, Stress, kurzes Stroh und starke Halmverkürzung fördern den Befall."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ha.ks.fusarium.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine engen Getreide- und Maisfolgen; in Lagen mit alljährlichem Befall auf Hafer verzichten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.fusarium.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Frühreife Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.fusarium.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.fusarium.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine zu starke Halmverkürzung, Bestände nicht schwächen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.fusarium.vorbeugung.5",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Rechtzeitig ernten und das Erntegut schnell trocknen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "flugbrand",
+          "name": "Haferflugbrand",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ha.ks.flugbrand.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Ustilago avenae"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon USTIAV",
+            "url": "https://gd.eppo.int/taxon/USTIAV",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ha.ks.flugbrand.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Nach dem Rispenschieben schwarze, verstäubende Sporenmassen zwischen den Spelzen; zur Ernte bleiben nur leere Rispenäste. Befallene Pflanzen sind meist etwas kleiner."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Haferflugbrand",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ha.ks.flugbrand.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Übertragung über unsichtbar infiziertes Saatgut. Warme Keimbedingungen mit Bodentemperaturen über 16 °C, etwa nach später Saat, fördern die Keimlingsinfektion. Heute vor allem in Vermehrungsbeständen gefährlich."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbrief Haferflugbrand",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ha.ks.flugbrand.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Zertifiziertes Saatgut verwenden; beim Nachbau nicht aus befallenen Beständen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Haferflugbrand",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.flugbrand.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Hafer früh säen und die Jugendentwicklung fördern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Haferflugbrand",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "blattlaeuse",
+          "name": "Blattläuse (Gelbverzwergungsvirus)",
+          "art": "Schädling",
+          "erreger": {
+            "id": "ha.ks.blattlaeuse.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Barley yellow dwarf virus (übertragen von Blattläusen)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon BYDV00",
+            "url": "https://gd.eppo.int/taxon/BYDV00",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ha.ks.blattlaeuse.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Große Getreideblattlaus grün bis rötlich mit schwarzen Röhrchen und langen Fühlern; Haferblattlaus rundlich, grünlich mit rötlichem Band um die rostroten Röhrchen; Bleiche Getreideblattlaus hellgrün mit grünem Rückenstreifen. Saugen an Blättern und Rispen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Blattläuse",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ha.ks.blattlaeuse.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Zuflug geflügelter Läuse von Mitte Mai bis Ende Juni; 15–25 °C und überwiegend trockenes Wetter sind günstig. Massenvermehrung in Einzeljahren vor allem an Weizen und Hafer. Hohe späte N-Gaben fördern den Befall."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Blattläuse",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ha.ks.blattlaeuse.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine hohen, späten Stickstoffgaben."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Blattläuse",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.blattlaeuse.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Nützlinge schonen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Blattläuse",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "fritfliege",
+          "name": "Fritfliege",
+          "art": "Schädling",
+          "erreger": {
+            "id": "ha.ks.fritfliege.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Oscinella frit"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon OSCIFR",
+            "url": "https://gd.eppo.int/taxon/OSCIFR",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ha.ks.fritfliege.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Im Frühjahr vergilbende Herztriebe bei noch grünen Hüllblättern, an der Triebbasis eine glasig-weiße, beinlose Larve bis 5 mm. Im Frühsommer zerstörte Kornanlagen in der Haferrispe („Fritkörner“), teils taube Rispen."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Fritfliege",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ha.ks.fritfliege.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Drei Generationen im Jahr. Eiablage im Frühjahr vom Keim- bis Dreiblattstadium, im Frühsommer an die Kornanlagen von Gerste und Hafer. Massenauftreten nach überwiegend trocken-warmer Witterung; späte Frühjahrssaaten sind besonders gefährdet."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Fritfliege",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ha.ks.fritfliege.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Hafer nicht zu spät säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.fritfliege.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Das Pflanzenwachstum fördern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "haehnchen",
+          "name": "Getreidehähnchen",
+          "art": "Schädling",
+          "erreger": {
+            "id": "ha.ks.haehnchen.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Oulema melanopus (Rothalsiges Getreidehähnchen; dazu O. lichenis)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon LEMAME",
+            "url": "https://gd.eppo.int/taxon/LEMAME",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ha.ks.haehnchen.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Ab Anfang Mai Streifenfraß der 4–6 mm großen, blauen Käfer; danach Fensterfraß der Larven, bei dem nur die untere Blatthaut bleibt. Die gelblichen Larven tragen meist eine schleimige Kothülle."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreidehähnchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ha.ks.haehnchen.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Zuflug der Käfer ab etwa 12 °C; Larvenfraß zwei bis drei Wochen. Warmes, trockenes Wetter fördert die Vermehrung. Weizen und Hafer werden am häufigsten befallen. Schwelle bei Hafer: 0,75–1,5 Eier oder Larven je Fahnenblatt."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreidehähnchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ha.ks.haehnchen.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die Quelle nennt keine vorbeugenden ackerbaulichen Maßnahmen, nur Kontrolle und Schadschwelle."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreidehähnchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "zystenaelchen",
+          "name": "Haferzystenälchen",
+          "art": "Schädling",
+          "erreger": {
+            "id": "ha.ks.zystenaelchen.erreger",
+            "bezeichnung": "Erreger",
+            "wert": {
+              "typ": "text",
+              "text": "Heterodera avenae"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "ha.ks.zystenaelchen.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Anfangs nesterweise, später großflächig schlecht bestocktes, kümmerndes, verfärbtes Getreide mit Kümmerrispen; kurzes, dicht verzweigtes Wurzelwerk. Ab Mitte Juni weiße, später dunkelbraune, zitronenförmige Zysten von etwa 1 mm an den Wurzeln."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "ha.ks.zystenaelchen.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Larven schlüpfen von März bis Mai, verteilt über mehrere Jahre. Hafer gehört mit Sommerweizen und Sommergerste zu den besonders geschädigten Arten. Ähnliche Schadbilder entstehen durch Nährstoffmangel, Verdichtung, Staunässe, Trockenheit oder Gelbverzwergung."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "ha.ks.zystenaelchen.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.zystenaelchen.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Sommergetreide nur alle fünf bis sechs Jahre."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ha.ks.zystenaelchen.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Hack-, Öl- und Hülsenfrüchte in die Fruchtfolge nehmen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "ernteQualitaet": {
+      "einleitung": "Für den Handel zählt beim Hafer vor allem das Hektolitergewicht. Schälmühlen verlangen zusätzlich Sortierung, niedrigen Spelzenanteil und gute Entspelzbarkeit. Wegen des hohen Fettgehalts muss Hafer trocken gelagert werden.",
+      "angaben": [
+        {
+          "id": "ha.ernte.zeitpunkt",
+          "thema": "Erntezeitpunkt",
+          "werte": [
+            {
+              "id": "ha.ernte.zeitpunkt.de",
+              "bezeichnung": "Beobachteter Erntetermin (DWD 2015–2024)",
+              "wert": {
+                "typ": "text",
+                "text": "Median 5. August; die mittlere Hälfte der Meldungen lag zwischen 28. Juli und 13. August."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-ha",
+              "fundstelle": "Jahresmelder Hafer, Phase Ernte",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft",
+              "hinweis": "Beobachtete Termine, eigene Auswertung."
+            },
+            {
+              "id": "ha.ernte.zeitpunkt.spaet",
+              "bezeichnung": "Zuletzt geerntet",
+              "wert": {
+                "typ": "text",
+                "text": "Hafer steht von allen Getreidearten am längsten auf dem Halm und wird zuletzt geerntet."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ha.ernte.hl",
+          "thema": "Hektolitergewicht",
+          "werte": [
+            {
+              "id": "ha.ernte.hl.by",
+              "bezeichnung": "Mindestanforderung des Handels",
+              "wert": {
+                "typ": "spanne",
+                "von": 50,
+                "bis": 55
+              },
+              "einheit": "kg/hl",
+              "region": "BY",
+              "quelle": "lfl-hafer-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
+              "stand": "2026",
+              "status": "ungeprüft",
+              "hinweis": "Je nach Abnehmer und Verwendung; die niedrigeren Werte gelten für Futterhafer."
+            },
+            {
+              "id": "ha.ernte.hl.sh",
+              "bezeichnung": "Zu starke Halmverkürzung",
+              "wert": {
+                "typ": "text",
+                "text": "Eine zu starke Einkürzung kann zu schwachem Hektolitergewicht führen."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik-ha",
+              "fundstelle": "Tabelle Anbautechnik",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+              "stand": "2022-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ha.ernte.schael",
+          "thema": "Schälhafer",
+          "werte": [
+            {
+              "id": "ha.ernte.schael.by",
+              "bezeichnung": "Anforderungen der Schälmühlen",
+              "wert": {
+                "typ": "text",
+                "text": "Größere, einheitliche Partien hoher Qualität; teils Vorgaben zu Sortierung, Spelzenanteil, Entspelzbarkeit und Sorte."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-hafer-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
+              "stand": "2026",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ha.ernte.lagerung",
+          "thema": "Kornfeuchte und Lagerung",
+          "werte": [
+            {
+              "id": "ha.ernte.lagerung.by",
+              "bezeichnung": "Maximale Kornfeuchte",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 14
+              },
+              "einheit": "%",
+              "region": "BY",
+              "quelle": "lfl-hafer-ueberblick",
+              "fundstelle": "Überblick aus der Praxis",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
+              "stand": "2026",
+              "status": "ungeprüft",
+              "hinweis": "Rasch erreichen; Hafer sorgfältig und trocken einlagern, weil er wegen des hohen Fettgehalts leicht verdirbt."
+            }
+          ]
+        },
+        {
+          "id": "ha.ernte.protein",
+          "thema": "Rohprotein",
+          "werte": [
+            {
+              "id": "ha.ernte.protein.by",
+              "bezeichnung": "Rohprotein im Korn, Sommerhafer",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 11
+              },
+              "einheit": "% der Trockenmasse",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Durchschnittswert für die Nährstoffbilanz, kein Handelswert."
+            }
+          ]
+        },
+        {
+          "id": "ha.ernte.merkmale",
+          "thema": "Qualitätsmerkmale der Sortenliste",
+          "werte": [
+            {
+              "id": "ha.ernte.merkmale.de",
+              "bezeichnung": "Beschriebene Merkmale",
+              "wert": {
+                "typ": "text",
+                "text": "Die Sortenliste beschreibt Sortierung über 2,0 und 2,5 mm, Hektolitergewicht, Spelzenanteil und den Anteil nicht entspelzter Körner."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Sommerhafer, S. 68",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

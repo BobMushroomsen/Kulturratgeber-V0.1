@@ -172,3 +172,21 @@ Mögliche Quellen (nicht freigegeben): Landwirtschaftskammer Niedersachsen, Kart
 - Schwefel: LfL (BY) nennt für Sommergetreide 0–20 kg S/ha je nach Boden, das LKSH-Beispiel 10–20 kg „SO4“/ha. Die Einheit der LKSH-Angabe ist unklar (SO₄ oder S); bitte am Original prüfen.
 - Die LKSH-Anbautechnik Sommergerste hat den Stand März 2022. Die dort genannten Mittel und Aufwandmengen sind bewusst nicht übernommen.
 - Bei den Beispielsorten bedeutet beim Eiweißgehalt eine niedrige Note wenig Eiweiß (für Braugerste günstig). Bitte die Notenrichtung an den Erläuterungen der Sortenliste prüfen.
+
+## Hafer – Werte ohne belegte Quelle („Keine Angabe“)
+
+| id | Frage | Status |
+|---|---|---|
+| `ha.bbch.20.zeitraum` | Zeitraum der Bestockung – keine DWD-Phase. | offen |
+| `ha.bbch.40.zeitraum` | Zeitraum des Rispenschwellens – keine DWD-Phase. | offen |
+| `ha.bbch.60.zeitraum` | Zeitraum der Blüte – der DWD meldet die Blüte nur beim Roggen. | offen |
+| `ha.ks.haehnchen.vorbeugung.1` | Vorbeugung gegen Getreidehähnchen – Quelle nennt nur Kontrolle und Schadschwelle. | offen |
+
+## Hafer – Hinweise zur Prüfung
+
+- Mehltau: Die LKSH (SH) nennt ihn die wichtigste Pilzkrankheit im Hafer, die LfL (BY) schreibt, Krankheiten träten in Bayern kaum auf und Mehltau sei normalerweise kein Problem. Beide stehen nebeneinander unter „Bedeutung der Krankheitsresistenz“.
+- Saattiefe: LKSH empfiehlt 3–5 cm wegen des Keimwasserbedarfs; die LfL rät gegen die Streifenkrankheit zu flacher Saat. Beide stehen nebeneinander.
+- Die LKSH-Anbautechnik Sommerhafer hat den Stand März 2022; Wachstumsregler, Fungizide und Insektizide daraus sind bewusst nicht übernommen. Die Schwefelangabe steht dort wieder als „SO4“ (siehe Sommergerste).
+- N-Bedarf: DüV und LKSH nennen 130 kg N/ha bei 55 dt/ha; die LfL führt Winterhafer mit demselben Wert. Für Winterhafer gibt es sonst keine eigenen Anbauwerte in der App.
+- Der Blattlaus-Steckbrief der LfL nennt keine eigene Vorbeugung; die beiden Punkte „keine hohen späten N-Gaben“ und „Nützlinge schonen“ sind aus den dort genannten befallsfördernden Umständen abgeleitet. Bitte prüfen, ob das so stehen bleiben soll.
+- EPPO-Code für Septoria des Hafers: PHSPAV (Parastagonospora avenae); bitte den Namen prüfen.

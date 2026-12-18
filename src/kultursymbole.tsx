@@ -134,6 +134,28 @@ export const Sommergerste = ({ groesse = 72 }: P) =>
     </>,
   );
 
+/** Hafer: aufrechter Halm mit lockerer Rispe, an den Rispenästen hängende Ährchen. */
+export const Hafer = ({ groesse = 72 }: P) =>
+  svg(
+    groesse,
+    <>
+      <path d="M32 62V6" stroke={G} strokeWidth={3} strokeLinecap="round" />
+      <path d="M32 54c-8-1-13-6-15-13 7 1 12 5 15 10z" fill={G} />
+      <path d="M32 12L20 20M32 12L44 20M32 24L16 34M32 24L48 34" stroke={G} strokeWidth={2} strokeLinecap="round" fill="none" />
+      {[
+        [32, 9],
+        [20, 24],
+        [44, 24],
+        [16, 38],
+        [48, 38],
+        [25, 34],
+        [39, 34],
+      ].map(([x, y]) => (
+        <path key={`${x}-${y}`} d={`M${x} ${y - 4}c3 3 4 6 4 8a4 4 0 0 1-8 0c0-2 1-5 4-8z`} fill={O} />
+      ))}
+    </>,
+  );
+
 /** Kartoffel: goldene Knolle mit Augen, darüber grünes Kraut. */
 export const Kartoffel = ({ groesse = 72 }: P) =>
   svg(
@@ -187,6 +209,7 @@ const SYMBOLE: Record<string, (p: P) => ReactElement> = {
   winterroggen: Roggen,
   wintergerste: Gerste,
   sommergerste: Sommergerste,
+  hafer: Hafer,
   kartoffel: Kartoffel,
   zuckerruebe: Zuckerruebe,
 };

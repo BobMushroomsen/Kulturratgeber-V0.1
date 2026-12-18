@@ -487,5 +487,33 @@
     "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
     "url": "https://www.lfl.bayern.de/ipz/getreide/022507/index.php",
     "art": "Landesanstalt"
+  },
+  {
+    "id": "lfl-hafer-ueberblick",
+    "titel": "Hafer – Überblick aus der Praxis und den Landessortenversuchen",
+    "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+    "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
+    "art": "Landesanstalt"
+  },
+  {
+    "id": "lfl-ipz-hafer",
+    "titel": "Hafer – Landessortenversuche und Sortenberatung",
+    "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+    "url": "https://www.lfl.bayern.de/ipz/getreide/022912/index.php",
+    "art": "Landesanstalt"
+  },
+  {
+    "id": "lksh-anbautechnik-ha",
+    "titel": "Sommerhafer – Anbautechnik",
+    "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
+    "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
+    "art": "Kammer"
+  },
+  {
+    "id": "lksh-sommerhafer",
+    "titel": "Ackerkulturen: Sommerhafer",
+    "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
+    "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommerhafer/",
+    "art": "Kammer"
   }
 ]
