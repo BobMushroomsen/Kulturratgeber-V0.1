@@ -131,3 +131,25 @@ Mögliche Quellen (nicht freigegeben): Landwirtschaftskammer Niedersachsen, Kart
 - Vorfruchtwert: Die DüV nennt 10 kg N/ha für Zuckerrüben ohne Blattbergung; die LfL-Basisdaten (BY) 0 kg N/ha mit Blattbergung. Die Werte schließen sich nicht aus, gelten aber für unterschiedliche Fälle.
 - Nematodentolerante Sorten bringen laut LfL bei geringem Befall bis zu 20 % weniger Ertrag; das steht als Hinweis bei der Sortenwahl.
 - Für Saatstärke, Saattiefe und Lagerung wäre liz-online.de (Liz – Landwirtschaftliche Informationsdienst Zuckerrübe) die naheliegende Fachquelle; der Host ist nicht freigegeben.
+
+## Wintergerste – Werte ohne belegte Quelle („Keine Angabe“)
+
+| id | Frage | Status |
+|---|---|---|
+| `wg.aussaat.saatstaerke.de` | Saatstärke (keimfähige Körner/m²) – in LfL, LKSH, DWD und Bundessortenamt nicht gefunden; die LKSH bietet für Wintergerste kein Anbautelegramm an. | offen |
+| `wg.aussaat.saattiefe.de` | Saattiefe in cm – die LfL sagt nur „nicht zu tief“. | offen |
+| `wg.bbch.20.zeitraum` | Zeitraum der Bestockung – keine DWD-Phase. | offen |
+| `wg.bbch.40.zeitraum` | Zeitraum des Ährenschwellens – keine DWD-Phase. | offen |
+| `wg.bbch.60.zeitraum` | Zeitraum der Blüte – der DWD meldet die Blüte nur beim Roggen. | offen |
+| `wg.bbch.70.zeitraum` | Zeitraum der Milchreife – keine DWD-Phase für Wintergerste. | offen |
+| `wg.ks.haehnchen.vorbeugung.1` | Vorbeugung gegen Getreidehähnchen – Quelle nennt nur Kontrolle und Schadschwelle. | offen |
+| `wg.ernte.hlg.min` | Mindest-Hektolitergewicht des Handels – die LfL erwähnt ihn, nennt aber keine Zahl. | offen |
+| `wg.ernte.lagerung.de` | Maximale Kornfeuchte für die Lagerung – Quelle gesucht. | offen |
+
+## Wintergerste – Hinweise zur Prüfung
+
+- Die DüV-Tabelle nennt nur „Wintergerste“ (180 kg N/ha). Die LfL-Basisdaten führen zusätzlich Winterbraugerste mit 160 kg N/ha; beide stehen nebeneinander.
+- Schwefel: In Tabelle 16 des LfL-Leitfadens steht Wintergerste in einer eigenen Spalte mit den Leguminosen zwischen „mittel“ und „hoch“. Die App übernimmt die Werte dieser Spalte.
+- Hektolitergewicht, Tausendkornmasse und Sortierung sind bayerische Praxismittel (LfL-Erntebericht), keine Mindestwerte.
+- Die Schwellen des Gerstenmodells Bayern stehen als Kontrollhilfe in der App; Mittel und Aufwandmengen sind bewusst nicht enthalten. Den LKSH-Hinweis auf Wachstumsregler gegen Lager habe ich deshalb weggelassen.
+- Die Virusresistenz-Spalten der Sortenliste verwenden APS 1 = resistent und APS 9 = nicht resistent (Erläuterungen S. 24). Bitte an der Tabelle S. 26/36 gegenprüfen.

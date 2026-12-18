@@ -1,0 +1,3856 @@
+{
+  "id": "wintergerste",
+  "name": "Wintergerste",
+  "lateinisch": "Hordeum vulgare",
+  "reihenfolge": 7,
+  "bearbeitung": "in Arbeit",
+  "abschnitte": {
+    "standortFruchtfolge": {
+      "einleitung": "Wintergerste ist die erste Wintergetreideart, die gesät und geerntet wird. Sie stellt geringere Bodenansprüche als Weizen, ist aber weniger winterhart als Weizen und Roggen. Fruchtfolge und Saattermin entscheiden über viele Krankheiten.",
+      "angaben": [
+        {
+          "id": "wg.standort.winterhaerte",
+          "thema": "Winterhärte",
+          "werte": [
+            {
+              "id": "wg.standort.winterhaerte.de",
+              "bezeichnung": "Verträgliche Kahlfröste",
+              "wert": {
+                "typ": "zahl",
+                "zahl": -15
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft",
+              "hinweis": "Die Winterfestigkeit der Wintergerste liegt unter der von Weizen und Roggen. Vor der Vegetationsruhe geht sie in die Bestockung und erreicht dann ihre größte Winterhärte."
+            }
+          ]
+        },
+        {
+          "id": "wg.standort.boden",
+          "thema": "Boden und Klima",
+          "werte": [
+            {
+              "id": "wg.standort.boden.de",
+              "bezeichnung": "Ansprüche",
+              "wert": {
+                "typ": "text",
+                "text": "Geringere Bodenansprüche als Weizen; auch leichte Böden sind noch geeignet. Als überwiegender Selbstbefruchter ist Gerste während der Blüte wenig vom Wetter abhängig."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wg.standort.typ",
+          "thema": "Zwei- oder mehrzeilig",
+          "werte": [
+            {
+              "id": "wg.standort.typ.by",
+              "bezeichnung": "Anbauanteile und Gründe",
+              "wert": {
+                "typ": "text",
+                "text": "In Süddeutschland überwiegen zweizeilige Sorten (in Bayern zuletzt 80–85 % der Fläche). Sie erreichen bei Hitze und schneller Abreife eher die vom Handel geforderten Hektolitergewichte und gelten als strohstabiler; mehrzeilige Sorten brachten im Zehnjahresmittel rund 4 % mehr Ertrag."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-wg-ueberblick",
+              "fundstelle": "Abschnitt Vergleich Zweizeiler – Mehrzeiler",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.standort.fruchtfolge",
+          "thema": "Fruchtfolge",
+          "werte": [
+            {
+              "id": "wg.standort.fruchtfolge.by",
+              "bezeichnung": "Gerste nicht nach Gerste",
+              "wert": {
+                "typ": "text",
+                "text": "Kein Anbau von Gerste nach Gerste und keine Sommergerste direkt neben Wintergerste: Beides fördert Netzflecken, Rhynchosporium, Mehltau und Zwergrost."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Netzfleckenkrankheit, Rhynchosporium, Mehltau und Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.standort.fruchtfolge.halmbruch",
+              "bezeichnung": "Getreidevorfrüchte und Halmbruch",
+              "wert": {
+                "typ": "text",
+                "text": "Weizen, Gerste, Triticale oder Roggen als Vor- oder Vorvorfrucht erhöhen das Halmbruchrisiko."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.standort.fruchtfolge.typhula",
+              "bezeichnung": "Typhula-Fäule",
+              "wert": {
+                "typ": "text",
+                "text": "Keine zu enge Folge von Wintergerste mit anderen früh gesäten Wintergetreidearten und Gräsern; die Dauerkörper überleben mehrere Jahre im Boden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Typhula-Fäule",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.standort.fruchtfolge.schneeschimmel",
+              "bezeichnung": "Befallslagen für Schneeschimmel",
+              "wert": {
+                "typ": "text",
+                "text": "Wo Schneeschimmel jedes Jahr auftritt: keine Getreide-, Mais- oder Gräservorfrucht, eventuell Sommer- statt Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Schneeschimmel",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.standort.vorfruchtwert",
+          "thema": "Gerste als Vorfrucht",
+          "werte": [
+            {
+              "id": "wg.standort.vorfruchtwert.duev",
+              "bezeichnung": "N-Abschlag bei der Folgekultur nach Getreide",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 7",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bodenbearbeitung": {
+      "einleitung": "Ernterückstände und Ausfallgetreide sauber einzuarbeiten ist bei der Gerste die wichtigste vorbeugende Maßnahme gegen Blattkrankheiten. Nach dem Pflügen braucht die Saat einen gut abgesetzten Boden.",
+      "angaben": [
+        {
+          "id": "wg.boden.stoppel",
+          "thema": "Stoppelbearbeitung",
+          "werte": [
+            {
+              "id": "wg.boden.stoppel.by",
+              "bezeichnung": "Ernterückstände und Ausfallgetreide",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände sorgfältig einarbeiten, die Stoppelrotte fördern und Ausfallgetreide früh beseitigen. Eine nur flache Stoppelbearbeitung begünstigt Rhynchosporium."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Netzflecken, Rhynchosporium, Mehltau und Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.boden.stoppel.halmbruch",
+              "bezeichnung": "Halmbruch",
+              "wert": {
+                "typ": "text",
+                "text": "Stoppeln sorgfältig einarbeiten und die Rotte beschleunigen, vor allem vor Nichtgetreide-Gliedern auch durch Gründüngung."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.boden.saatbett",
+          "thema": "Saatbett",
+          "werte": [
+            {
+              "id": "wg.boden.saatbett.by",
+              "bezeichnung": "Beschaffenheit",
+              "wert": {
+                "typ": "text",
+                "text": "Feinkrümelig und gut abgesetzt; nach der Pflugfurche nur in gut abgesetzten Boden säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel und Typhula-Fäule",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.boden.verschleppung",
+          "thema": "Gelbmosaikviren",
+          "werte": [
+            {
+              "id": "wg.boden.verschleppung.by",
+              "bezeichnung": "Keine Erde verschleppen",
+              "wert": {
+                "typ": "text",
+                "text": "Bodenanhaftungen an Maschinen von verseuchten Flächen nicht auf andere Schläge tragen; die Viren überdauern über 20 Jahre in einem Bodenpilz."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelbmosaikviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.boden.ungras",
+          "thema": "Ungräser",
+          "werte": [
+            {
+              "id": "wg.boden.ungras.by",
+              "bezeichnung": "Ungräser in allen Fruchtfolgegliedern bekämpfen",
+              "wert": {
+                "typ": "text",
+                "text": "Quecken und andere Ungräser sind Wirte für Schneeschimmel und Halmbruch."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel und Halmbruch",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.boden.ungras.sh",
+              "bezeichnung": "Wichtigste Ungräser",
+              "wert": {
+                "typ": "text",
+                "text": "Windhalm und Ackerfuchsschwanz."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-wintergerste",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintergerste/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "aussaat": {
+      "einleitung": "Wintergerste wird als erstes Wintergetreide gesät. Eine extrem frühe Saat fördert viele Krankheiten und Virusüberträger, eine zu dichte oder zu tiefe Ablage Schneeschimmel, Typhula und Halmbruch.",
+      "angaben": [
+        {
+          "id": "wg.aussaat.saatzeit",
+          "thema": "Saatzeit",
+          "werte": [
+            {
+              "id": "wg.aussaat.saatzeit.de",
+              "bezeichnung": "Optimale Saatzeit",
+              "wert": {
+                "typ": "text",
+                "text": "Ab Mitte bis Ende September; damit wird Wintergerste vor Roggen und Weizen gesät."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 94)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.aussaat.saatzeit.dwd",
+              "bezeichnung": "Beobachtete Bestellung (DWD-Meldungen 2015–2024)",
+              "wert": {
+                "typ": "text",
+                "text": "Median 23. September; die mittlere Hälfte der Meldungen lag zwischen 19. und 28. September."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-wg",
+              "fundstelle": "Jahresmelder Wintergerste, Phase Bestellung (BBCH 00)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft",
+              "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
+            },
+            {
+              "id": "wg.aussaat.saatzeit.by",
+              "bezeichnung": "Keine extrem frühe Saat",
+              "wert": {
+                "typ": "text",
+                "text": "Frühsaat begünstigt Gelbmosaik- und Verzwergungsviren, Mehltau, Netzflecken, Rhynchosporium, Zwergrost, Halmbruch und Flugbrand; eine extrem späte Saat fördert Schneeschimmel."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Gerstenkrankheiten",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.aussaat.saatstaerke",
+          "thema": "Saatstärke",
+          "werte": [
+            {
+              "id": "wg.aussaat.saatstaerke.de",
+              "bezeichnung": "Keimfähige Körner je m²",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen (LfL, LKSH, DWD, Bundessortenamt) keine Zahl für Wintergerste gefunden."
+              },
+              "einheit": "Körner/m²",
+              "region": "BY",
+              "quelle": "lfl-ipz-wintergerste",
+              "fundstelle": "Seite Wintergerste",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/020389/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.aussaat.saatstaerke.by",
+              "bezeichnung": "Nicht zu dicht",
+              "wert": {
+                "typ": "text",
+                "text": "Keine zu dichte Kornablage; dichte, üppige Bestände fördern Schneeschimmel, Typhula und Halmbruch. Für die Verzwergungsviren ist dagegen ein dichter Bestand günstig."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel, Typhula, Halmbruch und Verzwergungsviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.aussaat.saattiefe",
+          "thema": "Saattiefe",
+          "werte": [
+            {
+              "id": "wg.aussaat.saattiefe.de",
+              "bezeichnung": "Ablagetiefe",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine Zahl gefunden; die LfL sagt nur „nicht zu tief“."
+              },
+              "einheit": "cm",
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel und Halmbruch",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.aussaat.saatgut",
+          "thema": "Saatgut",
+          "werte": [
+            {
+              "id": "wg.aussaat.saatgut.by",
+              "bezeichnung": "Gesundes Saatgut",
+              "wert": {
+                "typ": "text",
+                "text": "Saatgut aus gesund abgereiften Beständen, scharf gereinigt, möglichst zertifiziert; beim Nachbau nicht aus flugbrandbefallenen Beständen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel und Gerstenflugbrand",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.aussaat.saatgut.sh",
+              "bezeichnung": "Ziel der Saatgutbehandlung",
+              "wert": {
+                "typ": "text",
+                "text": "Über die Beizung lassen sich Streifenkrankheit, Gerstenflugbrand und Typhula-Fäule erfassen."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-wintergerste",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintergerste/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ],
+      "sortenkriterien": [
+        {
+          "id": "wg.sorte.kriterien",
+          "thema": "Wichtige Merkmale",
+          "werte": [
+            {
+              "id": "wg.sorte.kriterien.by",
+              "bezeichnung": "Leistung ohne Pflanzenschutz beachten",
+              "wert": {
+                "typ": "text",
+                "text": "Nicht nur auf hohe Erträge in der Intensivstufe achten: Sorten, die auch ohne Fungizid gut abschneiden, haben meist eine ausgewogene Resistenz und keine größeren Mängel in der Strohstabilität. Mehrjährig geprüfte Sorten wählen und zur Risikostreuung mehrere Sorten anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-wg-ueberblick",
+              "fundstelle": "Abschnitt Sortenwahl",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.sorte.viren",
+          "thema": "Virusresistenz",
+          "werte": [
+            {
+              "id": "wg.sorte.viren.de",
+              "bezeichnung": "Gelbmosaikviren",
+              "wert": {
+                "typ": "text",
+                "text": "Fast alle Sorten sind gegen BaYMV-1 und BaMMV resistent. Sorten mit zusätzlicher Resistenz gegen BaYMV-2 sollten auf allen belasteten Flächen symptomfrei bleiben."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen, Gelbmosaikviren (S. 24)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.sorte.viren.bydv",
+              "bezeichnung": "Gerstengelbverzwergung",
+              "wert": {
+                "typ": "text",
+                "text": "Zunehmend gibt es Sorten mit dem Resistenzgen Ryd2 oder Ryd4 gegen das von Blattläusen übertragene Virus; deren Ertragswirkung wird noch untersucht."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen, Gerstengelbverzwergungsvirus (S. 24)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.sorte.viren.by",
+              "bezeichnung": "Befallsgebiete",
+              "wert": {
+                "typ": "text",
+                "text": "In Gelbmosaik-Befallsgebieten virusresistente Wintergerstensorten oder Sommergerste anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelbmosaikviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.sorte.stufen",
+          "thema": "Ertragsnoten lesen",
+          "werte": [
+            {
+              "id": "wg.sorte.stufen.by",
+              "bezeichnung": "Behandlungsstufen",
+              "wert": {
+                "typ": "text",
+                "text": "Stufe 1 ist der Anbau ohne Fungizide und mit wenig oder keinem Wachstumsregler, Stufe 2 der intensive Anbau."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-wg-ueberblick",
+              "fundstelle": "Abschnitt Landessortenversuche",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ],
+      "beispielsortenHinweis": "Beispiele aus der Beschreibenden Sortenliste 2026 – keine Sortenempfehlung. Noten 1–9: bei Lager und Krankheitsanfälligkeit sind niedrige Noten günstig, beim Kornertrag hohe. Virusresistenz: 1 = resistent, 9 = nicht resistent.",
+      "beispielsorten": [
+        {
+          "name": "KWS Chilis",
+          "merkmale": [
+            {
+              "id": "wg.bsp.kws-chilis.typ",
+              "bezeichnung": "Sortentyp",
+              "wert": {
+                "typ": "text",
+                "text": "mehrzeilig"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-chilis.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-chilis.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-chilis.netzflecken",
+              "bezeichnung": "Anfälligkeit für Netzflecken",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-chilis.rhynchosporium",
+              "bezeichnung": "Anfälligkeit für Rhynchosporium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-chilis.ramularia",
+              "bezeichnung": "Anfälligkeit für Ramularia",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-chilis.zwergrost",
+              "bezeichnung": "Anfälligkeit für Zwergrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 8
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-chilis.baymv1",
+              "bezeichnung": "Resistenz Gelbmosaik BaYMV-1 und BaMMV",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "APS (1 = resistent, 9 = nicht resistent)",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-chilis.baymv2",
+              "bezeichnung": "Resistenz Gelbmosaik BaYMV-2",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "APS (1 = resistent, 9 = nicht resistent)",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-chilis.bydv",
+              "bezeichnung": "Resistenz Gerstengelbverzwergung",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "APS (1 = resistent, 9 = nicht resistent)",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-chilis.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-chilis.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 8
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "KWS Delis",
+          "merkmale": [
+            {
+              "id": "wg.bsp.kws-delis.typ",
+              "bezeichnung": "Sortentyp",
+              "wert": {
+                "typ": "text",
+                "text": "mehrzeilig"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-delis.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-delis.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-delis.netzflecken",
+              "bezeichnung": "Anfälligkeit für Netzflecken",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-delis.rhynchosporium",
+              "bezeichnung": "Anfälligkeit für Rhynchosporium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-delis.ramularia",
+              "bezeichnung": "Anfälligkeit für Ramularia",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-delis.zwergrost",
+              "bezeichnung": "Anfälligkeit für Zwergrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-delis.baymv1",
+              "bezeichnung": "Resistenz Gelbmosaik BaYMV-1 und BaMMV",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "APS (1 = resistent, 9 = nicht resistent)",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-delis.baymv2",
+              "bezeichnung": "Resistenz Gelbmosaik BaYMV-2",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "APS (1 = resistent, 9 = nicht resistent)",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-delis.bydv",
+              "bezeichnung": "Resistenz Gerstengelbverzwergung",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "APS (1 = resistent, 9 = nicht resistent)",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-delis.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.kws-delis.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 26",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Almut",
+          "merkmale": [
+            {
+              "id": "wg.bsp.almut.typ",
+              "bezeichnung": "Sortentyp",
+              "wert": {
+                "typ": "text",
+                "text": "zweizeilig"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.almut.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.almut.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.almut.netzflecken",
+              "bezeichnung": "Anfälligkeit für Netzflecken",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.almut.rhynchosporium",
+              "bezeichnung": "Anfälligkeit für Rhynchosporium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.almut.ramularia",
+              "bezeichnung": "Anfälligkeit für Ramularia",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.almut.zwergrost",
+              "bezeichnung": "Anfälligkeit für Zwergrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.almut.baymv1",
+              "bezeichnung": "Resistenz Gelbmosaik BaYMV-1 und BaMMV",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "APS (1 = resistent, 9 = nicht resistent)",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.almut.baymv2",
+              "bezeichnung": "Resistenz Gelbmosaik BaYMV-2",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 9
+              },
+              "einheit": "APS (1 = resistent, 9 = nicht resistent)",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.almut.bydv",
+              "bezeichnung": "Resistenz Gerstengelbverzwergung",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 9
+              },
+              "einheit": "APS (1 = resistent, 9 = nicht resistent)",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.almut.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.almut.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 7
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "Bonnovi",
+          "merkmale": [
+            {
+              "id": "wg.bsp.bonnovi.typ",
+              "bezeichnung": "Sortentyp",
+              "wert": {
+                "typ": "text",
+                "text": "zweizeilig"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.bonnovi.lager",
+              "bezeichnung": "Neigung zu Lager",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.bonnovi.mehltau",
+              "bezeichnung": "Anfälligkeit für Mehltau",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 6
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.bonnovi.netzflecken",
+              "bezeichnung": "Anfälligkeit für Netzflecken",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.bonnovi.rhynchosporium",
+              "bezeichnung": "Anfälligkeit für Rhynchosporium",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 4
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.bonnovi.ramularia",
+              "bezeichnung": "Anfälligkeit für Ramularia",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.bonnovi.zwergrost",
+              "bezeichnung": "Anfälligkeit für Zwergrost",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 3
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.bonnovi.baymv1",
+              "bezeichnung": "Resistenz Gelbmosaik BaYMV-1 und BaMMV",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "APS (1 = resistent, 9 = nicht resistent)",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.bonnovi.baymv2",
+              "bezeichnung": "Resistenz Gelbmosaik BaYMV-2",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "APS (1 = resistent, 9 = nicht resistent)",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.bonnovi.bydv",
+              "bezeichnung": "Resistenz Gerstengelbverzwergung",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1
+              },
+              "einheit": "APS (1 = resistent, 9 = nicht resistent)",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.bonnovi.ertrag1",
+              "bezeichnung": "Kornertrag Stufe 1 (ohne Fungizid und Wachstumsregler)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bsp.bonnovi.ertrag2",
+              "bezeichnung": "Kornertrag Stufe 2 (praxisüblich)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 5
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Wintergerste, S. 36",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "naehrstoffe": {
+      "einleitung": "Der N-Bedarfswert der Düngeverordnung gilt für ein Ertragsniveau von 70 dt/ha. Wintergerste darf nach Getreidevorfrucht im Herbst begrenzt Stickstoff erhalten; diese Menge wird im Frühjahr angerechnet. Wintergerste hat einen erhöhten Schwefelbedarf.",
+      "nBedarf": {
+        "ausgangswert": {
+          "id": "wg.n.bedarf",
+          "thema": "N-Bedarfswert",
+          "werte": [
+            {
+              "id": "wg.n.bedarf.de",
+              "bezeichnung": "Wintergerste bei 70 dt/ha",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 180
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft",
+              "hinweis": "Ausgangswert bei einem Ertragsniveau von 70 dt/ha – keine Düngeempfehlung."
+            },
+            {
+              "id": "wg.n.bedarf.braugerste",
+              "bezeichnung": "Winterbraugerste (zweizeilig) bei 70 dt/ha",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 160
+              },
+              "einheit": "kg N/ha",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 9a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Eigene Zeile der LfL-Basisdaten; die DüV-Tabelle nennt keine Braugerste. Ausgangswert, keine Düngeempfehlung."
+            }
+          ]
+        },
+        "hinweis": "Ausgangswert, keine Düngeempfehlung: Der Düngebedarf ergibt sich erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
+        "zuUndAbschlaege": [
+          {
+            "id": "wg.n.ertrag",
+            "thema": "Abweichendes Ertragsniveau",
+            "werte": [
+              {
+                "id": "wg.n.ertrag.zu",
+                "bezeichnung": "Höchstzuschlag je 10 dt/ha Mehrertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre. Zuschläge über 40 kg N/ha brauchen die Zustimmung der zuständigen Behörde."
+              },
+              {
+                "id": "wg.n.ertrag.ab",
+                "bezeichnung": "Mindestabschlag je 10 dt/ha Minderertrag",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 15
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wg.n.nmin",
+            "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
+            "werte": [
+              {
+                "id": "wg.n.nmin.de",
+                "bezeichnung": "Abschlag",
+                "wert": {
+                  "typ": "text",
+                  "text": "Der im Frühjahr gemessene oder nach Richtwerten angesetzte Nmin-Gehalt wird abgezogen."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wg.n.nmin.by",
+                "bezeichnung": "Probenahmetiefe",
+                "wert": {
+                  "typ": "text",
+                  "text": "Mindestens 60 cm; der Nmin-Wert wird bis 90 cm berechnet."
+                },
+                "einheit": null,
+                "region": "BY",
+                "quelle": "lfl-basisdaten",
+                "fundstelle": "Tabelle 9a",
+                "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+                "stand": "2024-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wg.n.herbst",
+            "thema": "Herbstdüngung",
+            "werte": [
+              {
+                "id": "wg.n.herbst.de",
+                "bezeichnung": "Abzug der Herbstgabe",
+                "wert": {
+                  "typ": "text",
+                  "text": "Stickstoff, der nach der Ernte der Vorfrucht bis zum 1. Oktober zur Wintergerste gegeben wurde, wird vom Frühjahrsbedarf abgezogen."
+                },
+                "einheit": null,
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wg.n.humus",
+            "thema": "Hoher Humusgehalt",
+            "werte": [
+              {
+                "id": "wg.n.humus.de",
+                "bezeichnung": "Mindestabschlag bei mehr als 4 % Humus",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 6",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "wg.n.organisch",
+            "thema": "Organische Düngung im Vorjahr",
+            "werte": [
+              {
+                "id": "wg.n.organisch.de",
+                "bezeichnung": "Abschlag für Nachwirkung",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "% des Gesamt-N",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1 Nr. 5",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft",
+                "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
+              }
+            ]
+          },
+          {
+            "id": "wg.n.vorfrucht",
+            "thema": "Vorfrucht und Zwischenfrucht (Mindestabschläge)",
+            "werte": [
+              {
+                "id": "wg.n.vorfrucht.gruenland",
+                "bezeichnung": "Grünland, Dauerbrache, Luzerne, Klee, Kleegras, Rotationsbrache mit Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 20
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wg.n.vorfrucht.raps",
+                "bezeichnung": "Raps, Körnerleguminosen, Kohlgemüse, Feldgras, Zuckerrüben ohne Blattbergung, Rotationsbrache ohne Leguminosen",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 10
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              },
+              {
+                "id": "wg.n.vorfrucht.getreide",
+                "bezeichnung": "Getreide, Silo- und Körnermais, Kartoffeln, Gemüse ohne Kohl",
+                "wert": {
+                  "typ": "zahl",
+                  "zahl": 0
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          }
+        ]
+      },
+      "angaben": [
+        {
+          "id": "wg.naehr.herbst",
+          "thema": "Stickstoff im Herbst",
+          "werte": [
+            {
+              "id": "wg.naehr.herbst.de",
+              "bezeichnung": "Herbstdüngung nach Getreidevorfrucht",
+              "wert": {
+                "typ": "text",
+                "text": "Nach Getreidevorfrucht und Aussaat bis 1. Oktober darf bis zum 1. Oktober Stickstoff bis zur Höhe des Düngebedarfs gegeben werden, höchstens 30 kg Ammonium-N oder 60 kg Gesamt-N je Hektar."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "§ 6 Absatz 9 Nr. 1",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.naehr.herbst.rot",
+              "bezeichnung": "Nitratbelastete Gebiete",
+              "wert": {
+                "typ": "text",
+                "text": "Dort ist eine Herbstdüngung zur Wintergerste nicht erlaubt."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "§ 13a Absatz 2 Nr. 5",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.naehr.herbst.by",
+              "bezeichnung": "Verhaltene Herbstdüngung",
+              "wert": {
+                "typ": "text",
+                "text": "Eine verhaltene, dem Bedarf angepasste N-Düngung im Herbst mindert Schneeschimmel und Typhula; geschädigte Bestände im Frühjahr früh mit Stickstoff versorgen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel, Typhula und Gelbmosaikviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.naehr.n",
+          "thema": "Stickstoff im Erntegut",
+          "werte": [
+            {
+              "id": "wg.naehr.n.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1.65
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft",
+              "hinweis": "Korn mit 86 % Trockenmasse, 12 % Rohprotein."
+            },
+            {
+              "id": "wg.naehr.n.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.5
+              },
+              "einheit": "kg N/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wg.naehr.p",
+          "thema": "Phosphat (P₂O₅)",
+          "werte": [
+            {
+              "id": "wg.naehr.p.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.8
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.naehr.p.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.3
+              },
+              "einheit": "kg P₂O₅/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wg.naehr.k",
+          "thema": "Kalium (K₂O)",
+          "werte": [
+            {
+              "id": "wg.naehr.k.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.6
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.naehr.k.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 1.7
+              },
+              "einheit": "kg K₂O/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wg.naehr.mg",
+          "thema": "Magnesium (MgO)",
+          "werte": [
+            {
+              "id": "wg.naehr.mg.korn",
+              "bezeichnung": "Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.2
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.naehr.mg.stroh",
+              "bezeichnung": "Stroh",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 0.1
+              },
+              "einheit": "kg MgO/dt FM",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wg.naehr.s",
+          "thema": "Schwefel (S)",
+          "werte": [
+            {
+              "id": "wg.naehr.s.leicht",
+              "bezeichnung": "Düngebedarf, leichte Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 20,
+                "bis": 40
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft",
+              "hinweis": "Wintergerste steht in der Gruppe mit Leguminosen zwischen mittlerem und hohem Bedarf; meist reicht der untere Bereich."
+            },
+            {
+              "id": "wg.naehr.s.mittel",
+              "bezeichnung": "Düngebedarf, mittlere Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 10,
+                "bis": 30
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.naehr.s.schwer",
+              "bezeichnung": "Düngebedarf, schwere Böden",
+              "wert": {
+                "typ": "spanne",
+                "von": 5,
+                "bis": 20
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 16 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.naehr.s.regel",
+              "bezeichnung": "Schwefel in der Regel empfehlenswert",
+              "wert": {
+                "typ": "text",
+                "text": "Zu Raps, Wintergerste und Leguminosen ist in der Regel eine Schwefeldüngung zu empfehlen, am besten im Frühjahr mit der ersten N-Gabe."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Abschnitt Schwefel (S. 33–34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.naehr.s.pflanze",
+              "bezeichnung": "Ausreichender Gehalt in der Pflanze",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergetreide: mehr als 0,30 % S in der Trockenmasse der ganzen oberirdischen Pflanze zu Schossbeginn bzw. im 1-Knoten-Stadium."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Tabelle 15 (S. 34)",
+              "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bbch": {
+      "einleitung": "Entwicklungsstadien nach BBCH-Skala mit beobachtetem Zeitraum (DWD) und den Maßnahmen, die in diesem Stadium anstehen (ohne Pflanzenschutzmittel und Aufwandmengen).",
+      "stadien": [
+        {
+          "code": "00–09",
+          "name": "Keimung",
+          "beschreibung": {
+            "id": "wg.bbch.00.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Vom trockenen Korn über Quellung, Keimwurzel und Keimscheide bis zum Auflaufen (BBCH 09): die Keimscheide durchbricht die Bodenoberfläche."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 18",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wg.bbch.00.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Bestellung",
+            "wert": {
+              "typ": "text",
+              "text": "Bestellung (BBCH 00): Median 23.09.; mittlere Hälfte der Meldungen 19.09.–28.09.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wg",
+            "fundstelle": "Jahresmelder Wintergerste, Phase Bestellung",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wg.bbch.00.saat",
+              "bezeichnung": "Aussaat",
+              "wert": {
+                "typ": "text",
+                "text": "Ab Mitte bis Ende September säen; keine extrem frühe Saat."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 94)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "10–19",
+          "name": "Blattentwicklung",
+          "beschreibung": {
+            "id": "wg.bbch.10.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erstes Blatt tritt aus der Keimscheide (BBCH 10); danach je ein entfaltetes Laubblatt pro Stufe bis 9 und mehr Blätter (BBCH 19)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 18",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wg.bbch.10.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Auflaufen",
+            "wert": {
+              "typ": "text",
+              "text": "Auflaufen (BBCH 10): Median 04.10.; mittlere Hälfte der Meldungen 29.09.–10.10.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wg",
+            "fundstelle": "Jahresmelder Wintergerste, Phase Auflaufen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wg.bbch.10.laeuse",
+              "bezeichnung": "Blattläuse und Zikaden",
+              "wert": {
+                "typ": "text",
+                "text": "Nach dem Auflaufen auf zufliegende Blattläuse (Gelbverzwergungsvirus) und Zikaden (Weizenverzwergungsvirus) achten; Warndiensthinweise beachten. Ausfallgetreide beseitigen und Wegraine während des Blattlausflugs kurz halten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.bbch.10.laeuse.sh",
+              "bezeichnung": "Bedeutung der Blattläuse",
+              "wert": {
+                "typ": "text",
+                "text": "In der Wintergerste zählen Blattläuse vor allem als Überträger des Gelbverzwergungsvirus; Saugschäden spielen wegen der frühen Abreife keine Rolle."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-wintergerste",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintergerste/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.bbch.10.fritfliege",
+              "bezeichnung": "Fritfliege",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergerste in Nachbarschaft zu Wiesen und Weiden ist besonders gefährdet; die Eiablage erfolgt bis zum 3-Blatt-Stadium."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "20–29",
+          "name": "Bestockung",
+          "beschreibung": {
+            "id": "wg.bbch.20.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Vom ersten sichtbaren Bestockungstrieb (BBCH 21) bis zur maximalen Zahl der Bestockungstriebe (BBCH 29)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 19",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wg.bbch.20.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Für die Bestockung gibt es keine eigene DWD-Phase."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wg",
+            "fundstelle": "Jahresmelder Wintergerste",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "wg.bbch.20.winter",
+              "bezeichnung": "Winterhärte",
+              "wert": {
+                "typ": "text",
+                "text": "Vor der Vegetationsruhe geht Wintergerste in die Bestockung und erreicht dann ihre größte Winterhärte."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bbch.20.fruehjahr",
+              "bezeichnung": "Nach Winter kontrollieren",
+              "wert": {
+                "typ": "text",
+                "text": "Im zeitigen Frühjahr auf Vergilbungen achten: Typhula-Fäule, Schneeschimmel und Gelbmosaikviren treten nester- oder reihenweise auf. Geschädigte Bestände früh mit Stickstoff versorgen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel, Typhula-Fäule und Gelbmosaikviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "30–39",
+          "name": "Schossen",
+          "beschreibung": {
+            "id": "wg.bbch.30.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Halme strecken sich (BBCH 30), Knoten werden sichtbar (BBCH 31–33). Mit BBCH 37 erscheint das Fahnenblatt, bei BBCH 39 ist es voll entwickelt."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 19",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wg.bbch.30.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Schossen",
+            "wert": {
+              "typ": "text",
+              "text": "Schossen (BBCH 31): Median 14.04.; mittlere Hälfte der Meldungen 06.04.–20.04.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wg",
+            "fundstelle": "Jahresmelder Wintergerste, Phase Schossen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wg.bbch.30.schwellen",
+              "bezeichnung": "Blattkrankheiten kontrollieren",
+              "wert": {
+                "typ": "text",
+                "text": "Schwellen im Gerstenmodell Bayern (Befallshäufigkeit auf den Indikationsblättern): Netzflecken 20 %, Mehltau und Rhynchosporium 50 %, Zwergrost 30 % der Haupttriebe."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Netzflecken, Mehltau, Rhynchosporium und Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "41–49",
+          "name": "Ähren- und Rispenschwellen",
+          "beschreibung": {
+            "id": "wg.bbch.40.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Blattscheide des Fahnenblattes verlängert sich und schwillt an (BBCH 41–45), öffnet sich (BBCH 47); bei BBCH 49 werden Grannenspitzen sichtbar."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 20",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wg.bbch.40.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Für dieses Stadium gibt es keine eigene DWD-Phase."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wg",
+            "fundstelle": "Jahresmelder Wintergerste",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "wg.bbch.40.blattflecke",
+              "bezeichnung": "Physiologische Blattflecke und Ramularia",
+              "wert": {
+                "typ": "text",
+                "text": "Vom Fahnenblattstadium an steigt das Risiko für physiologische Blattflecke bei starker Sonne; Ramularia-Flecken erscheinen meist nach dem Ährenschieben."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Ramularia und Physiologische Blattflecke",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "51–59",
+          "name": "Ährenschieben",
+          "beschreibung": {
+            "id": "wg.bbch.50.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Ährenspitze tritt aus der Blattscheide (BBCH 51); bei BBCH 59 ist die Ähre vollständig sichtbar."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 20",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wg.bbch.50.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Ährenschieben",
+            "wert": {
+              "typ": "text",
+              "text": "Ährenschieben (BBCH 51): Median 10.05.; mittlere Hälfte der Meldungen 06.05.–15.05.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wg",
+            "fundstelle": "Jahresmelder Wintergerste, Phase Ährenschieben",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wg.bbch.50.wasser",
+              "bezeichnung": "Wasserversorgung",
+              "wert": {
+                "typ": "text",
+                "text": "Zwischen Schossen und Blüte ist der Wasserbedarf des Getreides am höchsten."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 95)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wg.bbch.50.flugbrand",
+              "bezeichnung": "Flugbrand",
+              "wert": {
+                "typ": "text",
+                "text": "Nach dem Ährenschieben auf Ähren mit schwarzbraunen Sporenmassen achten; solche Bestände nicht für den Nachbau verwenden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gerstenflugbrand",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.bbch.50.haehnchen",
+              "bezeichnung": "Getreidehähnchen",
+              "wert": {
+                "typ": "text",
+                "text": "Schwelle bei Gerste: 0,5–1,0 Eier oder Larven je Halm (alle Blätter zählen)."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreidehähnchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "61–69",
+          "name": "Blüte",
+          "beschreibung": {
+            "id": "wg.bbch.60.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Erste Staubgefäße sichtbar (BBCH 61), Mitte der Blüte (BBCH 65), Ende der Blüte (BBCH 69)."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 21",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wg.bbch.60.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Die Blüte meldet der DWD nur beim Winterroggen."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wg",
+            "fundstelle": "Jahresmelder Wintergerste",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "wg.bbch.60.fritfliege",
+              "bezeichnung": "Fritfliege",
+              "wert": {
+                "typ": "text",
+                "text": "Schwelle zur Wintergerstenblüte: mehr als 100 Fritfliegen je 50 Käscherschläge."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "71–77",
+          "name": "Fruchtentwicklung",
+          "beschreibung": {
+            "id": "wg.bbch.70.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Körner wachsen von wässrigem Inhalt (BBCH 71) zur Milchreife; bei BBCH 75 haben alle Körner ihre endgültige Größe, Inhalt milchig."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 21",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wg.bbch.70.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum",
+            "wert": {
+              "typ": "keineAngabe",
+              "grund": "Bei der Wintergerste meldet der DWD keine Milchreife."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wg",
+            "fundstelle": "Jahresmelder Wintergerste",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "wg.bbch.70.zwergrost",
+              "bezeichnung": "Keine späte N-Gabe",
+              "wert": {
+                "typ": "text",
+                "text": "Eine reifeverzögernde Stickstoff-Spätdüngung fördert Zwergrost."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "code": "83–89",
+          "name": "Reife",
+          "beschreibung": {
+            "id": "wg.bbch.80.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Teigreife (BBCH 85): Fingernageleindruck geht zurück. Gelbreife (BBCH 87): Eindruck bleibt. Vollreife (BBCH 89): Korn hart."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 22",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wg.bbch.80.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Gelbreife",
+            "wert": {
+              "typ": "text",
+              "text": "Gelbreife (BBCH 87): Median 20.06.; mittlere Hälfte der Meldungen 15.06.–27.06.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wg",
+            "fundstelle": "Jahresmelder Wintergerste, Phase Gelbreife",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wg.bbch.80.ernte",
+              "bezeichnung": "Erntevorbereitung",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergerste reift als erstes Getreide ab; die Ernte beginnt meist Anfang Juli."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-wg",
+              "fundstelle": "Jahresmelder Wintergerste, Phase Ernte",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "92–99",
+          "name": "Absterben und Ernte",
+          "beschreibung": {
+            "id": "wg.bbch.90.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "text",
+              "text": "Totreife (BBCH 92): Korn lässt sich mit dem Daumennagel nicht mehr eindrücken. BBCH 99 bezeichnet das Erntegut."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, S. 22",
+            "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+            "stand": "2018",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "wg.bbch.90.zeitraum",
+            "bezeichnung": "Beobachteter Zeitraum: Ernte",
+            "wert": {
+              "typ": "text",
+              "text": "Ernte: Median 08.07.; mittlere Hälfte der Meldungen 03.07.–15.07.."
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaeno-wg",
+            "fundstelle": "Jahresmelder Wintergerste, Phase Ernte",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+            "stand": "2024",
+            "status": "ungeprüft",
+            "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
+          },
+          "massnahmen": [
+            {
+              "id": "wg.bbch.90.stoppel",
+              "bezeichnung": "Nach der Ernte",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände einarbeiten, die Stoppelrotte fördern und Ausfallgetreide früh beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbriefe Netzflecken, Rhynchosporium und Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "krankheitenSchaedlinge": {
+      "einleitung": "Erkennung, typischer Zeitraum und vorbeugende Maßnahmen. Aktuelle Befallslage regional bei ISIP und dem Pflanzenschutzdienst prüfen.",
+      "eintraege": [
+        {
+          "id": "netzflecken",
+          "name": "Netzfleckenkrankheit",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wg.ks.netzflecken.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Pyrenophora teres"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PYRNTE",
+            "url": "https://gd.eppo.int/taxon/PYRNTE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wg.ks.netzflecken.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Braune, netzartig gezeichnete oder fleckige Blattsymptome unregelmäßiger Form, meist mit gelbem Hof; die Bräunung bleibt auch in vergilbtem Gewebe sichtbar. Verwechslung mit Mehltau-Infektionsstellen, jungem Rhynchosporium oder Magnesiummangel möglich."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Netzfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wg.ks.netzflecken.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Wechsel von ein- bis mehrtägigen Regenperioden und Sonnentagen über 20 °C; Taunächte reichen für Infektionen. Quellen sind befallene Ernterückstände, Ausfallgetreide und Saatgut. Schwelle im Gerstenmodell Bayern: 20 % Befallshäufigkeit ab Schossbeginn."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Netzfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wg.ks.netzflecken.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände sorgfältig einarbeiten, Stoppelrotte fördern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Netzfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.netzflecken.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausfallgetreide früh beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Netzfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.netzflecken.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine Gerste nach Gerste und keine Sommergerste neben Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Netzfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.netzflecken.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Netzfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "rhynchosporium",
+          "name": "Rhynchosporium-Blattflecken",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wg.ks.rhynchosporium.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Rhynchosporium secalis"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon RHYNSE",
+            "url": "https://gd.eppo.int/taxon/RHYNSE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wg.ks.rhynchosporium.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Anfangs ovale, wässrig graugrüne Flecken (1–2 cm) auf Blattspreiten und in den Blattachseln, später mit fahlgrauem Zentrum und dunkelbraunem Rand; schließlich großflächig abgestorbene Blätter. Tritt zuerst nesterweise auf."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wg.ks.rhynchosporium.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Häufige Blattnässe bei 10–20 °C, etwa nach warmem März und häufigem Regen in den Folgemonaten. Gefördert durch Frühsaat, enge Gerstenfolgen, flache Stoppelbearbeitung und feuchte Standorte. Schwelle im Gerstenmodell Bayern: 50 %."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wg.ks.rhynchosporium.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallgetreide sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.rhynchosporium.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine Gerste nach Gerste und keine Sommergerste neben Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.rhynchosporium.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "zwergrost",
+          "name": "Zwergrost",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wg.ks.zwergrost.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Puccinia hordei"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PUCCHD",
+            "url": "https://gd.eppo.int/taxon/PUCCHD",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wg.ks.zwergrost.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Kleine, punktförmige, orangebraune Rostpusteln auf den Blattspreiten, meist mit hellem Hof und verstreut; später auch auf Blattscheiden und Ähren. Bei dichtem Befall vergilben und sterben Blattteile ab."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Zwergrost",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wg.ks.zwergrost.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Warmer Frühsommer (18–25 °C) mit Taunächten nach warmem Frühjahr, warme Anbaulagen. Quelle ist Ausfallgetreide. Schwelle im Gerstenmodell Bayern: 30 % befallene Haupttriebe."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Zwergrost",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wg.ks.zwergrost.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausfallgetreide sorgfältig beseitigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.zwergrost.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine extrem frühe Saat der Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.zwergrost.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Sommergerste nicht direkt neben Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.zwergrost.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige, zumindest frühreife Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.zwergrost.vorbeugung.5",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausgewogen und ohne reifeverzögernde Spätgabe mit Stickstoff düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Zwergrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "mehltau",
+          "name": "Echter Mehltau",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wg.ks.mehltau.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Blumeria graminis f. sp. hordei"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon ERYSGH",
+            "url": "https://gd.eppo.int/taxon/ERYSGH",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wg.ks.mehltau.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Zuerst spinnwebartig zarte weiße Pusteln auf Blattspreiten und -scheiden, später filzige Beläge; die Flächen vergilben und werden braun. Nach Herbstbefall ist die Gerste weniger frostfest und anfälliger für Typhula."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Mehltau",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wg.ks.mehltau.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Sonniger Herbst, frühe Erwärmung im Frühjahr, hohe Luftfeuchte ohne starken Regen; leichte, warme Böden und windgeschützte Lagen. Nach dem Schossen tritt eine gewisse Altersresistenz ein. Schwelle im Gerstenmodell Bayern: 50 %."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Mehltau",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wg.ks.mehltau.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ernterückstände und Ausfallgetreide sorgfältig einarbeiten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.mehltau.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine extrem frühe Saat der Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.mehltau.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Möglichst keine Sommergerste neben Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.mehltau.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Weniger anfällige Sorten wählen und Stickstoff bedarfsgerecht düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Mehltau",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ramularia",
+          "name": "Ramularia-Sprenkelkrankheit",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wg.ks.ramularia.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Ramularia collo-cygni"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon RAMUCC",
+            "url": "https://gd.eppo.int/taxon/RAMUCC",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wg.ks.ramularia.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Nach dem Ährenschieben schokoladenbraune, 1–2 mm² große, von den Blattadern begrenzte Flecken mit meist gelbem Hof; später wirken Blätter, Halme, Spelzen und Grannen gesprenkelt. Mit der Lupe weiße Sporenträger auf der Blattunterseite."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Ramularia-Sprenkelkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wg.ks.ramularia.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Symptome nach dem Ährenschieben. Der Pilz ist ein Schwächeparasit: Er breitet sich in Gewebe aus, das durch Stress, etwa starke Sonne, vorgeschädigt ist."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Ramularia-Sprenkelkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wg.ks.ramularia.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Physiologischem Stress vorbeugen: ausgewogene Düngung, passende Bestandesdichte, Lager vermeiden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Ramularia-Sprenkelkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.ramularia.vorbeugung.lage",
+              "bezeichnung": "Lage in Bayern",
+              "wert": {
+                "typ": "text",
+                "text": "In den letzten beiden Jahren war der Ramularia-Blattfleckenkomplex die häufigste Krankheit der Wintergerste in Bayern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-wg-ueberblick",
+              "fundstelle": "Einleitung",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.ramularia.vorbeugung.2",
+              "bezeichnung": "Lage in Schleswig-Holstein",
+              "wert": {
+                "typ": "text",
+                "text": "In den letzten Jahren vereinzelt Befall mit Ramularia-Blattflecken."
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-wintergerste",
+              "fundstelle": "Abschnitt Pflanzenschutz",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintergerste/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "gelbmosaik",
+          "name": "Gelbmosaikviren",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wg.ks.gelbmosaik.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Barley yellow mosaic virus (Bymovirus hordeiluteum)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon BAYMV0",
+            "url": "https://gd.eppo.int/taxon/BAYMV0",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wg.ks.gelbmosaik.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Im zeitigen Frühjahr nesterartige bis großflächige Vergilbungen; auf den jüngsten Blättern punkt- oder strichförmige Aufhellungen, die zu gelben Flecken werden. Kranke Pflanzen bleiben kürzer, bestocken schwächer und sind weniger winterhart. Bei warmem Wetter ergrünen sie wieder."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gelbmosaikviren",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wg.ks.gelbmosaik.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Übertragung im Herbst bei feuchtem Boden über einen Bodenpilz, der über 20 Jahre lebensfähig ist. Bevorzugt schwere Böden, frühe Saat und lange feucht-milde Herbste; Symptome nach dem Winter bei etwa 5–15 °C."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gelbmosaikviren",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wg.ks.gelbmosaik.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine Erde von verseuchten Flächen mit Maschinen verschleppen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelbmosaikviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.gelbmosaik.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine extrem frühe Wintergerstensaat."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelbmosaikviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.gelbmosaik.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "In Befallsgebieten resistente Sorten oder Sommergerste anbauen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelbmosaikviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "typhula",
+          "name": "Typhula-Fäule",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wg.ks.typhula.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Typhula incarnata"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon TYPHIN",
+            "url": "https://gd.eppo.int/taxon/TYPHIN",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wg.ks.typhula.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Gegen Winterende vergilben Pflanzen einzeln, reihen- oder nesterweise; erst sterben die äußeren Blätter, dann ganze Pflanzen ab. Bei hoher Feuchte weißliches Pilzgeflecht, auf abgestorbenen Teilen dunkelbraune, stecknadelkopfgroße Dauerkörper."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Typhula-Fäule",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wg.ks.typhula.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Kühler, feuchter Spätherbst, Schnee auf ungefrorenem Boden oder milde, nasse Winter. Gefördert durch enge Wintergetreide- und Gräserfolgen, leichte lockere Böden, üppige Herbstentwicklung und geschwächte Bestände."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Typhula-Fäule",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wg.ks.typhula.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine zu enge Folge von Wintergerste, anderem frühen Wintergetreide und Gräsern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Typhula-Fäule",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.typhula.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Wenig anfällige Sorten wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Typhula-Fäule",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.typhula.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Nicht zu früh, zu dicht und zu tief säen; nach dem Pflügen nur in abgesetzten Boden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Typhula-Fäule",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.typhula.vorbeugung.4",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Im Herbst bedarfsgerecht mit Stickstoff düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Typhula-Fäule",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "halmbruch",
+          "name": "Halmbruchkrankheit",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wg.ks.halmbruch.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Oculimacula yallundae"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon PSDCHE",
+            "url": "https://gd.eppo.int/taxon/PSDCHE",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wg.ks.halmbruch.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Gegen Ende der Bestockung eng begrenzte, glasig-braune Flecken auf den Blattscheiden; gegen Vegetationsende Verbräunung und Vermorschen der Halmbasis bis zum Halmbruch. Sommergerste ist in der Regel nicht gefährdet."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Halmbruchkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wg.ks.halmbruch.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Lange feuchtkühle Abschnitte (0–9 °C) im Herbst und Frühjahr, früher Vegetationsbeginn, dichte Bestände, feuchte, mittlere bis schwere Böden. Getreide als Vor- oder Vorvorfrucht und Quecken erhöhen das Risiko."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Halmbruchkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wg.ks.halmbruch.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Stoppeln sorgfältig einarbeiten und die Rotte beschleunigen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.halmbruch.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergerste nicht zu früh, zu dicht und zu tief säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.halmbruch.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ungräser bekämpfen und Stickstoff bedarfsgerecht düngen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Halmbruchkrankheit",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "flugbrand",
+          "name": "Gerstenflugbrand",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "wg.ks.flugbrand.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Ustilago nuda"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon USTINH",
+            "url": "https://gd.eppo.int/taxon/USTINH",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wg.ks.flugbrand.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Nach dem Ährenschieben Ähren voller schwarzbrauner Brandsporen, anfangs von einem silbrigen Häutchen bedeckt; nach dem Verwehen bleiben leere Ährenspindeln."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gerstenflugbrand",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wg.ks.flugbrand.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Übertragung über unsichtbar infiziertes Saatgut. Kühles Wetter während einer langen, offenen Blüte und warme Keimbedingungen begünstigen den Befall; anfällige Sorten und Frühsaat ebenso."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gerstenflugbrand",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wg.ks.flugbrand.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Zertifiziertes Saatgut verwenden; beim Nachbau nicht aus befallenen Beständen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gerstenflugbrand",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.flugbrand.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine extrem frühe Saat der Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gerstenflugbrand",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "blattlaeuse",
+          "name": "Blattläuse (Gelbverzwergungsvirus)",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wg.ks.blattlaeuse.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Barley yellow dwarf virus (übertragen von Blattläusen)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon BYDV00",
+            "url": "https://gd.eppo.int/taxon/BYDV00",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wg.ks.blattlaeuse.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Nach Herbstinfektion leuchtend gelbe Blätter von der Spitze her, gestauchte, grasartig stark bestockte Pflanzen, die kümmern oder absterben; meist nesterweise und am Feldrand. Nach Frühjahrsinfektion gelbes Fahnenblatt und Notreife."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wg.ks.blattlaeuse.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Infektion im Herbst und Frühjahr beim Flug der Blattläuse von Gräsern, Ausfallgetreide oder Mais. Gefördert durch Frühsaat und sonnige Herbst- und warme Frühjahrswitterung."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wg.ks.blattlaeuse.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Keine extrem frühe Saat der Wintergerste."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.blattlaeuse.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausfallgetreide beseitigen, Wegraine während des Blattlausflugs kurz halten."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.blattlaeuse.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Frühreife Sorten und dichte Bestände wählen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-gerstenkrankheiten",
+              "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
+              "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.blattlaeuse.vorbeugung.4",
+              "bezeichnung": "Resistente Sorten",
+              "wert": {
+                "typ": "text",
+                "text": "Sorten mit den Resistenzgenen Ryd2 oder Ryd4 gegen das Gerstengelbverzwergungsvirus."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen, Gerstengelbverzwergungsvirus (S. 24)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "fritfliege",
+          "name": "Fritfliege",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wg.ks.fritfliege.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Oscinella frit"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon OSCIFR",
+            "url": "https://gd.eppo.int/taxon/OSCIFR",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wg.ks.fritfliege.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Im Herbst und Frühjahr vergilben die Herztriebe, die Hüllblätter bleiben zunächst grün; dann stirbt der Trieb ab. An der Triebbasis eine glasig-weiße, bis 5 mm große, beinlose Larve. Im Frühsommer zerstörte Kornanlagen („Fritkörner“)."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Fritfliege",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wg.ks.fritfliege.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Drei Generationen im Jahr; im Herbst Eiablage bis zum 3-Blatt-Stadium. Besonders gefährdet ist Wintergerste neben Wiesen und Weiden; Massenauftreten nach trocken-warmer Witterung. Schwelle zur Wintergerstenblüte: mehr als 100 Fliegen je 50 Käscherschläge."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Fritfliege",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wg.ks.fritfliege.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergetreide nicht zu früh säen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ks.fritfliege.vorbeugung.2",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Das Pflanzenwachstum fördern."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Fritfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "haehnchen",
+          "name": "Getreidehähnchen",
+          "art": "Schädling",
+          "erreger": {
+            "id": "wg.ks.haehnchen.erreger",
+            "bezeichnung": "Erreger (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "text",
+              "text": "Oulema melanopus (Rothalsiges Getreidehähnchen)"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Taxon LEMAME",
+            "url": "https://gd.eppo.int/taxon/LEMAME",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "erkennung": {
+            "id": "wg.ks.haehnchen.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "text",
+              "text": "Ab Anfang Mai Streifenfraß der 4–6 mm großen, blauen Käfer; danach Fensterfraß der Larven, bei dem nur die untere Blatthaut bleibt. Die gelblichen Larven tragen meist eine schleimige Kothülle."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreidehähnchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "zeitraum": {
+            "id": "wg.ks.haehnchen.zeitraum",
+            "bezeichnung": "Zeitraum und Befallsbedingungen",
+            "wert": {
+              "typ": "text",
+              "text": "Zuflug der Käfer ab etwa 12 °C; Larvenfraß zwei bis drei Wochen. Warmes, trockenes Wetter fördert die Vermehrung. Schwelle bei Gerste: 0,5–1,0 Eier oder Larven je Halm."
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-getreideschaedlinge",
+            "fundstelle": "Steckbrief Getreidehähnchen",
+            "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft",
+            "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+          },
+          "vorbeugung": [
+            {
+              "id": "wg.ks.haehnchen.vorbeugung.1",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die Quelle nennt keine vorbeugenden ackerbaulichen Maßnahmen, nur Kontrolle und Schadschwelle."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Getreidehähnchen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    },
+    "ernteQualitaet": {
+      "einleitung": "Wintergerste wird fast nur als Futtergetreide genutzt, vor allem in der Schweinemast. Für den Handel zählen Hektolitergewicht, Tausendkornmasse und Sortierung.",
+      "angaben": [
+        {
+          "id": "wg.ernte.zeitpunkt",
+          "thema": "Erntezeitpunkt (beobachtet)",
+          "werte": [
+            {
+              "id": "wg.ernte.zeitpunkt.de",
+              "bezeichnung": "Beobachteter Erntetermin (DWD 2015–2024)",
+              "wert": {
+                "typ": "text",
+                "text": "Median 8. Juli; die mittlere Hälfte der Meldungen lag zwischen 3. und 15. Juli."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-phaeno-wg",
+              "fundstelle": "Jahresmelder Wintergerste, Phase Ernte",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+              "stand": "2024",
+              "status": "ungeprüft",
+              "hinweis": "Beobachtete Termine, eigene Auswertung."
+            }
+          ]
+        },
+        {
+          "id": "wg.ernte.nutzung",
+          "thema": "Verwendung",
+          "werte": [
+            {
+              "id": "wg.ernte.nutzung.de",
+              "bezeichnung": "Futter und Braugerste",
+              "wert": {
+                "typ": "text",
+                "text": "Fast ausschließlich Futtergetreide, vor allem für die Schweinemast; als Braugerste nehmen Brauereien Wintergerste nur selten an."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wg.ernte.hlg",
+          "thema": "Hektolitergewicht",
+          "werte": [
+            {
+              "id": "wg.ernte.hlg.by",
+              "bezeichnung": "Langjähriges Mittel in Bayern",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 68
+              },
+              "einheit": "kg/hl",
+              "region": "BY",
+              "quelle": "lfl-wg-ueberblick",
+              "fundstelle": "Abschnitt Ertrag und Qualität",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "„Knapp 68 kg“ – beobachtetes Praxismittel, kein Mindestwert des Handels. Eine Notenstufe der Sortenbeschreibung entspricht knapp 2 kg/hl. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ernte.hlg.min",
+              "bezeichnung": "Mindestwert des Handels",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Die LfL erwähnt geforderte Mindestwerte, nennt aber keine Zahl."
+              },
+              "einheit": "kg/hl",
+              "region": "BY",
+              "quelle": "lfl-wg-ueberblick",
+              "fundstelle": "Abschnitt Vergleich Zweizeiler – Mehrzeiler",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.ernte.tkm",
+          "thema": "Tausendkornmasse und Sortierung",
+          "werte": [
+            {
+              "id": "wg.ernte.tkm.by",
+              "bezeichnung": "Tausendkornmasse, langjähriges Mittel",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 49
+              },
+              "einheit": "g",
+              "region": "BY",
+              "quelle": "lfl-wg-ueberblick",
+              "fundstelle": "Abschnitt Ertrag und Qualität",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "wg.ernte.sortierung.by",
+              "bezeichnung": "Anteil über 2,5-mm-Sieb, langjähriges Mittel",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 88
+              },
+              "einheit": "%",
+              "region": "BY",
+              "quelle": "lfl-wg-ueberblick",
+              "fundstelle": "Abschnitt Ertrag und Qualität",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wg.ernte.protein",
+          "thema": "Rohprotein",
+          "werte": [
+            {
+              "id": "wg.ernte.protein.by",
+              "bezeichnung": "Rohprotein im Korn",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 12
+              },
+              "einheit": "% der Trockenmasse",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wg.ernte.lagerung",
+          "thema": "Lagerfeuchte",
+          "werte": [
+            {
+              "id": "wg.ernte.lagerung.de",
+              "bezeichnung": "Maximale Kornfeuchte für die Lagerung",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine Angabe für Gerste gefunden."
+              },
+              "einheit": "%",
+              "region": "BY",
+              "quelle": "lfl-ipz-wintergerste",
+              "fundstelle": "Seite Wintergerste",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/020389/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

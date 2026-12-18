@@ -98,6 +98,24 @@ export const Roggen = ({ groesse = 72 }: P) =>
     </>,
   );
 
+/** Gerstenähre: Halm mit Blatt, prall gefüllte Körner in einer Reihe, sehr lange, parallele Grannen. */
+export const Gerste = ({ groesse = 72 }: P) =>
+  svg(
+    groesse,
+    <>
+      <path d="M26 62C26 48 28 38 33 30" stroke={G} strokeWidth={3} strokeLinecap="round" fill="none" />
+      <path d="M27 52c7-1 12-6 14-13-7 1-11 6-14 10z" fill={G} />
+      <g transform="rotate(14 36 24)">
+        {[33, 26, 19, 12].map((y, i) => (
+          <g key={y}>
+            <ellipse cx={i % 2 ? 40 : 33} cy={y} rx={4.2} ry={5.4} fill={O} />
+            <path d={`M${i % 2 ? 41 : 32} ${y - 5}V${y - 22}`} stroke={O} strokeWidth={1.5} strokeLinecap="round" />
+          </g>
+        ))}
+      </g>
+    </>,
+  );
+
 /** Kartoffel: goldene Knolle mit Augen, darüber grünes Kraut. */
 export const Kartoffel = ({ groesse = 72 }: P) =>
   svg(
@@ -149,6 +167,7 @@ const SYMBOLE: Record<string, (p: P) => ReactElement> = {
   winterraps: Raps,
   mais: Mais,
   winterroggen: Roggen,
+  wintergerste: Gerste,
   kartoffel: Kartoffel,
   zuckerruebe: Zuckerruebe,
 };

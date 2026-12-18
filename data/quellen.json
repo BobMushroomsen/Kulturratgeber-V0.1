@@ -414,5 +414,57 @@
     "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
     "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/zuckerrueben",
     "art": "Kammer"
+  },
+  {
+    "id": "dwd-phaeno-wg",
+    "titel": "Phänologie Jahresmelder, Kulturpflanzen: Wintergerste",
+    "herausgeber": "Deutscher Wetterdienst (DWD)",
+    "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+    "art": "amtlich",
+    "hinweis": "Zeiträume sind eigene Auswertungen der Rohdaten (Jahre 2015–2024, nur Meldungen mit Qualitätsbyte 1)."
+  },
+  {
+    "id": "dwd-phaeno-sg",
+    "titel": "Phänologie Jahresmelder, Kulturpflanzen: Sommergerste",
+    "herausgeber": "Deutscher Wetterdienst (DWD)",
+    "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+    "art": "amtlich",
+    "hinweis": "Zeiträume sind eigene Auswertungen der Rohdaten (Jahre 2015–2024, nur Meldungen mit Qualitätsbyte 1)."
+  },
+  {
+    "id": "dwd-phaeno-ha",
+    "titel": "Phänologie Jahresmelder, Kulturpflanzen: Hafer",
+    "herausgeber": "Deutscher Wetterdienst (DWD)",
+    "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+    "art": "amtlich",
+    "hinweis": "Zeiträume sind eigene Auswertungen der Rohdaten (Jahre 2015–2024, nur Meldungen mit Qualitätsbyte 1)."
+  },
+  {
+    "id": "lfl-gerstenkrankheiten",
+    "titel": "Gerstenkrankheiten: Überblick",
+    "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+    "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+    "art": "Landesanstalt"
+  },
+  {
+    "id": "lfl-ipz-wintergerste",
+    "titel": "Wintergerste – Landessortenversuche und Sortenberatung",
+    "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+    "url": "https://www.lfl.bayern.de/ipz/getreide/020389/index.php",
+    "art": "Landesanstalt"
+  },
+  {
+    "id": "lfl-wg-ueberblick",
+    "titel": "Wintergerste – Überblick aus der Praxis und den Landessortenversuchen",
+    "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+    "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
+    "art": "Landesanstalt"
+  },
+  {
+    "id": "lksh-wintergerste",
+    "titel": "Ackerkulturen: Wintergerste",
+    "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
+    "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintergerste/",
+    "art": "Kammer"
   }
 ]
