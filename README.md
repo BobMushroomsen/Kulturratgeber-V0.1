@@ -112,6 +112,10 @@ Der Workflow `.github/workflows/pages.yml` prüft bei jedem Push (Typen, Tests, 
 
 Die App nutzt relative Pfade und Hash-Adressen (`#/kultur/winterweizen/bbch`) und läuft daher unter jedem Unterpfad.
 
+## App-Symbol
+
+Die Vorlagen liegen in `icons-quelle/` (normal und „maskable“ mit Schutzrand für runde Android-Symbole). Nach einer Änderung die PNG-Dateien in `public/` neu erzeugen: `node scripts/icons.cjs` (braucht Playwright mit Chromium).
+
 ## Darstellung
 
 Standard ist das dunkle Design; über den Sonne/Mond-Knopf oben rechts lässt sich auf Hell umstellen. Die Wahl und die Region werden auf dem Gerät gespeichert. Schriften sind eingebunden, es werden keine externen Schriftdienste aufgerufen.
