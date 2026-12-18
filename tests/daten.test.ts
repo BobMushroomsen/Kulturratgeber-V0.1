@@ -88,6 +88,12 @@ describe('Winterweizen', () => {
     }
   });
 
+  it('enthält keine Platzhalter mehr', () => {
+    if (!ww || ww.bearbeitung === 'in Vorbereitung') throw new Error('Winterweizen fehlt');
+    const offen = sammleFachwerte(ww.abschnitte).filter((f) => f.wert.typ === 'platzhalter').map((f) => f.id);
+    expect(offen).toEqual([]);
+  });
+
   it('enthält N, P, K, Mg und S im Nährstoffabschnitt', () => {
     if (!ww || ww.bearbeitung === 'in Vorbereitung') throw new Error('Winterweizen fehlt');
     const themen = [ww.abschnitte.naehrstoffe.nBedarf.ausgangswert.thema, ...ww.abschnitte.naehrstoffe.angaben.map((a) => a.thema)].join(' ');

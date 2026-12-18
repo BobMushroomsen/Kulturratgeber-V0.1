@@ -1,16 +1,160 @@
 [
-  { "id": "duev", "titel": "Düngeverordnung (DüV), Anlage 4: Ermittlung des Stickstoffdüngebedarfs", "herausgeber": "Bundesministerium der Justiz / Bundesamt für Justiz", "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html", "art": "amtlich", "hinweis": "Gelesen aus der vom Nutzer bereitgestellten PDF-Fassung von gesetze-im-internet.de (zuletzt geändert 11.12.2024), da die Seite aus der Arbeitsumgebung nicht erreichbar war." },
-  { "id": "lfl-basisdaten", "titel": "Basisdaten zur Umsetzung der Düngeverordnung", "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)", "url": "https://www.lfl.bayern.de/basisdaten", "art": "Landesanstalt" },
-  { "id": "lfl-leitfaden-duengung", "titel": "Leitfaden für die Düngung von Acker- und Grünland („Gelbes Heft“)", "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)", "url": "https://www.lfl.bayern.de/publikationen/informationen/040117/index.php", "art": "Landesanstalt" },
-  { "id": "lfl-pflanzenbau", "titel": "Pflanzenbau – Informationen zu Ackerkulturen", "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)", "url": "https://www.lfl.bayern.de/ipz/", "art": "Landesanstalt" },
-  { "id": "bsa-bsl-getreide-2026", "titel": "Beschreibende Sortenliste Getreide 2026", "herausgeber": "Bundessortenamt", "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf", "art": "amtlich" },
-  { "id": "jki-bbch", "titel": "BBCH-Monografie: Entwicklungsstadien mono- und dikotyler Pflanzen", "herausgeber": "Julius Kühn-Institut (JKI)", "url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00026711/BBCH-deutsch.pdf", "art": "Forschung" },
-  { "id": "dwd-phaenologie", "titel": "Phänologische Beobachtungen (Open Data)", "herausgeber": "Deutscher Wetterdienst (DWD)", "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/", "art": "amtlich" },
-  { "id": "jki", "titel": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen", "herausgeber": "Julius Kühn-Institut (JKI)", "url": "https://www.julius-kuehn.de/", "art": "Forschung" },
-  { "id": "lksh-winterweizen", "titel": "Ackerkulturen: Winterweizen", "herausgeber": "Landwirtschaftskammer Schleswig-Holstein", "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/", "art": "Kammer" },
-  { "id": "ltz-kulturpflanzen", "titel": "Kulturpflanzen", "herausgeber": "Landwirtschaftliches Technologiezentrum Augustenberg (LTZ)", "url": "https://ltz.landwirtschaft-bw.de/,Lde/Startseite/Kulturpflanzen", "art": "Landesanstalt" },
-  { "id": "isip", "titel": "Informationssystem Integrierte Pflanzenproduktion (ISIP)", "herausgeber": "ISIP e. V. / Pflanzenschutzdienste der Länder", "url": "https://www.isip.de/", "art": "Landesanstalt", "hinweis": "Teile nur mit Anmeldung; genutzt werden nur frei zugängliche Seiten." },
-  { "id": "eppo-gd", "titel": "EPPO Global Database", "herausgeber": "European and Mediterranean Plant Protection Organization", "url": "https://gd.eppo.int/", "art": "International" },
-  { "id": "cimmyt-feldbestimmung", "titel": "Wheat Diseases and Pests: a Guide for Field Identification", "herausgeber": "CIMMYT", "url": "https://repo.mel.cgiar.org/items/eb47cc9b-88f7-4660-98ba-e6a73104e7ea/full", "art": "International" },
-  { "id": "plantwise", "titel": "PlantwisePlus Knowledge Bank", "herausgeber": "CABI", "url": "https://plantwiseplusknowledgebank.org/", "art": "International" }
+ {
+  "id": "duev",
+  "titel": "Düngeverordnung (DüV), Anlage 4: Ermittlung des Stickstoffdüngebedarfs",
+  "herausgeber": "Bundesministerium der Justiz / Bundesamt für Justiz",
+  "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+  "art": "amtlich",
+  "hinweis": "Gelesen aus der vom Nutzer bereitgestellten PDF-Fassung von gesetze-im-internet.de (zuletzt geändert 11.12.2024), da die Seite aus der Arbeitsumgebung nicht erreichbar war."
+ },
+ {
+  "id": "lfl-basisdaten",
+  "titel": "Basisdaten zur Umsetzung der Düngeverordnung, Ausgabe 2025",
+  "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+  "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+  "art": "Landesanstalt"
+ },
+ {
+  "id": "lfl-leitfaden-duengung",
+  "titel": "Leitfaden für die Düngung von Acker- und Grünland („Gelbes Heft“), 15. Auflage",
+  "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+  "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
+  "art": "Landesanstalt"
+ },
+ {
+  "id": "lfl-pflanzenbau",
+  "titel": "Pflanzenbau – Informationen zu Ackerkulturen",
+  "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+  "url": "https://www.lfl.bayern.de/ipz/",
+  "art": "Landesanstalt"
+ },
+ {
+  "id": "bsa-bsl-getreide-2026",
+  "titel": "Beschreibende Sortenliste Getreide 2026",
+  "herausgeber": "Bundessortenamt",
+  "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+  "art": "amtlich"
+ },
+ {
+  "id": "jki-bbch",
+  "titel": "Entwicklungsstadien mono- und dikotyler Pflanzen – BBCH-Monografie (2. Auflage, 2018)",
+  "herausgeber": "Julius Kühn-Institut (JKI)",
+  "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
+  "art": "Forschung",
+  "hinweis": "Gelesen über julius-kuehn.de; die OpenAgrar-Fassung war wegen einer Bot-Sperre nicht abrufbar."
+ },
+ {
+  "id": "dwd-phaenologie",
+  "titel": "Phänologische Beobachtungen (Open Data)",
+  "herausgeber": "Deutscher Wetterdienst (DWD)",
+  "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+  "art": "amtlich"
+ },
+ {
+  "id": "jki",
+  "titel": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen",
+  "herausgeber": "Julius Kühn-Institut (JKI)",
+  "url": "https://www.julius-kuehn.de/",
+  "art": "Forschung"
+ },
+ {
+  "id": "lksh-winterweizen",
+  "titel": "Ackerkulturen: Winterweizen",
+  "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
+  "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+  "art": "Kammer"
+ },
+ {
+  "id": "ltz-kulturpflanzen",
+  "titel": "Kulturpflanzen",
+  "herausgeber": "Landwirtschaftliches Technologiezentrum Augustenberg (LTZ)",
+  "url": "https://ltz.landwirtschaft-bw.de/,Lde/Startseite/Kulturpflanzen",
+  "art": "Landesanstalt"
+ },
+ {
+  "id": "isip",
+  "titel": "Informationssystem Integrierte Pflanzenproduktion (ISIP)",
+  "herausgeber": "ISIP e. V. / Pflanzenschutzdienste der Länder",
+  "url": "https://www.isip.de/",
+  "art": "Landesanstalt",
+  "hinweis": "Teile nur mit Anmeldung; genutzt werden nur frei zugängliche Seiten."
+ },
+ {
+  "id": "eppo-gd",
+  "titel": "EPPO Global Database",
+  "herausgeber": "European and Mediterranean Plant Protection Organization",
+  "url": "https://gd.eppo.int/",
+  "art": "International"
+ },
+ {
+  "id": "cimmyt-feldbestimmung",
+  "titel": "Wheat Diseases and Pests: a Guide for Field Identification",
+  "herausgeber": "CIMMYT",
+  "url": "https://repo.mel.cgiar.org/items/eb47cc9b-88f7-4660-98ba-e6a73104e7ea/full",
+  "art": "International"
+ },
+ {
+  "id": "plantwise",
+  "titel": "PlantwisePlus Knowledge Bank",
+  "herausgeber": "CABI",
+  "url": "https://plantwiseplusknowledgebank.org/",
+  "art": "International"
+ },
+ {
+  "id": "lksh-anbautechnik",
+  "titel": "Anbautechnik Winterweizen (Übersicht)",
+  "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
+  "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterweizen/Winterweizen_Anbautechnik.pdf",
+  "art": "Kammer"
+ },
+ {
+  "id": "dwd-handbuch",
+  "titel": "Vorschriften und Betriebsunterlagen Nr. 17: Beobachterhandbuch für phänologische Beobachtungen",
+  "herausgeber": "Deutscher Wetterdienst (DWD)",
+  "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+  "art": "amtlich"
+ },
+ {
+  "id": "dwd-phaeno-ww",
+  "titel": "Phänologie Jahresmelder, Kulturpflanzen: Winterweizen",
+  "herausgeber": "Deutscher Wetterdienst (DWD)",
+  "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
+  "art": "amtlich",
+  "hinweis": "Zeiträume sind eigene Auswertungen der Rohdaten (Jahre 2015–2024, nur Meldungen mit Qualitätsbyte 1)."
+ },
+ {
+  "id": "lfl-weizenkrankheiten",
+  "titel": "Weizenkrankheiten – Integrierter Pflanzenschutz",
+  "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+  "url": "https://www.lfl.bayern.de/ips/getreide/118001/index.php",
+  "art": "Landesanstalt"
+ },
+ {
+  "id": "lfl-getreideschaedlinge",
+  "titel": "Getreideschädlinge – Integrierter Pflanzenschutz",
+  "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+  "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+  "art": "Landesanstalt"
+ },
+ {
+  "id": "lfl-fusarium",
+  "titel": "Ährenfusariosen in Weizen",
+  "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+  "url": "https://www.lfl.bayern.de/ips/getreide/072198/index.php",
+  "art": "Landesanstalt"
+ },
+ {
+  "id": "isip-blattlaus",
+  "titel": "Getreideblattläuse – Befallserhebungen",
+  "herausgeber": "ISIP e. V. / Pflanzenschutzdienste der Länder",
+  "url": "https://www.isip.de/isip/ackerbau/getreide/blattlaus",
+  "art": "Landesanstalt"
+ },
+ {
+  "id": "isip-halmbruch",
+  "titel": "Halmbruch – Prognosemodell für Wintergetreide",
+  "herausgeber": "ISIP e. V. / ZEPP",
+  "url": "https://www.isip.de/isip/ackerbau/getreide/halmbruch",
+  "art": "Landesanstalt"
+ }
 ]
