@@ -63,6 +63,38 @@
               "stand": "2015",
               "status": "ungeprüft",
               "hinweis": "Kahlfrost bis etwa −20 °C wird ohne schützende Schneedecke vertragen; lange Schneedecke und Winternässe übersteht Weizen vergleichsweise gut."
+            },
+            {
+              "id": "ww.standort.klima.bw.temp",
+              "bezeichnung": "Optimale Temperatur während der Kornfüllung",
+              "wert": {
+                "typ": "spanne",
+                "von": 19,
+                "bis": 22
+              },
+              "einheit": "°C",
+              "region": "BW",
+              "quelle": "ltz-lsv-ww-2026",
+              "fundstelle": "Kapitel 2, Saison LSV-Winterweizen 2026 (S. 8)",
+              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E1317183165/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenbau/Sorten/Winterweizen_DL/Versuchsbericht%20Winterweizen%202026.pdf",
+              "stand": "2026-10-09",
+              "status": "ungeprüft",
+              "hinweis": "Laut Bericht (unter Verweis auf Untersuchungen aus Frankreich) kostet jeder Tag über 25 °C in der Kornfüllung etwa 0,8 g Tausendkornmasse und 0,15 t/ha Ertrag."
+            },
+            {
+              "id": "ww.standort.klima.bw.dauer",
+              "bezeichnung": "Dauer der Kornfüllung (Ende Ährenschieben bis Teigreife)",
+              "wert": {
+                "typ": "text",
+                "text": "42 ± 9 Tage."
+              },
+              "einheit": null,
+              "region": "BW",
+              "quelle": "ltz-lsv-ww-2026",
+              "fundstelle": "Kapitel 2, Saison LSV-Winterweizen 2026 (S. 8)",
+              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E1317183165/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenbau/Sorten/Winterweizen_DL/Versuchsbericht%20Winterweizen%202026.pdf",
+              "stand": "2026-10-09",
+              "status": "ungeprüft"
             }
           ]
         },
@@ -225,16 +257,32 @@
           "werte": [
             {
               "id": "ww.boden.grund.de",
-              "bezeichnung": "Allgemeine Empfehlung Pflug oder Mulchsaat",
+              "bezeichnung": "Pflug oder pfluglos nach Mais",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "In den gelesenen Quellen keine allgemeine, kulturbezogene Empfehlung gefunden."
+                "typ": "text",
+                "text": "Einpflügen der Maisreste senkt den Infektionsdruck für Ährenfusarium im einzelnen Jahr, ist aber für Boden- und Erosionsschutz kritisch. Bei pflugloser Bestellung ist eine konsequente Rotteförderung nötig; Direktsaat von Weizen nach Körnermais vermeiden. Auch nach dem Pflug bleiben rottefördernde Maßnahmen nötig."
               },
               "einheit": null,
-              "region": "BW",
-              "quelle": "ltz-kulturpflanzen",
-              "fundstelle": "Kulturpflanzen, Getreide",
-              "url": "https://ltz.landwirtschaft-bw.de/,Lde/Startseite/Kulturpflanzen",
+              "region": "DE",
+              "quelle": "ltz-fusarium-merkblatt",
+              "fundstelle": "Abschnitte 4.2 und 4.4",
+              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E-710662325/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenschutz/Schadorganismen/Krankheiten/Pilz-Krankheiten/Minderung_%C3%84hrenfusariosen_pfluglose_Bodenbearbeitung_DL/Merkblatt-Fusariumbekaempfung-internetversion.pdf",
+              "stand": "2010-09-30",
+              "status": "ungeprüft",
+              "hinweis": "Länderübergreifendes Merkblatt der Pflanzenschutzdienste, bereitgestellt vom LTZ Baden-Württemberg."
+            },
+            {
+              "id": "ww.boden.grund.by",
+              "bezeichnung": "Stroh und Bearbeitung nach der Ernte",
+              "wert": {
+                "typ": "text",
+                "text": "Stroh mit scharfen Messern häckseln und gleichmäßig verteilen. Sobald der Boden es zulässt, flach bearbeiten, um die Kapillarität zu brechen und Wasser zu sparen."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ww-trockenheit",
+              "fundstelle": "Abschnitt Strohmanagement und Bodenbearbeitung",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/407183/index.php",
               "stand": "2026-12",
               "status": "ungeprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
@@ -282,6 +330,23 @@
               "stand": "2026-12",
               "status": "ungeprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ww.boden.maisvorfrucht.tiefe",
+              "bezeichnung": "Einmischtiefe für zerkleinertes Maisstroh (pfluglos)",
+              "wert": {
+                "typ": "spanne",
+                "von": 8,
+                "bis": 15
+              },
+              "einheit": "cm",
+              "region": "DE",
+              "quelle": "ltz-fusarium-merkblatt",
+              "fundstelle": "Abschnitt 4.4 Rottefördernde Maßnahmen",
+              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E-710662325/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenschutz/Schadorganismen/Krankheiten/Pilz-Krankheiten/Minderung_%C3%84hrenfusariosen_pfluglose_Bodenbearbeitung_DL/Merkblatt-Fusariumbekaempfung-internetversion.pdf",
+              "stand": "2010-09-30",
+              "status": "ungeprüft",
+              "hinweis": "Ziel 8–10 cm, höchstens 15 cm; vorher Maisstroh mit Häcksler oder Mulcher stark zerkleinern. Länderübergreifendes Merkblatt, bereitgestellt vom LTZ Baden-Württemberg."
             }
           ]
         },
@@ -344,6 +409,38 @@
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterweizen/Winterweizen_Anbautechnik.pdf",
               "stand": "2022-03",
               "status": "ungeprüft"
+            },
+            {
+              "id": "ww.aussaat.saatzeit.by",
+              "bezeichnung": "Bayern",
+              "wert": {
+                "typ": "text",
+                "text": "Meist passend ist ein Termin nach der ersten Oktoberdekade. Sehr frühe Saat erhöht das Risiko für Verzwergungsviren und frühen Septoria-Befall."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ww-trockenheit",
+              "fundstelle": "Abschnitt Saatgut",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/407183/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ww.aussaat.saatzeit.bw",
+              "bezeichnung": "Baden-Württemberg",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Beim LTZ Augustenberg keine allgemeine Saatzeitempfehlung gefunden, nur Saattermine einzelner Versuchsstandorte."
+              },
+              "einheit": null,
+              "region": "BW",
+              "quelle": "ltz-kulturpflanzen",
+              "fundstelle": "Kulturpflanzen, Weizen",
+              "url": "https://ltz.landwirtschaft-bw.de/,Lde/Startseite/Kulturpflanzen",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
               "id": "ww.aussaat.saatzeit.de",
@@ -416,6 +513,77 @@
               "stand": "2022-03",
               "status": "ungeprüft",
               "hinweis": "In Einzelfällen bis 400 Körner/m²."
+            },
+            {
+              "id": "ww.aussaat.saatstaerke.by.hybrid",
+              "bezeichnung": "Hybridweizen (Bayern)",
+              "wert": {
+                "typ": "text",
+                "text": "In den bayerischen Landessortenversuchen mit 75 % der normalen Saatstärke geprüft. Niedrige Saatstärken passen nicht zu jeder Anbausituation; frühe Saat wegen Verzwergungsviren meiden."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ww-praxis",
+              "fundstelle": "Sortenbeschreibung SU Hybingo",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/384295/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ww.aussaat.saatstaerke.by",
+              "bezeichnung": "Saatstärke in Körnern/m² (Bayern)",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen LfL-Seiten keine Saatstärke in Körnern/m² gefunden."
+              },
+              "einheit": "keimf. Körner/m²",
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Getreide, Winterweizen",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ww.aussaat.saatstaerke.bw",
+              "bezeichnung": "Saatstärke in Körnern/m² (Baden-Württemberg)",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Beim LTZ Augustenberg keine allgemeine Saatstärkeempfehlung gefunden."
+              },
+              "einheit": "keimf. Körner/m²",
+              "region": "BW",
+              "quelle": "ltz-kulturpflanzen",
+              "fundstelle": "Kulturpflanzen, Weizen",
+              "url": "https://ltz.landwirtschaft-bw.de/,Lde/Startseite/Kulturpflanzen",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ww.aussaat.bestandesdichte",
+          "thema": "Angestrebte Bestandesdichte",
+          "werte": [
+            {
+              "id": "ww.aussaat.bestandesdichte.by",
+              "bezeichnung": "Ährentragende Halme",
+              "wert": {
+                "typ": "spanne",
+                "von": 500,
+                "bis": 550
+              },
+              "einheit": "ährentragende Halme",
+              "region": "BY",
+              "quelle": "lfl-ww-trockenheit",
+              "fundstelle": "Abschnitt Bestandesdichte",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/407183/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Sortenabhängig; dichtere Bestände senken die Kornzahl je Ähre. Die Quelle nennt den Flächenbezug nicht ausdrücklich. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
         },
@@ -502,6 +670,27 @@
               "fundstelle": "Erläuterungen 1.2 Fallzahl (S. 148–149)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.sorte.ipsplus",
+          "thema": "Resistente Sorten als Vorgabe (Baden-Württemberg)",
+          "werte": [
+            {
+              "id": "ww.sorte.ipsplus.bw",
+              "bezeichnung": "IPSplus",
+              "wert": {
+                "typ": "text",
+                "text": "Der Anbau resistenter oder toleranter Sorten ist in Baden-Württemberg eine Wahlmaßnahme (A 1.2w) der landesspezifischen Vorgaben nach § 17c LLG (IPSplus). Grundlage für die Auswahl sind die Landessortenversuche."
+              },
+              "einheit": null,
+              "region": "BW",
+              "quelle": "ltz-lsv-ww-2026",
+              "fundstelle": "Kapitel 8, Sortenwahl/IPSplus (S. 79)",
+              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E1317183165/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenbau/Sorten/Winterweizen_DL/Versuchsbericht%20Winterweizen%202026.pdf",
+              "stand": "2026-10-09",
               "status": "ungeprüft"
             }
           ]
@@ -1709,6 +1898,22 @@
               "quelle": "lfl-getreideschaedlinge",
               "fundstelle": "Steckbrief Weizengallmücken",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ww.bbch.50.gallmuecke.lsv",
+              "bezeichnung": "Orangerote Weizengallmücke (zweite Angabe)",
+              "wert": {
+                "typ": "text",
+                "text": "Bei massenhaftem Auftreten am Abend Orientierungswert 1 Mücke je Pflanze; nach Blühbeginn ist eine Behandlung zwecklos."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ww-lsv",
+              "fundstelle": "Abschnitt Orangerote Weizengallmücke",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/019680/index.php",
               "stand": "2026-12",
               "status": "ungeprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
@@ -3221,6 +3426,22 @@
               "stand": "2026-12",
               "status": "ungeprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ww.ks.gallmuecken.vorbeugung.3",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "text",
+                "text": "Gegen die Orangerote Weizengallmücke gibt es resistente Sorten (in Bayern geprüft); gegen die Gelbe Weizengallmücke derzeit nicht."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ww-lsv",
+              "fundstelle": "Abschnitt Orangerote Weizengallmücke",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/019680/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
         }
@@ -3352,6 +3573,44 @@
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
               "status": "ungeprüft"
+            },
+            {
+              "id": "ww.ernte.protein.by.markt",
+              "bezeichnung": "Vermarktung in Bayern",
+              "wert": {
+                "typ": "text",
+                "text": "Für Qualitätsweizen gilt im Handel meist ein Rohproteingehalt von 13 %, für Eliteweizen meist mindestens 14 % als Voraussetzung."
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ww-praxis",
+              "fundstelle": "Abschnitte Produktionsziel Eliteweizen und Qualitätsweizen",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/384295/index.php",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "ww.ernte.bedingungen",
+          "thema": "Erntebedingungen und Mykotoxine",
+          "werte": [
+            {
+              "id": "ww.ernte.bedingungen.de",
+              "bezeichnung": "Kornfeuchte bei der Ernte",
+              "wert": {
+                "typ": "text",
+                "text": "Lager und schlechte Erntebedingungen, etwa eine Kornfeuchte über 18 %, fördern Fusarium und die Bildung von Mykotoxinen. Auf Vorreinigung und Lagerbedingungen achten."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "ltz-fusarium-merkblatt",
+              "fundstelle": "Abschnitt 4.6 Weitere Einflussfaktoren",
+              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E-710662325/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenschutz/Schadorganismen/Krankheiten/Pilz-Krankheiten/Minderung_%C3%84hrenfusariosen_pfluglose_Bodenbearbeitung_DL/Merkblatt-Fusariumbekaempfung-internetversion.pdf",
+              "stand": "2010-09-30",
+              "status": "ungeprüft",
+              "hinweis": "Länderübergreifendes Merkblatt, bereitgestellt vom LTZ Baden-Württemberg. Kein Grenzwert für die Lagerung."
             }
           ]
         },

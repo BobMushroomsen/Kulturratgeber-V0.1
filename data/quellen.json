@@ -156,5 +156,41 @@
   "herausgeber": "ISIP e. V. / ZEPP",
   "url": "https://www.isip.de/isip/ackerbau/getreide/halmbruch",
   "art": "Landesanstalt"
+ },
+ {
+  "id": "lfl-ww-trockenheit",
+  "titel": "Häufigere Trocken- und Hitzeperioden erfordern eine Anpassung im Getreideanbau",
+  "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+  "url": "https://www.lfl.bayern.de/ipz/getreide/407183/index.php",
+  "art": "Landesanstalt"
+ },
+ {
+  "id": "lfl-ww-lsv",
+  "titel": "Winterweizen – Landessortenversuche und Sortenberatung",
+  "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+  "url": "https://www.lfl.bayern.de/ipz/getreide/019680/index.php",
+  "art": "Landesanstalt"
+ },
+ {
+  "id": "lfl-ww-praxis",
+  "titel": "Winterweizen – Überblick aus der Praxis und den Landessortenversuchen",
+  "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+  "url": "https://www.lfl.bayern.de/ipz/getreide/384295/index.php",
+  "art": "Landesanstalt"
+ },
+ {
+  "id": "ltz-fusarium-merkblatt",
+  "titel": "Merkblatt: Minderung von Ährenfusariosen und Mykotoxinen bei pflugloser Bodenbearbeitung",
+  "herausgeber": "Mehrländer-Arbeitsgruppe Mykotoxine der Pflanzenschutzdienste; bereitgestellt vom LTZ Augustenberg",
+  "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E-710662325/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenschutz/Schadorganismen/Krankheiten/Pilz-Krankheiten/Minderung_%C3%84hrenfusariosen_pfluglose_Bodenbearbeitung_DL/Merkblatt-Fusariumbekaempfung-internetversion.pdf",
+  "art": "Landesanstalt",
+  "hinweis": "Länderübergreifendes Merkblatt, Redaktionsschluss 30.09.2010; die genannten Pflanzenschutzmittel werden nicht übernommen."
+ },
+ {
+  "id": "ltz-lsv-ww-2026",
+  "titel": "Versuchsbericht Landessortenversuche Winterweizen 2026 (Augustenberger Beratungshilfe)",
+  "herausgeber": "Landwirtschaftliches Technologiezentrum Augustenberg (LTZ)",
+  "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E1317183165/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenbau/Sorten/Winterweizen_DL/Versuchsbericht%20Winterweizen%202026.pdf",
+  "art": "Landesanstalt"
  }
 ]
