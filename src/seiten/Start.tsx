@@ -2,7 +2,8 @@ import { useMemo, useState } from 'react';
 import { daten } from '../daten';
 import { link } from '../route';
 import { suche } from '../suche';
-import { Aehre, Logo, Lupe, Pfeil } from '../symbole';
+import { Logo, Lupe } from '../symbole';
+import { KulturSymbol } from '../kultursymbole';
 import { RegionWahl } from '../components/RegionWahl';
 import { ThemaSchalter } from '../components/ThemaSchalter';
 import type { RegionFilter, Thema } from '../zustand';
@@ -29,11 +30,7 @@ export function Start({ anfangsSuche, region, setRegion, thema, umschalten }: Pr
           </a>
           <ThemaSchalter thema={thema} umschalten={umschalten} />
         </div>
-        <h1 className="titel-gross">
-          Jeder Wert.
-          <br />
-          Jede Quelle.
-        </h1>
+        <h1 className="nur-sr">Kultur-Steckbriefe</h1>
         <form role="search" onSubmit={(e) => e.preventDefault()}>
           <label className="suchfeld" htmlFor="suche">
             <Lupe />
@@ -72,28 +69,27 @@ export function Start({ anfangsSuche, region, setRegion, thema, umschalten }: Pr
         ) : (
           <>
             <h2 className="marke">Kulturen · {daten.kulturen.length}</h2>
-            {daten.kulturen.map((k) =>
-              k.bearbeitung === 'in Vorbereitung' ? (
-                <div key={k.id} className="kulturkarte kulturkarte--vorbereitung">
-                  <span className="symbol" aria-hidden />
-                  <span style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 2 }}>
-                    <span className="name">{k.name}</span>
-                    <span style={{ fontSize: 12 }}>in Vorbereitung</span>
-                  </span>
-                </div>
-              ) : (
-                <a key={k.id} className="kulturkarte" href={link.kultur(k.id)}>
-                  <span className="symbol"><Aehre /></span>
-                  <span style={{ flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column', gap: 4 }}>
-                    <span className="name">{k.name}</span>
-                    <span className="gedaempft" style={{ fontSize: 12, display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
-                      <i>{k.lateinisch}</i> · 7 Abschnitte
-                    </span>
-                  </span>
-                  <span className="pfeil"><Pfeil /></span>
-                </a>
-              ),
-            )}
+            <ul className="kacheln">
+              {daten.kulturen.map((k) =>
+                k.bearbeitung === 'in Vorbereitung' ? (
+                  <li key={k.id}>
+                    <div className="kachel kachel--vorbereitung">
+                      <span className="kachel-symbol"><KulturSymbol id={k.id} groesse="100%" /></span>
+                      <span className="kachel-name">{k.name}</span>
+                      <span className="kachel-zusatz">in Vorbereitung</span>
+                    </div>
+                  </li>
+                ) : (
+                  <li key={k.id}>
+                    <a className="kachel" href={link.kultur(k.id)}>
+                      <span className="kachel-symbol"><KulturSymbol id={k.id} groesse="100%" /></span>
+                      <span className="kachel-name">{k.name}</span>
+                      <span className="kachel-zusatz"><i>{k.lateinisch}</i></span>
+                    </a>
+                  </li>
+                ),
+              )}
+            </ul>
           </>
         )}
         <p className="fusszeile">

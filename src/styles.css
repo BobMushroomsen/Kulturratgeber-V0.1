@@ -23,6 +23,8 @@
   --warn-linie: #6b5416;
   --warn-text: #f2c25b;
   --warn-text-2: #f6dfa6;
+  --ikon-1: #4be38a;
+  --ikon-2: #f2c25b;
   --ok-grund: #0f2e1d;
   --ok-linie: #2f7a4f;
   --ok-text: #7ef0ad;
@@ -48,6 +50,8 @@
   --warn-linie: #e8c77a;
   --warn-text: #7a4f00;
   --warn-text-2: #5c3b00;
+  --ikon-1: #137a43;
+  --ikon-2: #c98f0a;
   --ok-grund: #e3f5ea;
   --ok-linie: #7cc49b;
   --ok-text: #0f5c32;
@@ -314,6 +318,74 @@ h3 {
   min-width: 0;
   overflow-wrap: anywhere;
   hyphens: auto;
+}
+
+.kacheln {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.kachel {
+  aspect-ratio: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 12px 10px;
+  border: 1px solid var(--linie);
+  border-radius: 18px;
+  background: var(--flaeche);
+  color: var(--text);
+  text-decoration: none;
+  text-align: center;
+  min-width: 0;
+}
+
+a.kachel:hover,
+a.kachel:focus-visible {
+  border-color: var(--akzent);
+}
+
+.kachel-symbol {
+  width: 52%;
+  aspect-ratio: 1 / 1;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.kachel-symbol svg {
+  display: block;
+}
+
+.kachel-name {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.kachel-zusatz {
+  font-size: 12px;
+  color: var(--gedaempft);
+  overflow-wrap: anywhere;
+}
+
+.kachel--vorbereitung {
+  border: 1px dashed var(--linie-gestrichelt);
+  background: transparent;
+  color: var(--gedaempft);
+}
+
+.kachel--vorbereitung .kachel-symbol {
+  opacity: 0.45;
+  filter: grayscale(1);
 }
 
 .kulturkarte {
@@ -795,10 +867,12 @@ h3 {
 
 @media (prefers-reduced-motion: no-preference) {
   .kulturkarte,
+  .kachel,
   .blaettern a {
     transition: transform 0.12s ease;
   }
   .kulturkarte:active,
+  a.kachel:active,
   .blaettern a:active {
     transform: scale(0.98);
   }
