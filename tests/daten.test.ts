@@ -1,0 +1,96 @@
+import { readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { ladeDaten } from '../src/daten';
+import { ABSCHNITTE, Fachwert, Kultur, Quellen, STAND_MUSTER, sammleFachwerte } from '../src/schema';
+
+const ordner = join(__dirname, '..', 'data');
+const dateien = readdirSync(ordner).filter((d) => d.endsWith('.json'));
+const roh = Object.fromEntries(dateien.map((d) => [d, JSON.parse(readFileSync(join(ordner, d), 'utf8'))]));
+const { kulturen, quellen, fehler } = ladeDaten(roh);
+
+describe('Datendateien in /data', () => {
+  it('es gibt quellen.json und mindestens eine Kultur', () => {
+    expect(dateien).toContain('quellen.json');
+    expect(dateien.length).toBeGreaterThan(1);
+  });
+
+  it.each(dateien)('%s entspricht dem Schema', (datei) => {
+    const ergebnis = datei === 'quellen.json' ? Quellen.safeParse(roh[datei]) : Kultur.safeParse(roh[datei]);
+    expect(ergebnis.success ? [] : ergebnis.error.issues).toEqual([]);
+  });
+
+  it('keine Lade- oder Verweisfehler (Quellen existieren, IDs eindeutig)', () => {
+    expect(fehler).toEqual([]);
+  });
+
+  it('Dateiname entspricht der Kultur-ID', () => {
+    for (const k of kulturen) expect(dateien).toContain(`${k.id}.json`);
+  });
+});
+
+describe('Fachwerte', () => {
+  const alle = kulturen.flatMap((k) => sammleFachwerte(k).map((f) => ({ kultur: k.id, f })));
+  const quellUrl = new Map(quellen.map((q) => [q.id, q.url]));
+
+  it('es werden Fachwerte gefunden', () => {
+    expect(alle.length).toBeGreaterThan(0);
+  });
+
+  it('jeder Fachwert hat Quelle, URL und Stand', () => {
+    const maengel = alle.filter(({ f }) => {
+      const quelleOk = typeof f.quelle === 'string' && quellUrl.has(f.quelle);
+      const urlOk = typeof f.url === 'string' && /^https?:\/\/\S+$/.test(f.url);
+      const standOk =
+        typeof f.stand === 'string' && (STAND_MUSTER.test(f.stand) || (f.stand === 'offen' && f.wert.typ === 'platzhalter'));
+      return !(quelleOk && urlOk && standOk && f.fundstelle?.length > 0);
+    });
+    expect(maengel.map(({ kultur, f }) => `${kultur}: ${f.id}`)).toEqual([]);
+  });
+
+  it('jeder Fachwert hat Wert, Einheit (oder bewusst null), Region und Status', () => {
+    for (const { f } of alle) {
+      expect(Fachwert.safeParse(f).success, f.id).toBe(true);
+      expect(['ungeprüft', 'geprüft']).toContain(f.status);
+    }
+  });
+
+  it('jeder echte Wert (kein Platzhalter) hat ein Datum als Stand', () => {
+    for (const { f } of alle) if (f.wert.typ !== 'platzhalter') expect(f.stand, f.id).toMatch(STAND_MUSTER);
+  });
+
+  it('N-Bedarfswerte sind als Ausgangswert gekennzeichnet', () => {
+    for (const k of kulturen) {
+      if (k.bearbeitung === 'in Vorbereitung') continue;
+      const n = k.abschnitte.naehrstoffe.nBedarf;
+      expect(n.hinweis).toMatch(/Ausgangswert/);
+      expect(n.hinweis).toMatch(/keine Düngeempfehlung/);
+      expect(n.zuUndAbschlaege.length).toBeGreaterThan(0);
+    }
+  });
+});
+
+describe('Winterweizen', () => {
+  const ww = kulturen.find((k) => k.id === 'winterweizen');
+
+  it('ist vorhanden und hat Daten', () => {
+    expect(ww).toBeDefined();
+    expect(ww?.bearbeitung).not.toBe('in Vorbereitung');
+  });
+
+  it('hat alle 7 Abschnitte mit Inhalt', () => {
+    if (!ww || ww.bearbeitung === 'in Vorbereitung') throw new Error('Winterweizen fehlt');
+    expect(ABSCHNITTE).toHaveLength(7);
+    for (const a of ABSCHNITTE) {
+      const inhalt = ww.abschnitte[a.key];
+      expect(inhalt, a.titel).toBeDefined();
+      expect(sammleFachwerte(inhalt).length, a.titel).toBeGreaterThan(0);
+    }
+  });
+
+  it('enthält N, P, K, Mg und S im Nährstoffabschnitt', () => {
+    if (!ww || ww.bearbeitung === 'in Vorbereitung') throw new Error('Winterweizen fehlt');
+    const themen = [ww.abschnitte.naehrstoffe.nBedarf.ausgangswert.thema, ...ww.abschnitte.naehrstoffe.angaben.map((a) => a.thema)].join(' ');
+    for (const n of ['N-Bedarf', 'P₂O₅', 'K₂O', 'MgO', 'Schwefel']) expect(themen).toContain(n);
+  });
+});

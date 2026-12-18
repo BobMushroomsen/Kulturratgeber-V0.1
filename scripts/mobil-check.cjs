@@ -1,0 +1,78 @@
+/**
+ * Prüft die gebaute App bei 375 px Breite: kein seitliches Scrollen auf allen Seiten, in Hell und Dunkel.
+ * Voraussetzung: `npm run build`. Startet `vite preview` selbst.
+ * Optional: SCREENSHOTS=<ordner> speichert Bildschirmfotos.
+ */
+const { spawn } = require('node:child_process');
+const { chromium } = require('playwright');
+
+const PORT = 4173;
+const BASIS = `http://localhost:${PORT}/`;
+const ABSCHNITTE = ['standort', 'boden', 'aussaat', 'naehrstoffe', 'bbch', 'krankheiten', 'ernte'];
+const SEITEN = ['#/', '#/?q=rost', '#/quellen', '#/info', ...ABSCHNITTE.map((a) => `#/kultur/winterweizen/${a}`)];
+
+async function warteAufServer(url, versuche = 50) {
+  for (let i = 0; i < versuche; i++) {
+    try {
+      const r = await fetch(url);
+      if (r.ok) return;
+    } catch {}
+    await new Promise((r) => setTimeout(r, 200));
+  }
+  throw new Error('Vorschau-Server startet nicht');
+}
+
+(async () => {
+  const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { stdio: 'ignore' });
+  let fehler = 0;
+  try {
+    await warteAufServer(BASIS);
+    const browser = await chromium.launch();
+    for (const thema of ['dunkel', 'hell']) {
+      const ctx = await browser.newContext({ viewport: { width: 375, height: 812 }, deviceScaleFactor: 1, serviceWorkers: 'block' });
+      await ctx.addInitScript((t) => localStorage.setItem('ks-thema', t), thema);
+      const page = await ctx.newPage();
+      for (const s of SEITEN) {
+        await page.goto(BASIS + s);
+        await page.waitForSelector('.app');
+        // Alle aufklappbaren Bereiche öffnen, damit auch deren Inhalt geprüft wird.
+        await page.evaluate(() => document.querySelectorAll('details').forEach((d) => (d.open = true)));
+        const m = await page.evaluate(() => ({
+          scroll: document.documentElement.scrollWidth,
+          // Elemente, die über den rechten Rand ragen (ausgenommen Inhalte in eigenen Scroll-Containern und Unsichtbares)
+          breit: [...document.querySelectorAll('body *')]
+            .filter((e) => {
+              const r = e.getBoundingClientRect();
+              if (r.width === 0 || r.height === 0 || r.right <= window.innerWidth + 0.5) return false;
+              for (let p = e.parentElement; p; p = p.parentElement) {
+                const o = getComputedStyle(p).overflowX;
+                if (o === 'auto' || o === 'scroll' || o === 'hidden' || o === 'clip') return false;
+              }
+              return !e.classList.contains('nur-sr');
+            })
+            .slice(0, 3)
+            .map((e) => `${e.tagName.toLowerCase()}.${e.className}`),
+        }));
+        const ok = m.scroll <= 375 && m.breit.length === 0;
+        if (!ok) fehler++;
+        console.log(`${ok ? 'OK  ' : 'FEHLER'} ${thema.padEnd(6)} ${s.padEnd(34)} scrollWidth=${m.scroll}${ok ? '' : ' ' + m.breit.join(', ')}`);
+        if (process.env.SCREENSHOTS) {
+          const name = `${thema}-${s.replace(/[^a-z0-9]+/gi, '_') || 'start'}.png`;
+          await page.screenshot({ path: `${process.env.SCREENSHOTS}/${name}`, fullPage: true });
+        }
+      }
+      await ctx.close();
+    }
+    await browser.close();
+  } finally {
+    server.kill();
+  }
+  if (fehler) {
+    console.error(`\n${fehler} Seite(n) scrollen seitlich bei 375 px.`);
+    process.exit(1);
+  }
+  console.log('\nAlle Seiten passen bei 375 px ohne seitliches Scrollen.');
+})().catch((e) => {
+  console.error(e);
+  process.exit(1);
+});

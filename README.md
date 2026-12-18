@@ -1,0 +1,117 @@
+# Kultur-Steckbriefe
+
+Ratgeber für Ackerkulturen in Deutschland. Pro Kultur stehen die wichtigsten Anbaudaten in sieben Abschnitten, jeder Wert mit Quelle, Fundstelle, Region, Stand und Prüfstatus. Die App ist fürs Handy gestaltet, läuft ohne Backend und funktioniert nach dem ersten Aufruf auch offline.
+
+**Stand:** Winterweizen ist im Aufbau (Oberfläche fertig, Werte größtenteils noch Platzhalter). Winterraps und Mais sind angelegt, aber noch ohne Daten.
+
+Nicht enthalten: Login, Ertragsprognose, Pflanzenschutzmittel und Aufwandmengen.
+
+## Starten
+
+Voraussetzung: Node.js 20 oder neuer.
+
+```bash
+npm install
+npm run dev          # Entwicklungsserver, Adresse steht in der Ausgabe
+```
+
+Weitere Befehle:
+
+| Befehl | Was er tut |
+|---|---|
+| `npm run build` | Typprüfung und fertige App in `dist/` |
+| `npm run preview` | Gebaute App lokal ansehen (http://localhost:4173) |
+| `npm run typecheck` | Nur Typprüfung |
+| `npm test` | Prüft alle Datendateien gegen das Schema und die Quellenpflicht |
+| `npm run test:mobil` | Nach `npm run build`: prüft alle Seiten bei 375 px Breite auf seitliches Scrollen (braucht Playwright mit Chromium) |
+| `npm run pruefliste` | Schreibt `PRUEFLISTE.md` mit allen Werten und Quellen |
+
+## Aufbau
+
+```
+data/                 Inhalte – eine JSON-Datei pro Kultur, dazu quellen.json
+  quellen.json        alle Quellen (Titel, Herausgeber, URL)
+  winterweizen.json
+  winterraps.json     (in Vorbereitung)
+  mais.json           (in Vorbereitung)
+src/schema.ts         Zod-Schema für alle Datendateien
+src/daten.ts          lädt und prüft alle Dateien aus data/ automatisch
+src/seiten/           Startseite, Kulturseite, Quellen, Info
+src/components/       Anzeige von Werten, Angaben, Abschnitten
+tests/                Vitest-Tests
+scripts/              375-px-Prüfung, Prüflisten-Erzeugung
+OFFENE_FRAGEN.md      Werte ohne belegte Quelle und offene Punkte
+PRUEFLISTE.md         erzeugte Liste aller Werte zum Abhaken
+```
+
+## Eine Kultur hinzufügen
+
+Es ist kein Code nötig. Jede JSON-Datei in `data/` (außer `quellen.json`) wird automatisch als Kultur geladen.
+
+1. **Datei anlegen**, z. B. `data/wintergerste.json`. Der Dateiname muss der `id` entsprechen.
+   Für den Anfang genügt:
+
+   ```json
+   { "id": "wintergerste", "name": "Wintergerste", "lateinisch": "Hordeum vulgare", "reihenfolge": 4, "bearbeitung": "in Vorbereitung" }
+   ```
+
+   Die Kultur erscheint dann auf der Startseite als „in Vorbereitung“.
+
+2. **Inhalte ergänzen:** `bearbeitung` auf `"in Arbeit"` setzen und ein Objekt `abschnitte` mit allen sieben Abschnitten anlegen. Am einfachsten `data/winterweizen.json` kopieren und die Werte ersetzen. Die sieben Abschnitte heißen:
+   `standortFruchtfolge`, `bodenbearbeitung`, `aussaat`, `naehrstoffe`, `bbch`, `krankheitenSchaedlinge`, `ernteQualitaet`.
+
+3. **Neue Quellen** in `data/quellen.json` eintragen und in den Werten über ihre `id` verweisen.
+
+4. **Prüfen:** `npm test`. Fehler nennen Datei und Feld, z. B. `naehrstoffe.angaben.0.werte.0.stand: Stand muss JJJJ, JJJJ-MM oder JJJJ-MM-TT sein`. Auch die laufende App zeigt Datenfehler oben rot an.
+
+5. `npm run pruefliste` ausführen und die Werte fachlich prüfen.
+
+### Ein Fachwert
+
+Jede fachliche Angabe, ob Zahl oder Aussage, ist ein Fachwert mit allen Pflichtfeldern:
+
+```json
+{
+  "id": "ww.n.bedarf.ab",
+  "bezeichnung": "Qualitätsgruppe A, B",
+  "wert": { "typ": "zahl", "zahl": 230 },
+  "einheit": "kg N/ha",
+  "region": "DE",
+  "quelle": "duev",
+  "fundstelle": "Anlage 4, Tabelle 2",
+  "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+  "stand": "2024-12-11",
+  "status": "ungeprüft",
+  "hinweis": "Ausgangswert bei einem Ertragsniveau von 80 dt/ha – keine Düngeempfehlung."
+}
+```
+
+| Feld | Bedeutung |
+|---|---|
+| `id` | eindeutig innerhalb der Kultur, z. B. `ww.aussaat.saattiefe.sh` |
+| `wert.typ` | `zahl`, `spanne` (`von`, `bis`), `text`, `keineAngabe` (`grund`) oder `platzhalter` (`geplant`, nur beim Aufbau) |
+| `einheit` | Pflicht bei Zahl und Spanne, sonst `null` |
+| `region` | `DE`, Länderkürzel (`BW`, `BY`, … `TH`) oder `INT` für internationale Quellen |
+| `quelle` | `id` aus `quellen.json` |
+| `fundstelle` | genaue Stelle in der Quelle (Tabelle, Seite, Kapitel) |
+| `url` | Link zur Quelle oder zur Fundstelle |
+| `stand` | Stand der Quelle als `JJJJ`, `JJJJ-MM` oder `JJJJ-MM-TT`. `offen` ist nur bei Platzhaltern erlaubt |
+| `status` | `ungeprüft` oder `geprüft` |
+
+Regeln für die Daten:
+
+- Keine Werte ohne Quelle. Findet sich keine belegte Angabe, ist der Wert `{ "typ": "keineAngabe", "grund": "…" }` und kommt in `OFFENE_FRAGEN.md`.
+- Neue Werte sind immer `ungeprüft`. Auf `geprüft` setzt nur die fachlich verantwortliche Person.
+- Widersprechen sich Quellen oder unterscheiden sich Regionen, kommen mehrere Fachwerte in dieselbe Angabe (`werte: [...]`). Die App zeigt sie nebeneinander mit Region.
+- Den N-Bedarfswert immer als Ausgangswert kennzeichnen; das Schema verlangt das im Feld `nBedarf.hinweis`.
+- Texte selbst formulieren, keine Passagen, Bilder oder ganzen Tabellen kopieren.
+
+## Veröffentlichen (GitHub Pages)
+
+Der Workflow `.github/workflows/pages.yml` prüft bei jedem Push (Typen, Tests, Build, 375-px-Test) und veröffentlicht `main` auf GitHub Pages. Einmalig im Repository unter *Settings → Pages → Source* „GitHub Actions“ wählen. Bei privaten Repositories ist GitHub Pages nur mit einem kostenpflichtigen GitHub-Plan verfügbar.
+
+Die App nutzt relative Pfade und Hash-Adressen (`#/kultur/winterweizen/bbch`) und läuft daher unter jedem Unterpfad.
+
+## Darstellung
+
+Standard ist das dunkle Design; über den Sonne/Mond-Knopf oben rechts lässt sich auf Hell umstellen. Die Wahl und die Region werden auf dem Gerät gespeichert. Schriften sind eingebunden, es werden keine externen Schriftdienste aufgerufen.

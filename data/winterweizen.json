@@ -1,0 +1,2159 @@
+{
+  "id": "winterweizen",
+  "name": "Winterweizen",
+  "lateinisch": "Triticum aestivum",
+  "reihenfolge": 1,
+  "bearbeitung": "in Arbeit",
+  "abschnitte": {
+    "standortFruchtfolge": {
+      "einleitung": "Welche Böden, Klimabedingungen und Vorfrüchte passen zu Winterweizen.",
+      "angaben": [
+        {
+          "id": "ww.standort.boden",
+          "thema": "Bodenansprüche",
+          "werte": [
+            {
+              "id": "ww.standort.boden.by",
+              "bezeichnung": "Geeignete Böden",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Kulturseite Winterweizen",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.standort.boden.sh",
+              "bezeichnung": "Geeignete Böden",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Abschnitt Standort",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.standort.ph",
+          "thema": "pH-Wert des Bodens",
+          "werte": [
+            {
+              "id": "ww.standort.ph.de",
+              "bezeichnung": "Günstiger pH-Bereich",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Leitfaden für die Düngung von Acker- und Grünland („Gelbes Heft“)"
+              },
+              "einheit": "pH",
+              "region": "DE",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Kapitel Kalkung",
+              "url": "https://www.lfl.bayern.de/publikationen/informationen/040117/index.php",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.standort.vorfrucht",
+          "thema": "Günstige Vorfrüchte",
+          "werte": [
+            {
+              "id": "ww.standort.vorfrucht.de",
+              "bezeichnung": "Günstige Vorfrüchte",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Abschnitt Fruchtfolge",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.standort.selbstfolge",
+          "thema": "Weizen nach Weizen (Stoppelweizen)",
+          "werte": [
+            {
+              "id": "ww.standort.selbstfolge.de",
+              "bezeichnung": "Risiken bei Selbstfolge",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Kulturseite Winterweizen",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bodenbearbeitung": {
+      "einleitung": "Grundbodenbearbeitung und Saatbett je nach Vorfrucht und Erosionsrisiko.",
+      "angaben": [
+        {
+          "id": "ww.boden.grund",
+          "thema": "Grundbodenbearbeitung",
+          "werte": [
+            {
+              "id": "ww.boden.grund.de",
+              "bezeichnung": "Pflug oder Mulchsaat",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Kulturpflanzen"
+              },
+              "einheit": null,
+              "region": "BW",
+              "quelle": "ltz-kulturpflanzen",
+              "fundstelle": "Getreide, Bodenbearbeitung",
+              "url": "https://ltz.landwirtschaft-bw.de/,Lde/Startseite/Kulturpflanzen",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.boden.maisvorfrucht",
+          "thema": "Bodenbearbeitung nach Maisvorfrucht",
+          "werte": [
+            {
+              "id": "ww.boden.maisvorfrucht.de",
+              "bezeichnung": "Umgang mit Maisstroh (Fusariumrisiko)",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Ährenfusarium, Vorbeugung",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.boden.saatbett",
+          "thema": "Saatbett",
+          "werte": [
+            {
+              "id": "ww.boden.saatbett.de",
+              "bezeichnung": "Anforderungen an das Saatbett",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Abschnitt Aussaat",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "aussaat": {
+      "einleitung": "Sorte nach Verwertung und Standort wählen; Saatzeit, Saatstärke und Saattiefe hängen voneinander ab.",
+      "angaben": [
+        {
+          "id": "ww.aussaat.saatzeit",
+          "thema": "Saatzeit",
+          "werte": [
+            {
+              "id": "ww.aussaat.saatzeit.by",
+              "bezeichnung": "Optimale Saatzeit",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Kulturseite Winterweizen",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.aussaat.saatzeit.sh",
+              "bezeichnung": "Optimale Saatzeit",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Abschnitt Aussaat",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.aussaat.saatstaerke",
+          "thema": "Saatstärke",
+          "werte": [
+            {
+              "id": "ww.aussaat.saatstaerke.by",
+              "bezeichnung": "Saatstärke bei optimaler Saatzeit",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": "Körner/m²",
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Kulturseite Winterweizen",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.aussaat.saatstaerke.sh",
+              "bezeichnung": "Saatstärke bei optimaler Saatzeit",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": "Körner/m²",
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Abschnitt Aussaat",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.aussaat.saattiefe",
+          "thema": "Saattiefe",
+          "werte": [
+            {
+              "id": "ww.aussaat.saattiefe.de",
+              "bezeichnung": "Ablagetiefe",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": "cm",
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Abschnitt Aussaat",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ],
+      "sortenkriterien": [
+        {
+          "id": "ww.sorte.qualitaet",
+          "thema": "Qualitätsgruppe (E, A, B, C)",
+          "werte": [
+            {
+              "id": "ww.sorte.qualitaet.de",
+              "bezeichnung": "Bedeutung der Qualitätsgruppen",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen zu den Merkmalen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.sorte.winterfestigkeit",
+          "thema": "Auswinterung",
+          "werte": [
+            {
+              "id": "ww.sorte.winterfestigkeit.de",
+              "bezeichnung": "Merkmal Auswinterung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen zu den Merkmalen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.sorte.krankheiten",
+          "thema": "Anfälligkeit für Krankheiten",
+          "werte": [
+            {
+              "id": "ww.sorte.krankheiten.de",
+              "bezeichnung": "Ausprägungsstufen 1–9",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen zu den Merkmalen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.sorte.standfestigkeit",
+          "thema": "Standfestigkeit (Lager)",
+          "werte": [
+            {
+              "id": "ww.sorte.standfestigkeit.de",
+              "bezeichnung": "Merkmal Neigung zu Lager",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen zu den Merkmalen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ],
+      "beispielsortenHinweis": "Beispiele aus der Beschreibenden Sortenliste 2026 – keine Sortenempfehlung. Regionale Ergebnisse der Landessortenversuche beachten.",
+      "beispielsorten": [
+        {
+          "name": "[Beispielsorte 1]",
+          "merkmale": [
+            {
+              "id": "ww.bsp1.qualitaet",
+              "bezeichnung": "Qualitätsgruppe",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterweizen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.bsp1.gelbrost",
+              "bezeichnung": "Anfälligkeit Gelbrost",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterweizen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.bsp1.auswinterung",
+              "bezeichnung": "Neigung zu Auswinterung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterweizen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "[Beispielsorte 2]",
+          "merkmale": [
+            {
+              "id": "ww.bsp2.qualitaet",
+              "bezeichnung": "Qualitätsgruppe",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterweizen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.bsp2.gelbrost",
+              "bezeichnung": "Anfälligkeit Gelbrost",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterweizen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.bsp2.auswinterung",
+              "bezeichnung": "Neigung zu Auswinterung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterweizen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "name": "[Beispielsorte 3]",
+          "merkmale": [
+            {
+              "id": "ww.bsp3.qualitaet",
+              "bezeichnung": "Qualitätsgruppe",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterweizen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.bsp3.gelbrost",
+              "bezeichnung": "Anfälligkeit Gelbrost",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterweizen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.bsp3.auswinterung",
+              "bezeichnung": "Neigung zu Auswinterung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": "Note 1–9",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Winterweizen",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "naehrstoffe": {
+      "einleitung": "Der N-Bedarfswert der Düngeverordnung ist der Ausgangspunkt für die Düngebedarfsermittlung. P, K, Mg und S richten sich nach Bodenuntersuchung und Nährstoffabfuhr.",
+      "nBedarf": {
+        "ausgangswert": {
+          "id": "ww.n.bedarf",
+          "thema": "N-Bedarfswert bei 80 dt/ha",
+          "werte": [
+            {
+              "id": "ww.n.bedarf.ab",
+              "bezeichnung": "Qualitätsgruppe A, B",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 230
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft",
+              "hinweis": "Ausgangswert bei einem Ertragsniveau von 80 dt/ha – keine Düngeempfehlung."
+            },
+            {
+              "id": "ww.n.bedarf.c",
+              "bezeichnung": "Qualitätsgruppe C",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 210
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft",
+              "hinweis": "Ausgangswert bei einem Ertragsniveau von 80 dt/ha – keine Düngeempfehlung."
+            },
+            {
+              "id": "ww.n.bedarf.e",
+              "bezeichnung": "Qualitätsgruppe E",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 260
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft",
+              "hinweis": "Ausgangswert bei einem Ertragsniveau von 80 dt/ha – keine Düngeempfehlung."
+            }
+          ]
+        },
+        "hinweis": "Ausgangswert, keine Düngeempfehlung: Aus dem Bedarfswert ergibt sich der Düngebedarf erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
+        "zuUndAbschlaege": [
+          {
+            "id": "ww.n.ertrag",
+            "thema": "Abweichendes Ertragsniveau",
+            "werte": [
+              {
+                "id": "ww.n.ertrag.de",
+                "bezeichnung": "Zu- oder Abschlag je Ertragsdifferenz",
+                "wert": {
+                  "typ": "platzhalter",
+                  "geplant": "Düngeverordnung (DüV), Anlage 4: Ermittlung des Stickstoffdüngebedarfs"
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 3",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "ww.n.nmin",
+            "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
+            "werte": [
+              {
+                "id": "ww.n.nmin.de",
+                "bezeichnung": "Abschlag Nmin zu Vegetationsbeginn",
+                "wert": {
+                  "typ": "platzhalter",
+                  "geplant": "Düngeverordnung (DüV), Anlage 4: Ermittlung des Stickstoffdüngebedarfs"
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 1 und § 4",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "ww.n.humus",
+            "thema": "Stickstoffnachlieferung aus dem Bodenvorrat (Humus)",
+            "werte": [
+              {
+                "id": "ww.n.humus.de",
+                "bezeichnung": "Abschlag bei hohem Humusgehalt",
+                "wert": {
+                  "typ": "platzhalter",
+                  "geplant": "Düngeverordnung (DüV), Anlage 4: Ermittlung des Stickstoffdüngebedarfs"
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 6",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "ww.n.organisch",
+            "thema": "Organische Düngung im Vorjahr",
+            "werte": [
+              {
+                "id": "ww.n.organisch.de",
+                "bezeichnung": "Abschlag Nachwirkung organischer Düngung",
+                "wert": {
+                  "typ": "platzhalter",
+                  "geplant": "Düngeverordnung (DüV), Anlage 4: Ermittlung des Stickstoffdüngebedarfs"
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "§ 4 Absatz 1",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          },
+          {
+            "id": "ww.n.vorfrucht",
+            "thema": "Vorfrucht und Zwischenfrucht",
+            "werte": [
+              {
+                "id": "ww.n.vorfrucht.de",
+                "bezeichnung": "Abschlag Nachlieferung aus Vor- und Zwischenfrucht",
+                "wert": {
+                  "typ": "platzhalter",
+                  "geplant": "Düngeverordnung (DüV), Anlage 4: Ermittlung des Stickstoffdüngebedarfs"
+                },
+                "einheit": "kg N/ha",
+                "region": "DE",
+                "quelle": "duev",
+                "fundstelle": "Anlage 4, Tabelle 7",
+                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+                "stand": "2024-12-11",
+                "status": "ungeprüft"
+              }
+            ]
+          }
+        ]
+      },
+      "angaben": [
+        {
+          "id": "ww.naehr.p",
+          "thema": "Phosphat (P₂O₅) im Korn",
+          "werte": [
+            {
+              "id": "ww.naehr.p.by",
+              "bezeichnung": "Gehalt im Korn",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Basisdaten zur Umsetzung der Düngeverordnung"
+              },
+              "einheit": "kg P₂O₅/dt",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Nährstoffgehalte pflanzlicher Erzeugnisse",
+              "url": "https://www.lfl.bayern.de/basisdaten",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.naehr.k",
+          "thema": "Kalium (K₂O) im Korn",
+          "werte": [
+            {
+              "id": "ww.naehr.k.by",
+              "bezeichnung": "Gehalt im Korn",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Basisdaten zur Umsetzung der Düngeverordnung"
+              },
+              "einheit": "kg K₂O/dt",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Nährstoffgehalte pflanzlicher Erzeugnisse",
+              "url": "https://www.lfl.bayern.de/basisdaten",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.naehr.mg",
+          "thema": "Magnesium (MgO) im Korn",
+          "werte": [
+            {
+              "id": "ww.naehr.mg.by",
+              "bezeichnung": "Gehalt im Korn",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Basisdaten zur Umsetzung der Düngeverordnung"
+              },
+              "einheit": "kg MgO/dt",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Nährstoffgehalte pflanzlicher Erzeugnisse",
+              "url": "https://www.lfl.bayern.de/basisdaten",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.naehr.s",
+          "thema": "Schwefel (S)",
+          "werte": [
+            {
+              "id": "ww.naehr.s.by",
+              "bezeichnung": "Schwefelbedarf",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Leitfaden für die Düngung von Acker- und Grünland („Gelbes Heft“)"
+              },
+              "einheit": "kg S/ha",
+              "region": "BY",
+              "quelle": "lfl-leitfaden-duengung",
+              "fundstelle": "Kapitel Schwefel",
+              "url": "https://www.lfl.bayern.de/publikationen/informationen/040117/index.php",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "bbch": {
+      "einleitung": "Entwicklungsstadien nach BBCH-Skala mit typischem Zeitraum und den Maßnahmen, die in diesem Stadium anstehen (ohne Pflanzenschutzmittel und Aufwandmengen).",
+      "stadien": [
+        {
+          "code": "00–09",
+          "name": "Keimung",
+          "beschreibung": {
+            "id": "ww.bbch.00.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "BBCH-Monografie: Entwicklungsstadien mono- und dikotyler Pflanzen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, Makrostadium 0",
+            "url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00026711/BBCH-deutsch.pdf",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.bbch.00.zeitraum",
+            "bezeichnung": "Typischer Zeitraum",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Phänologische Beobachtungen (Open Data)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Phänologie Winterweizen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ww.bbch.00.massnahme",
+              "bezeichnung": "Maßnahmen",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Bestandesführung",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "10–19",
+          "name": "Blattentwicklung",
+          "beschreibung": {
+            "id": "ww.bbch.10.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "BBCH-Monografie: Entwicklungsstadien mono- und dikotyler Pflanzen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, Makrostadium 1",
+            "url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00026711/BBCH-deutsch.pdf",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.bbch.10.zeitraum",
+            "bezeichnung": "Typischer Zeitraum",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Phänologische Beobachtungen (Open Data)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Phänologie Winterweizen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ww.bbch.10.massnahme",
+              "bezeichnung": "Maßnahmen",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Bestandesführung",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "20–29",
+          "name": "Bestockung",
+          "beschreibung": {
+            "id": "ww.bbch.20.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "BBCH-Monografie: Entwicklungsstadien mono- und dikotyler Pflanzen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, Makrostadium 2",
+            "url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00026711/BBCH-deutsch.pdf",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.bbch.20.zeitraum",
+            "bezeichnung": "Typischer Zeitraum",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Phänologische Beobachtungen (Open Data)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Phänologie Winterweizen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ww.bbch.20.massnahme",
+              "bezeichnung": "Maßnahmen",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Bestandesführung",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "30–39",
+          "name": "Schossen",
+          "beschreibung": {
+            "id": "ww.bbch.30.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "BBCH-Monografie: Entwicklungsstadien mono- und dikotyler Pflanzen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, Makrostadium 3",
+            "url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00026711/BBCH-deutsch.pdf",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.bbch.30.zeitraum",
+            "bezeichnung": "Typischer Zeitraum",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Phänologische Beobachtungen (Open Data)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Phänologie Winterweizen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ww.bbch.30.massnahme",
+              "bezeichnung": "Maßnahmen",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Bestandesführung",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "41–49",
+          "name": "Ähre im Blattschwad",
+          "beschreibung": {
+            "id": "ww.bbch.41.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "BBCH-Monografie: Entwicklungsstadien mono- und dikotyler Pflanzen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, Makrostadium 4",
+            "url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00026711/BBCH-deutsch.pdf",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.bbch.41.zeitraum",
+            "bezeichnung": "Typischer Zeitraum",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Phänologische Beobachtungen (Open Data)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Phänologie Winterweizen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ww.bbch.41.massnahme",
+              "bezeichnung": "Maßnahmen",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Bestandesführung",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "51–59",
+          "name": "Ährenschieben",
+          "beschreibung": {
+            "id": "ww.bbch.51.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "BBCH-Monografie: Entwicklungsstadien mono- und dikotyler Pflanzen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, Makrostadium 5",
+            "url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00026711/BBCH-deutsch.pdf",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.bbch.51.zeitraum",
+            "bezeichnung": "Typischer Zeitraum",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Phänologische Beobachtungen (Open Data)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Phänologie Winterweizen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ww.bbch.51.massnahme",
+              "bezeichnung": "Maßnahmen",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Bestandesführung",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "61–69",
+          "name": "Blüte",
+          "beschreibung": {
+            "id": "ww.bbch.61.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "BBCH-Monografie: Entwicklungsstadien mono- und dikotyler Pflanzen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, Makrostadium 6",
+            "url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00026711/BBCH-deutsch.pdf",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.bbch.61.zeitraum",
+            "bezeichnung": "Typischer Zeitraum",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Phänologische Beobachtungen (Open Data)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Phänologie Winterweizen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ww.bbch.61.massnahme",
+              "bezeichnung": "Maßnahmen",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Bestandesführung",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "71–79",
+          "name": "Kornbildung",
+          "beschreibung": {
+            "id": "ww.bbch.71.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "BBCH-Monografie: Entwicklungsstadien mono- und dikotyler Pflanzen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, Makrostadium 7",
+            "url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00026711/BBCH-deutsch.pdf",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.bbch.71.zeitraum",
+            "bezeichnung": "Typischer Zeitraum",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Phänologische Beobachtungen (Open Data)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Phänologie Winterweizen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ww.bbch.71.massnahme",
+              "bezeichnung": "Maßnahmen",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Bestandesführung",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "83–89",
+          "name": "Reife",
+          "beschreibung": {
+            "id": "ww.bbch.83.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "BBCH-Monografie: Entwicklungsstadien mono- und dikotyler Pflanzen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, Makrostadium 8",
+            "url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00026711/BBCH-deutsch.pdf",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.bbch.83.zeitraum",
+            "bezeichnung": "Typischer Zeitraum",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Phänologische Beobachtungen (Open Data)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Phänologie Winterweizen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ww.bbch.83.massnahme",
+              "bezeichnung": "Maßnahmen",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Bestandesführung",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "code": "92–99",
+          "name": "Absterben",
+          "beschreibung": {
+            "id": "ww.bbch.92.beschreibung",
+            "bezeichnung": "Merkmale des Stadiums",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "BBCH-Monografie: Entwicklungsstadien mono- und dikotyler Pflanzen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki-bbch",
+            "fundstelle": "Getreide, Makrostadium 9",
+            "url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00026711/BBCH-deutsch.pdf",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.bbch.92.zeitraum",
+            "bezeichnung": "Typischer Zeitraum",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Phänologische Beobachtungen (Open Data)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-phaenologie",
+            "fundstelle": "Phänologie Winterweizen",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "massnahmen": [
+            {
+              "id": "ww.bbch.92.massnahme",
+              "bezeichnung": "Maßnahmen",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Bestandesführung",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "krankheitenSchaedlinge": {
+      "einleitung": "Erkennung, typischer Zeitraum und vorbeugende Maßnahmen. Aktuelle Befallslage regional bei ISIP und dem Pflanzenschutzdienst prüfen.",
+      "eintraege": [
+        {
+          "id": "septoria",
+          "name": "Septoria-Blattdürre",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ww.ks.septoria.erreger",
+            "bezeichnung": "Erreger bzw. Art (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "EPPO Global Database"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Datenblatt",
+            "url": "https://gd.eppo.int/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "erkennung": {
+            "id": "ww.ks.septoria.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki",
+            "fundstelle": "Schadorganismen Getreide",
+            "url": "https://www.julius-kuehn.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.ks.septoria.zeitraum",
+            "bezeichnung": "Zeitraum / BBCH",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Informationssystem Integrierte Pflanzenproduktion (ISIP)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "isip",
+            "fundstelle": "Getreide, Schaderreger",
+            "url": "https://www.isip.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "vorbeugung": [
+            {
+              "id": "ww.ks.septoria.vorbeugung",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Pflanzenschutz Getreide",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "gelbrost",
+          "name": "Gelbrost",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ww.ks.gelbrost.erreger",
+            "bezeichnung": "Erreger bzw. Art (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "EPPO Global Database"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Datenblatt",
+            "url": "https://gd.eppo.int/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "erkennung": {
+            "id": "ww.ks.gelbrost.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki",
+            "fundstelle": "Schadorganismen Getreide",
+            "url": "https://www.julius-kuehn.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.ks.gelbrost.zeitraum",
+            "bezeichnung": "Zeitraum / BBCH",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Informationssystem Integrierte Pflanzenproduktion (ISIP)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "isip",
+            "fundstelle": "Getreide, Schaderreger",
+            "url": "https://www.isip.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "vorbeugung": [
+            {
+              "id": "ww.ks.gelbrost.vorbeugung",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Pflanzenschutz Getreide",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "braunrost",
+          "name": "Braunrost",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ww.ks.braunrost.erreger",
+            "bezeichnung": "Erreger bzw. Art (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "EPPO Global Database"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Datenblatt",
+            "url": "https://gd.eppo.int/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "erkennung": {
+            "id": "ww.ks.braunrost.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki",
+            "fundstelle": "Schadorganismen Getreide",
+            "url": "https://www.julius-kuehn.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.ks.braunrost.zeitraum",
+            "bezeichnung": "Zeitraum / BBCH",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Informationssystem Integrierte Pflanzenproduktion (ISIP)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "isip",
+            "fundstelle": "Getreide, Schaderreger",
+            "url": "https://www.isip.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "vorbeugung": [
+            {
+              "id": "ww.ks.braunrost.vorbeugung",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Pflanzenschutz Getreide",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "mehltau",
+          "name": "Echter Mehltau",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ww.ks.mehltau.erreger",
+            "bezeichnung": "Erreger bzw. Art (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "EPPO Global Database"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Datenblatt",
+            "url": "https://gd.eppo.int/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "erkennung": {
+            "id": "ww.ks.mehltau.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki",
+            "fundstelle": "Schadorganismen Getreide",
+            "url": "https://www.julius-kuehn.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.ks.mehltau.zeitraum",
+            "bezeichnung": "Zeitraum / BBCH",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Informationssystem Integrierte Pflanzenproduktion (ISIP)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "isip",
+            "fundstelle": "Getreide, Schaderreger",
+            "url": "https://www.isip.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "vorbeugung": [
+            {
+              "id": "ww.ks.mehltau.vorbeugung",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Pflanzenschutz Getreide",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "dtr",
+          "name": "DTR-Blattdürre",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ww.ks.dtr.erreger",
+            "bezeichnung": "Erreger bzw. Art (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "EPPO Global Database"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Datenblatt",
+            "url": "https://gd.eppo.int/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "erkennung": {
+            "id": "ww.ks.dtr.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki",
+            "fundstelle": "Schadorganismen Getreide",
+            "url": "https://www.julius-kuehn.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.ks.dtr.zeitraum",
+            "bezeichnung": "Zeitraum / BBCH",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Informationssystem Integrierte Pflanzenproduktion (ISIP)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "isip",
+            "fundstelle": "Getreide, Schaderreger",
+            "url": "https://www.isip.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "vorbeugung": [
+            {
+              "id": "ww.ks.dtr.vorbeugung",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Pflanzenschutz Getreide",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "fusarium",
+          "name": "Ährenfusarium",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ww.ks.fusarium.erreger",
+            "bezeichnung": "Erreger bzw. Art (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "EPPO Global Database"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Datenblatt",
+            "url": "https://gd.eppo.int/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "erkennung": {
+            "id": "ww.ks.fusarium.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki",
+            "fundstelle": "Schadorganismen Getreide",
+            "url": "https://www.julius-kuehn.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.ks.fusarium.zeitraum",
+            "bezeichnung": "Zeitraum / BBCH",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Informationssystem Integrierte Pflanzenproduktion (ISIP)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "isip",
+            "fundstelle": "Getreide, Schaderreger",
+            "url": "https://www.isip.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "vorbeugung": [
+            {
+              "id": "ww.ks.fusarium.vorbeugung",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Pflanzenschutz Getreide",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "halmbruch",
+          "name": "Halmbruch",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ww.ks.halmbruch.erreger",
+            "bezeichnung": "Erreger bzw. Art (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "EPPO Global Database"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Datenblatt",
+            "url": "https://gd.eppo.int/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "erkennung": {
+            "id": "ww.ks.halmbruch.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki",
+            "fundstelle": "Schadorganismen Getreide",
+            "url": "https://www.julius-kuehn.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.ks.halmbruch.zeitraum",
+            "bezeichnung": "Zeitraum / BBCH",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Informationssystem Integrierte Pflanzenproduktion (ISIP)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "isip",
+            "fundstelle": "Getreide, Schaderreger",
+            "url": "https://www.isip.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "vorbeugung": [
+            {
+              "id": "ww.ks.halmbruch.vorbeugung",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Pflanzenschutz Getreide",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "schwarzbeinigkeit",
+          "name": "Schwarzbeinigkeit",
+          "art": "Krankheit",
+          "erreger": {
+            "id": "ww.ks.schwarzbeinigkeit.erreger",
+            "bezeichnung": "Erreger bzw. Art (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "EPPO Global Database"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Datenblatt",
+            "url": "https://gd.eppo.int/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "erkennung": {
+            "id": "ww.ks.schwarzbeinigkeit.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki",
+            "fundstelle": "Schadorganismen Getreide",
+            "url": "https://www.julius-kuehn.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.ks.schwarzbeinigkeit.zeitraum",
+            "bezeichnung": "Zeitraum / BBCH",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Informationssystem Integrierte Pflanzenproduktion (ISIP)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "isip",
+            "fundstelle": "Getreide, Schaderreger",
+            "url": "https://www.isip.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "vorbeugung": [
+            {
+              "id": "ww.ks.schwarzbeinigkeit.vorbeugung",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Pflanzenschutz Getreide",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "blattlaeuse",
+          "name": "Blattläuse und Gelbverzwergungsvirus",
+          "art": "Schädling",
+          "erreger": {
+            "id": "ww.ks.blattlaeuse.erreger",
+            "bezeichnung": "Erreger bzw. Art (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "EPPO Global Database"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Datenblatt",
+            "url": "https://gd.eppo.int/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "erkennung": {
+            "id": "ww.ks.blattlaeuse.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki",
+            "fundstelle": "Schadorganismen Getreide",
+            "url": "https://www.julius-kuehn.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.ks.blattlaeuse.zeitraum",
+            "bezeichnung": "Zeitraum / BBCH",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Informationssystem Integrierte Pflanzenproduktion (ISIP)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "isip",
+            "fundstelle": "Getreide, Schaderreger",
+            "url": "https://www.isip.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "vorbeugung": [
+            {
+              "id": "ww.ks.blattlaeuse.vorbeugung",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Pflanzenschutz Getreide",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "getreidehaehnchen",
+          "name": "Getreidehähnchen",
+          "art": "Schädling",
+          "erreger": {
+            "id": "ww.ks.getreidehaehnchen.erreger",
+            "bezeichnung": "Erreger bzw. Art (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "EPPO Global Database"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Datenblatt",
+            "url": "https://gd.eppo.int/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "erkennung": {
+            "id": "ww.ks.getreidehaehnchen.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki",
+            "fundstelle": "Schadorganismen Getreide",
+            "url": "https://www.julius-kuehn.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.ks.getreidehaehnchen.zeitraum",
+            "bezeichnung": "Zeitraum / BBCH",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Informationssystem Integrierte Pflanzenproduktion (ISIP)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "isip",
+            "fundstelle": "Getreide, Schaderreger",
+            "url": "https://www.isip.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "vorbeugung": [
+            {
+              "id": "ww.ks.getreidehaehnchen.vorbeugung",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Pflanzenschutz Getreide",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "gallmuecken",
+          "name": "Weizengallmücken",
+          "art": "Schädling",
+          "erreger": {
+            "id": "ww.ks.gallmuecken.erreger",
+            "bezeichnung": "Erreger bzw. Art (wissenschaftlicher Name)",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "EPPO Global Database"
+            },
+            "einheit": null,
+            "region": "INT",
+            "quelle": "eppo-gd",
+            "fundstelle": "Datenblatt",
+            "url": "https://gd.eppo.int/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "erkennung": {
+            "id": "ww.ks.gallmuecken.erkennung",
+            "bezeichnung": "Erkennungsmerkmale",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Julius Kühn-Institut – Informationen zu Kulturpflanzen und Schadorganismen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "jki",
+            "fundstelle": "Schadorganismen Getreide",
+            "url": "https://www.julius-kuehn.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "zeitraum": {
+            "id": "ww.ks.gallmuecken.zeitraum",
+            "bezeichnung": "Zeitraum / BBCH",
+            "wert": {
+              "typ": "platzhalter",
+              "geplant": "Informationssystem Integrierte Pflanzenproduktion (ISIP)"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "isip",
+            "fundstelle": "Getreide, Schaderreger",
+            "url": "https://www.isip.de/",
+            "stand": "offen",
+            "status": "ungeprüft"
+          },
+          "vorbeugung": [
+            {
+              "id": "ww.ks.gallmuecken.vorbeugung",
+              "bezeichnung": "Vorbeugung",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Pflanzenbau – Informationen zu Ackerkulturen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-pflanzenbau",
+              "fundstelle": "Pflanzenschutz Getreide",
+              "url": "https://www.lfl.bayern.de/ipz/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    },
+    "ernteQualitaet": {
+      "einleitung": "Erntezeitpunkt, Lagerfähigkeit und die Qualitätsmerkmale, nach denen Weizen vermarktet wird.",
+      "angaben": [
+        {
+          "id": "ww.ernte.zeitpunkt",
+          "thema": "Erntezeitpunkt",
+          "werte": [
+            {
+              "id": "ww.ernte.zeitpunkt.de",
+              "bezeichnung": "Erntereife (BBCH)",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "BBCH-Monografie: Entwicklungsstadien mono- und dikotyler Pflanzen"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "jki-bbch",
+              "fundstelle": "Getreide, Makrostadium 8",
+              "url": "https://www.openagrar.de/servlets/MCRFileNodeServlet/openagrar_derivate_00026711/BBCH-deutsch.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.ernte.kornfeuchte",
+          "thema": "Kornfeuchte für die Lagerung",
+          "werte": [
+            {
+              "id": "ww.ernte.kornfeuchte.de",
+              "bezeichnung": "Maximale Kornfeuchte",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Ackerkulturen: Winterweizen"
+              },
+              "einheit": "%",
+              "region": "SH",
+              "quelle": "lksh-winterweizen",
+              "fundstelle": "Abschnitt Ernte",
+              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.ernte.protein",
+          "thema": "Rohproteingehalt",
+          "werte": [
+            {
+              "id": "ww.ernte.protein.de",
+              "bezeichnung": "Rohprotein (Qualitätsmerkmal)",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": "% i. TM",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Qualitätsmerkmale",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.ernte.fallzahl",
+          "thema": "Fallzahl",
+          "werte": [
+            {
+              "id": "ww.ernte.fallzahl.de",
+              "bezeichnung": "Fallzahl (Qualitätsmerkmal)",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": "s",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Qualitätsmerkmale",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.ernte.sedi",
+          "thema": "Sedimentationswert",
+          "werte": [
+            {
+              "id": "ww.ernte.sedi.de",
+              "bezeichnung": "Sedimentationswert (Qualitätsmerkmal)",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": "ml",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Qualitätsmerkmale",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.ernte.hl",
+          "thema": "Hektolitergewicht",
+          "werte": [
+            {
+              "id": "ww.ernte.hl.de",
+              "bezeichnung": "Hektolitergewicht",
+              "wert": {
+                "typ": "platzhalter",
+                "geplant": "Beschreibende Sortenliste Getreide 2026"
+              },
+              "einheit": "kg/hl",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Qualitätsmerkmale",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "offen",
+              "status": "ungeprüft"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

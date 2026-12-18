@@ -1,0 +1,62 @@
+import { daten } from './daten';
+import { useRoute } from './route';
+import { useRegion, useThema } from './zustand';
+import { Start } from './seiten/Start';
+import { KulturSeite } from './seiten/Kultur';
+import { QuellenSeite } from './seiten/Quellen';
+import { InfoSeite } from './seiten/Info';
+import { Hauptnav } from './components/Hauptnav';
+import { link } from './route';
+
+export function App() {
+  const route = useRoute();
+  const { thema, umschalten } = useThema();
+  const { region, setRegion } = useRegion();
+
+  let inhalt: JSX.Element;
+  if (route.seite === 'kultur') {
+    const k = daten.kulturen.find((x) => x.id === route.id);
+    if (k && k.bearbeitung !== 'in Vorbereitung') {
+      inhalt = (
+        <KulturSeite kultur={k} abschnittSlug={route.abschnitt} region={region} setRegion={setRegion} thema={thema} umschalten={umschalten} />
+      );
+    } else {
+      inhalt = (
+        <>
+          <main className="inhalt">
+            <h1>{k ? `${k.name} ist in Vorbereitung` : 'Kultur nicht gefunden'}</h1>
+            <a className="text-link" href={link.start()}>Zur Übersicht</a>
+          </main>
+          <Hauptnav aktiv="start" />
+        </>
+      );
+    }
+  } else if (route.seite === 'quellen') {
+    inhalt = <QuellenSeite />;
+  } else if (route.seite === 'info') {
+    inhalt = <InfoSeite />;
+  } else {
+    inhalt = (
+      <>
+        <Start anfangsSuche={route.suche} region={region} setRegion={setRegion} thema={thema} umschalten={umschalten} />
+        <Hauptnav aktiv="start" />
+      </>
+    );
+  }
+
+  return (
+    <div className="app">
+      {daten.fehler.length > 0 && (
+        <div className="fehlerkasten" role="alert" style={{ margin: 16 }}>
+          <strong>Datenfehler – bitte Dateien in /data korrigieren:</strong>
+          {daten.fehler.map((f) => (
+            <div key={f.datei}>
+              {f.datei}: {f.meldungen.slice(0, 5).join('; ')}
+            </div>
+          ))}
+        </div>
+      )}
+      {inhalt}
+    </div>
+  );
+}
