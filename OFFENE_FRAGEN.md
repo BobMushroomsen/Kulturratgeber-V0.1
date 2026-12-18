@@ -213,3 +213,29 @@ Mögliche Quellen (nicht freigegeben): Landwirtschaftskammer Niedersachsen, Kart
 - Die Saatzeit „Ende September bis Anfang Oktober“ und die Gabenteilung stammen aus der Beschreibung der bayerischen GPS-Sortenversuche; sie sind Versuchspraxis, keine Empfehlung.
 - Mutterkorn-Höchstwerte (0,5 g/kg Konsum-, 1 g/kg Futtergetreide) stehen so im LfL-Steckbrief; beim Roggen nennt das Bundessortenamt abweichende Werte. Aktuelle Rechtslage bitte prüfen.
 - EPPO: Für den Triticale-Mehltau ist der allgemeine Code ERYSGR (Blumeria graminis) eingetragen.
+
+## Ackerbohne – Werte ohne belegte Quelle („Keine Angabe“)
+
+| id | Frage | Status |
+|---|---|---|
+| `ab.aussaat.saatzeit.dwd` | Beobachtete Saattermine – der DWD beobachtet die Ackerbohne nicht. | offen |
+| `ab.n.bedarf.duev` | N-Bedarfswert nach DüV Anlage 4 – Ackerbohne ist in Tabelle 2 nicht aufgeführt. | offen |
+| `ab.bbch.10.zeitraum` bis `ab.bbch.80.zeitraum` | Zeiträume der BBCH-Abschnitte 10–80 – keine DWD-Beobachtung. | offen |
+| `ab.ks.rost.erkennung` | Schadbild Ackerbohnenrost – in den erreichbaren Quellen nicht beschrieben. | offen |
+| `ab.ks.brennflecken.erkennung` | Schadbild Brennfleckenkrankheit (Ascochyta) – nicht beschrieben. | offen |
+| `ab.ks.mehltau.erreger`, `ab.ks.mehltau.erkennung`, `ab.ks.mehltau.vorbeugung.1` | Echter/Falscher Mehltau: Erreger, Schadbild, Vorbeugung – nicht beschrieben. | offen |
+| `ab.ks.fuss.erkennung` | Schadbild Fuß- und Welkekrankheiten – nicht beschrieben. | offen |
+| `ab.ks.nanovirus.vorbeugung.1` | Vorbeugung gegen Nanoviren – der LfL-Beitrag nennt keine. | offen |
+| `ab.ks.pemv.erkennung`, `ab.ks.pemv.vorbeugung.1` | Scharfes Adernmosaikvirus (PEMV): Schadbild und Vorbeugung – nicht beschrieben. | offen |
+| `ab.ks.blattrand.vorbeugung.1` | Vorbeugung gegen den Blattrandkäfer – nicht beschrieben. | offen |
+| `ab.ernte.zeitpunkt.dwd` | Beobachteter Erntezeitraum – keine DWD-Beobachtung. | offen |
+| `ab.ernte.lagerung.de` | Maximale Kornfeuchte für die Lagerung – Quelle gesucht. | offen |
+
+## Ackerbohne – Hinweise zur Prüfung
+
+- N-Bedarf: Der LfL-Leitfaden (S. 58) schreibt, dass für Leguminosen keine N-Düngung zulässig ist; Tabelle 9a führt die Ackerbohne mit „0 – (60)“. Was die eingeklammerte 60 bedeutet, erklärt die Tabelle nicht – bitte am Original prüfen. Die App zeigt beide Angaben nebeneinander.
+- Die LKSH-Quellen (Anbautelegramm und Bauernblatt-Beitrag) haben den Stand 2018. Saatstärke, Saattiefe und Nährstoffentzüge daraus bitte auf Aktualität prüfen.
+- Die Vorbeugung „widerstandsfähige Sorte wählen“ bei Schokoladenflecken und Rost ist daraus abgeleitet, dass die Beschreibende Sortenliste Noten für Botrytis und Rost führt; ein ausdrücklicher Satz dazu fehlt.
+- Die Beispielsorten stammen aus der Beschreibenden Sortenliste (S. 268); fehlende Noten sind weggelassen. Die LfL-Sortenempfehlung 2027 ist als Quelle eingetragen.
+- PlantwisePlus (CABI) antwortet mit 403 und konnte für Schadbilder nicht genutzt werden.
+- Der DWD beobachtet die Ackerbohne nicht; Saat- (ab Ende Februar) und Erntezeitraum (August bis Anfang September) stammen aus den LKSH-Quellen.

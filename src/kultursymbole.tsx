@@ -174,6 +174,23 @@ export const Triticale = ({ groesse = 72 }: P) =>
     </>,
   );
 
+/** Ackerbohne: grüner Stängel mit Fiederblättern, goldene Hülse mit drei Bohnen. */
+export const Ackerbohne = ({ groesse = 72 }: P) =>
+  svg(
+    groesse,
+    <>
+      <path d="M22 60V8" stroke={G} strokeWidth={3} strokeLinecap="round" />
+      <path d="M22 18c-6-1-10-5-11-11 6 1 10 5 11 11z" fill={G} />
+      <path d="M22 18c5-2 8-6 8-12-5 2-8 6-8 12z" fill={G} />
+      <path d="M22 50c-6 0-11-3-13-9 6 0 11 3 13 9z" fill={G} />
+      <path d="M22 30c6 2 10 6 12 10" stroke={G} strokeWidth={2.5} strokeLinecap="round" fill="none" />
+      <path d="M33 37c9-3 19 2 22 12 1 5-2 8-6 7-8-1-15-7-17-14-.5-2 0-4 1-5z" fill={O} />
+      {[[38, 42], [44, 46], [50, 51]].map(([x, y]) => (
+        <ellipse key={x} cx={x} cy={y} rx={2.6} ry={3.4} transform={`rotate(-50 ${x} ${y})`} fill={F} />
+      ))}
+    </>,
+  );
+
 /** Kartoffel: goldene Knolle mit Augen, darüber grünes Kraut. */
 export const Kartoffel = ({ groesse = 72 }: P) =>
   svg(
@@ -229,6 +246,7 @@ const SYMBOLE: Record<string, (p: P) => ReactElement> = {
   sommergerste: Sommergerste,
   hafer: Hafer,
   wintertriticale: Triticale,
+  ackerbohne: Ackerbohne,
   kartoffel: Kartoffel,
   zuckerruebe: Zuckerruebe,
 };

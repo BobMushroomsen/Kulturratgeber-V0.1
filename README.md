@@ -2,7 +2,7 @@
 
 Ratgeber für Ackerkulturen in Deutschland. Pro Kultur stehen die wichtigsten Anbaudaten in sieben Abschnitten, jeder Wert mit Quelle, Fundstelle, Region, Stand und Prüfstatus. Die App ist fürs Handy gestaltet, läuft ohne Backend und funktioniert nach dem ersten Aufruf auch offline.
 
-**Stand:** Zehn Kulturen mit allen sieben Abschnitten: Winterweizen, Winterraps, Mais, Winterroggen, Kartoffel, Zuckerrübe, Wintergerste, Sommergerste, Hafer und Wintertriticale. Alle Werte sind „ungeprüft“, bis sie fachlich geprüft und auf „geprüft“ gesetzt werden; offene Punkte stehen in `OFFENE_FRAGEN.md`.
+**Stand:** Elf Kulturen mit allen sieben Abschnitten: Winterweizen, Winterraps, Mais, Winterroggen, Kartoffel, Zuckerrübe, Wintergerste, Sommergerste, Hafer, Wintertriticale und Ackerbohne. Alle Werte sind „ungeprüft“, bis sie fachlich geprüft und auf „geprüft“ gesetzt werden; offene Punkte stehen in `OFFENE_FRAGEN.md`.
 
 Nicht enthalten: Login, Ertragsprognose, Pflanzenschutzmittel und Aufwandmengen.
 
@@ -82,6 +82,7 @@ Die vorhandenen Kulturdateien werden aus Python-Skripten erzeugt, damit Quelle, 
 | Sommergerste | `python3 scripts/sommergerste-erzeugen.py data/quellen.json data/sommergerste.json` |
 | Hafer | `python3 scripts/hafer-erzeugen.py data/quellen.json data/hafer.json` |
 | Wintertriticale | `python3 scripts/wintertriticale-erzeugen.py data/quellen.json data/wintertriticale.json` |
+| Ackerbohne | `python3 scripts/ackerbohne-erzeugen.py data/quellen.json data/ackerbohne.json` |
 
 Gemeinsame Hilfen liegen in `scripts/steckbrief_hilfen.py`. Wer eine Datei von Hand ändert (z. B. einen Wert auf „geprüft“ setzt), sollte das Skript dieser Kultur danach nicht mehr ausführen oder die Änderung auch im Skript nachtragen – sonst wird sie überschrieben.
 

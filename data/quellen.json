@@ -557,5 +557,40 @@
     "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
     "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Triticale/Ergebnisse___Sortenempfehlungen_LSV_Wintertriticale_SH_2026.pdf",
     "art": "Kammer"
+  },
+  {
+    "id": "lksh-anbautelegramm-ab",
+    "titel": "Anbautelegramm Ackerbohnen",
+    "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
+    "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
+    "art": "Kammer"
+  },
+  {
+    "id": "lksh-ackerbohnen-2018",
+    "titel": "Ackerbohnen im Aufwind (Bauernblatt, 27. Januar 2018)",
+    "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
+    "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
+    "art": "Kammer"
+  },
+  {
+    "id": "lksh-ackerbohnen",
+    "titel": "Ackerkulturen: Ackerbohnen",
+    "herausgeber": "Landwirtschaftskammer Schleswig-Holstein",
+    "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
+    "art": "Kammer"
+  },
+  {
+    "id": "lfl-nanoviren",
+    "titel": "Nanoviren – eine neue Gefahr für den Leguminosen-Anbau",
+    "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+    "url": "https://www.lfl.bayern.de/ips/blattfruechte/156094/index.php",
+    "art": "Landesanstalt"
+  },
+  {
+    "id": "lfl-sortenempfehlung-ab",
+    "titel": "Sortenempfehlung Ackerbohnen für den Anbau 2027",
+    "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
+    "url": "https://www.lfl.bayern.de/mam/cms07/ipz/dateien/sortenempfehlung_ackerbohnen_2027.pdf",
+    "art": "Landesanstalt"
   }
 ]

@@ -81,6 +81,7 @@ const KULTUREN_V1 = [
   ['sommergerste', 'Sommergerste'],
   ['hafer', 'Hafer'],
   ['wintertriticale', 'Wintertriticale'],
+  ['ackerbohne', 'Ackerbohne'],
 ] as const;
 
 describe.each(KULTUREN_V1)('%s', (id, name) => {
