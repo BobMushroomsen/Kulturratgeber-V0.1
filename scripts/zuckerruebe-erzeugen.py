@@ -5,7 +5,8 @@ from steckbrief_hilfen import Kultur, T, Z, S, KA
 
 K = Kultur(sys.argv[1], "zr", {
     "duev": "2024-12-11", "lfl-basisdaten": "2024-11", "lfl-leitfaden-duengung": "2022-08",
-    "bsa-bsl-getreide-2026": "2026-07-21", "jki-bbch": "2018", "dwd-handbuch": "2015", "dwd-phaeno-zr": "2024"})
+    "bsa-bsl-getreide-2026": "2026-07-21", "jki-bbch": "2018", "dwd-handbuch": "2015", "dwd-phaeno-zr": "2024",
+    "liz-saatgutrechner": "2025-07-17", "liz-miete-vlies": "2026-11-27", "liz-mietenabdeckung-2026": "2026-11-23", "liz-blattkrankheiten-2026": "2026-12-04"})
 fw, ang = K.fw, K.ang
 BSL = "bsa-bsl-getreide-2026"; LS = "lfl-ruebenschaedlinge"; SRF = "lfl-spaete-ruebenfaeule"; GS = "lfl-guertelschorf"
 VV = "lfl-vergilbungsviren"; LKS = "lksh-zuckerrueben"; DWDH = "dwd-handbuch"; DQ = "dwd-phaeno-zr"
@@ -86,12 +87,16 @@ aussaat = {
         fw("aussaat.saatzeit.by", "Frühe Saat", T("Frühe Saat und gutes Saatbett verschaffen den Rüben einen Wachstumsvorsprung vor Rübenfliege und Erdflöhen und fördern die Altersresistenz gegen virusbedingte Vergilbung."),
            LS, "Steckbriefe Rübenfliege, Erdflöhe und Blattläuse", region="BY")),
     ang("aussaat.saatstaerke", "Saatstärke und Ablage",
-        fw("aussaat.saatstaerke.de", "Saatstärke (Pillen je ha bzw. Ablageabstand)", KA("In den gelesenen Quellen (LfL, LKSH, DWD, Bundessortenamt) keine Angabe gefunden; die LKSH verweist für die Anbauberatung auf die ARGE Nord und liz-online.de."),
-           LKS, "Abschnitt Zuckerrüben vielfältig einsetzbar", einheit="Pillen/ha", region="SH"),
+        fw("aussaat.saatstaerke.de", "Ablageweite in der Reihe (bei 45 cm Reihenabstand)", S(19, 23), "liz-saatgutrechner", "Tabelle Bestandesdichten", einheit="cm",
+           hinweis="Spanne der Tabellenzeilen im Rechner; in Klammern nennt die Tabelle für 50 cm Reihenabstand 17,1–20,7 cm."),
+        fw("aussaat.saatstaerke.einheiten", "Aussaatmenge", S(0.97, 1.17), "liz-saatgutrechner", "Tabelle Bestandesdichten", einheit="Einheiten/ha",
+           hinweis="Ohne Überlappungen bei der Saat; je kleiner die Ablageweite, desto mehr Saatgut."),
+        fw("aussaat.saatstaerke.bestand", "Anzustrebende Bestandesdichte", S(85000, 92000), "liz-saatgutrechner", "Tabelle Bestandesdichten, farbige Markierung", einheit="Pflanzen/ha",
+           hinweis="Aus der Farbmarkierung der Tabelle abgelesen (kräftig markierte Felder rund 84.700–91.800). Heller markierte Nachbarfelder reichen von rund 80.800 bis 96.000; die Tabelle erklärt die zwei Farbtöne nicht. Bitte am Original prüfen."),
         fw("aussaat.saatstaerke.endabstand", "Endabstandssaat", T("Wo Drahtwürmer oder Moosknopfkäfer drohen, möglichst keine Endabstandssaat; lückige Bestände werden zudem bevorzugt von Blattläusen besiedelt."),
            LS, "Steckbriefe Drahtwürmer, Moosknopfkäfer und Blattläuse", region="BY")),
     ang("aussaat.saattiefe", "Saattiefe",
-        fw("aussaat.saattiefe.de", "Ablagetiefe", KA("In den gelesenen Quellen keine Saattiefe für Zuckerrüben gefunden."),
+        fw("aussaat.saattiefe.de", "Ablagetiefe", KA("In den gelesenen Quellen keine Saattiefe für Zuckerrüben gefunden; die einschlägigen LIZ-Broschüren (z. B. Sägeräte-Check) sind nur mit Login zugänglich."),
            LS, "Rübenschädlinge – Integrierter Pflanzenschutz", einheit="cm", region="BY")),
   ],
   "sortenkriterien": [
@@ -236,8 +241,11 @@ cercospora = ka_ks(ks("cercospora", "Cercospora-Blattflecken", "Krankheit", eppo
      "-", "-",
      [fw("ks.cercospora.vorbeugung.1", "Vorbeugung", T("Geringer anfällige Sorten wählen; das spart Fungizide und verlängert die Zeit für die Behandlungsentscheidung."), BSL, f"{BSLE}, Anfälligkeit für Cercospora (S. 317)"),
       fw("ks.cercospora.vorbeugung.2", "Hinweis", T("Die wichtigste Blattkrankheit der Rübe in Schleswig-Holstein; der Erreger hat deutschlandweit gegen viele Fungizid-Wirkstoffe Resistenzen entwickelt."), LKS, "Abschnitt Pflanzenschutz", region="SH")], region="DE"),
-     ["erkennung", "zeitraum"], BSL, f"{BSLE}, Anfälligkeit für Cercospora (S. 317)",
-     "Die gelesenen Quellen beschreiben weder Schadbild noch Befallszeitraum; die LfL-Warndienstseite nennt nur Termine.")
+     ["erkennung"], BSL, f"{BSLE}, Anfälligkeit für Cercospora (S. 317)",
+     "Die gelesenen Quellen beschreiben kein Schadbild; die LIZ-Broschüre zu Blattkrankheiten ist nur mit Login zugänglich.")
+cercospora["zeitraum"] = fw("ks.cercospora.zeitraum", "Zeitraum und Befallsbedingungen",
+     T("Im LIZ-Monitoring 2026 breitete sich der Befall vor allem von August bis Mitte September aus. Anfang September war auf unbehandelten Kontrollflächen etwa jedes zweite Blatt befallen, 2025 über 80 % und 2024 fast alle Blätter."),
+     "liz-blattkrankheiten-2026", "Abschnitt Befallsausbreitung", hinweis="Beobachtung eines Jahres im LIZ-Einzugsgebiet, kein allgemeiner Zeitraum.")
 mehltau = ka_ks(ks("mehltau", "Echter Mehltau", "Krankheit", eppo("ERYSBE", "Erysiphe betae", "mehltau"), BSL, f"{BSLE}, Anfälligkeit für Mehltau (S. 317)",
      "-", "-",
      [fw("ks.mehltau.vorbeugung.1", "Vorbeugung", T("Sorten mit sehr geringer Mehltauanfälligkeit wählen; starker Befall kann nennenswerte Ertragsausfälle bringen."), BSL, f"{BSLE}, Anfälligkeit für Mehltau (S. 317)")], region="DE"),
@@ -324,8 +332,15 @@ ernte = {
         fw("ernte.schaeden.by", "Fäulen", T("Späte Rübenfäule senkt Zuckergehalt und gewinnbaren Zucker und macht Partien weniger lagerfähig; auch Gürtelschorf mindert die Lagerfähigkeit."),
            SRF, "Abschnitt Wirtschaftliche Bedeutung", region="BY")),
     ang("ernte.lagerung", "Lagerung (Miete)",
-        fw("ernte.lagerung.de", "Lagerbedingungen", KA("In den gelesenen Quellen keine Angaben zu Mietenlagerung, Temperatur oder Lagerdauer gefunden."),
-           LKS, "Seite Zuckerrüben", region="SH")),
+        fw("ernte.lagerung.de", "Zuckerverluste in der Miete", T("Die Rübe atmet nach der Rodung weiter und verbraucht dabei Zucker, umso mehr, je wärmer es ist. Verletzte Rüben verlieren nach britischen Daten drei- bis viermal so viel Zucker wie unbeschädigte; Erde und Blattreste in der Miete behindern den Luftaustausch und lassen warme Stellen entstehen. Schonend roden und sauber lagern ist deshalb entscheidend."),
+           "liz-miete-vlies", "Abschnitt Was in der Rübe passiert"),
+        fw("ernte.lagerung.vlies", "Abdeckung mit Vlies", T("Vlies puffert die Temperatur, schützt vor Durchfrieren und Auftauen und vor Regen, lässt aber CO₂ und Feuchte entweichen. In kalten oder wechselhaften Lagerperioden kann es die Zuckerverluste auf weniger als die Hälfte senken."),
+           "liz-miete-vlies", "Abschnitt Wo das Vlies ansetzt"),
+        fw("ernte.lagerung.frost", "Frost", T("Gefroren gerodete Rüben sind weder lager- noch nach wenigen Tagen verarbeitungsfähig. Mieten für die Langzeitlagerung werden abgedeckt, bevor rübenschädigender Frost einsetzt; nach dem Frosteintritt nicht mehr abdecken."),
+           "liz-mietenabdeckung-2026", "Meldung vom 23.11.2026", region="NW",
+           hinweis="Aktuelle Meldung für das Rheinland; Termine und Fristen gelten nur für die Kampagne 2026."),
+        fw("ernte.lagerung.temp", "Lagertemperatur und Lagerdauer", KA("Keine Zahlenwerte zu Temperatur oder Lagerdauer gefunden; die LIZ-Broschüre „Ernte und Lagerung“ ist nur mit Login zugänglich."),
+           "liz-miete-vlies", "Hinweis auf die Broschüre „Ernte und Lagerung“")),
   ],
 }
 

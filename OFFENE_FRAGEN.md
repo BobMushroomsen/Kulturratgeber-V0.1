@@ -58,11 +58,14 @@ Jeder Eintrag nennt die `id` des Fachwerts in `/data`, damit er sich leicht find
 
 | id | Frage | Status |
 |---|---|---|
-| `ma.aussaat.saatstaerke.de` | Saatstärke (Körner/m²) für Silo- und Körnermais – in LfL, LKSH, LTZ, DWD und Bundessortenamt nicht gefunden. Mögliche Quellen: Deutsches Maiskomitee (maiskomitee.de, nicht freigegeben), Landwirtschaftskammern Niedersachsen/NRW. | offen |
-| `ma.aussaat.saattiefe.de` | Saattiefe für Mais – Quelle gesucht. | offen |
-| `ma.ernte.lagerung.de` | Maximale Kornfeuchte für die Lagerung von Körnermais – Quelle gesucht. | offen |
+| `ma.aussaat.saatstaerke.de` | Erledigt am 19.12.2026: DMK-Lexikon nennt 6–12 Pflanzen/m² als Bestandesdichte (keine Saatstärke in Körnern/m²). | beantwortet, ungeprüft |
+| `ma.aussaat.saattiefe.de` | Erledigt am 19.12.2026: DMK-Lexikon (Eintrag Saatbett) nennt üblicherweise 4–6 cm. | beantwortet, ungeprüft |
+| `ma.ernte.lagerung.de` | Erledigt am 19.12.2026: DMK-Lexikon nennt höchstens 15 % Feuchte. | beantwortet, ungeprüft |
 
 ## Mais – Hinweise zur Prüfung
+
+- Neu am 19.12.2026 aus dem DMK-Lexikon (maiskomitee.de): Bestandesdichte 6–12 Pflanzen/m², Saattiefe 4–6 cm, Saatzeit zweite Aprilhälfte, Lagerfeuchte höchstens 15 %, Druschreife bei 65 % TM, Silomais 30–35 % TS. Die DMK-Angabe zur Silomais-Ernte stimmt mit dem DWD überein (30–35 % TS), die LfL nennt 32–35 % TS; alle drei stehen nebeneinander.
+- Das DMK nennt eine Keimtemperatur von 8–10 °C im Boden, das DWD-Handbuch etwa 7 °C. Beide stehen in der App (Standort bzw. Saatzeit).
 
 - Die DWD-Meldungen unterscheiden nicht zwischen Silo-, CCM- und Körnermais; die Zeiträume gelten für Mais insgesamt.
 - Silomais-Erntezeitpunkt: LfL (BY) nennt 32–35 % TS, das DWD-Handbuch 30–35 % TS. Beide stehen nebeneinander.
@@ -117,20 +120,23 @@ Mögliche Quellen (nicht freigegeben): Landwirtschaftskammer Niedersachsen, Kart
 
 | id | Frage | Status |
 |---|---|---|
-| `zr.aussaat.saatstaerke.de` | Saatstärke (Pillen/ha bzw. Ablageabstand) – die LKSH verweist auf ARGE Nord und liz-online.de (beide nicht freigegeben). | offen |
-| `zr.aussaat.saattiefe.de` | Saattiefe – Quelle gesucht. | offen |
-| `zr.ks.cercospora.erkennung` | Schadbild der Cercospora-Blattflecken – Quelle gesucht. | offen |
-| `zr.ks.cercospora.zeitraum` | Befallszeitraum Cercospora – die LfL-Warndienstseite nennt nur Termine. | offen |
-| `zr.ks.mehltau.erkennung` | Schadbild des Rübenmehltaus – Quelle gesucht. | offen |
-| `zr.ks.mehltau.zeitraum` | Befallszeitraum Rübenmehltau – Quelle gesucht. | offen |
-| `zr.ernte.lagerung.de` | Mietenlagerung (Temperatur, Dauer) – Quelle gesucht. | offen |
+| `zr.aussaat.saatstaerke.de` | Erledigt am 19.12.2026: LIZ-Saatgutrechner (Ablageweite 19–23 cm bei 45 cm Reihenabstand, 0,97–1,17 Einheiten/ha, anzustrebende Bestandesdichte aus Farbmarkierung abgelesen). | beantwortet, ungeprüft |
+| `zr.aussaat.saattiefe.de` | Saattiefe – auch bei LIZ nicht frei zugänglich (Broschüren nur mit Login). | offen |
+| `zr.ks.cercospora.erkennung` | Schadbild der Cercospora-Blattflecken – LIZ-Broschüre „Blattkrankheiten erkennen“ nur mit Login. | offen |
+| `zr.ks.cercospora.zeitraum` | Teilweise erledigt am 19.12.2026: LIZ-Monitoring 2026 (Ausbreitung August bis Mitte September). Nur ein Beobachtungsjahr. | beantwortet, ungeprüft |
+| `zr.ks.mehltau.erkennung` | Schadbild des Rübenmehltaus – auch bei LIZ nicht frei zugänglich. | offen |
+| `zr.ks.mehltau.zeitraum` | Befallszeitraum Rübenmehltau – auch bei LIZ nicht frei zugänglich. | offen |
+| `zr.ernte.lagerung.de` | Teilweise erledigt am 19.12.2026: LIZ beschreibt Zuckerverluste, Vlies und Frostschutz. | beantwortet, ungeprüft |
+| `zr.ernte.lagerung.temp` | Lagertemperatur und Lagerdauer als Zahlen – LIZ-Broschüre „Ernte und Lagerung“ nur mit Login. | offen |
 
 ## Zuckerrübe – Hinweise zur Prüfung
 
 - Rübenmehltau: Laut Bundessortenamt tritt er relativ häufig auf, laut LKSH in Schleswig-Holstein nur selten stark. Beide stehen in der App.
 - Vorfruchtwert: Die DüV nennt 10 kg N/ha für Zuckerrüben ohne Blattbergung; die LfL-Basisdaten (BY) 0 kg N/ha mit Blattbergung. Die Werte schließen sich nicht aus, gelten aber für unterschiedliche Fälle.
 - Nematodentolerante Sorten bringen laut LfL bei geringem Befall bis zu 20 % weniger Ertrag; das steht als Hinweis bei der Sortenwahl.
-- Für Saatstärke, Saattiefe und Lagerung wäre liz-online.de (Liz – Landwirtschaftliche Informationsdienst Zuckerrübe) die naheliegende Fachquelle; der Host ist nicht freigegeben.
+- liz-online.de ist seit 19.12.2026 freigegeben. Frei lesbar sind nur Saatgutrechner und Meldungen; die Broschüren (Blattkrankheiten, Ernte und Lagerung, Sägeräte-Check, BBCH-Grafik) verlangen einen Rübenportal-Login. Für die Zuckerrübe bleiben deshalb Saattiefe, Schadbilder von Cercospora und Mehltau sowie Lagerzahlen offen.
+- Saatgutrechner: Die Tabelle markiert die „anzustrebende Bestandesdichte“ in zwei Blautönen, erklärt aber nur einen. Die App zeigt die kräftig markierten Felder (rund 85.000–92.000 Pflanzen/ha); bitte am Original prüfen.
+- LIZ ist der Beratungsdienst eines Zuckerunternehmens (Pfeifer & Langen), vor allem für das Rheinland. Das Deutsche Maiskomitee ist ein Fachverband. Beide sind in der Quellenliste als „Verband“ gekennzeichnet.
 
 ## Wintergerste – Werte ohne belegte Quelle („Keine Angabe“)
 

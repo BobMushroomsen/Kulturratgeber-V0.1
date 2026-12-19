@@ -144,7 +144,7 @@ export const Quelle = z.object({
   titel: z.string().min(1),
   herausgeber: z.string().min(1),
   url: z.string().url(),
-  art: z.enum(['amtlich', 'Landesanstalt', 'Kammer', 'Forschung', 'International']),
+  art: z.enum(['amtlich', 'Landesanstalt', 'Kammer', 'Forschung', 'Verband', 'International']),
   hinweis: z.string().optional(),
 });
 export const Quellen = z.array(Quelle).min(1);

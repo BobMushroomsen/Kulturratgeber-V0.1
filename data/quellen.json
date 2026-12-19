@@ -592,5 +592,69 @@
     "herausgeber": "Bayerische Landesanstalt für Landwirtschaft (LfL)",
     "url": "https://www.lfl.bayern.de/mam/cms07/ipz/dateien/sortenempfehlung_ackerbohnen_2027.pdf",
     "art": "Landesanstalt"
+  },
+  {
+    "id": "liz-saatgutrechner",
+    "titel": "LIZ-Saatgutrechner, Tabelle Bestandesdichten (Version 2025-07-17)",
+    "herausgeber": "LIZ – Landwirtschaftlicher Informationsdienst Zuckerrübe (Pfeifer & Langen)",
+    "url": "https://www.liz-online.de/fileadmin/user_upload/funktions-html/saatgutrechner/saatgutrechner.htm",
+    "art": "Verband",
+    "hinweis": "Beratungsdienst eines Zuckerunternehmens, vor allem für das Rheinland."
+  },
+  {
+    "id": "liz-miete-vlies",
+    "titel": "Was in der Miete passiert und was das Vlies dabei leistet",
+    "herausgeber": "LIZ – Landwirtschaftlicher Informationsdienst Zuckerrübe (Pfeifer & Langen)",
+    "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/was-in-der-miete-passiert-und-was-das-vlies-dabei-leistet",
+    "art": "Verband"
+  },
+  {
+    "id": "liz-mietenabdeckung-2026",
+    "titel": "Start der Mietenabdeckung im Rheinland erfolgt",
+    "herausgeber": "LIZ – Landwirtschaftlicher Informationsdienst Zuckerrübe (Pfeifer & Langen)",
+    "url": "https://www.liz-online.de/meldungen/meldung-rheinland/start-der-mietenabdeckung-im-rheinland-erfolgt-1",
+    "art": "Verband"
+  },
+  {
+    "id": "liz-blattkrankheiten-2026",
+    "titel": "Blattkrankheiten-Monitoring 2026 – Teil 5: Bekämpfungserfolg des Fungizideinsatzes",
+    "herausgeber": "LIZ – Landwirtschaftlicher Informationsdienst Zuckerrübe (Pfeifer & Langen)",
+    "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/blattkrankheiten-monitoring-2026-teil-5-bekaempfungserfolg-des-fungizideinsatzes",
+    "art": "Verband"
+  },
+  {
+    "id": "dmk-lexikon-a",
+    "titel": "DMK-Lexikon, Buchstabe A (Aussaat)",
+    "herausgeber": "Deutsches Maiskomitee e.V. (DMK)",
+    "url": "https://www.maiskomitee.de/presse-medien/lexikon/a",
+    "art": "Verband"
+  },
+  {
+    "id": "dmk-lexikon-b",
+    "titel": "DMK-Lexikon, Buchstabe B (Bestandesdichte)",
+    "herausgeber": "Deutsches Maiskomitee e.V. (DMK)",
+    "url": "https://www.maiskomitee.de/presse-medien/lexikon/b",
+    "art": "Verband"
+  },
+  {
+    "id": "dmk-lexikon-e",
+    "titel": "DMK-Lexikon, Buchstabe E (Erntezeitpunkt)",
+    "herausgeber": "Deutsches Maiskomitee e.V. (DMK)",
+    "url": "https://www.maiskomitee.de/presse-medien/lexikon/e",
+    "art": "Verband"
+  },
+  {
+    "id": "dmk-lexikon-k",
+    "titel": "DMK-Lexikon, Buchstabe K (Konservierung)",
+    "herausgeber": "Deutsches Maiskomitee e.V. (DMK)",
+    "url": "https://www.maiskomitee.de/presse-medien/lexikon/k",
+    "art": "Verband"
+  },
+  {
+    "id": "dmk-lexikon-s",
+    "titel": "DMK-Lexikon, Buchstabe S (Saatbett)",
+    "herausgeber": "Deutsches Maiskomitee e.V. (DMK)",
+    "url": "https://www.maiskomitee.de/presse-medien/lexikon/s",
+    "art": "Verband"
   }
 ]

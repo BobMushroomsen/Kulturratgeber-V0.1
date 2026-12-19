@@ -369,19 +369,54 @@
           "werte": [
             {
               "id": "zr.aussaat.saatstaerke.de",
-              "bezeichnung": "Saatstärke (Pillen je ha bzw. Ablageabstand)",
+              "bezeichnung": "Ablageweite in der Reihe (bei 45 cm Reihenabstand)",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "In den gelesenen Quellen (LfL, LKSH, DWD, Bundessortenamt) keine Angabe gefunden; die LKSH verweist für die Anbauberatung auf die ARGE Nord und liz-online.de."
+                "typ": "spanne",
+                "von": 19,
+                "bis": 23
               },
-              "einheit": "Pillen/ha",
-              "region": "SH",
-              "quelle": "lksh-zuckerrueben",
-              "fundstelle": "Abschnitt Zuckerrüben vielfältig einsetzbar",
-              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/zuckerrueben",
-              "stand": "2026-12",
+              "einheit": "cm",
+              "region": "DE",
+              "quelle": "liz-saatgutrechner",
+              "fundstelle": "Tabelle Bestandesdichten",
+              "url": "https://www.liz-online.de/fileadmin/user_upload/funktions-html/saatgutrechner/saatgutrechner.htm",
+              "stand": "2025-07-17",
               "status": "ungeprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "hinweis": "Spanne der Tabellenzeilen im Rechner; in Klammern nennt die Tabelle für 50 cm Reihenabstand 17,1–20,7 cm."
+            },
+            {
+              "id": "zr.aussaat.saatstaerke.einheiten",
+              "bezeichnung": "Aussaatmenge",
+              "wert": {
+                "typ": "spanne",
+                "von": 0.97,
+                "bis": 1.17
+              },
+              "einheit": "Einheiten/ha",
+              "region": "DE",
+              "quelle": "liz-saatgutrechner",
+              "fundstelle": "Tabelle Bestandesdichten",
+              "url": "https://www.liz-online.de/fileadmin/user_upload/funktions-html/saatgutrechner/saatgutrechner.htm",
+              "stand": "2025-07-17",
+              "status": "ungeprüft",
+              "hinweis": "Ohne Überlappungen bei der Saat; je kleiner die Ablageweite, desto mehr Saatgut."
+            },
+            {
+              "id": "zr.aussaat.saatstaerke.bestand",
+              "bezeichnung": "Anzustrebende Bestandesdichte",
+              "wert": {
+                "typ": "spanne",
+                "von": 85000,
+                "bis": 92000
+              },
+              "einheit": "Pflanzen/ha",
+              "region": "DE",
+              "quelle": "liz-saatgutrechner",
+              "fundstelle": "Tabelle Bestandesdichten, farbige Markierung",
+              "url": "https://www.liz-online.de/fileadmin/user_upload/funktions-html/saatgutrechner/saatgutrechner.htm",
+              "stand": "2025-07-17",
+              "status": "ungeprüft",
+              "hinweis": "Aus der Farbmarkierung der Tabelle abgelesen (kräftig markierte Felder rund 84.700–91.800). Heller markierte Nachbarfelder reichen von rund 80.800 bis 96.000; die Tabelle erklärt die zwei Farbtöne nicht. Bitte am Original prüfen."
             },
             {
               "id": "zr.aussaat.saatstaerke.endabstand",
@@ -410,7 +445,7 @@
               "bezeichnung": "Ablagetiefe",
               "wert": {
                 "typ": "keineAngabe",
-                "grund": "In den gelesenen Quellen keine Saattiefe für Zuckerrüben gefunden."
+                "grund": "In den gelesenen Quellen keine Saattiefe für Zuckerrüben gefunden; die einschlägigen LIZ-Broschüren (z. B. Sägeräte-Check) sind nur mit Login zugänglich."
               },
               "einheit": "cm",
               "region": "BY",
@@ -1826,7 +1861,7 @@
             "bezeichnung": "Erkennungsmerkmale",
             "wert": {
               "typ": "keineAngabe",
-              "grund": "Die gelesenen Quellen beschreiben weder Schadbild noch Befallszeitraum; die LfL-Warndienstseite nennt nur Termine."
+              "grund": "Die gelesenen Quellen beschreiben kein Schadbild; die LIZ-Broschüre zu Blattkrankheiten ist nur mit Login zugänglich."
             },
             "einheit": null,
             "region": "DE",
@@ -1840,16 +1875,17 @@
             "id": "zr.ks.cercospora.zeitraum",
             "bezeichnung": "Zeitraum und Befallsbedingungen",
             "wert": {
-              "typ": "keineAngabe",
-              "grund": "Die gelesenen Quellen beschreiben weder Schadbild noch Befallszeitraum; die LfL-Warndienstseite nennt nur Termine."
+              "typ": "text",
+              "text": "Im LIZ-Monitoring 2026 breitete sich der Befall vor allem von August bis Mitte September aus. Anfang September war auf unbehandelten Kontrollflächen etwa jedes zweite Blatt befallen, 2025 über 80 % und 2024 fast alle Blätter."
             },
             "einheit": null,
             "region": "DE",
-            "quelle": "bsa-bsl-getreide-2026",
-            "fundstelle": "Erläuterungen Zuckerrübe, Anfälligkeit für Cercospora (S. 317)",
-            "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
-            "stand": "2026-07-21",
-            "status": "ungeprüft"
+            "quelle": "liz-blattkrankheiten-2026",
+            "fundstelle": "Abschnitt Befallsausbreitung",
+            "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/blattkrankheiten-monitoring-2026-teil-5-bekaempfungserfolg-des-fungizideinsatzes",
+            "stand": "2026-12-04",
+            "status": "ungeprüft",
+            "hinweis": "Beobachtung eines Jahres im LIZ-Einzugsgebiet, kein allgemeiner Zeitraum."
           },
           "vorbeugung": [
             {
@@ -3107,19 +3143,64 @@
           "werte": [
             {
               "id": "zr.ernte.lagerung.de",
-              "bezeichnung": "Lagerbedingungen",
+              "bezeichnung": "Zuckerverluste in der Miete",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "In den gelesenen Quellen keine Angaben zu Mietenlagerung, Temperatur oder Lagerdauer gefunden."
+                "typ": "text",
+                "text": "Die Rübe atmet nach der Rodung weiter und verbraucht dabei Zucker, umso mehr, je wärmer es ist. Verletzte Rüben verlieren nach britischen Daten drei- bis viermal so viel Zucker wie unbeschädigte; Erde und Blattreste in der Miete behindern den Luftaustausch und lassen warme Stellen entstehen. Schonend roden und sauber lagern ist deshalb entscheidend."
               },
               "einheit": null,
-              "region": "SH",
-              "quelle": "lksh-zuckerrueben",
-              "fundstelle": "Seite Zuckerrüben",
-              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/zuckerrueben",
-              "stand": "2026-12",
+              "region": "DE",
+              "quelle": "liz-miete-vlies",
+              "fundstelle": "Abschnitt Was in der Rübe passiert",
+              "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/was-in-der-miete-passiert-und-was-das-vlies-dabei-leistet",
+              "stand": "2026-11-27",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "zr.ernte.lagerung.vlies",
+              "bezeichnung": "Abdeckung mit Vlies",
+              "wert": {
+                "typ": "text",
+                "text": "Vlies puffert die Temperatur, schützt vor Durchfrieren und Auftauen und vor Regen, lässt aber CO₂ und Feuchte entweichen. In kalten oder wechselhaften Lagerperioden kann es die Zuckerverluste auf weniger als die Hälfte senken."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "liz-miete-vlies",
+              "fundstelle": "Abschnitt Wo das Vlies ansetzt",
+              "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/was-in-der-miete-passiert-und-was-das-vlies-dabei-leistet",
+              "stand": "2026-11-27",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "zr.ernte.lagerung.frost",
+              "bezeichnung": "Frost",
+              "wert": {
+                "typ": "text",
+                "text": "Gefroren gerodete Rüben sind weder lager- noch nach wenigen Tagen verarbeitungsfähig. Mieten für die Langzeitlagerung werden abgedeckt, bevor rübenschädigender Frost einsetzt; nach dem Frosteintritt nicht mehr abdecken."
+              },
+              "einheit": null,
+              "region": "NW",
+              "quelle": "liz-mietenabdeckung-2026",
+              "fundstelle": "Meldung vom 23.11.2026",
+              "url": "https://www.liz-online.de/meldungen/meldung-rheinland/start-der-mietenabdeckung-im-rheinland-erfolgt-1",
+              "stand": "2026-11-23",
               "status": "ungeprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "hinweis": "Aktuelle Meldung für das Rheinland; Termine und Fristen gelten nur für die Kampagne 2026."
+            },
+            {
+              "id": "zr.ernte.lagerung.temp",
+              "bezeichnung": "Lagertemperatur und Lagerdauer",
+              "wert": {
+                "typ": "keineAngabe",
+                "grund": "Keine Zahlenwerte zu Temperatur oder Lagerdauer gefunden; die LIZ-Broschüre „Ernte und Lagerung“ ist nur mit Login zugänglich."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "liz-miete-vlies",
+              "fundstelle": "Hinweis auf die Broschüre „Ernte und Lagerung“",
+              "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/was-in-der-miete-passiert-und-was-das-vlies-dabei-leistet",
+              "stand": "2026-11-27",
+              "status": "ungeprüft"
             }
           ]
         }

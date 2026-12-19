@@ -371,6 +371,22 @@
               "stand": "2026-12",
               "status": "ungeprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ma.aussaat.saatzeit.dmk",
+              "bezeichnung": "Günstigste Saatzeit",
+              "wert": {
+                "typ": "text",
+                "text": "Die zweite Aprilhälfte; dann sind meist 8–10 °C Keimtemperatur im Boden erreicht. Je nach Standort und Jahr ist das schon Anfang April oder erst Anfang Mai der Fall; in Spätfrostlagen später säen und die Sorte darauf abstimmen."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dmk-lexikon-a",
+              "fundstelle": "Eintrag Aussaat",
+              "url": "https://www.maiskomitee.de/presse-medien/lexikon/a",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
         },
@@ -380,16 +396,33 @@
           "werte": [
             {
               "id": "ma.aussaat.saatstaerke.de",
-              "bezeichnung": "Saatstärke in Körnern/m²",
+              "bezeichnung": "Empfohlene Bestandesdichte",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "In den gelesenen Quellen (LfL, LKSH, LTZ, DWD, Bundessortenamt) keine allgemeine Saatstärke für Silo- oder Körnermais gefunden."
+                "typ": "spanne",
+                "von": 6,
+                "bis": 12
               },
-              "einheit": "Körner/m²",
-              "region": "BY",
-              "quelle": "lfl-silomais-sortenwahl",
-              "fundstelle": "Seite Sortenwahl bei Silomais",
-              "url": "https://www.lfl.bayern.de/ipz/mais/178968/index.php",
+              "einheit": "Pflanzen/m²",
+              "region": "DE",
+              "quelle": "dmk-lexikon-b",
+              "fundstelle": "Eintrag Bestandesdichte",
+              "url": "https://www.maiskomitee.de/presse-medien/lexikon/b",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Bestandesdichte, nicht Saatstärke: die Saatmenge ergibt sich daraus über den erwarteten Feldaufgang. Je frühreifer die Sorte, desto dichter; die Pflanzenzahl muss zur Wasserversorgung des Standorts passen. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ma.aussaat.saatstaerke.nutzung",
+              "bezeichnung": "Silo- und Körnermais",
+              "wert": {
+                "typ": "text",
+                "text": "Früher wurde für Silomais eine höhere Pflanzenzahl empfohlen als für Körnermais; der Unterschied verschwindet zunehmend, weil auch für Silomais ein hoher Kornanteil zählt."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dmk-lexikon-b",
+              "fundstelle": "Eintrag Bestandesdichte",
+              "url": "https://www.maiskomitee.de/presse-medien/lexikon/b",
               "stand": "2026-12",
               "status": "ungeprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
@@ -402,19 +435,20 @@
           "werte": [
             {
               "id": "ma.aussaat.saattiefe.de",
-              "bezeichnung": "Ablagetiefe",
+              "bezeichnung": "Übliche Saattiefe",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "In den gelesenen Quellen keine Saattiefe für Mais gefunden."
+                "typ": "spanne",
+                "von": 4,
+                "bis": 6
               },
               "einheit": "cm",
-              "region": "SH",
-              "quelle": "lksh-mais",
-              "fundstelle": "Seite Mais",
-              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/mais/",
+              "region": "DE",
+              "quelle": "dmk-lexikon-s",
+              "fundstelle": "Eintrag Saatbett",
+              "url": "https://www.maiskomitee.de/presse-medien/lexikon/s",
               "stand": "2026-12",
               "status": "ungeprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "hinweis": "Die Tiefe der Saatbettbereitung soll sich an der Saattiefe orientieren. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
         },
@@ -3145,6 +3179,23 @@
               "hinweis": "Zur Teigreife des Korns. Gilt laut Quelle auch für Energiemais."
             },
             {
+              "id": "ma.ernte.silo.dmk",
+              "bezeichnung": "Zum Erntezeitpunkt",
+              "wert": {
+                "typ": "spanne",
+                "von": 30,
+                "bis": 35
+              },
+              "einheit": "% TS",
+              "region": "DE",
+              "quelle": "dmk-lexikon-e",
+              "fundstelle": "Eintrag Erntezeitpunkt Silomais",
+              "url": "https://www.maiskomitee.de/presse-medien/lexikon/e",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
               "id": "ma.ernte.silo.trocken",
               "bezeichnung": "Bei Trockenstress",
               "wert": {
@@ -3220,6 +3271,22 @@
               "status": "ungeprüft"
             },
             {
+              "id": "ma.ernte.koerner.dmk",
+              "bezeichnung": "Druschreife Körnermais",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 65
+              },
+              "einheit": "% TM im Korn",
+              "region": "DE",
+              "quelle": "dmk-lexikon-e",
+              "fundstelle": "Eintrag Erntezeitpunkt Körnermais",
+              "url": "https://www.maiskomitee.de/presse-medien/lexikon/e",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Entspricht etwa 35 % Kornfeuchte. Möglichst spät ernten spart Trocknungskosten, erhöht aber das Risiko nasser Böden. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
               "id": "ma.ernte.koerner.ccm",
               "bezeichnung": "Corn-Cob-Mix (CCM)",
               "wert": {
@@ -3245,14 +3312,30 @@
               "id": "ma.ernte.lagerung.de",
               "bezeichnung": "Maximale Kornfeuchte für die Lagerung",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "In den gelesenen Quellen keine Angabe gefunden."
+                "typ": "zahl",
+                "zahl": 15
               },
               "einheit": "%",
-              "region": "SH",
-              "quelle": "lksh-mais",
-              "fundstelle": "Seite Mais",
-              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/mais/",
+              "region": "DE",
+              "quelle": "dmk-lexikon-k",
+              "fundstelle": "Eintrag Konservierung Körnermais",
+              "url": "https://www.maiskomitee.de/presse-medien/lexikon/k",
+              "stand": "2026-12",
+              "status": "ungeprüft",
+              "hinweis": "Wird bei der Ernte meist nicht erreicht, deshalb wird getrocknet. Alternative: Feuchtmais-Silierung bei über 25 % Feuchte. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            },
+            {
+              "id": "ma.ernte.lagerung.silo",
+              "bezeichnung": "Silomais: Silo öffnen",
+              "wert": {
+                "typ": "text",
+                "text": "Frühestens nach drei, besser nach zwölf Wochen verfüttern. Das Silo so bemessen, dass im Winter etwa 2,5 m und im Sommer 1,5 m pro Woche entnommen werden; sonst drohen Nacherwärmung und Schimmel an der Anschnittfläche."
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dmk-lexikon-k",
+              "fundstelle": "Eintrag Konservierung Silomais",
+              "url": "https://www.maiskomitee.de/presse-medien/lexikon/k",
               "stand": "2026-12",
               "status": "ungeprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
