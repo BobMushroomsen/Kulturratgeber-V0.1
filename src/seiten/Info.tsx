@@ -37,6 +37,17 @@ export function InfoSeite() {
             Länderwerte zusätzlich angezeigt. Weichen Quellen voneinander ab, stehen die Werte nebeneinander.
           </p>
         </section>
+        <section className="karte">
+          <h3>Abbildungen</h3>
+          <p style={{ margin: 0 }}>
+            Die Zeichnungen der Entwicklungsstadien stammen aus dem Grafikteil der BBCH-Monografie: Meier, U. (Hrsg.) (2018):
+            Entwicklungsstadien mono- und dikotyler Pflanzen, 2. Auflage, Julius Kühn-Institut. Sie stehen unter der Lizenz{' '}
+            <a className="text-link" href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">
+              CC BY 4.0
+            </a>
+            . In der App werden Ausschnitte einzelner Stadien gezeigt; die Getreide-Tafel ist ein allgemeines Schema für alle Getreidearten.
+          </p>
+        </section>
       </main>
       <Hauptnav aktiv="info" />
     </>

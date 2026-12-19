@@ -1,6 +1,6 @@
 # Geplante Erweiterungen
 
-Notiert am 19.12.2026. Umgesetzt am 19.12.2026 bis auf die BBCH-Abbildungen (siehe Punkt 3). Für alle Punkte gelten weiter die Datenregeln aus der README und aus `OFFENE_FRAGEN.md`: keine erfundenen Werte, jeder Wert mit Quelle und Status „ungeprüft“, ohne Beleg „Keine Angabe“.
+Notiert am 19.12.2026. Umgesetzt am 19.12.2026, die BBCH-Abbildungen am selben Tag nach dem Upload. Für alle Punkte gelten weiter die Datenregeln aus der README und aus `OFFENE_FRAGEN.md`: keine erfundenen Werte, jeder Wert mit Quelle und Status „ungeprüft“, ohne Beleg „Keine Angabe“.
 
 ## 1. Vorfrucht und Folgefrucht je Kultur
 
@@ -20,7 +20,7 @@ Neue Seite zwischen der Auswahl der Kultur und Abschnitt 1. Sie zeigt, wo die Ku
 
 - **BBCH-Stadium** zum heutigen Datum, z. B. aus den DWD-Zeiträumen abgeleitet.
 - **Blattzahl** bzw. eine kurze Beschreibung des Stadiums.
-- **Abbildung aus der BBCH-Monografie.** Noch offen: In der App steht ein markierter Platzhalter. Die Abbildungen lädt der Nutzer noch hoch; vor der Verwendung klären, ob die Nutzungsbedingungen der Monografie das erlauben.
+- **Abbildung aus der BBCH-Monografie.** Umgesetzt: Ausschnitte aus dem Grafikteil (Lizenz CC BY 4.0) in der Übersicht und bei jedem Stadium im BBCH-Abschnitt.
 - **Nächste Maßnahme**, z. B. Düngung, Pflanzenschutz (ohne Mittel und Aufwandmengen), Hacken, Drillen.
 - **Grobes Zeitfenster bis zur Ernte.**
 - **Kultur nicht auf dem Feld** (z. B. Zuckerrübe im Winter, nach der Ernte im Herbst und vor der Saat im Frühjahr): BBCH 00 anzeigen, nächste Maßnahme ist das Drillen bzw. die Aussaat.

@@ -248,7 +248,11 @@ Mögliche Quellen (nicht freigegeben): Landwirtschaftskammer Niedersachsen, Kart
 
 ## Übersicht „Aktueller Zustand“ (seit 19.12.2026)
 
-- **BBCH-Abbildungen:** In der Übersicht steht ein Platzhalter. Offen sind die Bilder selbst (Upload durch den Nutzer) und die Frage, ob die Nutzungsbedingungen der BBCH-Monografie eine Wiedergabe in der App erlauben.
+- **BBCH-Abbildungen:** Seit 19.12.2026 eingebaut, aus dem vom Nutzer hochgeladenen Grafikteil (S. 153–208). Die Monografie (2. Auflage 2018) steht laut Impressum der deutschen Ausgabe unter CC BY 4.0; der Grafikteil selbst enthält keinen Lizenzvermerk. Bitte bestätigen, dass die Lizenz auch für den Grafikteil gilt. Weitere Punkte zur Prüfung:
+  - Die Getreide-Tafel ist ein allgemeines Schema; sie wird für alle sechs Getreidearten gezeigt, auch für Hafer (Rispe statt Ähre) und Triticale.
+  - Bei Mais und Raps überlappen sich die Zeichnungen auf der Tafel; einige Ausschnitte enthalten Teile benachbarter Stadien.
+  - Für die Zuckerrübe gibt es nur Zeichnungen zu BBCH 10, 12 und 17; die übrigen Zeichnungen der Beta-Tafel zeigen Samenträger im zweiten Jahr und sind nicht übernommen.
+  - Kartoffel „19/112“ ist als BBCH 19 eingeordnet.
 - **Wintertriticale und Ackerbohne:** Der DWD beobachtet beide nicht. Aktueller Zustand und Jahreslauf zeigen deshalb „Keine Angabe“, bis eine Quelle mit Terminen gefunden ist.
 - **Kartoffel:** Es fehlen DWD-Zeiträume ab der Knollenbildung und für die Ernte. Nach „Bestand geschlossen“ zeigt die Übersicht deshalb „Keine Angabe“ zur Ernte und kann nicht sagen, ob die Kultur noch auf dem Feld steht.
 - **Zeitpunkte von Maßnahmen:** Maßnahmen sind in den Daten BBCH-Stadien zugeordnet, nicht festen Terminen. Der Zeitstrahl markiert sie deshalb nur dort, wo ein Stadium einen DWD-Median hat; Stadien ohne DWD-Zeitraum (z. B. Bestockung) erscheinen im Zeitstrahl nicht.

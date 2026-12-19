@@ -65,3 +65,14 @@ describe('Spannen mit negativen Zahlen', () => {
     expect(formatiereWert({ typ: 'spanne', von: 6, bis: 12 })).toBe('6–12');
   });
 });
+
+describe('BBCH-Abbildungen', () => {
+  it('jede eingetragene Datei liegt in public/', async () => {
+    const { GRUPPEN, GRUPPE_DER_KULTUR, abbildungenFuer } = await import('../src/bbch-abbildungen');
+    const { existsSync } = await import('node:fs');
+    for (const g of Object.values(GRUPPEN))
+      for (const a of g.abbildungen) expect(existsSync(join(__dirname, '..', 'public', a.datei)), a.datei).toBe(true);
+    for (const id of Object.keys(GRUPPE_DER_KULTUR)) expect(kulturen.some((k) => k.id === id), id).toBe(true);
+    expect(abbildungenFuer('winterweizen', '10–29')?.abbildungen.map((a) => a.code)).toEqual(['10', '11', '12', '13', '21', '23']);
+  });
+});

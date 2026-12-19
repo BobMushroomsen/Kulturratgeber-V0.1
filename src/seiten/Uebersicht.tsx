@@ -5,6 +5,7 @@ import { link } from '../route';
 import type { Angabe, Fachwert, KulturMitDaten } from '../schema';
 import type { RegionFilter } from '../zustand';
 import { StatusAbzeichen } from '../components/Fachwert';
+import { BbchAbbildungen } from '../components/BbchAbbildungen';
 
 interface Props {
   kultur: KulturMitDaten;
@@ -23,7 +24,7 @@ function kurz(f: Fachwert): string {
 function Punkt({ f, kultur, titel }: { f: Fachwert; kultur?: string; titel?: string }) {
   const q = quelleZu(f);
   return (
-    <li className="punkt" data-fachwert={f.id}>
+    <li className="stichpunkt" data-fachwert={f.id}>
       <span>
         {titel && <strong>{titel}: </strong>}
         {kurz(f)}
@@ -123,13 +124,6 @@ export function Kurzuebersicht({ kultur: k, region }: Props) {
 
 const zeitraum = (e: Ereignis) => `um den ${datumText(e.median)} (meist ${datumText(e.von)}–${datumText(e.bis)})`;
 
-function Abbildungsplatz() {
-  return (
-    <div className="platzhalter" data-platzhalter style={{ fontSize: 12 }}>
-      [Abbildung aus der BBCH-Monografie] folgt, sobald die Bilder hochgeladen und die Nutzungsrechte geklärt sind.
-    </div>
-  );
-}
 
 /** Seite „Aktueller Zustand“: Stadium, Beschreibung, nächste Maßnahmen und Zeit bis zur Ernte zum heutigen Datum. */
 export function AktuellerZustand({ kultur: k, heute = new Date() }: Props) {
@@ -157,7 +151,7 @@ export function AktuellerZustand({ kultur: k, heute = new Date() }: Props) {
             an, {zeitraum(z.aussaat)}, also in etwa {z.tageBisAussaat} Tagen.
           </span>
         </div>
-        <Abbildungsplatz />
+        <BbchAbbildungen kulturId={k.id} bereich={s0.code} max={3} />
         <h4 className="marke">Nächste Maßnahme: Aussaat (Drillen)</h4>
         <ul className="punkte">
           <Punkt f={z.aussaat.quelle} titel="Beobachteter Saattermin" />
@@ -188,7 +182,7 @@ export function AktuellerZustand({ kultur: k, heute = new Date() }: Props) {
             auf dem Feld steht.
           </div>
         )}
-        <Abbildungsplatz />
+        <BbchAbbildungen kulturId={k.id} bereich={`${aktuell[0].code.split('–')[0]}–${aktuell[aktuell.length - 1].code.split('–').pop()}`} />
         <h4 className="marke">Stadium und Entwicklung</h4>
         <ul className="punkte">
           {aktuell.map((s) => <Punkt key={s.code} f={s.beschreibung} titel={`BBCH ${s.code} ${s.name}`} />)}

@@ -1,6 +1,7 @@
 import type { AbschnittKey, KulturMitDaten } from '../schema';
 import { sichtbar } from '../format';
 import { fachwertZu } from '../daten';
+import { BbchAbbildungen } from './BbchAbbildungen';
 import type { RegionFilter } from '../zustand';
 import { AngabeKarte } from './Angabe';
 import { QuellenAngabe, StatusAbzeichen, WertInhalt, WertKachel } from './Fachwert';
@@ -126,6 +127,7 @@ export function AbschnittInhalt({ kultur, abschnitt, region }: Props) {
                   </div>
                   <WertInhalt f={st.beschreibung} />
                   <QuellenAngabe f={st.beschreibung} />
+                  <BbchAbbildungen kulturId={kultur.id} bereich={st.code} />
                   <WertKachel f={st.zeitraum} />
                   {st.massnahmen.filter((m) => sichtbar(m, region)).map((m) => <WertKachel key={m.id} f={m} />)}
                 </section>

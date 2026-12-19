@@ -923,7 +923,7 @@ a.kachel:focus-visible {
   border-radius: 50%;
   background: var(--akzent);
 }
-.punkt {
+.stichpunkt {
   display: flex;
   flex-direction: column;
   gap: 2px;
@@ -1022,4 +1022,40 @@ a.kachel:focus-visible {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
+}
+
+/* ---------- BBCH-Zeichnungen ---------- */
+.bbch-bilder {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.bbch-bilder-raster {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.bbch-bild {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 4px 4px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid var(--linie);
+  color: #0a1f15;
+  text-decoration: none;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 11px;
+}
+.bbch-bild img {
+  width: 100%;
+  height: 110px;
+  object-fit: contain;
+}
+.bbch-bilder figcaption {
+  font-size: 11px;
+  color: var(--gedaempft);
 }
