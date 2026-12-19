@@ -137,6 +137,19 @@ Regeln für die Daten:
 - Den N-Bedarfswert immer als Ausgangswert kennzeichnen; das Schema verlangt das im Feld `nBedarf.hinweis`.
 - Texte selbst formulieren, keine Passagen, Bilder oder ganzen Tabellen kopieren.
 
+## Wetter (DWD)
+
+`scripts/wetter-holen.py` holt die Wetterdaten vom Deutschen Wetterdienst (opendata.dwd.de) und schreibt sie nach `public/wetter/`:
+`index.json` (Stationsliste) und `s/<Station>.json` (letzte 14 Tage, Bodentemperatur 5 cm, Vorhersage der Nachttiefstwerte aus MOSMIX,
+phänologische Sofortmeldungen im Umkreis von 50 km aus den letzten 120 Tagen). Nur Python-Standardbibliothek, Laufzeit etwa 1,5 Minuten.
+
+- Der Workflow ruft das Skript bei jedem Push und zweimal täglich (05:47 und 17:47 UTC) vor dem Build auf. Die Dateien werden nicht
+  eingecheckt (`.gitignore`). Schlägt der Abruf fehl, wird trotzdem veröffentlicht; die App zeigt dann „nicht verfügbar“.
+- Lokal: `python3 scripts/wetter-holen.py public/wetter`, danach `npm run dev`.
+- Welche Steckbrief-Werte zum Vergleich dienen (Frostgrenzen, Bodentemperaturen), steht in `WETTERBEZUG` in `src/wetter.ts`.
+  Es sind nur Verweise auf vorhandene Fachwerte mit Zahl oder Spanne in °C; ein Test prüft das.
+- Die App speichert die Wetterdateien nicht vorab für offline, sondern beim Abruf; ohne Netz gilt der zuletzt geladene Stand.
+
 ## Veröffentlichen (GitHub Pages)
 
 Der Workflow `.github/workflows/pages.yml` prüft bei jedem Push (Typen, Tests, Build, 375-px-Test) und veröffentlicht `main` auf GitHub Pages. Einmalig im Repository unter *Settings → Pages → Source* „GitHub Actions“ wählen. Bei privaten Repositories ist GitHub Pages nur mit einem kostenpflichtigen GitHub-Plan verfügbar.

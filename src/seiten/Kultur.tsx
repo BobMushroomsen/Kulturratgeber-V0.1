@@ -5,6 +5,8 @@ import { AbschnittInhalt } from '../components/Abschnitt';
 import { ThemaSchalter } from '../components/ThemaSchalter';
 import { RegionWahl } from '../components/RegionWahl';
 import { AktuellerZustand, Kurzuebersicht, Zeitstrahl } from './Uebersicht';
+import { WetterKarte } from '../components/Wetter';
+import { useWetter } from '../wetter';
 import type { RegionFilter, Thema } from '../zustand';
 
 interface Props {
@@ -24,6 +26,7 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
   const vorher = index > 0 ? ABSCHNITTE[index - 1] : null;
   const nachher = ABSCHNITTE[index + 1];
   const nr = (i: number) => String(i + 1).padStart(2, '0');
+  const wetter = useWetter();
   const alle = sammleFachwerte(kultur.abschnitte);
   const ungeprueft = alle.filter((f) => f.status === 'ungeprüft').length;
 
@@ -98,6 +101,7 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
             <AktuellerZustand kultur={kultur} region={region} />
             <Zeitstrahl kultur={kultur} region={region} />
             <Kurzuebersicht kultur={kultur} region={region} />
+            <WetterKarte kulturId={kultur.id} kulturName={kultur.name} w={wetter} />
           </>
         )}
       </main>

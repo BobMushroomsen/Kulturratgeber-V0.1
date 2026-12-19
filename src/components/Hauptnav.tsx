@@ -1,9 +1,10 @@
 import { link } from '../route';
-import { Dokument, Haus, Info } from '../symbole';
+import { Dokument, Haus, Info, Wolke } from '../symbole';
 
-export function Hauptnav({ aktiv }: { aktiv: 'start' | 'quellen' | 'info' }) {
+export function Hauptnav({ aktiv }: { aktiv: 'start' | 'wetter' | 'quellen' | 'info' }) {
   const eintraege = [
     { id: 'start', href: link.start(), text: 'Kulturen', Symbol: Haus },
+    { id: 'wetter', href: link.wetter(), text: 'Wetter', Symbol: Wolke },
     { id: 'quellen', href: link.quellen(), text: 'Quellen', Symbol: Dokument },
     { id: 'info', href: link.info(), text: 'Info', Symbol: Info },
   ] as const;

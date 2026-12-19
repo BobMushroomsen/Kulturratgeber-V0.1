@@ -48,6 +48,15 @@ export function InfoSeite() {
             . In der App werden Ausschnitte einzelner Stadien gezeigt; die Getreide-Tafel ist ein allgemeines Schema für alle Getreidearten.
           </p>
         </section>
+        <section className="karte">
+          <h3>Wetter</h3>
+          <p style={{ margin: 0 }}>
+            Die Wetterdaten stammen vom Deutschen Wetterdienst (Open Data) und werden zweimal täglich abgerufen: Messwerte der
+            Stationen vom Vortag, Bodentemperatur in 5 cm Tiefe, die Vorhersage der Nachttiefstwerte (MOSMIX) und die phänologischen
+            Sofortmeldungen aus dem Umkreis von 50 km. Verglichen wird nur mit Temperaturwerten, die schon im Steckbrief stehen; die App
+            setzt keine eigenen Grenzwerte. Für die Wahl der nächsten Station wird der Standort nur auf dem Gerät verwendet.
+          </p>
+        </section>
       </main>
       <Hauptnav aktiv="info" />
     </>

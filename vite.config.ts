@@ -27,7 +27,18 @@ export default defineConfig({
           { src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
         ],
       },
-      workbox: { globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'] },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,png,json,woff2}'],
+        // Wetterdaten (über 500 Dateien, täglich neu) nicht vorab speichern, sondern beim Abruf; offline gilt der letzte Stand.
+        globIgnores: ['wetter/**'],
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.pathname.includes('/wetter/'),
+            handler: 'NetworkFirst',
+            options: { cacheName: 'wetter', networkTimeoutSeconds: 5, expiration: { maxEntries: 30 } },
+          },
+        ],
+      },
     }),
   ],
   test: {

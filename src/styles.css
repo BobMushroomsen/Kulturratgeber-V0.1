@@ -10,6 +10,7 @@
 [data-theme='dunkel'] {
   --grund: #06110c;
   --flaeche: #0c1d15;
+  --warnung: #ff8a65;
   --flaeche-2: #12301f;
   --linie: #1f3a2c;
   --linie-gestrichelt: #2c4a3a;
@@ -37,6 +38,7 @@
 [data-theme='hell'] {
   --grund: #f3f7f4;
   --flaeche: #ffffff;
+  --warnung: #b93a0a;
   --flaeche-2: #e3f1e8;
   --linie: #cfe0d5;
   --linie-gestrichelt: #9fb8aa;
@@ -738,7 +740,7 @@ a.kachel:focus-visible {
   position: sticky;
   bottom: 0;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   padding: 8px 12px calc(12px + env(safe-area-inset-bottom));
   border-top: 1px solid var(--linie);
   background: var(--flaeche);
@@ -1064,4 +1066,74 @@ a.kachel:focus-visible {
 }
 .bbch-bild--ersatz {
   border: 1px dashed var(--gedaempft);
+}
+
+/* ---------- Wetter ---------- */
+.station-wahl {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.station-wahl select {
+  height: 44px;
+  width: 100%;
+  padding: 0 12px;
+  border-radius: 12px;
+  border: 1px solid var(--akzent);
+  background: transparent;
+  font-size: 14px;
+  font-weight: 600;
+}
+.station-wahl select option,
+.station-wahl select optgroup {
+  background: var(--flaeche);
+  color: var(--text);
+}
+.knopf-zweit {
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid var(--linie);
+  background: transparent;
+  color: var(--akzent-text);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.wpunkt--warnung {
+  color: var(--warnung, #ff8a65);
+}
+.punkte > li.wpunkt--warnung::before {
+  background: var(--warnung, #ff8a65);
+}
+.tabelle-rahmen {
+  overflow-x: auto;
+}
+.wetter-tabelle {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.wetter-tabelle th,
+.wetter-tabelle td {
+  text-align: right;
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--linie);
+  white-space: nowrap;
+}
+.wetter-tabelle th:first-child,
+.wetter-tabelle td:first-child {
+  text-align: left;
+}
+.wetter-tabelle th {
+  font-weight: 600;
+  font-size: 11px;
+  color: var(--gedaempft);
+}
+.wetter-tabelle tr.frost td {
+  color: var(--warnung, #ff8a65);
+}
+.wpunkt .punkt-meta {
+  display: block;
 }

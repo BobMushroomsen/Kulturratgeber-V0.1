@@ -664,5 +664,29 @@
     "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
     "art": "Forschung",
     "hinweis": "Zeichnungen aus dem Grafikteil, vom Nutzer als PDF bereitgestellt; Lizenz CC BY 4.0. In der App als Ausschnitte einzelner Stadien gezeigt."
+  },
+  {
+    "id": "dwd-klima-tag",
+    "titel": "Tageswerte Klima und Erdbodentemperatur, aktuelle Jahre (Open Data)",
+    "herausgeber": "Deutscher Wetterdienst (DWD)",
+    "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/",
+    "art": "amtlich",
+    "hinweis": "Wetterseite: Messwerte der Stationen, täglich abgerufen."
+  },
+  {
+    "id": "dwd-mosmix",
+    "titel": "MOSMIX_L, Punktvorhersagen für Stationen (Open Data)",
+    "herausgeber": "Deutscher Wetterdienst (DWD)",
+    "url": "https://opendata.dwd.de/weather/local_forecasts/mos/MOSMIX_L/",
+    "art": "amtlich",
+    "hinweis": "Wetterseite: Vorhersage der Nachttiefsttemperaturen."
+  },
+  {
+    "id": "dwd-sofortmelder",
+    "titel": "Phänologie, Sofortmelder Landwirtschaft (Open Data)",
+    "herausgeber": "Deutscher Wetterdienst (DWD)",
+    "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/recent/",
+    "art": "amtlich",
+    "hinweis": "Wetterseite: Eintrittsdaten der Phasen im laufenden Jahr."
   }
 ]

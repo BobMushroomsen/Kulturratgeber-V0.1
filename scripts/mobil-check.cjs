@@ -5,12 +5,20 @@
  */
 const { spawn } = require('node:child_process');
 const { chromium } = require('playwright');
+const fs = require('node:fs');
+
+// Mit vorhandenen Wetterdaten (public/wetter, im Workflow täglich geholt) wird eine Station mit Bodentemperatur gewählt.
+let STATION = null;
+try {
+  const i = JSON.parse(fs.readFileSync(`${__dirname}/../dist/wetter/index.json`, 'utf8'));
+  STATION = (i.stationen.find((s) => s.boden) ?? i.stationen[0])?.id ?? null;
+} catch {}
 
 const PORT = 4173;
 const BASIS = `http://localhost:${PORT}/`;
 const ABSCHNITTE = ['standort', 'boden', 'aussaat', 'naehrstoffe', 'bbch', 'krankheiten', 'ernte'];
 const KULTUREN = ['winterweizen', 'winterraps', 'mais', 'winterroggen', 'kartoffel', 'zuckerruebe', 'wintergerste', 'sommergerste', 'hafer', 'wintertriticale', 'ackerbohne'];
-const SEITEN = ['#/', '#/?q=rost', '#/quellen', '#/info', ...KULTUREN.flatMap((k) => [`#/kultur/${k}`, ...ABSCHNITTE.map((a) => `#/kultur/${k}/${a}`)])];
+const SEITEN = ['#/', '#/?q=rost', '#/wetter', '#/quellen', '#/info', ...KULTUREN.flatMap((k) => [`#/kultur/${k}`, ...ABSCHNITTE.map((a) => `#/kultur/${k}/${a}`)])];
 
 async function warteAufServer(url, versuche = 50) {
   for (let i = 0; i < versuche; i++) {
@@ -31,11 +39,15 @@ async function warteAufServer(url, versuche = 50) {
     const browser = await chromium.launch();
     for (const thema of ['dunkel', 'hell']) {
       const ctx = await browser.newContext({ viewport: { width: 375, height: 812 }, deviceScaleFactor: 1, serviceWorkers: 'block' });
-      await ctx.addInitScript((t) => localStorage.setItem('ks-thema', t), thema);
+      await ctx.addInitScript(([t, st]) => {
+        localStorage.setItem('ks-thema', t);
+        if (st) localStorage.setItem('ks-wetterstation', st);
+      }, [thema, STATION]);
       const page = await ctx.newPage();
       for (const s of SEITEN) {
         await page.goto(BASIS + s);
         await page.waitForSelector('.app');
+        await page.waitForLoadState('networkidle');
         // Alle aufklappbaren Bereiche öffnen, damit auch deren Inhalt geprüft wird.
         await page.evaluate(() => document.querySelectorAll('details').forEach((d) => (d.open = true)));
         const m = await page.evaluate(() => ({
