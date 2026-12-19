@@ -309,7 +309,10 @@ h3 {
 }
 
 .karte-kopf h3 {
-  font-size: 16px;
+  font-size: 20px;
+  line-height: 1.25;
+  padding-left: 10px;
+  border-left: 3px solid var(--akzent);
 }
 
 /* Lange Wörter (z. B. „Ähren-/Rispenschwellen“) dürfen umbrechen, damit das Status-Abzeichen im Bild bleibt. */
@@ -1058,4 +1061,7 @@ a.kachel:focus-visible {
 .bbch-bilder figcaption {
   font-size: 11px;
   color: var(--gedaempft);
+}
+.bbch-bild--ersatz {
+  border: 1px dashed var(--gedaempft);
 }

@@ -351,3 +351,16 @@ export function abbildungenFuer(kulturId: string, bereich: string): { gruppe: Ab
   const abbildungen = g.abbildungen.filter((a) => +a.code >= von && +a.code <= bis);
   return { gruppe: g, abbildungen };
 }
+
+/**
+ * Hat die Monografie für einen Bereich keine Zeichnung, die zeitlich nächstliegende Zeichnung derselben Tafel
+ * (bei Gleichstand die frühere). Sie wird in der App ausdrücklich als Ersatz gekennzeichnet.
+ */
+export function ersatzFuer(kulturId: string, bereich: string): { gruppe: AbbildungsGruppe; abbildung: Abbildung } | null {
+  const g = GRUPPEN[GRUPPE_DER_KULTUR[kulturId]];
+  if (!g || g.abbildungen.length === 0) return null;
+  const [von, bis = von] = bereich.split('–').map((x) => parseInt(x, 10));
+  const abstand = (a: Abbildung) => (+a.code < von ? von - +a.code : +a.code > bis ? +a.code - bis : 0);
+  const abbildung = [...g.abbildungen].sort((a, b) => abstand(a) - abstand(b) || +a.code - +b.code)[0];
+  return { gruppe: g, abbildung };
+}

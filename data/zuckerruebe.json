@@ -25,7 +25,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Rübe (S. 116)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.standort.boden.wasser",
@@ -40,7 +40,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Rübe (S. 116)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.standort.boden.struktur",
@@ -55,7 +55,7 @@
               "fundstelle": "Abschnitte Symptome und Kontrollmöglichkeiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -77,7 +77,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Rübe (S. 116)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -98,7 +98,7 @@
               "fundstelle": "Steckbrief Rübenzystennematoden",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -114,7 +114,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe (S. 314)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.standort.fruchtfolge.rhizoctonia",
@@ -129,7 +129,7 @@
               "fundstelle": "Abschnitt Kontrollmöglichkeiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -145,7 +145,7 @@
               "fundstelle": "Steckbrief Moosknopfkäfer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -161,7 +161,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/zuckerrueben",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -183,7 +183,7 @@
               "fundstelle": "Anlage 4, Tabelle 7",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.standort.vorfruchtwert.mit",
@@ -198,7 +198,7 @@
               "fundstelle": "Basisdaten-Tabelle 9f",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -234,7 +234,7 @@
               "fundstelle": "Abschnitt Kontrollmöglichkeiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -250,7 +250,7 @@
               "fundstelle": "Abschnitt Direkte Bekämpfung kaum möglich",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/060887/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -272,7 +272,7 @@
               "fundstelle": "Abschnitt Kontrollmöglichkeiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -294,7 +294,7 @@
               "fundstelle": "Steckbriefe Springschwänze und Tausendfüßler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -310,7 +310,7 @@
               "fundstelle": "Steckbrief Tausendfüßler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -337,7 +337,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Rübe (S. 117)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.aussaat.saatzeit.dwd",
@@ -352,7 +352,7 @@
               "fundstelle": "Jahresmelder Zuckerrübe, Phase Bestellung (BBCH 00)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
             },
             {
@@ -368,7 +368,7 @@
               "fundstelle": "Steckbriefe Rübenfliege, Erdflöhe und Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -391,7 +391,7 @@
               "fundstelle": "Tabelle Bestandesdichten",
               "url": "https://www.liz-online.de/fileadmin/user_upload/funktions-html/saatgutrechner/saatgutrechner.htm",
               "stand": "2025-07-17",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Spanne der Tabellenzeilen im Rechner; in Klammern nennt die Tabelle für 50 cm Reihenabstand 17,1–20,7 cm."
             },
             {
@@ -408,7 +408,7 @@
               "fundstelle": "Tabelle Bestandesdichten",
               "url": "https://www.liz-online.de/fileadmin/user_upload/funktions-html/saatgutrechner/saatgutrechner.htm",
               "stand": "2025-07-17",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ohne Überlappungen bei der Saat; je kleiner die Ablageweite, desto mehr Saatgut."
             },
             {
@@ -425,7 +425,7 @@
               "fundstelle": "Tabelle Bestandesdichten, farbige Markierung",
               "url": "https://www.liz-online.de/fileadmin/user_upload/funktions-html/saatgutrechner/saatgutrechner.htm",
               "stand": "2025-07-17",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Aus der Farbmarkierung der Tabelle abgelesen (kräftig markierte Felder rund 84.700–91.800). Heller markierte Nachbarfelder reichen von rund 80.800 bis 96.000; die Tabelle erklärt die zwei Farbtöne nicht. Bitte am Original prüfen."
             },
             {
@@ -441,7 +441,7 @@
               "fundstelle": "Steckbriefe Drahtwürmer, Moosknopfkäfer und Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -463,7 +463,7 @@
               "fundstelle": "Rübenschädlinge – Integrierter Pflanzenschutz",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -487,7 +487,7 @@
               "fundstelle": "Sortenübersicht und Erläuterungen Zuckerrübe (S. 290, 313)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -508,7 +508,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe (S. 313, 315)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.sorte.nematoden.resistent",
@@ -523,7 +523,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe (S. 314–315)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -544,7 +544,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe (S. 315–316)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.sorte.krankheiten.rhizoctonia",
@@ -559,7 +559,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe (S. 316–317)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.sorte.krankheiten.rhizoctonia.by",
@@ -574,7 +574,7 @@
               "fundstelle": "Abschnitt Kontrollmöglichkeiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -590,7 +590,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe (S. 317)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -613,7 +613,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bertida-kws.cercospora",
@@ -628,7 +628,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bertida-kws.mehltau",
@@ -643,7 +643,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bertida-kws.rost",
@@ -658,7 +658,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bertida-kws.ruebenmasse",
@@ -673,7 +673,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bertida-kws.bze",
@@ -688,7 +688,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bertida-kws.zg",
@@ -703,7 +703,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bertida-kws.kna",
@@ -718,7 +718,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bertida-kws.amino",
@@ -733,7 +733,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -753,7 +753,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bts-2030.cercospora",
@@ -768,7 +768,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bts-2030.mehltau",
@@ -783,7 +783,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bts-2030.rost",
@@ -798,7 +798,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bts-2030.ruebenmasse",
@@ -813,7 +813,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bts-2030.bze",
@@ -828,7 +828,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bts-2030.zg",
@@ -843,7 +843,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bts-2030.kna",
@@ -858,7 +858,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.bts-2030.amino",
@@ -873,7 +873,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 290",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -893,7 +893,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 291",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.lorenza-kws.cercospora",
@@ -908,7 +908,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 291",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.lorenza-kws.mehltau",
@@ -923,7 +923,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 291",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.lorenza-kws.rost",
@@ -938,7 +938,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 291",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.lorenza-kws.ruebenmasse",
@@ -953,7 +953,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 291",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.lorenza-kws.bze",
@@ -968,7 +968,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 291",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.lorenza-kws.zg",
@@ -983,7 +983,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 291",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.lorenza-kws.kna",
@@ -998,7 +998,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 291",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bsp.lorenza-kws.amino",
@@ -1013,7 +1013,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe, S. 291",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1039,7 +1039,7 @@
               "fundstelle": "Anlage 4, Tabelle 2",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ausgangswert bei einem Ertragsniveau von 650 dt/ha – keine Düngeempfehlung."
             }
           ]
@@ -1063,7 +1063,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft",
+                "status": "geprüft",
                 "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre. Zuschläge über 40 kg N/ha brauchen die Zustimmung der zuständigen Behörde."
               },
               {
@@ -1079,7 +1079,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1100,7 +1100,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "zr.n.nmin.by",
@@ -1115,7 +1115,7 @@
                 "fundstelle": "Basisdaten-Tabelle 9a",
                 "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
                 "stand": "2022-08",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1136,7 +1136,7 @@
                 "fundstelle": "Anlage 4, Tabelle 6",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1157,7 +1157,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 5",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft",
+                "status": "geprüft",
                 "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
               }
             ]
@@ -1179,7 +1179,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "zr.n.vorfrucht.raps",
@@ -1194,7 +1194,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "zr.n.vorfrucht.getreide",
@@ -1209,7 +1209,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "zr.n.vorfrucht.zf",
@@ -1224,7 +1224,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           }
@@ -1248,7 +1248,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Rübe mit 23 % Trockenmasse."
             },
             {
@@ -1264,7 +1264,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1285,7 +1285,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.naehr.p.blatt",
@@ -1300,7 +1300,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1321,7 +1321,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.naehr.k.blatt",
@@ -1336,7 +1336,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1357,7 +1357,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.naehr.mg.blatt",
@@ -1372,7 +1372,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1394,7 +1394,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Zuckerrüben gehören zu den Kulturen mit geringem Schwefelbedarf."
             },
             {
@@ -1411,7 +1411,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.naehr.s.schwer",
@@ -1426,7 +1426,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.naehr.s.pflanze",
@@ -1441,7 +1441,7 @@
               "fundstelle": "Tabelle 15 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1462,7 +1462,7 @@
               "fundstelle": "Abschnitt Bor (S. 36)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.naehr.bor.leicht.a",
@@ -1478,7 +1478,7 @@
               "fundstelle": "Tabelle 19 (S. 37)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Gehaltsklasse C: 0,5 kg B/ha; Klasse E: keine Bordüngung."
             },
             {
@@ -1495,7 +1495,7 @@
               "fundstelle": "Tabelle 19 (S. 37)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Gehaltsklasse C: 0,5–1,0 kg B/ha; Klasse E: keine Bordüngung."
             },
             {
@@ -1512,7 +1512,7 @@
               "fundstelle": "Tabelle 17 (S. 36)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1537,7 +1537,7 @@
             "fundstelle": "Beta-Rüben, S. 46",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "zr.bbch.00.zeitraum",
@@ -1552,7 +1552,7 @@
             "fundstelle": "Jahresmelder Zuckerrübe, Phase Bestellung",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1569,7 +1569,7 @@
               "fundstelle": "Steckbriefe Rübenfliege, Drahtwürmer, Moosknopfkäfer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1590,7 +1590,7 @@
             "fundstelle": "Beta-Rüben, S. 46",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "zr.bbch.10.zeitraum",
@@ -1605,7 +1605,7 @@
             "fundstelle": "Jahresmelder Zuckerrübe, Phase Auflaufen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1622,7 +1622,7 @@
               "fundstelle": "Steckbrief Erdflöhe",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1638,7 +1638,7 @@
               "fundstelle": "Steckbrief Rübenfliege",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1654,7 +1654,7 @@
               "fundstelle": "Steckbrief Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1670,7 +1670,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/zuckerrueben",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1691,7 +1691,7 @@
             "fundstelle": "Beta-Rüben, S. 47",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "zr.bbch.30.zeitraum",
@@ -1706,7 +1706,7 @@
             "fundstelle": "Jahresmelder Zuckerrübe, Phase Bestand geschlossen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1723,7 +1723,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Rübe (S. 118)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bbch.30.laus",
@@ -1738,7 +1738,7 @@
               "fundstelle": "Steckbrief Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1754,7 +1754,7 @@
               "fundstelle": "Tabelle 15 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1774,7 +1774,7 @@
             "fundstelle": "Beta-Rüben, S. 47",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "zr.bbch.40.zeitraum",
@@ -1789,7 +1789,7 @@
             "fundstelle": "Jahresmelder Zuckerrübe, Phase Ernte",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1806,7 +1806,7 @@
               "fundstelle": "Abschnitt Symptome",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1822,7 +1822,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe (S. 315)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.bbch.40.kampagne",
@@ -1837,7 +1837,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Rübe (S. 118)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1863,7 +1863,7 @@
             "fundstelle": "Taxon CERCBE",
             "url": "https://gd.eppo.int/taxon/CERCBE",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -1879,7 +1879,7 @@
             "fundstelle": "Erläuterungen Zuckerrübe, Anfälligkeit für Cercospora (S. 317)",
             "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
             "stand": "2026-07-21",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "zr.ks.cercospora.zeitraum",
@@ -1894,7 +1894,7 @@
             "fundstelle": "Abschnitt Befallsausbreitung",
             "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/blattkrankheiten-monitoring-2026-teil-5-bekaempfungserfolg-des-fungizideinsatzes",
             "stand": "2026-12-04",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Beobachtung eines Jahres im LIZ-Einzugsgebiet, kein allgemeiner Zeitraum."
           },
           "vorbeugung": [
@@ -1911,7 +1911,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe, Anfälligkeit für Cercospora (S. 317)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.ks.cercospora.vorbeugung.2",
@@ -1926,7 +1926,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/zuckerrueben",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1948,7 +1948,7 @@
             "fundstelle": "Taxon ERYSBE",
             "url": "https://gd.eppo.int/taxon/ERYSBE",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -1964,7 +1964,7 @@
             "fundstelle": "Erläuterungen Zuckerrübe, Anfälligkeit für Mehltau (S. 317)",
             "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
             "stand": "2026-07-21",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "zr.ks.mehltau.zeitraum",
@@ -1979,7 +1979,7 @@
             "fundstelle": "Erläuterungen Zuckerrübe, Anfälligkeit für Mehltau (S. 317)",
             "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
             "stand": "2026-07-21",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "vorbeugung": [
             {
@@ -1995,7 +1995,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe, Anfälligkeit für Mehltau (S. 317)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2016,7 +2016,7 @@
             "fundstelle": "Taxon RHIZSO",
             "url": "https://gd.eppo.int/taxon/RHIZSO",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2032,7 +2032,7 @@
             "fundstelle": "Abschnitte Symptome und Erregerbiologie",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2048,7 +2048,7 @@
             "fundstelle": "Abschnitte Symptome und Erregerbiologie",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2065,7 +2065,7 @@
               "fundstelle": "Abschnitte Symptome und Erregerbiologie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2081,7 +2081,7 @@
               "fundstelle": "Abschnitte Symptome und Erregerbiologie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2097,7 +2097,7 @@
               "fundstelle": "Abschnitte Symptome und Erregerbiologie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2113,7 +2113,7 @@
               "fundstelle": "Abschnitte Symptome und Erregerbiologie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2135,7 +2135,7 @@
             "fundstelle": "Taxon APHACO",
             "url": "https://gd.eppo.int/taxon/APHACO",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2151,7 +2151,7 @@
             "fundstelle": "Einleitung und Abschnitt Typische Symptome",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/060887/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2167,7 +2167,7 @@
             "fundstelle": "Einleitung und Abschnitt Typische Symptome",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/060887/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2184,7 +2184,7 @@
               "fundstelle": "Einleitung und Abschnitt Typische Symptome",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/060887/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2200,7 +2200,7 @@
               "fundstelle": "Einleitung und Abschnitt Typische Symptome",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/060887/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2222,7 +2222,7 @@
             "fundstelle": "Abschnitt Hauptverantwortlich sind drei Viren und Blattläuse",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/258541/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2238,7 +2238,7 @@
             "fundstelle": "Abschnitte zu den einzelnen Viren",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/258541/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2254,7 +2254,7 @@
             "fundstelle": "Abschnitte zu den einzelnen Viren",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/258541/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2271,7 +2271,7 @@
               "fundstelle": "Steckbrief Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2287,7 +2287,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe (S. 316)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2308,7 +2308,7 @@
             "fundstelle": "Taxon ARSEPH",
             "url": "https://gd.eppo.int/taxon/ARSEPH",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2324,7 +2324,7 @@
             "fundstelle": "Erläuterungen Zuckerrübe, Toleranz gegen SBR (S. 315)",
             "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
             "stand": "2026-07-21",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "zr.ks.sbr.zeitraum",
@@ -2339,7 +2339,7 @@
             "fundstelle": "Erläuterungen Zuckerrübe, Toleranz gegen SBR (S. 315)",
             "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
             "stand": "2026-07-21",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "vorbeugung": [
             {
@@ -2355,7 +2355,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe, Toleranz gegen SBR (S. 315)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2376,7 +2376,7 @@
             "fundstelle": "Taxon PEGOHY",
             "url": "https://gd.eppo.int/taxon/PEGOHY",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2392,7 +2392,7 @@
             "fundstelle": "Steckbrief Rübenfliege",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2408,7 +2408,7 @@
             "fundstelle": "Steckbrief Rübenfliege",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2425,7 +2425,7 @@
               "fundstelle": "Steckbrief Rübenfliege",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2447,7 +2447,7 @@
             "fundstelle": "Steckbrief Erdflöhe",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2463,7 +2463,7 @@
             "fundstelle": "Steckbrief Erdflöhe",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2479,7 +2479,7 @@
             "fundstelle": "Steckbrief Erdflöhe",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2496,7 +2496,7 @@
               "fundstelle": "Steckbrief Erdflöhe",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2518,7 +2518,7 @@
             "fundstelle": "Steckbrief Blattläuse",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2534,7 +2534,7 @@
             "fundstelle": "Steckbrief Blattläuse",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2550,7 +2550,7 @@
             "fundstelle": "Steckbrief Blattläuse",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2567,7 +2567,7 @@
               "fundstelle": "Steckbrief Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2583,7 +2583,7 @@
               "fundstelle": "Steckbrief Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2605,7 +2605,7 @@
             "fundstelle": "Taxon HETDSC",
             "url": "https://gd.eppo.int/taxon/HETDSC",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2621,7 +2621,7 @@
             "fundstelle": "Steckbrief Rübenzystennematoden",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2637,7 +2637,7 @@
             "fundstelle": "Steckbrief Rübenzystennematoden",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2654,7 +2654,7 @@
               "fundstelle": "Steckbrief Rübenzystennematoden",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2670,7 +2670,7 @@
               "fundstelle": "Steckbrief Rübenzystennematoden",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2686,7 +2686,7 @@
               "fundstelle": "Steckbrief Rübenzystennematoden",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2702,7 +2702,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe (S. 313)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2723,7 +2723,7 @@
             "fundstelle": "Taxon DITYDI",
             "url": "https://gd.eppo.int/taxon/DITYDI",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2739,7 +2739,7 @@
             "fundstelle": "Steckbrief Rübenkopfälchen, Stängelälchen",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2755,7 +2755,7 @@
             "fundstelle": "Steckbrief Rübenkopfälchen, Stängelälchen",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2772,7 +2772,7 @@
               "fundstelle": "Steckbrief Rübenkopfälchen, Stängelälchen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2788,7 +2788,7 @@
               "fundstelle": "Steckbrief Rübenkopfälchen, Stängelälchen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2804,7 +2804,7 @@
               "fundstelle": "Steckbrief Rübenkopfälchen, Stängelälchen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2826,7 +2826,7 @@
             "fundstelle": "Taxon AGRISP",
             "url": "https://gd.eppo.int/taxon/AGRISP",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2842,7 +2842,7 @@
             "fundstelle": "Steckbrief Drahtwürmer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2858,7 +2858,7 @@
             "fundstelle": "Steckbrief Drahtwürmer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2875,7 +2875,7 @@
               "fundstelle": "Steckbrief Drahtwürmer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2891,7 +2891,7 @@
               "fundstelle": "Steckbrief Drahtwürmer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2907,7 +2907,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/zuckerrueben",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2929,7 +2929,7 @@
             "fundstelle": "Steckbrief Moosknopfkäfer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2945,7 +2945,7 @@
             "fundstelle": "Steckbrief Moosknopfkäfer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2961,7 +2961,7 @@
             "fundstelle": "Steckbrief Moosknopfkäfer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2978,7 +2978,7 @@
               "fundstelle": "Steckbrief Moosknopfkäfer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2994,7 +2994,7 @@
               "fundstelle": "Steckbrief Moosknopfkäfer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3010,7 +3010,7 @@
               "fundstelle": "Steckbrief Moosknopfkäfer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3037,7 +3037,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Rübe (S. 118)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.ernte.zeitpunkt.dwd",
@@ -3052,7 +3052,7 @@
               "fundstelle": "Jahresmelder Zuckerrübe, Phase Ernte",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Beobachtete Termine, eigene Auswertung."
             },
             {
@@ -3068,7 +3068,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Rübe (S. 118)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Über dieser Temperatur lagern Rüben noch Zucker ein; Landwirte mit früher Lieferpflicht erhalten deshalb eine Frühlieferungsprämie."
             }
           ]
@@ -3090,7 +3090,7 @@
               "fundstelle": "Sortenübersicht Zuckerrübe (S. 290)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.ernte.qualitaet.gehalt",
@@ -3105,7 +3105,7 @@
               "fundstelle": "Erläuterungen Zuckerrübe (S. 313)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Rundwert; durch Züchtung von ursprünglich etwa 3 % gesteigert."
             },
             {
@@ -3121,7 +3121,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -3142,7 +3142,7 @@
               "fundstelle": "Abschnitt Wirtschaftliche Bedeutung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3164,7 +3164,7 @@
               "fundstelle": "Abschnitt Was in der Rübe passiert",
               "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/was-in-der-miete-passiert-und-was-das-vlies-dabei-leistet",
               "stand": "2026-11-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.ernte.lagerung.vlies",
@@ -3179,7 +3179,7 @@
               "fundstelle": "Abschnitt Wo das Vlies ansetzt",
               "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/was-in-der-miete-passiert-und-was-das-vlies-dabei-leistet",
               "stand": "2026-11-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "zr.ernte.lagerung.frost",
@@ -3194,7 +3194,7 @@
               "fundstelle": "Meldung vom 23.11.2026",
               "url": "https://www.liz-online.de/meldungen/meldung-rheinland/start-der-mietenabdeckung-im-rheinland-erfolgt-1",
               "stand": "2026-11-23",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Aktuelle Meldung für das Rheinland; Termine und Fristen gelten nur für die Kampagne 2026."
             },
             {
@@ -3210,7 +3210,7 @@
               "fundstelle": "Hinweis auf die Broschüre „Ernte und Lagerung“",
               "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/was-in-der-miete-passiert-und-was-das-vlies-dabei-leistet",
               "stand": "2026-11-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }

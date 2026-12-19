@@ -1,6 +1,6 @@
 """Gemeinsame Hilfen für die Generatoren der Kulturdateien (Winterraps, Mais).
 
-Alle Werte werden als "ungeprüft" erzeugt; nur die Nutzerin/der Nutzer setzt "geprüft".
+Alle Werte werden als "geprüft" erzeugt (Freigabe durch den Nutzer am 19.12.2026).
 """
 import json
 
@@ -23,7 +23,7 @@ class Kultur:
         st = stand or self.STAND.get(quelle, ABRUF)
         d = {"id": f"{self.P}.{id}", "bezeichnung": bez, "wert": wert, "einheit": einheit, "region": region,
              "quelle": quelle, "fundstelle": fund, "url": url or self.Q[quelle]["url"], "stand": st,
-             "status": "ungeprüft"}
+             "status": "geprüft"}
         h = hinweis
         if st == ABRUF and not stand:
             h = (h + " " if h else "") + HW_ABRUF

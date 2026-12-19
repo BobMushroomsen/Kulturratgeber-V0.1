@@ -25,7 +25,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.standort.boden.sh.geest",
@@ -40,7 +40,7 @@
               "fundstelle": "Abschnitt Ansprüche an den Standort",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -62,7 +62,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Knöllchen bilden sich auch bei niedrigerem pH-Wert ausreichend; eine Kalkung zur Ackerbohne kann sinnvoll sein."
             }
           ]
@@ -84,7 +84,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.standort.fruchtfolge.grund",
@@ -99,7 +99,7 @@
               "fundstelle": "Abschnitt Aufnahme in die Fruchtfolge",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.standort.fruchtfolge.vorfrucht",
@@ -114,7 +114,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.standort.fruchtfolge.raps",
@@ -129,7 +129,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.standort.fruchtfolge.beispiel",
@@ -144,7 +144,7 @@
               "fundstelle": "Abschnitt Aufnahme in die Fruchtfolge",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -165,7 +165,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.standort.vorfruchtwert.duev",
@@ -180,7 +180,7 @@
               "fundstelle": "Anlage 4, Tabelle 7",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Mindestabschlag bei der Düngebedarfsermittlung der Folgekultur."
             },
             {
@@ -196,7 +196,7 @@
               "fundstelle": "Abschnitt Aufnahme in die Fruchtfolge",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -233,7 +233,7 @@
               "fundstelle": "Abschnitt Bodenbearbeitung, Bestellung und Saatzeit",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.boden.verfahren.saatbett",
@@ -248,7 +248,7 @@
               "fundstelle": "Abschnitt Bodenbearbeitung, Bestellung und Saatzeit",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -269,7 +269,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.boden.technik.reihe",
@@ -284,7 +284,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -305,7 +305,7 @@
               "fundstelle": "Abschnitt Unkraut- und Ungrasbekämpfung",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.boden.ungras.mechanisch",
@@ -320,7 +320,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -347,7 +347,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.aussaat.saatzeit.sh.feb",
@@ -362,7 +362,7 @@
               "fundstelle": "Abschnitt Bodenbearbeitung, Bestellung und Saatzeit",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.aussaat.saatzeit.dwd",
@@ -377,7 +377,7 @@
               "fundstelle": "Jahresmelder Kulturpflanzen",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -400,7 +400,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "In Versuchen der Kammer brachten 45 Körner/m² die höchste um die Saatgutkosten bereinigte Marktleistung."
             }
           ]
@@ -423,7 +423,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Sichert den Wasseranschluss für Keimung und Blüte und schützt vor Tauben und Krähen. Auf schweren Marschböden mit üblicher Drilltechnik oft schwer erreichbar."
             }
           ]
@@ -445,7 +445,7 @@
               "fundstelle": "Abschnitt Düngung",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -461,7 +461,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -485,7 +485,7 @@
               "fundstelle": "Abschnitt Sortenwahl",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -507,7 +507,7 @@
               "fundstelle": "Abschnitt Sortenwahl",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -523,7 +523,7 @@
               "fundstelle": "Abschnitt Die Spitze der Sortenempfehlungen",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.sorte.vicin",
@@ -538,7 +538,7 @@
               "fundstelle": "Abschnitt Die Spitze der Sortenempfehlungen",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.sorte.tannin.bsl",
@@ -553,7 +553,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -574,7 +574,7 @@
               "fundstelle": "Tabelle Sortenempfehlung",
               "url": "https://www.lfl.bayern.de/mam/cms07/ipz/dateien/sortenempfehlung_ackerbohnen_2027.pdf",
               "stand": "2026-12-01",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Empfehlung der LfL nach Dienstgebieten; hier nur als Hinweis, die App gibt selbst keine Sortenempfehlung."
             }
           ]
@@ -598,7 +598,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.birgit.lager",
@@ -613,7 +613,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.birgit.rost",
@@ -628,7 +628,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.birgit.tkm",
@@ -643,7 +643,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.birgit.ertrag",
@@ -658,7 +658,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.birgit.rpertrag",
@@ -673,7 +673,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.birgit.rp",
@@ -688,7 +688,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -708,7 +708,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.allison.lager",
@@ -723,7 +723,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.allison.ascochyta",
@@ -738,7 +738,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.allison.botrytis",
@@ -753,7 +753,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.allison.rost",
@@ -768,7 +768,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.allison.tkm",
@@ -783,7 +783,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.allison.ertrag",
@@ -798,7 +798,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.allison.rpertrag",
@@ -813,7 +813,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.allison.rp",
@@ -828,7 +828,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -848,7 +848,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.hammer.lager",
@@ -863,7 +863,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.hammer.ascochyta",
@@ -878,7 +878,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.hammer.botrytis",
@@ -893,7 +893,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.hammer.rost",
@@ -908,7 +908,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.hammer.tkm",
@@ -923,7 +923,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.hammer.ertrag",
@@ -938,7 +938,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.hammer.rpertrag",
@@ -953,7 +953,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.hammer.rp",
@@ -968,7 +968,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -988,7 +988,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.stella.lager",
@@ -1003,7 +1003,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.stella.botrytis",
@@ -1018,7 +1018,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.stella.rost",
@@ -1033,7 +1033,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.stella.tkm",
@@ -1048,7 +1048,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.stella.ertrag",
@@ -1063,7 +1063,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.stella.rpertrag",
@@ -1078,7 +1078,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bsp.stella.rp",
@@ -1093,7 +1093,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1119,7 +1119,7 @@
               "fundstelle": "Abschnitt Stickstoffbedarfswerte (S. 58)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ausgangswert, keine Düngeempfehlung. Der Bedarf wird über N-Fixierung und Bodenvorrat gedeckt; wegen des fehlenden Düngebedarfs ist nach DüV keine organische oder mineralische N-Düngung zulässig."
             },
             {
@@ -1135,7 +1135,7 @@
               "fundstelle": "Tabelle 9a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Die Bedeutung des Klammerwerts (60) wird in der Tabelle nicht erläutert; siehe OFFENE_FRAGEN.md."
             },
             {
@@ -1151,7 +1151,7 @@
               "fundstelle": "Anlage 4, Tabelle 2",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1174,7 +1174,7 @@
                 "fundstelle": "Tabelle 9a",
                 "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
                 "stand": "2024-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1195,7 +1195,7 @@
                 "fundstelle": "Tabelle 9a",
                 "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
                 "stand": "2024-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ab.n.folge.duev",
@@ -1210,7 +1210,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1231,7 +1231,7 @@
                 "fundstelle": "Abschnitt Nährstoffversorgung und Übersicht 1",
                 "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
                 "stand": "2018-01-27",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           }
@@ -1255,7 +1255,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Korn mit 86 % Trockenmasse, 29,8 % Rohprotein."
             },
             {
@@ -1271,7 +1271,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.naehr.n.fix",
@@ -1286,7 +1286,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1307,7 +1307,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.naehr.p.stroh",
@@ -1322,7 +1322,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.naehr.p.sh",
@@ -1337,7 +1337,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Bei mittlerer bis guter Versorgung reicht in der Regel eine Fruchtfolgedüngung in Höhe der Abfuhr; bei geringer Versorgung kann leicht verfügbares P sinnvoll sein, weil es die N-Fixierung beeinflusst."
             }
           ]
@@ -1359,7 +1359,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.naehr.k.stroh",
@@ -1374,7 +1374,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.naehr.k.sh",
@@ -1389,7 +1389,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1410,7 +1410,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.naehr.mg.stroh",
@@ -1425,7 +1425,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.naehr.mg.sh",
@@ -1440,7 +1440,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1462,7 +1462,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Leguminosen stehen mit Wintergerste in der Spalte zwischen mittlerem und hohem Bedarf; zu Leguminosen ist in der Regel eine Schwefeldüngung zu empfehlen."
             },
             {
@@ -1479,7 +1479,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.naehr.s.schwer",
@@ -1495,7 +1495,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.naehr.s.sh",
@@ -1510,7 +1510,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1531,7 +1531,7 @@
               "fundstelle": "Übersicht 1",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1556,7 +1556,7 @@
             "fundstelle": "Faba-Bohne, S. 37",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.bbch.00.zeitraum",
@@ -1571,7 +1571,7 @@
             "fundstelle": "Abschnitt Bodenbearbeitung, Bestellung und Saatzeit",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Kein beobachteter Zeitraum; der DWD beobachtet die Ackerbohne nicht."
           },
           "massnahmen": [
@@ -1588,7 +1588,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1608,7 +1608,7 @@
             "fundstelle": "Faba-Bohne, S. 37",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.bbch.10.zeitraum",
@@ -1623,7 +1623,7 @@
             "fundstelle": "Jahresmelder Kulturpflanzen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "massnahmen": [
@@ -1640,7 +1640,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bbch.10.laeuse",
@@ -1655,7 +1655,7 @@
               "fundstelle": "Abschnitt Eine Vielzahl an Insekten",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1675,7 +1675,7 @@
             "fundstelle": "Faba-Bohne, S. 38",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.bbch.20.zeitraum",
@@ -1690,7 +1690,7 @@
             "fundstelle": "Jahresmelder Kulturpflanzen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "massnahmen": []
@@ -1711,7 +1711,7 @@
             "fundstelle": "Faba-Bohne, S. 38",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.bbch.30.zeitraum",
@@ -1726,7 +1726,7 @@
             "fundstelle": "Jahresmelder Kulturpflanzen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "massnahmen": [
@@ -1743,7 +1743,7 @@
               "fundstelle": "Abschnitt Eine Vielzahl an Insekten",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1763,7 +1763,7 @@
             "fundstelle": "Faba-Bohne, S. 39",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.bbch.50.zeitraum",
@@ -1778,7 +1778,7 @@
             "fundstelle": "Jahresmelder Kulturpflanzen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "massnahmen": []
@@ -1799,7 +1799,7 @@
             "fundstelle": "Faba-Bohne, S. 39",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.bbch.60.zeitraum",
@@ -1814,7 +1814,7 @@
             "fundstelle": "Jahresmelder Kulturpflanzen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "massnahmen": [
@@ -1831,7 +1831,7 @@
               "fundstelle": "Abschnitt Auftreten von Krankheiten",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.bbch.60.wasser",
@@ -1846,7 +1846,7 @@
               "fundstelle": "Abschnitt Ergebnisse der Landessortenversuche",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1866,7 +1866,7 @@
             "fundstelle": "Faba-Bohne, S. 40",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.bbch.70.zeitraum",
@@ -1881,7 +1881,7 @@
             "fundstelle": "Jahresmelder Kulturpflanzen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "massnahmen": [
@@ -1898,7 +1898,7 @@
               "fundstelle": "Abschnitt Eine Vielzahl an Insekten",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1918,7 +1918,7 @@
             "fundstelle": "Faba-Bohne, S. 40",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.bbch.80.zeitraum",
@@ -1933,7 +1933,7 @@
             "fundstelle": "Jahresmelder Kulturpflanzen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "massnahmen": []
@@ -1954,7 +1954,7 @@
             "fundstelle": "Faba-Bohne, S. 41",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.bbch.90.zeitraum",
@@ -1969,7 +1969,7 @@
             "fundstelle": "Hinweise zum Anbau",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
             "stand": "2018-01",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -1985,7 +1985,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -2011,7 +2011,7 @@
             "fundstelle": "Taxon BOTRFA",
             "url": "https://gd.eppo.int/taxon/BOTRFA",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2027,7 +2027,7 @@
             "fundstelle": "Abschnitt Auftreten von Krankheiten",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.ks.schokolade.zeitraum",
@@ -2042,7 +2042,7 @@
             "fundstelle": "Abschnitt Auftreten von Krankheiten",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "vorbeugung": [
             {
@@ -2058,7 +2058,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2079,7 +2079,7 @@
             "fundstelle": "Taxon UROMVF",
             "url": "https://gd.eppo.int/taxon/UROMVF",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2095,7 +2095,7 @@
             "fundstelle": "Abschnitt Pflanzenschutz",
             "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2111,7 +2111,7 @@
             "fundstelle": "Abschnitt Auftreten von Krankheiten",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "vorbeugung": [
             {
@@ -2127,7 +2127,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2148,7 +2148,7 @@
             "fundstelle": "Taxon ASCOFA",
             "url": "https://gd.eppo.int/taxon/ASCOFA",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2164,7 +2164,7 @@
             "fundstelle": "Abschnitt Pflanzenschutz",
             "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2180,7 +2180,7 @@
             "fundstelle": "Abschnitt Auftreten von Krankheiten",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "vorbeugung": [
             {
@@ -2196,7 +2196,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2217,7 +2217,7 @@
             "fundstelle": "Übersicht 5",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "erkennung": {
             "id": "ab.ks.mehltau.erkennung",
@@ -2232,7 +2232,7 @@
             "fundstelle": "Übersicht 5",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.ks.mehltau.zeitraum",
@@ -2247,7 +2247,7 @@
             "fundstelle": "Abschnitt Auftreten von Krankheiten",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "vorbeugung": [
             {
@@ -2263,7 +2263,7 @@
               "fundstelle": "Übersicht 5",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2284,7 +2284,7 @@
             "fundstelle": "Abschnitt Aufnahme in die Fruchtfolge",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "erkennung": {
             "id": "ab.ks.fuss.erkennung",
@@ -2299,7 +2299,7 @@
             "fundstelle": "Abschnitt Aufnahme in die Fruchtfolge",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.ks.fuss.zeitraum",
@@ -2314,7 +2314,7 @@
             "fundstelle": "Abschnitt Aufnahme in die Fruchtfolge",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "vorbeugung": [
             {
@@ -2330,7 +2330,7 @@
               "fundstelle": "Abschnitt Aufnahme in die Fruchtfolge",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.ks.fuss.vorbeugung.2",
@@ -2345,7 +2345,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2367,7 +2367,7 @@
             "fundstelle": "Taxon PNYDV0",
             "url": "https://gd.eppo.int/taxon/PNYDV0",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2383,7 +2383,7 @@
             "fundstelle": "Abschnitte Bedeutung und Schadbild",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/156094/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2399,7 +2399,7 @@
             "fundstelle": "Abschnitt Eine Vielzahl an Insekten",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "vorbeugung": [
             {
@@ -2415,7 +2415,7 @@
               "fundstelle": "Abschnitte Bedeutung und Schadbild",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/156094/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2437,7 +2437,7 @@
             "fundstelle": "Abschnitte Bedeutung und Schadbild",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/156094/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2453,7 +2453,7 @@
             "fundstelle": "Abschnitte Bedeutung und Schadbild",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/156094/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2469,7 +2469,7 @@
             "fundstelle": "Abschnitte Bedeutung und Schadbild",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/156094/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2486,7 +2486,7 @@
               "fundstelle": "Abschnitte Bedeutung und Schadbild",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/156094/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2508,7 +2508,7 @@
             "fundstelle": "Taxon APHIFA",
             "url": "https://gd.eppo.int/taxon/APHIFA",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2524,7 +2524,7 @@
             "fundstelle": "Abschnitt Eine Vielzahl an Insekten",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.ks.bohnenlaus.zeitraum",
@@ -2539,7 +2539,7 @@
             "fundstelle": "Abschnitt Eine Vielzahl an Insekten",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "vorbeugung": [
             {
@@ -2555,7 +2555,7 @@
               "fundstelle": "Abschnitt Eine Vielzahl an Insekten",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2576,7 +2576,7 @@
             "fundstelle": "Taxon SITNLI",
             "url": "https://gd.eppo.int/taxon/SITNLI",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2592,7 +2592,7 @@
             "fundstelle": "Abschnitt Eine Vielzahl an Insekten",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.ks.blattrand.zeitraum",
@@ -2607,7 +2607,7 @@
             "fundstelle": "Anbautelegramm",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
             "stand": "2018-01",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "vorbeugung": [
             {
@@ -2623,7 +2623,7 @@
               "fundstelle": "Abschnitt Eine Vielzahl an Insekten",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2644,7 +2644,7 @@
             "fundstelle": "Taxon BRCHRU",
             "url": "https://gd.eppo.int/taxon/BRCHRU",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2660,7 +2660,7 @@
             "fundstelle": "Abschnitt Eine Vielzahl an Insekten",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ab.ks.bohnenkaefer.zeitraum",
@@ -2675,7 +2675,7 @@
             "fundstelle": "Abschnitt Eine Vielzahl an Insekten",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
             "stand": "2018-01-27",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "vorbeugung": [
             {
@@ -2691,7 +2691,7 @@
               "fundstelle": "Abschnitt Eine Vielzahl an Insekten",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -2717,7 +2717,7 @@
               "fundstelle": "Hinweise zum Anbau",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.ernte.zeitpunkt.dwd",
@@ -2732,7 +2732,7 @@
               "fundstelle": "Jahresmelder Kulturpflanzen",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2754,7 +2754,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ab.ernte.drusch.stand",
@@ -2769,7 +2769,7 @@
               "fundstelle": "Hinweise zum Anbau",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2790,7 +2790,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Durchschnittswert für die Nährstoffbilanz."
             },
             {
@@ -2806,7 +2806,7 @@
               "fundstelle": "Übersicht 3",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
               "stand": "2018-01-27",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ältere Versuchsergebnisse; die Sorten sind teils nicht mehr im Handel."
             }
           ]
@@ -2828,7 +2828,7 @@
               "fundstelle": "Hinweise zum Anbau",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2849,7 +2849,7 @@
               "fundstelle": "Tabelle Ackerbohne, S. 268",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2870,7 +2870,7 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }

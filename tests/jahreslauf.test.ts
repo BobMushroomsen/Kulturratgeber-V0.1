@@ -75,4 +75,17 @@ describe('BBCH-Abbildungen', () => {
     for (const id of Object.keys(GRUPPE_DER_KULTUR)) expect(kulturen.some((k) => k.id === id), id).toBe(true);
     expect(abbildungenFuer('winterweizen', '10–29')?.abbildungen.map((a) => a.code)).toEqual(['10', '11', '12', '13', '21', '23']);
   });
+
+  it('jedes BBCH-Stadium jeder Kultur hat eine Zeichnung oder einen gekennzeichneten Ersatz', async () => {
+    const { abbildungenFuer, ersatzFuer } = await import('../src/bbch-abbildungen');
+    for (const k of kulturen) {
+      if (!('abschnitte' in k)) continue;
+      for (const st of k.abschnitte.bbch.stadien) {
+        const eigene = abbildungenFuer(k.id, st.code)?.abbildungen.length ?? 0;
+        expect(eigene > 0 || ersatzFuer(k.id, st.code) !== null, `${k.id} ${st.code}`).toBe(true);
+      }
+    }
+    expect(ersatzFuer('winterweizen', '83–89')?.abbildung.code).toBe('73');
+    expect(ersatzFuer('zuckerruebe', '00–09')?.abbildung.code).toBe('10');
+  });
 });

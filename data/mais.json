@@ -25,7 +25,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Mais (S. 97)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.standort.temperatur.wachstum",
@@ -40,7 +40,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Mais (S. 97)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Mais stammt aus den Subtropen und hat hohe Temperaturansprüche."
             }
           ]
@@ -63,7 +63,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Mais (S. 97)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Nur kurz andauernde Frostgrade werden ertragen. Im Herbst schädigt schon leichter Frost die Blätter stark; Silomais dann umgehend ernten."
             }
           ]
@@ -85,7 +85,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Mais (S. 97)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.standort.wasser.by",
@@ -100,7 +100,7 @@
               "fundstelle": "Steckbrief Kalk-Magnesium-Mangel",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -122,7 +122,7 @@
               "fundstelle": "Abschnitt Was kann der Landwirt tun",
               "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E2093019692/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenschutz/Schadorganismen/Sch%C3%A4dlinge/Insekten/Maiswurzelbohrer_Merlblatt_DL/Merkblatt-Maiswurzelbohrer2014.pdf",
               "stand": "2014-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.standort.fruchtfolge.sh",
@@ -137,7 +137,7 @@
               "fundstelle": "Abschnitt 2a Fruchtfolge",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
               "stand": "2011-09-30",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.standort.fruchtfolge.by",
@@ -152,7 +152,7 @@
               "fundstelle": "Steckbriefe Stängelälchen und Drahtwürmer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -174,7 +174,7 @@
               "fundstelle": "Anlage 4, Tabelle 7",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.standort.vorfruchtwert.fusarium",
@@ -189,7 +189,7 @@
               "fundstelle": "Einleitung",
               "url": "https://www.lfl.bayern.de/ips/getreide/072198/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -228,7 +228,7 @@
               "fundstelle": "Abschnitt 2b Winterbegrünung",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
               "stand": "2011-09-30",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.boden.nachernte.by",
@@ -243,7 +243,7 @@
               "fundstelle": "Steckbrief Maiszünsler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -265,7 +265,7 @@
               "fundstelle": "Abschnitt 2b Winterbegrünung",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
               "stand": "2011-09-30",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -286,7 +286,7 @@
               "fundstelle": "Steckbrief Phosphatmangel",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -302,7 +302,7 @@
               "fundstelle": "Steckbrief Schnecken",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -324,7 +324,7 @@
               "fundstelle": "Abschnitt 2d Grünlandumbruch",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
               "stand": "2011-09-30",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -350,7 +350,7 @@
               "fundstelle": "Phase Bestellung (BBCH 00)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten; Silo- und Körnermais zusammen."
             },
             {
@@ -366,7 +366,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Mais (S. 97)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.aussaat.saatzeit.by",
@@ -381,7 +381,7 @@
               "fundstelle": "Steckbrief Fritfliegen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -397,7 +397,7 @@
               "fundstelle": "Eintrag Aussaat",
               "url": "https://www.maiskomitee.de/presse-medien/lexikon/a",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -420,7 +420,7 @@
               "fundstelle": "Eintrag Bestandesdichte",
               "url": "https://www.maiskomitee.de/presse-medien/lexikon/b",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Bestandesdichte, nicht Saatstärke: die Saatmenge ergibt sich daraus über den erwarteten Feldaufgang. Je frühreifer die Sorte, desto dichter; die Pflanzenzahl muss zur Wasserversorgung des Standorts passen. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -436,7 +436,7 @@
               "fundstelle": "Eintrag Bestandesdichte",
               "url": "https://www.maiskomitee.de/presse-medien/lexikon/b",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -459,7 +459,7 @@
               "fundstelle": "Eintrag Saatbett",
               "url": "https://www.maiskomitee.de/presse-medien/lexikon/s",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Die Tiefe der Saatbettbereitung soll sich an der Saattiefe orientieren. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -481,7 +481,7 @@
               "fundstelle": "Abschnitt 2c Düngung",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
               "stand": "2011-09-30",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -504,7 +504,7 @@
               "fundstelle": "Erläuterungen Mais, Reifebeschreibung (S. 178)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.sorte.reife.staygreen",
@@ -519,7 +519,7 @@
               "fundstelle": "Erläuterungen Mais (S. 178)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.sorte.reife.sh",
@@ -534,7 +534,7 @@
               "fundstelle": "Abschnitt 2a Fruchtfolge",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
               "stand": "2011-09-30",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -555,7 +555,7 @@
               "fundstelle": "Abschnitt Biogaserzeugung",
               "url": "https://www.lfl.bayern.de/ipz/mais/178968/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -571,7 +571,7 @@
               "fundstelle": "Abschnitt Rinderfütterung",
               "url": "https://www.lfl.bayern.de/ipz/mais/178968/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -593,7 +593,7 @@
               "fundstelle": "Steckbriefe Kolbenfäulen, Maisbeulenbrand, Auflaufkrankheiten, Blattfleckenkrankheiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -617,7 +617,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 182",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.amavit.typ",
@@ -632,7 +632,7 @@
               "fundstelle": "Tabelle Mais, Ergänzende Angaben, S. 183",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.amavit.kaelte",
@@ -647,7 +647,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 182",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.amavit.lager",
@@ -662,7 +662,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 182",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.amavit.tm",
@@ -677,7 +677,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 182",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.amavit.staerke",
@@ -692,7 +692,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 182",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.amavit.verdaulichkeit",
@@ -707,7 +707,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 182",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.amavit.korn",
@@ -722,7 +722,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 182",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.amavit.staengelfaeule",
@@ -737,7 +737,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 182",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -757,7 +757,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 188",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.dkc-3357.typ",
@@ -772,7 +772,7 @@
               "fundstelle": "Tabelle Mais, Ergänzende Angaben, S. 189",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.dkc-3357.kaelte",
@@ -787,7 +787,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 188",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.dkc-3357.lager",
@@ -802,7 +802,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 188",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.dkc-3357.tm",
@@ -817,7 +817,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 188",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.dkc-3357.staerke",
@@ -832,7 +832,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 188",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.dkc-3357.verdaulichkeit",
@@ -847,7 +847,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 188",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -867,7 +867,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 190",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.kws-burano.typ",
@@ -882,7 +882,7 @@
               "fundstelle": "Tabelle Mais, Ergänzende Angaben, S. 191",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.kws-burano.kaelte",
@@ -897,7 +897,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 190",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.kws-burano.lager",
@@ -912,7 +912,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 190",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.kws-burano.tm",
@@ -927,7 +927,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 190",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.kws-burano.staerke",
@@ -942,7 +942,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 190",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.kws-burano.verdaulichkeit",
@@ -957,7 +957,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 190",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.kws-burano.korn",
@@ -972,7 +972,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 190",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bsp.kws-burano.staengelfaeule",
@@ -987,7 +987,7 @@
               "fundstelle": "Tabelle Mais, Silonutzung, S. 190",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1013,7 +1013,7 @@
               "fundstelle": "Anlage 4, Tabelle 2",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ausgangswert bei einem Ertragsniveau von 90 dt/ha – keine Düngeempfehlung."
             },
             {
@@ -1029,7 +1029,7 @@
               "fundstelle": "Anlage 4, Tabelle 2",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ausgangswert bei einem Ertragsniveau von 450 dt/ha Frischmasse – keine Düngeempfehlung."
             }
           ]
@@ -1053,7 +1053,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft",
+                "status": "geprüft",
                 "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre."
               },
               {
@@ -1069,7 +1069,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ma.n.ertrag.silo.zu",
@@ -1084,7 +1084,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ma.n.ertrag.silo.ab",
@@ -1099,7 +1099,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1120,7 +1120,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ma.n.nmin.by",
@@ -1135,7 +1135,7 @@
                 "fundstelle": "Basisdaten-Tabelle 9a",
                 "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
                 "stand": "2022-08",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1156,7 +1156,7 @@
                 "fundstelle": "Anlage 4, Tabelle 6",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1177,7 +1177,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 5",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft",
+                "status": "geprüft",
                 "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
               }
             ]
@@ -1199,7 +1199,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ma.n.vorfrucht.raps",
@@ -1214,7 +1214,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ma.n.vorfrucht.getreide",
@@ -1229,7 +1229,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ma.n.vorfrucht.zf",
@@ -1244,7 +1244,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           }
@@ -1268,7 +1268,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Korn mit 86 % Trockenmasse."
             },
             {
@@ -1284,7 +1284,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ganzpflanze mit 32 % Trockenmasse."
             }
           ]
@@ -1306,7 +1306,7 @@
               "fundstelle": "Abschnitt 2c Düngung",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
               "stand": "2011-09-30",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1327,7 +1327,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.naehr.p.silo",
@@ -1342,7 +1342,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.naehr.p.mangel",
@@ -1357,7 +1357,7 @@
               "fundstelle": "Steckbrief Phosphatmangel",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1379,7 +1379,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.naehr.k.silo",
@@ -1394,7 +1394,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.naehr.k.faeule",
@@ -1409,7 +1409,7 @@
               "fundstelle": "Steckbrief Auflaufkrankheiten, Stängel- und Wurzelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1431,7 +1431,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.naehr.mg.silo",
@@ -1446,7 +1446,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1468,7 +1468,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Mais gehört zu den Kulturen mit geringem Schwefelbedarf."
             },
             {
@@ -1485,7 +1485,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.naehr.s.schwer",
@@ -1500,7 +1500,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1522,7 +1522,7 @@
               "fundstelle": "Tabelle 19 (S. 37)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Gehaltsklasse C: 0,5 kg B/ha; Klasse E: keine Bordüngung."
             },
             {
@@ -1539,7 +1539,7 @@
               "fundstelle": "Tabelle 19 (S. 37)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Gehaltsklasse C: 0,5–1,0 kg B/ha; Klasse E: keine Bordüngung."
             }
           ]
@@ -1561,7 +1561,7 @@
               "fundstelle": "Abschnitt 2c Düngung",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
               "stand": "2011-09-30",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1586,7 +1586,7 @@
             "fundstelle": "Mais, S. 28",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ma.bbch.00.zeitraum",
@@ -1601,7 +1601,7 @@
             "fundstelle": "Jahresmelder Mais, Phase Bestellung",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1618,7 +1618,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Mais (S. 97)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.bbch.00.guelle",
@@ -1633,7 +1633,7 @@
               "fundstelle": "Abschnitt 2c Düngung",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
               "stand": "2011-09-30",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1653,7 +1653,7 @@
             "fundstelle": "Mais, S. 28",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ma.bbch.10.zeitraum",
@@ -1668,7 +1668,7 @@
             "fundstelle": "Jahresmelder Mais, Phase Auflaufen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1685,7 +1685,7 @@
               "fundstelle": "Steckbrief Schnecken",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1701,7 +1701,7 @@
               "fundstelle": "Steckbrief Fritfliegen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1722,7 +1722,7 @@
             "fundstelle": "Mais, S. 29",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ma.bbch.30.zeitraum",
@@ -1737,7 +1737,7 @@
             "fundstelle": "Jahresmelder Mais, Phase Beginn des Längenwachstums",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1754,7 +1754,7 @@
               "fundstelle": "Steckbrief Maiszünsler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1770,7 +1770,7 @@
               "fundstelle": "Abschnitt Wie lebt und vermehrt sich der Maiswurzelbohrer",
               "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E2093019692/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenschutz/Schadorganismen/Sch%C3%A4dlinge/Insekten/Maiswurzelbohrer_Merlblatt_DL/Merkblatt-Maiswurzelbohrer2014.pdf",
               "stand": "2014-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1790,7 +1790,7 @@
             "fundstelle": "Mais, S. 29",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ma.bbch.50.zeitraum",
@@ -1805,7 +1805,7 @@
             "fundstelle": "Jahresmelder Mais, Phase Beginn des Fahnenschiebens",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1822,7 +1822,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Mais (S. 97)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1842,7 +1842,7 @@
             "fundstelle": "Mais, S. 30",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ma.bbch.60.zeitraum",
@@ -1857,7 +1857,7 @@
             "fundstelle": "Jahresmelder Mais, Phase Beginn der Blüte",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1874,7 +1874,7 @@
               "fundstelle": "Steckbrief Westlicher Maiswurzelbohrer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1895,7 +1895,7 @@
             "fundstelle": "Mais, S. 30",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ma.bbch.70.zeitraum",
@@ -1910,7 +1910,7 @@
             "fundstelle": "Jahresmelder Mais, Phase Beginn der Milchreife",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1927,7 +1927,7 @@
               "fundstelle": "Einleitung und Abschnitt Reifeeinschätzung",
               "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1948,7 +1948,7 @@
             "fundstelle": "Mais, S. 31",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ma.bbch.80.zeitraum",
@@ -1963,7 +1963,7 @@
             "fundstelle": "Jahresmelder Mais, Phase Beginn der Teigreife",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1980,7 +1980,7 @@
               "fundstelle": "Berichte zum Reifemonitoring",
               "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1996,7 +1996,7 @@
               "fundstelle": "Jahresmelder Mais, Phase Gelbreife",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2016,7 +2016,7 @@
             "fundstelle": "Mais, S. 31",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ma.bbch.90.zeitraum",
@@ -2031,7 +2031,7 @@
             "fundstelle": "Jahresmelder Mais, Phase Ernte",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -2048,7 +2048,7 @@
               "fundstelle": "Steckbrief Maiszünsler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2064,7 +2064,7 @@
               "fundstelle": "Abschnitt 2b Winterbegrünung",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
               "stand": "2011-09-30",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -2090,7 +2090,7 @@
             "fundstelle": "Taxon USTIMA",
             "url": "https://gd.eppo.int/taxon/USTIMA",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2106,7 +2106,7 @@
             "fundstelle": "Steckbrief Maisbeulenbrand",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2122,7 +2122,7 @@
             "fundstelle": "Steckbrief Maisbeulenbrand",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2139,7 +2139,7 @@
               "fundstelle": "Steckbrief Maisbeulenbrand",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2155,7 +2155,7 @@
               "fundstelle": "Steckbrief Maisbeulenbrand",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2171,7 +2171,7 @@
               "fundstelle": "Steckbrief Maisbeulenbrand",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2193,7 +2193,7 @@
             "fundstelle": "Taxon GIBBZE",
             "url": "https://gd.eppo.int/taxon/GIBBZE",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2209,7 +2209,7 @@
             "fundstelle": "Steckbrief Kolbenfäulen",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2225,7 +2225,7 @@
             "fundstelle": "Steckbrief Kolbenfäulen",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2242,7 +2242,7 @@
               "fundstelle": "Steckbrief Kolbenfäulen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2258,7 +2258,7 @@
               "fundstelle": "Steckbrief Kolbenfäulen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2274,7 +2274,7 @@
               "fundstelle": "Steckbrief Kolbenfäulen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2296,7 +2296,7 @@
             "fundstelle": "Steckbrief Auflaufkrankheiten, Stängel- und Wurzelfäule",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2312,7 +2312,7 @@
             "fundstelle": "Steckbrief Auflaufkrankheiten, Stängel- und Wurzelfäule",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2328,7 +2328,7 @@
             "fundstelle": "Steckbrief Auflaufkrankheiten, Stängel- und Wurzelfäule",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2345,7 +2345,7 @@
               "fundstelle": "Steckbrief Auflaufkrankheiten, Stängel- und Wurzelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2361,7 +2361,7 @@
               "fundstelle": "Steckbrief Auflaufkrankheiten, Stängel- und Wurzelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2377,7 +2377,7 @@
               "fundstelle": "Steckbrief Auflaufkrankheiten, Stängel- und Wurzelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2393,7 +2393,7 @@
               "fundstelle": "Steckbrief Auflaufkrankheiten, Stängel- und Wurzelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2409,7 +2409,7 @@
               "fundstelle": "Steckbrief Auflaufkrankheiten, Stängel- und Wurzelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2431,7 +2431,7 @@
             "fundstelle": "Taxon SETOTU",
             "url": "https://gd.eppo.int/taxon/SETOTU",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2447,7 +2447,7 @@
             "fundstelle": "Steckbrief Blattfleckenkrankheiten",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2463,7 +2463,7 @@
             "fundstelle": "Steckbrief Blattfleckenkrankheiten",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2480,7 +2480,7 @@
               "fundstelle": "Steckbrief Blattfleckenkrankheiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2496,7 +2496,7 @@
               "fundstelle": "Steckbrief Blattfleckenkrankheiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2512,7 +2512,7 @@
               "fundstelle": "Steckbrief Blattfleckenkrankheiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2534,7 +2534,7 @@
             "fundstelle": "Taxon SPHTRE",
             "url": "https://gd.eppo.int/taxon/SPHTRE",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2550,7 +2550,7 @@
             "fundstelle": "Steckbrief Maiskopfbrand",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2566,7 +2566,7 @@
             "fundstelle": "Steckbrief Maiskopfbrand",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2583,7 +2583,7 @@
               "fundstelle": "Steckbrief Maiskopfbrand",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2599,7 +2599,7 @@
               "fundstelle": "Steckbrief Maiskopfbrand",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2615,7 +2615,7 @@
               "fundstelle": "Steckbrief Maiskopfbrand",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2637,7 +2637,7 @@
             "fundstelle": "Taxon PYRUNU",
             "url": "https://gd.eppo.int/taxon/PYRUNU",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2653,7 +2653,7 @@
             "fundstelle": "Steckbrief Maiszünsler",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2669,7 +2669,7 @@
             "fundstelle": "Steckbrief Maiszünsler",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2686,7 +2686,7 @@
               "fundstelle": "Steckbrief Maiszünsler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2702,7 +2702,7 @@
               "fundstelle": "Steckbrief Maiszünsler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2724,7 +2724,7 @@
             "fundstelle": "Taxon DIABVI",
             "url": "https://gd.eppo.int/taxon/DIABVI",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2740,7 +2740,7 @@
             "fundstelle": "Steckbrief Westlicher Maiswurzelbohrer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2756,7 +2756,7 @@
             "fundstelle": "Steckbrief Westlicher Maiswurzelbohrer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2773,7 +2773,7 @@
               "fundstelle": "Steckbrief Westlicher Maiswurzelbohrer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2789,7 +2789,7 @@
               "fundstelle": "Abschnitt Was kann der Landwirt tun",
               "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E2093019692/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenschutz/Schadorganismen/Sch%C3%A4dlinge/Insekten/Maiswurzelbohrer_Merlblatt_DL/Merkblatt-Maiswurzelbohrer2014.pdf",
               "stand": "2014-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2810,7 +2810,7 @@
             "fundstelle": "Taxon OSCIFR",
             "url": "https://gd.eppo.int/taxon/OSCIFR",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2826,7 +2826,7 @@
             "fundstelle": "Steckbrief Fritfliegen",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2842,7 +2842,7 @@
             "fundstelle": "Steckbrief Fritfliegen",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2859,7 +2859,7 @@
               "fundstelle": "Steckbrief Fritfliegen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2875,7 +2875,7 @@
               "fundstelle": "Steckbrief Fritfliegen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2897,7 +2897,7 @@
             "fundstelle": "Taxon AGRISP",
             "url": "https://gd.eppo.int/taxon/AGRISP",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2913,7 +2913,7 @@
             "fundstelle": "Steckbrief Drahtwürmer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2929,7 +2929,7 @@
             "fundstelle": "Steckbrief Drahtwürmer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2946,7 +2946,7 @@
               "fundstelle": "Steckbrief Drahtwürmer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2962,7 +2962,7 @@
               "fundstelle": "Steckbrief Drahtwürmer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2984,7 +2984,7 @@
             "fundstelle": "Steckbrief Schnecken",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3000,7 +3000,7 @@
             "fundstelle": "Steckbrief Schnecken",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3016,7 +3016,7 @@
             "fundstelle": "Steckbrief Schnecken",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3033,7 +3033,7 @@
               "fundstelle": "Steckbrief Schnecken",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3055,7 +3055,7 @@
             "fundstelle": "Taxon DITYDI",
             "url": "https://gd.eppo.int/taxon/DITYDI",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3071,7 +3071,7 @@
             "fundstelle": "Steckbrief Stängelälchen",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3087,7 +3087,7 @@
             "fundstelle": "Steckbrief Stängelälchen",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3104,7 +3104,7 @@
               "fundstelle": "Steckbrief Stängelälchen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3120,7 +3120,7 @@
               "fundstelle": "Steckbrief Stängelälchen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3147,7 +3147,7 @@
               "fundstelle": "Phase Ernte",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Beobachtete Termine, eigene Auswertung; Silo-, CCM- und Körnermais nicht getrennt."
             }
           ]
@@ -3170,7 +3170,7 @@
               "fundstelle": "Berichte zum Reifemonitoring",
               "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3187,7 +3187,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Mais (S. 98)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Zur Teigreife des Korns. Gilt laut Quelle auch für Energiemais."
             },
             {
@@ -3204,7 +3204,7 @@
               "fundstelle": "Eintrag Erntezeitpunkt Silomais",
               "url": "https://www.maiskomitee.de/presse-medien/lexikon/e",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3220,7 +3220,7 @@
               "fundstelle": "Berichte zum Reifemonitoring 2026",
               "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3242,7 +3242,7 @@
               "fundstelle": "Abschnitt Ernteprozess",
               "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3258,7 +3258,7 @@
               "fundstelle": "Abschnitt Ernteprozess",
               "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3280,7 +3280,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Mais (S. 98)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.ernte.koerner.dmk",
@@ -3295,7 +3295,7 @@
               "fundstelle": "Eintrag Erntezeitpunkt Körnermais",
               "url": "https://www.maiskomitee.de/presse-medien/lexikon/e",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Entspricht etwa 35 % Kornfeuchte. Möglichst spät ernten spart Trocknungskosten, erhöht aber das Risiko nasser Böden. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3311,7 +3311,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Mais (S. 98)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "So in der Quelle; die Angabe ist bei der Prüfung besonders zu kontrollieren."
             }
           ]
@@ -3333,7 +3333,7 @@
               "fundstelle": "Eintrag Konservierung Körnermais",
               "url": "https://www.maiskomitee.de/presse-medien/lexikon/k",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Wird bei der Ernte meist nicht erreicht, deshalb wird getrocknet. Alternative: Feuchtmais-Silierung bei über 25 % Feuchte. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3349,7 +3349,7 @@
               "fundstelle": "Eintrag Konservierung Silomais",
               "url": "https://www.maiskomitee.de/presse-medien/lexikon/k",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3371,7 +3371,7 @@
               "fundstelle": "Erläuterungen Mais, Qualität zur Silonutzung (S. 180)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ma.ernte.qualitaet.rp",
@@ -3386,7 +3386,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }

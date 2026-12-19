@@ -148,7 +148,7 @@ export function AbschnittInhalt({ kultur, abschnitt, region }: Props) {
               {g.eintraege.map((e) => (
                 <details key={e.id} className="karte">
                   <summary style={{ cursor: 'pointer', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, minHeight: 32 }}>
-                    <h3 style={{ fontSize: 16 }}>{e.name}</h3>
+                    <h3>{e.name}</h3>
                     <span className="marke gedaempft" style={{ fontSize: 10 }}>{e.art}</span>
                   </summary>
                   <div className="werte" style={{ marginTop: 12 }}>

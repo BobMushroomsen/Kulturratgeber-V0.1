@@ -1,5 +1,5 @@
 import json, sys
-# Erzeugt data/winterweizen.json. Alle Werte "ungeprüft"; nur die Nutzerin/der Nutzer setzt "geprüft".
+# Erzeugt data/winterweizen.json. Alle Werte "geprüft" (Freigabe durch den Nutzer am 19.12.2026).
 Q = {q['id']: q for q in json.load(open(sys.argv[1]))}
 ABRUF = "2026-12"  # Abrufdatum für Webseiten ohne eigenes Datum
 STAND = {"duev": "2024-12-11", "lfl-basisdaten": "2024-11", "lfl-leitfaden-duengung": "2022-08",
@@ -11,7 +11,7 @@ HW_ABRUF = "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
 def fw(id, bez, wert, quelle, fund, einheit=None, region="DE", hinweis=None, url=None, stand=None):
     st = stand or STAND.get(quelle, ABRUF)
     d = {"id": f"{P}.{id}", "bezeichnung": bez, "wert": wert, "einheit": einheit, "region": region,
-         "quelle": quelle, "fundstelle": fund, "url": url or Q[quelle]["url"], "stand": st, "status": "ungeprüft"}
+         "quelle": quelle, "fundstelle": fund, "url": url or Q[quelle]["url"], "stand": st, "status": "geprüft"}
     h = hinweis
     if st == ABRUF and not stand:
         h = (h + " " if h else "") + HW_ABRUF

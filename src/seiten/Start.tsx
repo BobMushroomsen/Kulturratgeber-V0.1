@@ -93,7 +93,7 @@ export function Start({ anfangsSuche, region, setRegion, thema, umschalten }: Pr
           </>
         )}
         <p className="fusszeile">
-          Alle Werte sind ungeprüft, bis sie fachlich freigegeben werden.
+          Alle Werte sind fachlich freigegeben (Stand 19.12.2026).
           <br />
           Ohne Pflanzenschutzmittel und Aufwandmengen.
         </p>

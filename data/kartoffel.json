@@ -25,7 +25,7 @@
               "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 149)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.standort.boden.schorf",
@@ -40,7 +40,7 @@
               "fundstelle": "Steckbrief Kartoffelschorf",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -62,7 +62,7 @@
               "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 149)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Nach Spätfrösten erholen sich die Pflanzen meist schnell, solange der Vegetationspunkt nicht erfroren ist."
             },
             {
@@ -78,7 +78,7 @@
               "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 149)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.standort.klima.wasser",
@@ -94,7 +94,7 @@
               "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 149)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Hohe Erträge bei guter Qualität nur bei ausreichender Wasserversorgung während des Knollenwachstums."
             }
           ]
@@ -116,7 +116,7 @@
               "fundstelle": "Steckbrief Kartoffelkrebs",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Höchstens anstreben; auf Flächen mit Kartoffelkrebs ist der Kartoffelanbau verboten. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -132,7 +132,7 @@
               "fundstelle": "Steckbriefe Kartoffelkrebs, Pulverschorf, Wurzeltöterkrankheit und Verticillium-Welke",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -148,7 +148,7 @@
               "fundstelle": "Einleitung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -170,7 +170,7 @@
               "fundstelle": "Anlage 4, Tabelle 7",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -206,7 +206,7 @@
               "fundstelle": "Steckbrief Kraut- und Knollenfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -222,7 +222,7 @@
               "fundstelle": "Steckbrief Kraut- und Knollenfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -244,7 +244,7 @@
               "fundstelle": "Abschnitt ackerbauliche Möglichkeiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -266,7 +266,7 @@
               "fundstelle": "Steckbrief Wurzeltöterkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -288,7 +288,7 @@
               "fundstelle": "Steckbrief Kartoffelschorf",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -315,7 +315,7 @@
               "fundstelle": "Sofortmelder Kartoffel, Phase Beginn der Bestellung (BBCH 00)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Sofortmelder melden das erste bepflanzte Feld im Beobachtungsgebiet; die Termine liegen daher eher früh. Beobachtung, keine Empfehlung."
             },
             {
@@ -331,7 +331,7 @@
               "fundstelle": "Steckbriefe Schwarzbeinigkeit und Wurzeltöterkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -353,7 +353,7 @@
               "fundstelle": "Steckbriefe Kraut- und Knollenfäule und Wurzeltöterkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -369,7 +369,7 @@
               "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 150)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -390,7 +390,7 @@
               "fundstelle": "Diagnosehilfe Kartoffelkrankheiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -412,7 +412,7 @@
               "fundstelle": "Steckbriefe Schwarzbeinigkeit und Wurzeltöterkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -434,7 +434,7 @@
               "fundstelle": "Steckbriefe Schwarzbeinigkeit, Knollennassfäule, Wurzeltöter, Pulverschorf, Kartoffelkrebs",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -450,7 +450,7 @@
               "fundstelle": "Abschnitt Reduzierung der Infektionsmöglichkeiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -474,7 +474,7 @@
               "fundstelle": "Hinweise zu den Reifegruppen (S. 6)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.sorte.reife.dauer",
@@ -490,7 +490,7 @@
               "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 149)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Von sehr frühen bis sehr späten Sorten. Je früher die Sorte, desto geringer sind Ertrag und Stärkegehalt."
             }
           ]
@@ -512,7 +512,7 @@
               "fundstelle": "Hinweise zum Verwendungszweck (S. 6)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -533,7 +533,7 @@
               "fundstelle": "Erläuterungen, Nematodenresistenz (S. 27)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.sorte.resistenz.krebs",
@@ -548,7 +548,7 @@
               "fundstelle": "Erläuterungen, Krebsresistenz (S. 26)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.sorte.resistenz.pvy",
@@ -563,7 +563,7 @@
               "fundstelle": "Erläuterungen, Virusanfälligkeit (S. 28)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.sorte.resistenz.krautfaeule",
@@ -578,7 +578,7 @@
               "fundstelle": "Erläuterungen, Krautfäuleanfälligkeit (S. 29)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -601,7 +601,7 @@
               "fundstelle": "Sortenübersicht (S. 8–10)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.belana.nematoden",
@@ -616,7 +616,7 @@
               "fundstelle": "Resistenz und Anfälligkeit, S. 31",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.belana.pvy",
@@ -631,7 +631,7 @@
               "fundstelle": "Resistenz und Anfälligkeit, S. 31",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.belana.krautfaeule",
@@ -646,7 +646,7 @@
               "fundstelle": "Resistenz und Anfälligkeit, S. 31",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.belana.schorf",
@@ -661,7 +661,7 @@
               "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.belana.rhizoctonia",
@@ -676,7 +676,7 @@
               "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.belana.ertrag",
@@ -691,7 +691,7 @@
               "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.belana.staerke",
@@ -706,7 +706,7 @@
               "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -726,7 +726,7 @@
               "fundstelle": "Sortenübersicht (S. 8–10)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.corinna.nematoden",
@@ -741,7 +741,7 @@
               "fundstelle": "Resistenz und Anfälligkeit, S. 31",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.corinna.pvy",
@@ -756,7 +756,7 @@
               "fundstelle": "Resistenz und Anfälligkeit, S. 31",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.corinna.krautfaeule",
@@ -771,7 +771,7 @@
               "fundstelle": "Resistenz und Anfälligkeit, S. 31",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.corinna.schorf",
@@ -786,7 +786,7 @@
               "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.corinna.rhizoctonia",
@@ -801,7 +801,7 @@
               "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.corinna.ertrag",
@@ -816,7 +816,7 @@
               "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.corinna.staerke",
@@ -831,7 +831,7 @@
               "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 43",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -851,7 +851,7 @@
               "fundstelle": "Sortenübersicht (S. 8–10)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.jonas.nematoden",
@@ -866,7 +866,7 @@
               "fundstelle": "Resistenz und Anfälligkeit, S. 33",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.jonas.nematoden.pa",
@@ -881,7 +881,7 @@
               "fundstelle": "Resistenz und Anfälligkeit, S. 33",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.jonas.pvy",
@@ -896,7 +896,7 @@
               "fundstelle": "Resistenz und Anfälligkeit, S. 33",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.jonas.krautfaeule",
@@ -911,7 +911,7 @@
               "fundstelle": "Resistenz und Anfälligkeit, S. 33",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.jonas.ertrag",
@@ -926,7 +926,7 @@
               "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 46",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.jonas.staerke",
@@ -941,7 +941,7 @@
               "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 46",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bsp.jonas.staerkeertrag",
@@ -956,7 +956,7 @@
               "fundstelle": "Ertrags- und Qualitätseigenschaften, S. 46",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -982,7 +982,7 @@
               "fundstelle": "Anlage 4, Tabelle 2",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ausgangswert bei einem Ertragsniveau von 450 dt/ha – keine Düngeempfehlung."
             },
             {
@@ -998,7 +998,7 @@
               "fundstelle": "Anlage 4, Tabelle 2",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ausgangswert bei einem Ertragsniveau von 400 dt/ha – keine Düngeempfehlung."
             },
             {
@@ -1014,7 +1014,7 @@
               "fundstelle": "Basisdaten-Tabelle 9a",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Bayerische Basisdaten; Speise- und Stärkekartoffeln dort 180 kg N/ha. Die Düngeverordnung nennt nur „Kartoffel“ mit 180 kg N/ha – siehe OFFENE_FRAGEN.md. Ausgangswert, keine Düngeempfehlung."
             }
           ]
@@ -1038,7 +1038,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft",
+                "status": "geprüft",
                 "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre. Zuschläge über 40 kg N/ha brauchen die Zustimmung der zuständigen Behörde."
               },
               {
@@ -1054,7 +1054,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1075,7 +1075,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ka.n.nmin.by",
@@ -1090,7 +1090,7 @@
                 "fundstelle": "Basisdaten-Tabelle 9a",
                 "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
                 "stand": "2022-08",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1111,7 +1111,7 @@
                 "fundstelle": "Anlage 4, Tabelle 6",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1132,7 +1132,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 5",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft",
+                "status": "geprüft",
                 "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
               }
             ]
@@ -1154,7 +1154,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ka.n.vorfrucht.raps",
@@ -1169,7 +1169,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ka.n.vorfrucht.getreide",
@@ -1184,7 +1184,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ka.n.vorfrucht.zf",
@@ -1199,7 +1199,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           }
@@ -1223,7 +1223,7 @@
               "fundstelle": "Abschnitt verhaltene Stickstoffdüngung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1245,7 +1245,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Knolle mit 22 % Trockenmasse."
             },
             {
@@ -1261,7 +1261,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1282,7 +1282,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.naehr.p.kraut",
@@ -1297,7 +1297,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1318,7 +1318,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.naehr.k.kraut",
@@ -1333,7 +1333,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1354,7 +1354,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.naehr.mg.kraut",
@@ -1369,7 +1369,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1391,7 +1391,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Kartoffeln gehören zu den Kulturen mit geringem Schwefelbedarf."
             },
             {
@@ -1408,7 +1408,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.naehr.s.schwer",
@@ -1423,7 +1423,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1445,7 +1445,7 @@
               "fundstelle": "Tabelle 17 (S. 36)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1470,7 +1470,7 @@
             "fundstelle": "Kartoffel, S. 51",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ka.bbch.00.zeitraum",
@@ -1485,7 +1485,7 @@
             "fundstelle": "Sofortmelder Kartoffel, Phase Beginn der Bestellung",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Sofortmeldungen 2015–2024, eigene Auswertung. Sofortmelder melden den frühesten Termin im Gebiet; regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1502,7 +1502,7 @@
               "fundstelle": "Steckbriefe Schwarzbeinigkeit und Wurzeltöterkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1518,7 +1518,7 @@
               "fundstelle": "Steckbrief Kraut- und Knollenfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1539,7 +1539,7 @@
             "fundstelle": "Kartoffel, S. 52",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ka.bbch.10.zeitraum",
@@ -1554,7 +1554,7 @@
             "fundstelle": "Sofortmelder Kartoffel, Phase Beginn des Auflaufens",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Sofortmeldungen 2015–2024, eigene Auswertung. Sofortmelder melden den frühesten Termin im Gebiet; regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1571,7 +1571,7 @@
               "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 150)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bbch.10.kaefer",
@@ -1586,7 +1586,7 @@
               "fundstelle": "Abschnitte Schadensentwicklung und Bekämpfungsstrategie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/072515/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1602,7 +1602,7 @@
               "fundstelle": "Steckbrief Schwarzbeinigkeit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1623,7 +1623,7 @@
             "fundstelle": "Kartoffel, S. 53",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ka.bbch.30.zeitraum",
@@ -1638,7 +1638,7 @@
             "fundstelle": "Sofortmelder Kartoffel, Phase Bestand geschlossen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Sofortmeldungen 2015–2024, eigene Auswertung. Sofortmelder melden den frühesten Termin im Gebiet; regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1655,7 +1655,7 @@
               "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 150)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.bbch.30.kaefer",
@@ -1670,7 +1670,7 @@
               "fundstelle": "Abschnitte Schadensentwicklung und Bekämpfungsstrategie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/072515/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1691,7 +1691,7 @@
             "fundstelle": "Kartoffel, S. 54",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ka.bbch.40.zeitraum",
@@ -1706,7 +1706,7 @@
             "fundstelle": "Sofortmelder Kartoffel",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -1722,7 +1722,7 @@
               "fundstelle": "Steckbrief Kartoffelschorf",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1738,7 +1738,7 @@
               "fundstelle": "Abschnitt ackerbauliche Möglichkeiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1759,7 +1759,7 @@
             "fundstelle": "Kartoffel, S. 55",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ka.bbch.60.zeitraum",
@@ -1774,7 +1774,7 @@
             "fundstelle": "Sofortmelder Kartoffel",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -1790,7 +1790,7 @@
               "fundstelle": "Abschnitt Reduzierung der Infektionsmöglichkeiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1806,7 +1806,7 @@
               "fundstelle": "Steckbrief Verticillium-Welke",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1827,7 +1827,7 @@
             "fundstelle": "Kartoffel, S. 57",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ka.bbch.90.zeitraum",
@@ -1842,7 +1842,7 @@
             "fundstelle": "Sofortmelder Kartoffel",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -1858,7 +1858,7 @@
               "fundstelle": "Abschnitt frühzeitige Krautabtötung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1874,7 +1874,7 @@
               "fundstelle": "Steckbriefe Kraut- und Knollenfäule und Wurzeltöterkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1901,7 +1901,7 @@
             "fundstelle": "Taxon PHYTIN",
             "url": "https://gd.eppo.int/taxon/PHYTIN",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -1917,7 +1917,7 @@
             "fundstelle": "Steckbrief Kraut- und Knollenfäule",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -1933,7 +1933,7 @@
             "fundstelle": "Steckbrief Kraut- und Knollenfäule",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -1950,7 +1950,7 @@
               "fundstelle": "Steckbrief Kraut- und Knollenfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1966,7 +1966,7 @@
               "fundstelle": "Steckbrief Kraut- und Knollenfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1982,7 +1982,7 @@
               "fundstelle": "Steckbrief Kraut- und Knollenfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1998,7 +1998,7 @@
               "fundstelle": "Steckbrief Kraut- und Knollenfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2014,7 +2014,7 @@
               "fundstelle": "Steckbrief Kraut- und Knollenfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2030,7 +2030,7 @@
               "fundstelle": "Steckbrief Kraut- und Knollenfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2052,7 +2052,7 @@
             "fundstelle": "Taxon ALTESO",
             "url": "https://gd.eppo.int/taxon/ALTESO",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2068,7 +2068,7 @@
             "fundstelle": "Steckbrief Dürrfleckenkrankheit",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2084,7 +2084,7 @@
             "fundstelle": "Steckbrief Dürrfleckenkrankheit",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2101,7 +2101,7 @@
               "fundstelle": "Steckbrief Dürrfleckenkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2117,7 +2117,7 @@
               "fundstelle": "Steckbrief Dürrfleckenkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2133,7 +2133,7 @@
               "fundstelle": "Steckbrief Dürrfleckenkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2149,7 +2149,7 @@
               "fundstelle": "Steckbrief Dürrfleckenkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2171,7 +2171,7 @@
             "fundstelle": "Taxon ERWICA",
             "url": "https://gd.eppo.int/taxon/ERWICA",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2187,7 +2187,7 @@
             "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2203,7 +2203,7 @@
             "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2220,7 +2220,7 @@
               "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2236,7 +2236,7 @@
               "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2252,7 +2252,7 @@
               "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2268,7 +2268,7 @@
               "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2284,7 +2284,7 @@
               "fundstelle": "Steckbrief Schwarzbeinigkeit, Stängelnassfäule, Bakterienwelke",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2306,7 +2306,7 @@
             "fundstelle": "Taxon ERWICA",
             "url": "https://gd.eppo.int/taxon/ERWICA",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2322,7 +2322,7 @@
             "fundstelle": "Steckbrief Knollennassfäule",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2338,7 +2338,7 @@
             "fundstelle": "Steckbrief Knollennassfäule",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2355,7 +2355,7 @@
               "fundstelle": "Steckbrief Knollennassfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2371,7 +2371,7 @@
               "fundstelle": "Steckbrief Knollennassfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2387,7 +2387,7 @@
               "fundstelle": "Steckbrief Knollennassfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2409,7 +2409,7 @@
             "fundstelle": "Taxon RHIZSO",
             "url": "https://gd.eppo.int/taxon/RHIZSO",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2425,7 +2425,7 @@
             "fundstelle": "Steckbrief Wurzeltöterkrankheit",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2441,7 +2441,7 @@
             "fundstelle": "Steckbrief Wurzeltöterkrankheit",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2458,7 +2458,7 @@
               "fundstelle": "Steckbrief Wurzeltöterkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2474,7 +2474,7 @@
               "fundstelle": "Steckbrief Wurzeltöterkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2490,7 +2490,7 @@
               "fundstelle": "Steckbrief Wurzeltöterkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2506,7 +2506,7 @@
               "fundstelle": "Steckbrief Wurzeltöterkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2522,7 +2522,7 @@
               "fundstelle": "Steckbrief Wurzeltöterkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2538,7 +2538,7 @@
               "fundstelle": "Steckbrief Wurzeltöterkrankheit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2560,7 +2560,7 @@
             "fundstelle": "Taxon STRESC",
             "url": "https://gd.eppo.int/taxon/STRESC",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2576,7 +2576,7 @@
             "fundstelle": "Steckbrief Kartoffelschorf",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2592,7 +2592,7 @@
             "fundstelle": "Steckbrief Kartoffelschorf",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2609,7 +2609,7 @@
               "fundstelle": "Steckbrief Kartoffelschorf",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2625,7 +2625,7 @@
               "fundstelle": "Steckbrief Kartoffelschorf",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2641,7 +2641,7 @@
               "fundstelle": "Steckbrief Kartoffelschorf",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2657,7 +2657,7 @@
               "fundstelle": "Steckbrief Kartoffelschorf",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2679,7 +2679,7 @@
             "fundstelle": "Taxon SYNCEN",
             "url": "https://gd.eppo.int/taxon/SYNCEN",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2695,7 +2695,7 @@
             "fundstelle": "Steckbrief Kartoffelkrebs",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2711,7 +2711,7 @@
             "fundstelle": "Steckbrief Kartoffelkrebs",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2728,7 +2728,7 @@
               "fundstelle": "Steckbrief Kartoffelkrebs",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2744,7 +2744,7 @@
               "fundstelle": "Steckbrief Kartoffelkrebs",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2760,7 +2760,7 @@
               "fundstelle": "Steckbrief Kartoffelkrebs",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2776,7 +2776,7 @@
               "fundstelle": "Steckbrief Kartoffelkrebs",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2798,7 +2798,7 @@
             "fundstelle": "Steckbrief Pulverschorf",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2814,7 +2814,7 @@
             "fundstelle": "Steckbrief Pulverschorf",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2830,7 +2830,7 @@
             "fundstelle": "Steckbrief Pulverschorf",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2847,7 +2847,7 @@
               "fundstelle": "Steckbrief Pulverschorf",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2863,7 +2863,7 @@
               "fundstelle": "Steckbrief Pulverschorf",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2879,7 +2879,7 @@
               "fundstelle": "Steckbrief Pulverschorf",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2895,7 +2895,7 @@
               "fundstelle": "Steckbrief Pulverschorf",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2917,7 +2917,7 @@
             "fundstelle": "Taxon PVY000",
             "url": "https://gd.eppo.int/taxon/PVY000",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2933,7 +2933,7 @@
             "fundstelle": "Einleitung und Abschnitt Virusübertragung",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2949,7 +2949,7 @@
             "fundstelle": "Einleitung und Abschnitt Virusübertragung",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2966,7 +2966,7 @@
               "fundstelle": "Einleitung und Abschnitt Virusübertragung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2982,7 +2982,7 @@
               "fundstelle": "Einleitung und Abschnitt Virusübertragung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2998,7 +2998,7 @@
               "fundstelle": "Einleitung und Abschnitt Virusübertragung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3014,7 +3014,7 @@
               "fundstelle": "Einleitung und Abschnitt Virusübertragung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3030,7 +3030,7 @@
               "fundstelle": "Einleitung und Abschnitt Virusübertragung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024027/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3052,7 +3052,7 @@
             "fundstelle": "Taxon LPTNDE",
             "url": "https://gd.eppo.int/taxon/LPTNDE",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3068,7 +3068,7 @@
             "fundstelle": "Abschnitt Schadensentwicklung",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/072515/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3084,7 +3084,7 @@
             "fundstelle": "Abschnitt Schadensentwicklung",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/072515/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3101,7 +3101,7 @@
               "fundstelle": "Abschnitt Schadensentwicklung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/072515/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3117,7 +3117,7 @@
               "fundstelle": "Abschnitt Insektizide gegen den Kartoffelkäfer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/072515/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3139,7 +3139,7 @@
             "fundstelle": "Taxon AGRISP",
             "url": "https://gd.eppo.int/taxon/AGRISP",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3155,7 +3155,7 @@
             "fundstelle": "Einleitung",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3171,7 +3171,7 @@
             "fundstelle": "Einleitung",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3188,7 +3188,7 @@
               "fundstelle": "Einleitung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3204,7 +3204,7 @@
               "fundstelle": "Einleitung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3220,7 +3220,7 @@
               "fundstelle": "Einleitung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3242,7 +3242,7 @@
             "fundstelle": "Erläuterungen, Nematodenresistenz (S. 27)",
             "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
             "stand": "2026-11-01",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "erkennung": {
             "id": "ka.ks.nematoden.erkennung",
@@ -3257,7 +3257,7 @@
             "fundstelle": "Erläuterungen, Nematodenresistenz (S. 27)",
             "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
             "stand": "2026-11-01",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ka.ks.nematoden.zeitraum",
@@ -3272,7 +3272,7 @@
             "fundstelle": "Erläuterungen, Nematodenresistenz (S. 27)",
             "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
             "stand": "2026-11-01",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "vorbeugung": [
             {
@@ -3288,7 +3288,7 @@
               "fundstelle": "Erläuterungen, Nematodenresistenz (S. 27)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_Kartoffel_2026.pdf",
               "stand": "2026-11-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -3314,7 +3314,7 @@
               "fundstelle": "Kartoffel, S. 54",
               "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
               "stand": "2018",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.ernte.zeitpunkt.dwd",
@@ -3329,7 +3329,7 @@
               "fundstelle": "Sofortmelder Kartoffel",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -3350,7 +3350,7 @@
               "fundstelle": "Steckbrief Knollennassfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Bei Bodentemperaturen über 10 °C und langsamer Siebkette roden; Alternaria-Vorbeugung: ausgereifte Knollen bei trockenem Boden ernten. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3372,7 +3372,7 @@
               "fundstelle": "Phänologische Sofortmeldung, Kartoffel (S. 149)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ka.ernte.qualitaet.schorf",
@@ -3387,7 +3387,7 @@
               "fundstelle": "Steckbrief Kartoffelschorf",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3403,7 +3403,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -3424,7 +3424,7 @@
               "fundstelle": "Steckbrief Knollennassfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3440,7 +3440,7 @@
               "fundstelle": "Steckbrief Schwarzbeinigkeit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/107656/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]

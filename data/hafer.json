@@ -25,7 +25,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.standort.boden.sh",
@@ -40,7 +40,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.standort.boden.by",
@@ -55,7 +55,7 @@
               "fundstelle": "Überblick aus der Praxis",
               "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
               "stand": "2026",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -77,7 +77,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -98,7 +98,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.standort.winter.by",
@@ -113,7 +113,7 @@
               "fundstelle": "Überblick aus der Praxis",
               "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
               "stand": "2026",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -134,7 +134,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.standort.fruchtfolge.by.vorfrucht",
@@ -149,7 +149,7 @@
               "fundstelle": "Überblick aus der Praxis",
               "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
               "stand": "2026",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.standort.fruchtfolge.by.nematoden",
@@ -164,7 +164,7 @@
               "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -180,7 +180,7 @@
               "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -202,7 +202,7 @@
               "fundstelle": "Anlage 4, Tabelle 7",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -239,7 +239,7 @@
               "fundstelle": "Steckbriefe Septoria-Blattflecken, Haferkronenrost und Rispenfusariosen",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -261,7 +261,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.boden.saat.by",
@@ -276,7 +276,7 @@
               "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -298,7 +298,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommerhafer/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -314,7 +314,7 @@
               "fundstelle": "Steckbriefe Streifenkrankheit, Septoria-Blattflecken und Haferkronenrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -341,7 +341,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.aussaat.saatzeit.sh",
@@ -356,7 +356,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.aussaat.saatzeit.dwd",
@@ -371,7 +371,7 @@
               "fundstelle": "Jahresmelder Hafer, Phase Bestellung (BBCH 00)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
             },
             {
@@ -387,7 +387,7 @@
               "fundstelle": "Steckbriefe Haferkronenrost, Haferflugbrand und Mehltau",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -403,7 +403,7 @@
               "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -426,7 +426,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.aussaat.saatstaerke.spaet",
@@ -442,7 +442,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.aussaat.saatmenge",
@@ -457,7 +457,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -479,7 +479,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Begründet mit dem hohen Wasserbedarf zur Keimung."
             },
             {
@@ -495,7 +495,7 @@
               "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Steht neben der Tiefenangabe der Kammer; beide Ziele (Keimwasser, schneller Aufgang) gegeneinander abwägen. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -517,7 +517,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.aussaat.saatgut.by",
@@ -532,7 +532,7 @@
               "fundstelle": "Steckbriefe Haferflugbrand und Septoria-Blattflecken",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -556,7 +556,7 @@
               "fundstelle": "Überblick aus der Praxis",
               "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
               "stand": "2026",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.sorte.kriterien.by.lsv",
@@ -571,7 +571,7 @@
               "fundstelle": "Einleitung",
               "url": "https://www.lfl.bayern.de/ipz/getreide/022912/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -593,7 +593,7 @@
               "fundstelle": "Überblick aus der Praxis",
               "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
               "stand": "2026",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.sorte.krankheit.sh",
@@ -608,7 +608,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommerhafer/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -630,7 +630,7 @@
               "fundstelle": "Überblick aus der Praxis",
               "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
               "stand": "2026",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -651,7 +651,7 @@
               "fundstelle": "Erläuterungen, Prüfmethodik (S. 20)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -674,7 +674,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.apollon.lager",
@@ -689,7 +689,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.apollon.halmknicken",
@@ -704,7 +704,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.apollon.mehltau",
@@ -719,7 +719,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.apollon.ertrag1",
@@ -734,7 +734,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.apollon.ertrag2",
@@ -749,7 +749,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.apollon.hl",
@@ -764,7 +764,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.apollon.spelzen",
@@ -779,7 +779,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -799,7 +799,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.caledon.lager",
@@ -814,7 +814,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.caledon.halmknicken",
@@ -829,7 +829,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.caledon.mehltau",
@@ -844,7 +844,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.caledon.ertrag1",
@@ -859,7 +859,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.caledon.ertrag2",
@@ -874,7 +874,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.caledon.hl",
@@ -889,7 +889,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.caledon.spelzen",
@@ -904,7 +904,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -924,7 +924,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.karl.lager",
@@ -939,7 +939,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.karl.halmknicken",
@@ -954,7 +954,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.karl.mehltau",
@@ -969,7 +969,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.karl.ertrag1",
@@ -984,7 +984,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.karl.ertrag2",
@@ -999,7 +999,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.karl.hl",
@@ -1014,7 +1014,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.karl.spelzen",
@@ -1029,7 +1029,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1049,7 +1049,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.lion.lager",
@@ -1064,7 +1064,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.lion.halmknicken",
@@ -1079,7 +1079,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.lion.mehltau",
@@ -1094,7 +1094,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.lion.ertrag1",
@@ -1109,7 +1109,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.lion.ertrag2",
@@ -1124,7 +1124,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.lion.hl",
@@ -1139,7 +1139,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bsp.lion.spelzen",
@@ -1154,7 +1154,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1180,7 +1180,7 @@
               "fundstelle": "Anlage 4, Tabelle 2",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ausgangswert bei einem Ertragsniveau von 55 dt/ha – keine Düngeempfehlung."
             },
             {
@@ -1196,7 +1196,7 @@
               "fundstelle": "Tabelle 9a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Eigene Zeile der LfL-Basisdaten; gleicher Wert wie Sommerhafer. Ausgangswert, keine Düngeempfehlung."
             }
           ]
@@ -1220,7 +1220,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft",
+                "status": "geprüft",
                 "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre. Zuschläge über 40 kg N/ha brauchen die Zustimmung der zuständigen Behörde."
               },
               {
@@ -1236,7 +1236,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1257,7 +1257,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ha.n.nmin.by",
@@ -1272,7 +1272,7 @@
                 "fundstelle": "Tabelle 9a",
                 "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
                 "stand": "2024-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1293,7 +1293,7 @@
                 "fundstelle": "Anlage 4, Tabelle 6",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1314,7 +1314,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 5",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft",
+                "status": "geprüft",
                 "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
               }
             ]
@@ -1336,7 +1336,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ha.n.vorfrucht.raps",
@@ -1351,7 +1351,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ha.n.vorfrucht.getreide",
@@ -1366,7 +1366,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "ha.n.vorfrucht.zwischen",
@@ -1381,7 +1381,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           }
@@ -1405,7 +1405,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Den aktuellen Vegetationsverlauf beachten."
             },
             {
@@ -1421,7 +1421,7 @@
               "fundstelle": "Steckbrief Haferkronenrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1443,7 +1443,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Korn mit 86 % Trockenmasse, 11 % Rohprotein."
             },
             {
@@ -1459,7 +1459,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1480,7 +1480,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.naehr.p.stroh",
@@ -1495,7 +1495,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.naehr.p.sh",
@@ -1510,7 +1510,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Beispiel für Bodengruppe 2 (Sl2), Gehaltsklasse C, 60 dt/ha. Der eigene Bedarf richtet sich nach DüV, Bodenanalyse und Ertrag; bei mehr als 25 mg P₂O₅/100 g Boden nur in Höhe der Abfuhr."
             }
           ]
@@ -1532,7 +1532,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.naehr.k.stroh",
@@ -1547,7 +1547,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.naehr.k.sh",
@@ -1562,7 +1562,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Gleiches Beispiel wie beim Phosphat."
             }
           ]
@@ -1584,7 +1584,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.naehr.mg.stroh",
@@ -1599,7 +1599,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.naehr.mg.sh",
@@ -1614,7 +1614,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Gleiches Beispiel wie beim Phosphat."
             }
           ]
@@ -1637,7 +1637,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Sommergetreide gehört zu den Kulturen mit geringem Schwefelbedarf."
             },
             {
@@ -1654,7 +1654,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.naehr.s.schwer",
@@ -1669,7 +1669,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.naehr.s.sh",
@@ -1685,7 +1685,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "In der Quelle als „SO4“ angegeben; die Einheit weicht von der LfL-Angabe in kg S ab."
             }
           ]
@@ -1711,7 +1711,7 @@
             "fundstelle": "Getreide, S. 18",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ha.bbch.00.zeitraum",
@@ -1726,7 +1726,7 @@
             "fundstelle": "Jahresmelder Hafer, Phase Bestellung",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1743,7 +1743,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bbch.00.n1",
@@ -1758,7 +1758,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1778,7 +1778,7 @@
             "fundstelle": "Getreide, S. 18",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ha.bbch.10.zeitraum",
@@ -1793,7 +1793,7 @@
             "fundstelle": "Jahresmelder Hafer, Phase Auflaufen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1810,7 +1810,7 @@
               "fundstelle": "Phasenbeschreibung Getreide (S. 94)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bbch.10.unkraut",
@@ -1825,7 +1825,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommerhafer/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1841,7 +1841,7 @@
               "fundstelle": "Steckbrief Fritfliege",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1862,7 +1862,7 @@
             "fundstelle": "Getreide, S. 19",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ha.bbch.20.zeitraum",
@@ -1877,7 +1877,7 @@
             "fundstelle": "Jahresmelder Hafer",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -1893,7 +1893,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bbch.20.haferroete",
@@ -1908,7 +1908,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/sommerhafer/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1929,7 +1929,7 @@
             "fundstelle": "Getreide, S. 19",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ha.bbch.30.zeitraum",
@@ -1944,7 +1944,7 @@
             "fundstelle": "Jahresmelder Hafer, Phase Schossen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1961,7 +1961,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bbch.30.mehltau",
@@ -1976,7 +1976,7 @@
               "fundstelle": "Steckbrief Mehltau",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1997,7 +1997,7 @@
             "fundstelle": "Getreide, S. 20",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ha.bbch.40.zeitraum",
@@ -2012,7 +2012,7 @@
             "fundstelle": "Jahresmelder Hafer",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -2028,7 +2028,7 @@
               "fundstelle": "Steckbrief Haferkronenrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2049,7 +2049,7 @@
             "fundstelle": "Getreide, S. 20",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ha.bbch.50.zeitraum",
@@ -2064,7 +2064,7 @@
             "fundstelle": "Jahresmelder Hafer, Phase Rispenschieben",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -2081,7 +2081,7 @@
               "fundstelle": "Steckbrief Getreidehähnchen",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2097,7 +2097,7 @@
               "fundstelle": "Steckbrief Haferflugbrand",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2113,7 +2113,7 @@
               "fundstelle": "Steckbriefe Streifenkrankheit und Septoria-Blattflecken",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2134,7 +2134,7 @@
             "fundstelle": "Getreide, S. 21",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ha.bbch.60.zeitraum",
@@ -2149,7 +2149,7 @@
             "fundstelle": "Jahresmelder Hafer",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -2165,7 +2165,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2185,7 +2185,7 @@
             "fundstelle": "Getreide, S. 21",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ha.bbch.70.zeitraum",
@@ -2200,7 +2200,7 @@
             "fundstelle": "Jahresmelder Hafer, Phase Milchreife",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -2217,7 +2217,7 @@
               "fundstelle": "Phasenbeschreibung Getreide (S. 96)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "ha.bbch.70.zystenaelchen",
@@ -2232,7 +2232,7 @@
               "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2253,7 +2253,7 @@
             "fundstelle": "Getreide, S. 22",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ha.bbch.80.zeitraum",
@@ -2268,7 +2268,7 @@
             "fundstelle": "Jahresmelder Hafer, Phase Gelbreife",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -2285,7 +2285,7 @@
               "fundstelle": "Überblick aus der Praxis",
               "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
               "stand": "2026",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2305,7 +2305,7 @@
             "fundstelle": "Getreide, S. 22",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "ha.bbch.90.zeitraum",
@@ -2320,7 +2320,7 @@
             "fundstelle": "Jahresmelder Hafer, Phase Ernte",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -2337,7 +2337,7 @@
               "fundstelle": "Steckbriefe Septoria-Blattflecken und Haferkronenrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2364,7 +2364,7 @@
             "fundstelle": "Taxon ERYSGA",
             "url": "https://gd.eppo.int/taxon/ERYSGA",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2380,7 +2380,7 @@
             "fundstelle": "Steckbrief Mehltau",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2396,7 +2396,7 @@
             "fundstelle": "Steckbrief Mehltau",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2413,7 +2413,7 @@
               "fundstelle": "Steckbrief Mehltau",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2429,7 +2429,7 @@
               "fundstelle": "Steckbrief Mehltau",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2445,7 +2445,7 @@
               "fundstelle": "Steckbrief Mehltau",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2461,7 +2461,7 @@
               "fundstelle": "Steckbrief Mehltau",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2483,7 +2483,7 @@
             "fundstelle": "Taxon PUCCCO",
             "url": "https://gd.eppo.int/taxon/PUCCCO",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2499,7 +2499,7 @@
             "fundstelle": "Steckbrief Haferkronenrost",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2515,7 +2515,7 @@
             "fundstelle": "Steckbrief Haferkronenrost",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2532,7 +2532,7 @@
               "fundstelle": "Steckbrief Haferkronenrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2548,7 +2548,7 @@
               "fundstelle": "Steckbrief Haferkronenrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2564,7 +2564,7 @@
               "fundstelle": "Steckbrief Haferkronenrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2580,7 +2580,7 @@
               "fundstelle": "Steckbrief Haferkronenrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2596,7 +2596,7 @@
               "fundstelle": "Steckbrief Haferkronenrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2612,7 +2612,7 @@
               "fundstelle": "Steckbrief Haferkronenrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2634,7 +2634,7 @@
             "fundstelle": "Taxon PYRNAV",
             "url": "https://gd.eppo.int/taxon/PYRNAV",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2650,7 +2650,7 @@
             "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2666,7 +2666,7 @@
             "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2683,7 +2683,7 @@
               "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2699,7 +2699,7 @@
               "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2715,7 +2715,7 @@
               "fundstelle": "Steckbrief Streifenkrankheit des Hafers",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2737,7 +2737,7 @@
             "fundstelle": "Taxon PHSPAV",
             "url": "https://gd.eppo.int/taxon/PHSPAV",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2753,7 +2753,7 @@
             "fundstelle": "Steckbrief Septoria-Blattfleckenkrankheit des Hafers",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2769,7 +2769,7 @@
             "fundstelle": "Steckbrief Septoria-Blattfleckenkrankheit des Hafers",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2786,7 +2786,7 @@
               "fundstelle": "Steckbrief Septoria-Blattfleckenkrankheit des Hafers",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2802,7 +2802,7 @@
               "fundstelle": "Steckbrief Septoria-Blattfleckenkrankheit des Hafers",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2818,7 +2818,7 @@
               "fundstelle": "Steckbrief Septoria-Blattfleckenkrankheit des Hafers",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2834,7 +2834,7 @@
               "fundstelle": "Steckbrief Septoria-Blattfleckenkrankheit des Hafers",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2856,7 +2856,7 @@
             "fundstelle": "Taxon GIBBZE",
             "url": "https://gd.eppo.int/taxon/GIBBZE",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2872,7 +2872,7 @@
             "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2888,7 +2888,7 @@
             "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2905,7 +2905,7 @@
               "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2921,7 +2921,7 @@
               "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2937,7 +2937,7 @@
               "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2953,7 +2953,7 @@
               "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2969,7 +2969,7 @@
               "fundstelle": "Steckbrief Ähren- und Rispenfusariosen",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2991,7 +2991,7 @@
             "fundstelle": "Taxon USTIAV",
             "url": "https://gd.eppo.int/taxon/USTIAV",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3007,7 +3007,7 @@
             "fundstelle": "Steckbrief Haferflugbrand",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3023,7 +3023,7 @@
             "fundstelle": "Steckbrief Haferflugbrand",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3040,7 +3040,7 @@
               "fundstelle": "Steckbrief Haferflugbrand",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3056,7 +3056,7 @@
               "fundstelle": "Steckbrief Haferflugbrand",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3078,7 +3078,7 @@
             "fundstelle": "Taxon BYDV00",
             "url": "https://gd.eppo.int/taxon/BYDV00",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3094,7 +3094,7 @@
             "fundstelle": "Steckbrief Blattläuse",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3110,7 +3110,7 @@
             "fundstelle": "Steckbrief Blattläuse",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3127,7 +3127,7 @@
               "fundstelle": "Steckbrief Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3143,7 +3143,7 @@
               "fundstelle": "Steckbrief Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3165,7 +3165,7 @@
             "fundstelle": "Taxon OSCIFR",
             "url": "https://gd.eppo.int/taxon/OSCIFR",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3181,7 +3181,7 @@
             "fundstelle": "Steckbrief Fritfliege",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3197,7 +3197,7 @@
             "fundstelle": "Steckbrief Fritfliege",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3214,7 +3214,7 @@
               "fundstelle": "Steckbrief Fritfliege",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3230,7 +3230,7 @@
               "fundstelle": "Steckbrief Fritfliege",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3252,7 +3252,7 @@
             "fundstelle": "Taxon LEMAME",
             "url": "https://gd.eppo.int/taxon/LEMAME",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3268,7 +3268,7 @@
             "fundstelle": "Steckbrief Getreidehähnchen",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3284,7 +3284,7 @@
             "fundstelle": "Steckbrief Getreidehähnchen",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3301,7 +3301,7 @@
               "fundstelle": "Steckbrief Getreidehähnchen",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3323,7 +3323,7 @@
             "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3339,7 +3339,7 @@
             "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3355,7 +3355,7 @@
             "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3372,7 +3372,7 @@
               "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3388,7 +3388,7 @@
               "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3404,7 +3404,7 @@
               "fundstelle": "Steckbrief Getreide-, Haferzystenälchen",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3431,7 +3431,7 @@
               "fundstelle": "Jahresmelder Hafer, Phase Ernte",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Beobachtete Termine, eigene Auswertung."
             },
             {
@@ -3447,7 +3447,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 91)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -3469,7 +3469,7 @@
               "fundstelle": "Überblick aus der Praxis",
               "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
               "stand": "2026",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Je nach Abnehmer und Verwendung; die niedrigeren Werte gelten für Futterhafer."
             },
             {
@@ -3485,7 +3485,7 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommerhafer/Anbautechnik_Sommerhafer_2022.pdf",
               "stand": "2022-03",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -3506,7 +3506,7 @@
               "fundstelle": "Überblick aus der Praxis",
               "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
               "stand": "2026",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -3527,7 +3527,7 @@
               "fundstelle": "Überblick aus der Praxis",
               "url": "https://www.lfl.bayern.de/ipz/getreide/093250/index.php",
               "stand": "2026",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Rasch erreichen; Hafer sorgfältig und trocken einlagern, weil er wegen des hohen Fettgehalts leicht verdirbt."
             }
           ]
@@ -3549,7 +3549,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Durchschnittswert für die Nährstoffbilanz, kein Handelswert."
             }
           ]
@@ -3571,7 +3571,7 @@
               "fundstelle": "Tabelle Sommerhafer, S. 68",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }

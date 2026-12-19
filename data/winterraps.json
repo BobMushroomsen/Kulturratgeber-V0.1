@@ -25,7 +25,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.standort.boden.sh",
@@ -40,7 +40,7 @@
               "fundstelle": "Zeile Bodenansprüche",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -62,7 +62,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Am winterhärtesten ist die Rosette mit 8–10 Laubblättern. Schossen die Pflanzen schon im Herbst, steigt das Auswinterungsrisiko stark. Feuchtmildes, küstennahes Klima begünstigt Raps."
             },
             {
@@ -78,7 +78,7 @@
               "fundstelle": "Steckbrief Auswinterung und Frost",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Schäden bei Kahlfrösten unter −15 °C; zusätzlich bei raschem Kälteeinbruch ohne Abhärtung und bei weichem Gewebe nach zu viel Stickstoff. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -94,7 +94,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -115,7 +115,7 @@
               "fundstelle": "Zeile pH-Wert",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.standort.ph.by",
@@ -130,7 +130,7 @@
               "fundstelle": "Steckbrief Kohlhernie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -152,7 +152,7 @@
               "fundstelle": "Zeile Fruchtfolge",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.standort.fruchtfolge.by",
@@ -167,7 +167,7 @@
               "fundstelle": "Steckbriefe Kohlhernie und Weißstängeligkeit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -189,7 +189,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.standort.vorfruchtwert.duev",
@@ -204,7 +204,7 @@
               "fundstelle": "Anlage 4, Tabelle 7",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Mindestabschlag im N-Düngebedarf der folgenden Kultur."
             }
           ]
@@ -241,7 +241,7 @@
               "fundstelle": "Steckbrief Auswinterung und Frost",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -257,7 +257,7 @@
               "fundstelle": "Zeile pH-Wert",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -278,7 +278,7 @@
               "fundstelle": "Zeilen Reihenabstand und Sätechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -299,7 +299,7 @@
               "fundstelle": "Steckbriefe Wurzelhals- und Stängelfäule, Grauschimmelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -321,7 +321,7 @@
               "fundstelle": "Steckbriefe Kohlhernie, Weißstängeligkeit, Rapsschwärze",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -348,7 +348,7 @@
               "fundstelle": "Abschnitt Winterraps, Saatzeit",
               "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -364,7 +364,7 @@
               "fundstelle": "Zeile Saatzeit",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.aussaat.saatzeit.de",
@@ -379,7 +379,7 @@
               "fundstelle": "Phase Bestellung (BBCH 00)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
             }
           ]
@@ -401,7 +401,7 @@
               "fundstelle": "Abschnitt Winterraps, Saatstärke",
               "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Bei optimalen Saatbedingungen und guter Sätechnik deutlich weniger möglich. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -418,7 +418,7 @@
               "fundstelle": "Zeile Saatstärke",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ohne insektiziden Beizschutz."
             },
             {
@@ -435,7 +435,7 @@
               "fundstelle": "Zeile Saatstärke",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ohne insektiziden Beizschutz."
             }
           ]
@@ -457,7 +457,7 @@
               "fundstelle": "Abschnitt Winterraps, Saatstärke",
               "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Mit etwa 20 gleichmäßig verteilten Pflanzen je m² sind noch Spitzenerträge möglich. Zu dichte Bestände bilden kleinere Pflanzen mit weniger Seitentrieben. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -479,7 +479,7 @@
               "fundstelle": "Anbautelegramm Winterraps",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -502,7 +502,7 @@
               "fundstelle": "Erläuterungen Raps, Auswinterung (S. 239)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -523,7 +523,7 @@
               "fundstelle": "Erläuterungen Raps (S. 240)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.sorte.phoma.by",
@@ -538,7 +538,7 @@
               "fundstelle": "Steckbrief Wurzelhals- und Stängelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -560,7 +560,7 @@
               "fundstelle": "Erläuterungen Raps (S. 240–241)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -581,7 +581,7 @@
               "fundstelle": "Erläuterungen Raps, Resistenz gegen Kohlhernie (S. 242)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.sorte.kohlhernie.by",
@@ -596,7 +596,7 @@
               "fundstelle": "Empfohlene Sorten 2026/27",
               "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -618,7 +618,7 @@
               "fundstelle": "Erläuterungen Raps (S. 240)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -639,7 +639,7 @@
               "fundstelle": "Empfohlene Sorten 2026/27",
               "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -655,7 +655,7 @@
               "fundstelle": "Seite Winterraps, Versuchsergebnisse",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterraps/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -679,7 +679,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.picard.resistenz",
@@ -694,7 +694,7 @@
               "fundstelle": "Resistenzübersicht, S. 241–242",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Angaben der Züchter; das Bundessortenamt prüft die Wirksamkeit nicht."
             },
             {
@@ -710,7 +710,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.picard.stroh",
@@ -725,7 +725,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.picard.lager",
@@ -740,7 +740,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.picard.korn",
@@ -755,7 +755,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.picard.oel",
@@ -770,7 +770,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -790,7 +790,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.lg-aberdeen.resistenz",
@@ -805,7 +805,7 @@
               "fundstelle": "Resistenzübersicht, S. 241–242",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Angaben der Züchter; das Bundessortenamt prüft die Wirksamkeit nicht."
             },
             {
@@ -821,7 +821,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.lg-aberdeen.stroh",
@@ -836,7 +836,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.lg-aberdeen.lager",
@@ -851,7 +851,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.lg-aberdeen.korn",
@@ -866,7 +866,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.lg-aberdeen.oel",
@@ -881,7 +881,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -901,7 +901,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.kws-vamos.resistenz",
@@ -916,7 +916,7 @@
               "fundstelle": "Resistenzübersicht, S. 241–242",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Angaben der Züchter; das Bundessortenamt prüft die Wirksamkeit nicht."
             },
             {
@@ -932,7 +932,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.kws-vamos.stroh",
@@ -947,7 +947,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.kws-vamos.lager",
@@ -962,7 +962,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.kws-vamos.korn",
@@ -977,7 +977,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.kws-vamos.oel",
@@ -992,7 +992,7 @@
               "fundstelle": "Tabelle Winterraps, S. 228",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1012,7 +1012,7 @@
               "fundstelle": "Tabelle Winterraps, S. 226",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.bsp.crossfit.resistenz",
@@ -1027,7 +1027,7 @@
               "fundstelle": "Resistenzübersicht, S. 241–242",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Angaben der Züchter; das Bundessortenamt prüft die Wirksamkeit nicht."
             },
             {
@@ -1043,7 +1043,7 @@
               "fundstelle": "Tabelle Winterraps, S. 226, Fußnote 1",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1069,7 +1069,7 @@
               "fundstelle": "Anlage 4, Tabelle 2",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ausgangswert bei einem Ertragsniveau von 40 dt/ha – keine Düngeempfehlung."
             }
           ]
@@ -1093,7 +1093,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft",
+                "status": "geprüft",
                 "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre."
               },
               {
@@ -1109,7 +1109,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1130,7 +1130,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "wr.n.nmin.by",
@@ -1145,7 +1145,7 @@
                 "fundstelle": "Basisdaten-Tabelle 9a",
                 "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
                 "stand": "2022-08",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1166,7 +1166,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "wr.n.herbst.sh",
@@ -1181,7 +1181,7 @@
                 "fundstelle": "Zeile N",
                 "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
                 "stand": "2018-01",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1202,7 +1202,7 @@
                 "fundstelle": "Anlage 4, Tabelle 6",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1223,7 +1223,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 5",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft",
+                "status": "geprüft",
                 "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
               }
             ]
@@ -1245,7 +1245,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "wr.n.vorfrucht.raps",
@@ -1260,7 +1260,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "wr.n.vorfrucht.getreide",
@@ -1275,7 +1275,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           }
@@ -1299,7 +1299,7 @@
               "fundstelle": "§ 6 Absatz 9 Nr. 1",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.naehr.herbstn.rot",
@@ -1314,7 +1314,7 @@
               "fundstelle": "§ 13a Absatz 2 Nr. 5",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.naehr.herbstn.by",
@@ -1329,7 +1329,7 @@
               "fundstelle": "Steckbrief Auswinterung und Frost",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1351,7 +1351,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Korn mit 91 % Trockenmasse."
             }
           ]
@@ -1373,7 +1373,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.naehr.p.sh",
@@ -1388,7 +1388,7 @@
               "fundstelle": "Zeile Grundnährstoffe",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Für die standortgenaue Planung verweist die Kammer auf ihre Richtwerte für die Düngung."
             }
           ]
@@ -1410,7 +1410,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.naehr.k.sh",
@@ -1425,7 +1425,7 @@
               "fundstelle": "Zeile Grundnährstoffe",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1446,7 +1446,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.naehr.mg.sh",
@@ -1461,7 +1461,7 @@
               "fundstelle": "Zeile Grundnährstoffe",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1483,7 +1483,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Raps gehört zu den Kulturen mit hohem Schwefelbedarf; meist reicht der untere Bereich."
             },
             {
@@ -1500,7 +1500,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.naehr.s.schwer",
@@ -1516,7 +1516,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Schwefel wegen Auswaschungsgefahr im Frühjahr düngen."
             },
             {
@@ -1533,7 +1533,7 @@
               "fundstelle": "Zeile Grundnährstoffe",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1554,7 +1554,7 @@
               "fundstelle": "Tabelle 15",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Werte über 0,55 % gelten als ausreichend."
             }
           ]
@@ -1577,7 +1577,7 @@
               "fundstelle": "Tabelle 19 (S. 37)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Raps hat einen hohen Borbedarf. Gehaltsklasse C: 0,5 kg B/ha; Klasse E: keine Bordüngung. Gefahr der Überdüngung beachten."
             },
             {
@@ -1594,7 +1594,7 @@
               "fundstelle": "Tabelle 19 (S. 37)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Gehaltsklasse C: 0,5–1,0 kg B/ha; Klasse E: keine Bordüngung."
             },
             {
@@ -1610,7 +1610,7 @@
               "fundstelle": "Zeile Grundnährstoffe",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1631,7 +1631,7 @@
               "fundstelle": "Zeile Organische Nährstoffe",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1656,7 +1656,7 @@
             "fundstelle": "Raps, S. 32",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wr.bbch.00.zeitraum",
@@ -1671,7 +1671,7 @@
             "fundstelle": "Jahresmelder Winterraps, Phase Bestellung",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1688,7 +1688,7 @@
               "fundstelle": "Abschnitt Winterraps",
               "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1709,7 +1709,7 @@
             "fundstelle": "Raps, S. 32",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wr.bbch.10.zeitraum",
@@ -1724,7 +1724,7 @@
             "fundstelle": "Jahresmelder Winterraps, Phase Auflaufen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1741,7 +1741,7 @@
               "fundstelle": "Steckbrief Erdflöhe",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1757,7 +1757,7 @@
               "fundstelle": "Jahresmelder Winterraps, Phase Rosettenbildung",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1777,7 +1777,7 @@
             "fundstelle": "Raps, S. 33",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wr.bbch.20.zeitraum",
@@ -1792,7 +1792,7 @@
             "fundstelle": "Jahresmelder Winterraps",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -1808,7 +1808,7 @@
               "fundstelle": "Steckbrief Auswinterung und Frost",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1829,7 +1829,7 @@
             "fundstelle": "Raps, S. 33",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wr.bbch.30.zeitraum",
@@ -1844,7 +1844,7 @@
             "fundstelle": "Jahresmelder Winterraps, Phase Beginn des Längenwachstums",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1861,7 +1861,7 @@
               "fundstelle": "Steckbriefe Großer Rapsstängelrüssler und Gefleckter Kohltriebrüssler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1882,7 +1882,7 @@
             "fundstelle": "Raps, S. 34",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wr.bbch.50.zeitraum",
@@ -1897,7 +1897,7 @@
             "fundstelle": "Jahresmelder Winterraps, Phase Beginn der Knospenbildung",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1914,7 +1914,7 @@
               "fundstelle": "Steckbrief Rapsglanzkäfer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1935,7 +1935,7 @@
             "fundstelle": "Raps, S. 34",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wr.bbch.60.zeitraum",
@@ -1950,7 +1950,7 @@
             "fundstelle": "Jahresmelder Winterraps, Phase Beginn der Blüte",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1967,7 +1967,7 @@
               "fundstelle": "Steckbrief Weißstängeligkeit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1983,7 +1983,7 @@
               "fundstelle": "Steckbriefe Kohlschotenrüssler und Kohlschotenmücke",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2004,7 +2004,7 @@
             "fundstelle": "Raps, S. 35",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wr.bbch.70.zeitraum",
@@ -2019,7 +2019,7 @@
             "fundstelle": "Jahresmelder Winterraps",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -2035,7 +2035,7 @@
               "fundstelle": "Steckbrief Rapsschwärze",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2056,7 +2056,7 @@
             "fundstelle": "Raps, S. 35",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wr.bbch.80.zeitraum",
@@ -2071,7 +2071,7 @@
             "fundstelle": "Jahresmelder Winterraps, Phase Vollreife",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -2088,7 +2088,7 @@
               "fundstelle": "Steckbrief Rapsschwärze",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2109,7 +2109,7 @@
             "fundstelle": "Raps, S. 36",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wr.bbch.90.zeitraum",
@@ -2124,7 +2124,7 @@
             "fundstelle": "Jahresmelder Winterraps, Phase Ernte",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -2141,7 +2141,7 @@
               "fundstelle": "Steckbriefe Wurzelhals- und Stängelfäule, Grauschimmelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2168,7 +2168,7 @@
             "fundstelle": "Taxon LEPTMA",
             "url": "https://gd.eppo.int/taxon/LEPTMA",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2184,7 +2184,7 @@
             "fundstelle": "Steckbrief Wurzelhals- und Stängelfäule",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2200,7 +2200,7 @@
             "fundstelle": "Steckbrief Wurzelhals- und Stängelfäule",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2217,7 +2217,7 @@
               "fundstelle": "Steckbrief Wurzelhals- und Stängelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2233,7 +2233,7 @@
               "fundstelle": "Erläuterungen Raps (S. 240–242)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2254,7 +2254,7 @@
             "fundstelle": "Taxon SCLESC",
             "url": "https://gd.eppo.int/taxon/SCLESC",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2270,7 +2270,7 @@
             "fundstelle": "Steckbrief Weißstängeligkeit",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2286,7 +2286,7 @@
             "fundstelle": "Steckbrief Weißstängeligkeit",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2303,7 +2303,7 @@
               "fundstelle": "Steckbrief Weißstängeligkeit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2319,7 +2319,7 @@
               "fundstelle": "Steckbrief Weißstängeligkeit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2335,7 +2335,7 @@
               "fundstelle": "Steckbrief Weißstängeligkeit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2351,7 +2351,7 @@
               "fundstelle": "Steckbrief Weißstängeligkeit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2367,7 +2367,7 @@
               "fundstelle": "Steckbrief Weißstängeligkeit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2389,7 +2389,7 @@
             "fundstelle": "Taxon PLADBR",
             "url": "https://gd.eppo.int/taxon/PLADBR",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2405,7 +2405,7 @@
             "fundstelle": "Steckbrief Kohlhernie",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2421,7 +2421,7 @@
             "fundstelle": "Steckbrief Kohlhernie",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2438,7 +2438,7 @@
               "fundstelle": "Steckbrief Kohlhernie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2454,7 +2454,7 @@
               "fundstelle": "Steckbrief Kohlhernie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2470,7 +2470,7 @@
               "fundstelle": "Steckbrief Kohlhernie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2486,7 +2486,7 @@
               "fundstelle": "Steckbrief Kohlhernie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2502,7 +2502,7 @@
               "fundstelle": "Steckbrief Kohlhernie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2518,7 +2518,7 @@
               "fundstelle": "Steckbrief Kohlhernie",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2534,7 +2534,7 @@
               "fundstelle": "Zeile Fruchtfolge",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2555,7 +2555,7 @@
             "fundstelle": "Taxon ALTEBA",
             "url": "https://gd.eppo.int/taxon/ALTEBA",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2571,7 +2571,7 @@
             "fundstelle": "Steckbrief Rapsschwärze",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2587,7 +2587,7 @@
             "fundstelle": "Steckbrief Rapsschwärze",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2604,7 +2604,7 @@
               "fundstelle": "Steckbrief Rapsschwärze",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2620,7 +2620,7 @@
               "fundstelle": "Steckbrief Rapsschwärze",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2642,7 +2642,7 @@
             "fundstelle": "Taxon BOTRCI",
             "url": "https://gd.eppo.int/taxon/BOTRCI",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2658,7 +2658,7 @@
             "fundstelle": "Steckbrief Grauschimmelfäule",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2674,7 +2674,7 @@
             "fundstelle": "Steckbrief Grauschimmelfäule",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2691,7 +2691,7 @@
               "fundstelle": "Steckbrief Grauschimmelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2707,7 +2707,7 @@
               "fundstelle": "Steckbrief Grauschimmelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2723,7 +2723,7 @@
               "fundstelle": "Steckbrief Grauschimmelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2745,7 +2745,7 @@
             "fundstelle": "Taxon PSYICH",
             "url": "https://gd.eppo.int/taxon/PSYICH",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2761,7 +2761,7 @@
             "fundstelle": "Steckbrief Erdflöhe",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2777,7 +2777,7 @@
             "fundstelle": "Steckbrief Erdflöhe",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2794,7 +2794,7 @@
               "fundstelle": "Steckbrief Erdflöhe",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2816,7 +2816,7 @@
             "fundstelle": "Taxon CEUTNA",
             "url": "https://gd.eppo.int/taxon/CEUTNA",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2832,7 +2832,7 @@
             "fundstelle": "Steckbrief Großer Rapsstängelrüssler",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2848,7 +2848,7 @@
             "fundstelle": "Steckbrief Großer Rapsstängelrüssler",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2865,7 +2865,7 @@
               "fundstelle": "Steckbrief Großer Rapsstängelrüssler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2887,7 +2887,7 @@
             "fundstelle": "Taxon CEUTQU",
             "url": "https://gd.eppo.int/taxon/CEUTQU",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2903,7 +2903,7 @@
             "fundstelle": "Steckbrief Gefleckter Kohltriebrüssler",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2919,7 +2919,7 @@
             "fundstelle": "Steckbrief Gefleckter Kohltriebrüssler",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2936,7 +2936,7 @@
               "fundstelle": "Steckbrief Gefleckter Kohltriebrüssler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2958,7 +2958,7 @@
             "fundstelle": "Taxon MELIAE",
             "url": "https://gd.eppo.int/taxon/MELIAE",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2974,7 +2974,7 @@
             "fundstelle": "Steckbrief Rapsglanzkäfer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2990,7 +2990,7 @@
             "fundstelle": "Steckbrief Rapsglanzkäfer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3007,7 +3007,7 @@
               "fundstelle": "Steckbrief Rapsglanzkäfer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3029,7 +3029,7 @@
             "fundstelle": "Taxon CEUTAS",
             "url": "https://gd.eppo.int/taxon/CEUTAS",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3045,7 +3045,7 @@
             "fundstelle": "Steckbrief Kohlschotenrüssler",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3061,7 +3061,7 @@
             "fundstelle": "Steckbrief Kohlschotenrüssler",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3078,7 +3078,7 @@
               "fundstelle": "Steckbrief Kohlschotenrüssler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3100,7 +3100,7 @@
             "fundstelle": "Taxon DASYBR",
             "url": "https://gd.eppo.int/taxon/DASYBR",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3116,7 +3116,7 @@
             "fundstelle": "Steckbrief Kohlschotenmücke",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3132,7 +3132,7 @@
             "fundstelle": "Steckbrief Kohlschotenmücke",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3149,7 +3149,7 @@
               "fundstelle": "Steckbrief Kohlschotenmücke",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3176,7 +3176,7 @@
               "fundstelle": "Phase Ernte",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Beobachtete Termine, eigene Auswertung; regional und je Jahr verschieden."
             },
             {
@@ -3192,7 +3192,7 @@
               "fundstelle": "Erläuterungen Raps, Reifeverzögerung des Strohs (S. 240)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -3213,7 +3213,7 @@
               "fundstelle": "Zeile Ernte",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -3234,7 +3234,7 @@
               "fundstelle": "Seite Winterraps",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterraps/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3256,7 +3256,7 @@
               "fundstelle": "Erläuterungen Raps, Ölgehalt (S. 244)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Im lufttrockenen Korn, dreijähriges Mittel über alle Standorte; vor 20 Jahren oft unter 40 %."
             },
             {
@@ -3272,7 +3272,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Allgemeine Pflanzenbeschreibung; Bezugsbasis nicht angegeben."
             }
           ]
@@ -3295,7 +3295,7 @@
               "fundstelle": "Erläuterungen Raps, Rohproteingehalt (S. 244)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wr.ernte.protein.korn",
@@ -3310,7 +3310,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Angabe in der LfL-Tabelle als Rohprotein in % der TM; Korn mit 91 % TM."
             }
           ]
@@ -3332,7 +3332,7 @@
               "fundstelle": "Erläuterungen Raps, Erucasäuregehalt (S. 243)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "In Deutschland sind derzeit keine erucasäurehaltigen Sorten zugelassen."
             }
           ]
@@ -3354,7 +3354,7 @@
               "fundstelle": "Erläuterungen Raps, Glucosinolatgehalt (S. 243–244)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Bei 9 % Feuchte und 40 % Ölgehalt, Mittel über die Wertprüfungsjahre. Hohe Gehalte im Rapsschrot senken die Futteraufnahme."
             }
           ]
@@ -3376,7 +3376,7 @@
               "fundstelle": "Erläuterungen Raps (S. 244)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }

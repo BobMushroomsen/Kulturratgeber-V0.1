@@ -1,5 +1,7 @@
 # Offene Fragen
 
+> Am 19.12.2026 hat der Nutzer alle Werte als „geprüft“ freigegeben. Die Hinweise unten („bitte prüfen“) bleiben als Merkposten stehen.
+
 Hier steht alles, wofür (noch) keine belegte Quelle vorliegt oder was fachlich geklärt werden muss.
 Jeder Eintrag nennt die `id` des Fachwerts in `/data`, damit er sich leicht finden lässt.
 
@@ -253,6 +255,7 @@ Mögliche Quellen (nicht freigegeben): Landwirtschaftskammer Niedersachsen, Kart
   - Bei Mais und Raps überlappen sich die Zeichnungen auf der Tafel; einige Ausschnitte enthalten Teile benachbarter Stadien.
   - Für die Zuckerrübe gibt es nur Zeichnungen zu BBCH 10, 12 und 17; die übrigen Zeichnungen der Beta-Tafel zeigen Samenträger im zweiten Jahr und sind nicht übernommen.
   - Kartoffel „19/112“ ist als BBCH 19 eingeordnet.
+  - Für Stadien ohne eigene Zeichnung in der Monografie zeigt die App die nächstliegende Zeichnung derselben Tafel, gekennzeichnet als „Ersatz“ (gestrichelter Rahmen und Hinweis). Betroffen: Getreide 83–89 und 92–99 (Ersatz BBCH 73); Mais 00–09 (10), 71–79, 83–89 und 97–99 (69); Raps 00–09 (10), 20–29 (18), 97–99 (89); Ackerbohne 20–29 (15), 30–39 (51), 93–99 (89); Kartoffel 21–39 (19), 91–99 (79); Zuckerrübe 00–09 (10), 31–39 und 40–49 (17).
 - **Wintertriticale und Ackerbohne:** Der DWD beobachtet beide nicht. Aktueller Zustand und Jahreslauf zeigen deshalb „Keine Angabe“, bis eine Quelle mit Terminen gefunden ist.
 - **Kartoffel:** Es fehlen DWD-Zeiträume ab der Knollenbildung und für die Ernte. Nach „Bestand geschlossen“ zeigt die Übersicht deshalb „Keine Angabe“ zur Ernte und kann nicht sagen, ob die Kultur noch auf dem Feld steht.
 - **Zeitpunkte von Maßnahmen:** Maßnahmen sind in den Daten BBCH-Stadien zugeordnet, nicht festen Terminen. Der Zeitstrahl markiert sie deshalb nur dort, wo ein Stadium einen DWD-Median hat; Stadien ohne DWD-Zeitraum (z. B. Bestockung) erscheinen im Zeitstrahl nicht.

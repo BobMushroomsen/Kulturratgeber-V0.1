@@ -25,7 +25,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Die Winterfestigkeit der Wintergerste liegt unter der von Weizen und Roggen. Vor der Vegetationsruhe geht sie in die Bestockung und erreicht dann ihre größte Winterhärte."
             }
           ]
@@ -47,7 +47,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -68,7 +68,7 @@
               "fundstelle": "Abschnitt Vergleich Zweizeiler – Mehrzeiler",
               "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -90,7 +90,7 @@
               "fundstelle": "Steckbriefe Netzfleckenkrankheit, Rhynchosporium, Mehltau und Zwergrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -106,7 +106,7 @@
               "fundstelle": "Steckbrief Halmbruchkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -122,7 +122,7 @@
               "fundstelle": "Steckbrief Typhula-Fäule",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -138,7 +138,7 @@
               "fundstelle": "Steckbrief Schneeschimmel",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -160,7 +160,7 @@
               "fundstelle": "Anlage 4, Tabelle 7",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -195,7 +195,7 @@
               "fundstelle": "Steckbriefe Netzflecken, Rhynchosporium, Mehltau und Zwergrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -211,7 +211,7 @@
               "fundstelle": "Steckbrief Halmbruchkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -233,7 +233,7 @@
               "fundstelle": "Steckbriefe Schneeschimmel und Typhula-Fäule",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -255,7 +255,7 @@
               "fundstelle": "Steckbrief Gelbmosaikviren",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -277,7 +277,7 @@
               "fundstelle": "Steckbriefe Schneeschimmel und Halmbruch",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -293,7 +293,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintergerste/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -320,7 +320,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 94)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.aussaat.saatzeit.dwd",
@@ -335,7 +335,7 @@
               "fundstelle": "Jahresmelder Wintergerste, Phase Bestellung (BBCH 00)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
             },
             {
@@ -351,7 +351,7 @@
               "fundstelle": "Steckbriefe Gerstenkrankheiten",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -373,7 +373,7 @@
               "fundstelle": "Seite Wintergerste",
               "url": "https://www.lfl.bayern.de/ipz/getreide/020389/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -389,7 +389,7 @@
               "fundstelle": "Steckbriefe Schneeschimmel, Typhula, Halmbruch und Verzwergungsviren",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -411,7 +411,7 @@
               "fundstelle": "Steckbriefe Schneeschimmel und Halmbruch",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -433,7 +433,7 @@
               "fundstelle": "Steckbriefe Schneeschimmel und Gerstenflugbrand",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -449,7 +449,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintergerste/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -473,7 +473,7 @@
               "fundstelle": "Abschnitt Sortenwahl",
               "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -495,7 +495,7 @@
               "fundstelle": "Erläuterungen, Gelbmosaikviren (S. 24)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.sorte.viren.bydv",
@@ -510,7 +510,7 @@
               "fundstelle": "Erläuterungen, Gerstengelbverzwergungsvirus (S. 24)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.sorte.viren.by",
@@ -525,7 +525,7 @@
               "fundstelle": "Steckbrief Gelbmosaikviren",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -547,7 +547,7 @@
               "fundstelle": "Abschnitt Landessortenversuche",
               "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -571,7 +571,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-chilis.lager",
@@ -586,7 +586,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-chilis.mehltau",
@@ -601,7 +601,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-chilis.netzflecken",
@@ -616,7 +616,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-chilis.rhynchosporium",
@@ -631,7 +631,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-chilis.ramularia",
@@ -646,7 +646,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-chilis.zwergrost",
@@ -661,7 +661,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-chilis.baymv1",
@@ -676,7 +676,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-chilis.baymv2",
@@ -691,7 +691,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-chilis.bydv",
@@ -706,7 +706,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-chilis.ertrag1",
@@ -721,7 +721,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-chilis.ertrag2",
@@ -736,7 +736,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -756,7 +756,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-delis.lager",
@@ -771,7 +771,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-delis.mehltau",
@@ -786,7 +786,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-delis.netzflecken",
@@ -801,7 +801,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-delis.rhynchosporium",
@@ -816,7 +816,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-delis.ramularia",
@@ -831,7 +831,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-delis.zwergrost",
@@ -846,7 +846,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-delis.baymv1",
@@ -861,7 +861,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-delis.baymv2",
@@ -876,7 +876,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-delis.bydv",
@@ -891,7 +891,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-delis.ertrag1",
@@ -906,7 +906,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.kws-delis.ertrag2",
@@ -921,7 +921,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 26",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -941,7 +941,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.almut.lager",
@@ -956,7 +956,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.almut.mehltau",
@@ -971,7 +971,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.almut.netzflecken",
@@ -986,7 +986,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.almut.rhynchosporium",
@@ -1001,7 +1001,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.almut.ramularia",
@@ -1016,7 +1016,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.almut.zwergrost",
@@ -1031,7 +1031,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.almut.baymv1",
@@ -1046,7 +1046,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.almut.baymv2",
@@ -1061,7 +1061,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.almut.bydv",
@@ -1076,7 +1076,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.almut.ertrag1",
@@ -1091,7 +1091,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.almut.ertrag2",
@@ -1106,7 +1106,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1126,7 +1126,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.bonnovi.lager",
@@ -1141,7 +1141,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.bonnovi.mehltau",
@@ -1156,7 +1156,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.bonnovi.netzflecken",
@@ -1171,7 +1171,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.bonnovi.rhynchosporium",
@@ -1186,7 +1186,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.bonnovi.ramularia",
@@ -1201,7 +1201,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.bonnovi.zwergrost",
@@ -1216,7 +1216,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.bonnovi.baymv1",
@@ -1231,7 +1231,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.bonnovi.baymv2",
@@ -1246,7 +1246,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.bonnovi.bydv",
@@ -1261,7 +1261,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.bonnovi.ertrag1",
@@ -1276,7 +1276,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bsp.bonnovi.ertrag2",
@@ -1291,7 +1291,7 @@
               "fundstelle": "Tabelle Wintergerste, S. 36",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1317,7 +1317,7 @@
               "fundstelle": "Anlage 4, Tabelle 2",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Ausgangswert bei einem Ertragsniveau von 70 dt/ha – keine Düngeempfehlung."
             },
             {
@@ -1333,7 +1333,7 @@
               "fundstelle": "Tabelle 9a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Eigene Zeile der LfL-Basisdaten; die DüV-Tabelle nennt keine Braugerste. Ausgangswert, keine Düngeempfehlung."
             }
           ]
@@ -1357,7 +1357,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft",
+                "status": "geprüft",
                 "hinweis": "Maßstab ist der Durchschnittsertrag der letzten fünf Jahre. Zuschläge über 40 kg N/ha brauchen die Zustimmung der zuständigen Behörde."
               },
               {
@@ -1373,7 +1373,7 @@
                 "fundstelle": "Anlage 4, Tabelle 3",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1394,7 +1394,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 3 und Absatz 4",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "wg.n.nmin.by",
@@ -1409,7 +1409,7 @@
                 "fundstelle": "Tabelle 9a",
                 "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
                 "stand": "2024-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1430,7 +1430,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1451,7 +1451,7 @@
                 "fundstelle": "Anlage 4, Tabelle 6",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           },
@@ -1472,7 +1472,7 @@
                 "fundstelle": "§ 4 Absatz 1 Nr. 5",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft",
+                "status": "geprüft",
                 "hinweis": "Bei Kompost geringere Sätze (4 % bzw. 3 %)."
               }
             ]
@@ -1494,7 +1494,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "wg.n.vorfrucht.raps",
@@ -1509,7 +1509,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               },
               {
                 "id": "wg.n.vorfrucht.getreide",
@@ -1524,7 +1524,7 @@
                 "fundstelle": "Anlage 4, Tabelle 7",
                 "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
                 "stand": "2024-12-11",
-                "status": "ungeprüft"
+                "status": "geprüft"
               }
             ]
           }
@@ -1548,7 +1548,7 @@
               "fundstelle": "§ 6 Absatz 9 Nr. 1",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.naehr.herbst.rot",
@@ -1563,7 +1563,7 @@
               "fundstelle": "§ 13a Absatz 2 Nr. 5",
               "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
               "stand": "2024-12-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.naehr.herbst.by",
@@ -1578,7 +1578,7 @@
               "fundstelle": "Steckbriefe Schneeschimmel, Typhula und Gelbmosaikviren",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1600,7 +1600,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Korn mit 86 % Trockenmasse, 12 % Rohprotein."
             },
             {
@@ -1616,7 +1616,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1637,7 +1637,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.naehr.p.stroh",
@@ -1652,7 +1652,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1673,7 +1673,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.naehr.k.stroh",
@@ -1688,7 +1688,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1709,7 +1709,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.naehr.mg.stroh",
@@ -1724,7 +1724,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1746,7 +1746,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Wintergerste steht in der Gruppe mit Leguminosen zwischen mittlerem und hohem Bedarf; meist reicht der untere Bereich."
             },
             {
@@ -1763,7 +1763,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.naehr.s.schwer",
@@ -1779,7 +1779,7 @@
               "fundstelle": "Tabelle 16 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.naehr.s.regel",
@@ -1794,7 +1794,7 @@
               "fundstelle": "Abschnitt Schwefel (S. 33–34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.naehr.s.pflanze",
@@ -1809,7 +1809,7 @@
               "fundstelle": "Tabelle 15 (S. 34)",
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         }
@@ -1834,7 +1834,7 @@
             "fundstelle": "Getreide, S. 18",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wg.bbch.00.zeitraum",
@@ -1849,7 +1849,7 @@
             "fundstelle": "Jahresmelder Wintergerste, Phase Bestellung",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1866,7 +1866,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 94)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -1886,7 +1886,7 @@
             "fundstelle": "Getreide, S. 18",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wg.bbch.10.zeitraum",
@@ -1901,7 +1901,7 @@
             "fundstelle": "Jahresmelder Wintergerste, Phase Auflaufen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -1918,7 +1918,7 @@
               "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1934,7 +1934,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintergerste/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -1950,7 +1950,7 @@
               "fundstelle": "Steckbrief Fritfliege",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -1971,7 +1971,7 @@
             "fundstelle": "Getreide, S. 19",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wg.bbch.20.zeitraum",
@@ -1986,7 +1986,7 @@
             "fundstelle": "Jahresmelder Wintergerste",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -2002,7 +2002,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bbch.20.fruehjahr",
@@ -2017,7 +2017,7 @@
               "fundstelle": "Steckbriefe Schneeschimmel, Typhula-Fäule und Gelbmosaikviren",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2038,7 +2038,7 @@
             "fundstelle": "Getreide, S. 19",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wg.bbch.30.zeitraum",
@@ -2053,7 +2053,7 @@
             "fundstelle": "Jahresmelder Wintergerste, Phase Schossen",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -2070,7 +2070,7 @@
               "fundstelle": "Steckbriefe Netzflecken, Mehltau, Rhynchosporium und Zwergrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2091,7 +2091,7 @@
             "fundstelle": "Getreide, S. 20",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wg.bbch.40.zeitraum",
@@ -2106,7 +2106,7 @@
             "fundstelle": "Jahresmelder Wintergerste",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -2122,7 +2122,7 @@
               "fundstelle": "Steckbriefe Ramularia und Physiologische Blattflecke",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2143,7 +2143,7 @@
             "fundstelle": "Getreide, S. 20",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wg.bbch.50.zeitraum",
@@ -2158,7 +2158,7 @@
             "fundstelle": "Jahresmelder Wintergerste, Phase Ährenschieben",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -2175,7 +2175,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 95)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             },
             {
               "id": "wg.bbch.50.flugbrand",
@@ -2190,7 +2190,7 @@
               "fundstelle": "Steckbrief Gerstenflugbrand",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2206,7 +2206,7 @@
               "fundstelle": "Steckbrief Getreidehähnchen",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2227,7 +2227,7 @@
             "fundstelle": "Getreide, S. 21",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wg.bbch.60.zeitraum",
@@ -2242,7 +2242,7 @@
             "fundstelle": "Jahresmelder Wintergerste",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -2258,7 +2258,7 @@
               "fundstelle": "Steckbrief Fritfliege",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2279,7 +2279,7 @@
             "fundstelle": "Getreide, S. 21",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wg.bbch.70.zeitraum",
@@ -2294,7 +2294,7 @@
             "fundstelle": "Jahresmelder Wintergerste",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "massnahmen": [
             {
@@ -2310,7 +2310,7 @@
               "fundstelle": "Steckbrief Zwergrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2331,7 +2331,7 @@
             "fundstelle": "Getreide, S. 22",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wg.bbch.80.zeitraum",
@@ -2346,7 +2346,7 @@
             "fundstelle": "Jahresmelder Wintergerste, Phase Gelbreife",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -2363,7 +2363,7 @@
               "fundstelle": "Jahresmelder Wintergerste, Phase Ernte",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -2383,7 +2383,7 @@
             "fundstelle": "Getreide, S. 22",
             "url": "https://www.julius-kuehn.de/media/Veroeffentlichungen/bbch%20epaper%20de/page.pdf",
             "stand": "2018",
-            "status": "ungeprüft"
+            "status": "geprüft"
           },
           "zeitraum": {
             "id": "wg.bbch.90.zeitraum",
@@ -2398,7 +2398,7 @@
             "fundstelle": "Jahresmelder Wintergerste, Phase Ernte",
             "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
             "stand": "2024",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden."
           },
           "massnahmen": [
@@ -2415,7 +2415,7 @@
               "fundstelle": "Steckbriefe Netzflecken, Rhynchosporium und Zwergrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2442,7 +2442,7 @@
             "fundstelle": "Taxon PYRNTE",
             "url": "https://gd.eppo.int/taxon/PYRNTE",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2458,7 +2458,7 @@
             "fundstelle": "Steckbrief Netzfleckenkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2474,7 +2474,7 @@
             "fundstelle": "Steckbrief Netzfleckenkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2491,7 +2491,7 @@
               "fundstelle": "Steckbrief Netzfleckenkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2507,7 +2507,7 @@
               "fundstelle": "Steckbrief Netzfleckenkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2523,7 +2523,7 @@
               "fundstelle": "Steckbrief Netzfleckenkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2539,7 +2539,7 @@
               "fundstelle": "Steckbrief Netzfleckenkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2561,7 +2561,7 @@
             "fundstelle": "Taxon RHYNSE",
             "url": "https://gd.eppo.int/taxon/RHYNSE",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2577,7 +2577,7 @@
             "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2593,7 +2593,7 @@
             "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2610,7 +2610,7 @@
               "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2626,7 +2626,7 @@
               "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2642,7 +2642,7 @@
               "fundstelle": "Steckbrief Rhynchosporium-Blattfleckenkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2664,7 +2664,7 @@
             "fundstelle": "Taxon PUCCHD",
             "url": "https://gd.eppo.int/taxon/PUCCHD",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2680,7 +2680,7 @@
             "fundstelle": "Steckbrief Zwergrost",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2696,7 +2696,7 @@
             "fundstelle": "Steckbrief Zwergrost",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2713,7 +2713,7 @@
               "fundstelle": "Steckbrief Zwergrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2729,7 +2729,7 @@
               "fundstelle": "Steckbrief Zwergrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2745,7 +2745,7 @@
               "fundstelle": "Steckbrief Zwergrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2761,7 +2761,7 @@
               "fundstelle": "Steckbrief Zwergrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2777,7 +2777,7 @@
               "fundstelle": "Steckbrief Zwergrost",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2799,7 +2799,7 @@
             "fundstelle": "Taxon ERYSGH",
             "url": "https://gd.eppo.int/taxon/ERYSGH",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2815,7 +2815,7 @@
             "fundstelle": "Steckbrief Mehltau",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2831,7 +2831,7 @@
             "fundstelle": "Steckbrief Mehltau",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2848,7 +2848,7 @@
               "fundstelle": "Steckbrief Mehltau",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2864,7 +2864,7 @@
               "fundstelle": "Steckbrief Mehltau",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2880,7 +2880,7 @@
               "fundstelle": "Steckbrief Mehltau",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2896,7 +2896,7 @@
               "fundstelle": "Steckbrief Mehltau",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -2918,7 +2918,7 @@
             "fundstelle": "Taxon RAMUCC",
             "url": "https://gd.eppo.int/taxon/RAMUCC",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -2934,7 +2934,7 @@
             "fundstelle": "Steckbrief Ramularia-Sprenkelkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -2950,7 +2950,7 @@
             "fundstelle": "Steckbrief Ramularia-Sprenkelkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -2967,7 +2967,7 @@
               "fundstelle": "Steckbrief Ramularia-Sprenkelkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2983,7 +2983,7 @@
               "fundstelle": "Einleitung",
               "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -2999,7 +2999,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/wintergerste/",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3021,7 +3021,7 @@
             "fundstelle": "Taxon BAYMV0",
             "url": "https://gd.eppo.int/taxon/BAYMV0",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3037,7 +3037,7 @@
             "fundstelle": "Steckbrief Gelbmosaikviren",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3053,7 +3053,7 @@
             "fundstelle": "Steckbrief Gelbmosaikviren",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3070,7 +3070,7 @@
               "fundstelle": "Steckbrief Gelbmosaikviren",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3086,7 +3086,7 @@
               "fundstelle": "Steckbrief Gelbmosaikviren",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3102,7 +3102,7 @@
               "fundstelle": "Steckbrief Gelbmosaikviren",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3124,7 +3124,7 @@
             "fundstelle": "Taxon TYPHIN",
             "url": "https://gd.eppo.int/taxon/TYPHIN",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3140,7 +3140,7 @@
             "fundstelle": "Steckbrief Typhula-Fäule",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3156,7 +3156,7 @@
             "fundstelle": "Steckbrief Typhula-Fäule",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3173,7 +3173,7 @@
               "fundstelle": "Steckbrief Typhula-Fäule",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3189,7 +3189,7 @@
               "fundstelle": "Steckbrief Typhula-Fäule",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3205,7 +3205,7 @@
               "fundstelle": "Steckbrief Typhula-Fäule",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3221,7 +3221,7 @@
               "fundstelle": "Steckbrief Typhula-Fäule",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3243,7 +3243,7 @@
             "fundstelle": "Taxon PSDCHE",
             "url": "https://gd.eppo.int/taxon/PSDCHE",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3259,7 +3259,7 @@
             "fundstelle": "Steckbrief Halmbruchkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3275,7 +3275,7 @@
             "fundstelle": "Steckbrief Halmbruchkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3292,7 +3292,7 @@
               "fundstelle": "Steckbrief Halmbruchkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3308,7 +3308,7 @@
               "fundstelle": "Steckbrief Halmbruchkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3324,7 +3324,7 @@
               "fundstelle": "Steckbrief Halmbruchkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3346,7 +3346,7 @@
             "fundstelle": "Taxon USTINH",
             "url": "https://gd.eppo.int/taxon/USTINH",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3362,7 +3362,7 @@
             "fundstelle": "Steckbrief Gerstenflugbrand",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3378,7 +3378,7 @@
             "fundstelle": "Steckbrief Gerstenflugbrand",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3395,7 +3395,7 @@
               "fundstelle": "Steckbrief Gerstenflugbrand",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3411,7 +3411,7 @@
               "fundstelle": "Steckbrief Gerstenflugbrand",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3433,7 +3433,7 @@
             "fundstelle": "Taxon BYDV00",
             "url": "https://gd.eppo.int/taxon/BYDV00",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3449,7 +3449,7 @@
             "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3465,7 +3465,7 @@
             "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3482,7 +3482,7 @@
               "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3498,7 +3498,7 @@
               "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3514,7 +3514,7 @@
               "fundstelle": "Steckbrief Gelb- und Weizenverzwergungsviren",
               "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3530,7 +3530,7 @@
               "fundstelle": "Erläuterungen, Gerstengelbverzwergungsvirus (S. 24)",
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -3551,7 +3551,7 @@
             "fundstelle": "Taxon OSCIFR",
             "url": "https://gd.eppo.int/taxon/OSCIFR",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3567,7 +3567,7 @@
             "fundstelle": "Steckbrief Fritfliege",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3583,7 +3583,7 @@
             "fundstelle": "Steckbrief Fritfliege",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3600,7 +3600,7 @@
               "fundstelle": "Steckbrief Fritfliege",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3616,7 +3616,7 @@
               "fundstelle": "Steckbrief Fritfliege",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3638,7 +3638,7 @@
             "fundstelle": "Taxon LEMAME",
             "url": "https://gd.eppo.int/taxon/LEMAME",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "erkennung": {
@@ -3654,7 +3654,7 @@
             "fundstelle": "Steckbrief Getreidehähnchen",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "zeitraum": {
@@ -3670,7 +3670,7 @@
             "fundstelle": "Steckbrief Getreidehähnchen",
             "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
             "stand": "2026-12",
-            "status": "ungeprüft",
+            "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
           "vorbeugung": [
@@ -3687,7 +3687,7 @@
               "fundstelle": "Steckbrief Getreidehähnchen",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3714,7 +3714,7 @@
               "fundstelle": "Jahresmelder Wintergerste, Phase Ernte",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Beobachtete Termine, eigene Auswertung."
             }
           ]
@@ -3736,7 +3736,7 @@
               "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -3757,7 +3757,7 @@
               "fundstelle": "Abschnitt Ertrag und Qualität",
               "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "„Knapp 68 kg“ – beobachtetes Praxismittel, kein Mindestwert des Handels. Eine Notenstufe der Sortenbeschreibung entspricht knapp 2 kg/hl. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3773,7 +3773,7 @@
               "fundstelle": "Abschnitt Vergleich Zweizeiler – Mehrzeiler",
               "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3795,7 +3795,7 @@
               "fundstelle": "Abschnitt Ertrag und Qualität",
               "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             },
             {
@@ -3811,7 +3811,7 @@
               "fundstelle": "Abschnitt Ertrag und Qualität",
               "url": "https://www.lfl.bayern.de/ipz/getreide/112657/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
@@ -3833,7 +3833,7 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
-              "status": "ungeprüft"
+              "status": "geprüft"
             }
           ]
         },
@@ -3854,7 +3854,7 @@
               "fundstelle": "Seite Wintergerste",
               "url": "https://www.lfl.bayern.de/ipz/getreide/020389/index.php",
               "stand": "2026-12",
-              "status": "ungeprüft",
+              "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]

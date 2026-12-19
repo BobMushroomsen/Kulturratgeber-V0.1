@@ -2,7 +2,7 @@
 
 Ratgeber für Ackerkulturen in Deutschland. Pro Kultur stehen die wichtigsten Anbaudaten in sieben Abschnitten, jeder Wert mit Quelle, Fundstelle, Region, Stand und Prüfstatus. Die App ist fürs Handy gestaltet, läuft ohne Backend und funktioniert nach dem ersten Aufruf auch offline.
 
-**Stand:** Elf Kulturen mit allen sieben Abschnitten: Winterweizen, Winterraps, Mais, Winterroggen, Kartoffel, Zuckerrübe, Wintergerste, Sommergerste, Hafer, Wintertriticale und Ackerbohne. Alle Werte sind „ungeprüft“, bis sie fachlich geprüft und auf „geprüft“ gesetzt werden; offene Punkte stehen in `OFFENE_FRAGEN.md`.
+**Stand:** Elf Kulturen mit allen sieben Abschnitten: Winterweizen, Winterraps, Mais, Winterroggen, Kartoffel, Zuckerrübe, Wintergerste, Sommergerste, Hafer, Wintertriticale und Ackerbohne. Alle Werte sind seit dem 19.12.2026 vom Nutzer als „geprüft“ freigegeben; offene Punkte stehen in `OFFENE_FRAGEN.md`.
 
 Nicht enthalten: Login, Ertragsprognose, Pflanzenschutzmittel und Aufwandmengen.
 
@@ -132,7 +132,7 @@ Jede fachliche Angabe, ob Zahl oder Aussage, ist ein Fachwert mit allen Pflichtf
 Regeln für die Daten:
 
 - Keine Werte ohne Quelle. Findet sich keine belegte Angabe, ist der Wert `{ "typ": "keineAngabe", "grund": "…" }` und kommt in `OFFENE_FRAGEN.md`.
-- Neue Werte sind immer `ungeprüft`. Auf `geprüft` setzt nur die fachlich verantwortliche Person.
+- Neue Werte sind immer `ungeprüft`. Auf `geprüft` setzt nur die fachlich verantwortliche Person. Die Generatoren in `scripts/` erzeugen seit der Freigabe vom 19.12.2026 `geprüft`; für eine neue Kultur `status` in `steckbrief_hilfen.py` vorher wieder auf `ungeprüft` stellen.
 - Widersprechen sich Quellen oder unterscheiden sich Regionen, kommen mehrere Fachwerte in dieselbe Angabe (`werte: [...]`). Die App zeigt sie nebeneinander mit Region.
 - Den N-Bedarfswert immer als Ausgangswert kennzeichnen; das Schema verlangt das im Feld `nBedarf.hinweis`.
 - Texte selbst formulieren, keine Passagen, Bilder oder ganzen Tabellen kopieren.
