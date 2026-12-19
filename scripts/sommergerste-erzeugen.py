@@ -331,6 +331,10 @@ ernte = {
   ],
 }
 
+# Vor- und Folgefrucht: Verweise auf Fachwert-IDs (auch aus anderen Kulturen), angezeigt in Übersicht und Abschnitt 1.
+standort["vorfrucht"] = ['sg.standort.fruchtfolge.sh.hafer', 'sg.standort.fruchtfolge.sh.brau', 'sg.standort.fruchtfolge.by.nachbar']
+standort["folgefrucht"] = ['ww.standort.vorfrucht.sh', 'wro.standort.fruchtfolge.sh', 'sg.standort.vorfruchtwert.duev']
+
 kultur = {"id": "sommergerste", "name": "Sommergerste", "lateinisch": "Hordeum vulgare", "reihenfolge": 8,
           "bearbeitung": "in Arbeit",
           "abschnitte": {"standortFruchtfolge": standort, "bodenbearbeitung": boden, "aussaat": aussaat,

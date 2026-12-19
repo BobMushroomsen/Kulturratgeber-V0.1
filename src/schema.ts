@@ -106,8 +106,14 @@ export const Schadursache = z.object({
   vorbeugung: z.array(Fachwert).min(1),
 });
 
+/** Verweise auf Fachwert-IDs, auch aus anderen Kulturen (z. B. „Weizen nach Raps“ als Folgefrucht von Raps). */
+const FachwertVerweise = z.array(z.string().regex(/^[a-z0-9.-]+$/)).min(1);
+
 export const Abschnitte = z.object({
-  standortFruchtfolge: Textabschnitt,
+  standortFruchtfolge: Textabschnitt.extend({
+    vorfrucht: FachwertVerweise.optional(),
+    folgefrucht: FachwertVerweise.optional(),
+  }),
   bodenbearbeitung: Textabschnitt,
   aussaat: Textabschnitt.extend({
     sortenkriterien: z.array(Angabe),

@@ -209,6 +209,16 @@
             }
           ]
         }
+      ],
+      "vorfrucht": [
+        "wr.standort.fruchtfolge.sh",
+        "wr.standort.fruchtfolge.by"
+      ],
+      "folgefrucht": [
+        "wr.standort.vorfruchtwert.de",
+        "ww.standort.vorfrucht.sh",
+        "wro.standort.fruchtfolge.sh",
+        "wr.standort.vorfruchtwert.duev"
       ]
     },
     "bodenbearbeitung": {
@@ -1653,7 +1663,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Bestellung",
             "wert": {
               "typ": "text",
-              "text": "Bestellung (BBCH 00): Median 26.08.; mittlere Hälfte der Meldungen 22.08.–31.08.."
+              "text": "Bestellung (BBCH 00): Median 26.08.; mittlere Hälfte der Meldungen 22.08.–31.08."
             },
             "einheit": null,
             "region": "DE",
@@ -1706,7 +1716,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Auflaufen",
             "wert": {
               "typ": "text",
-              "text": "Auflaufen (BBCH 10): Median 07.09.; mittlere Hälfte der Meldungen 02.09.–13.09.."
+              "text": "Auflaufen (BBCH 10): Median 07.09.; mittlere Hälfte der Meldungen 02.09.–13.09."
             },
             "einheit": null,
             "region": "DE",
@@ -1826,7 +1836,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn des Längenwachstums",
             "wert": {
               "typ": "text",
-              "text": "Beginn des Längenwachstums (BBCH 31): Median 25.03.; mittlere Hälfte der Meldungen 16.03.–02.04.."
+              "text": "Beginn des Längenwachstums (BBCH 31): Median 25.03.; mittlere Hälfte der Meldungen 16.03.–02.04."
             },
             "einheit": null,
             "region": "DE",
@@ -1879,7 +1889,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn der Knospenbildung",
             "wert": {
               "typ": "text",
-              "text": "Beginn der Knospenbildung (BBCH 50): Median 03.04.; mittlere Hälfte der Meldungen 26.03.–10.04.."
+              "text": "Beginn der Knospenbildung (BBCH 50): Median 03.04.; mittlere Hälfte der Meldungen 26.03.–10.04."
             },
             "einheit": null,
             "region": "DE",
@@ -1932,7 +1942,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn der Blüte",
             "wert": {
               "typ": "text",
-              "text": "Beginn der Blüte (BBCH 61): Median 20.04.; mittlere Hälfte der Meldungen 14.04.–26.04.."
+              "text": "Beginn der Blüte (BBCH 61): Median 20.04.; mittlere Hälfte der Meldungen 14.04.–26.04."
             },
             "einheit": null,
             "region": "DE",
@@ -2053,7 +2063,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Vollreife",
             "wert": {
               "typ": "text",
-              "text": "Vollreife (BBCH 87): Median 10.07.; mittlere Hälfte der Meldungen 03.07.–17.07.."
+              "text": "Vollreife (BBCH 87): Median 10.07.; mittlere Hälfte der Meldungen 03.07.–17.07."
             },
             "einheit": null,
             "region": "DE",
@@ -2106,7 +2116,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Ernte",
             "wert": {
               "typ": "text",
-              "text": "Ernte: Median 23.07.; mittlere Hälfte der Meldungen 17.07.–29.07.."
+              "text": "Ernte: Median 23.07.; mittlere Hälfte der Meldungen 17.07.–29.07."
             },
             "einheit": null,
             "region": "DE",

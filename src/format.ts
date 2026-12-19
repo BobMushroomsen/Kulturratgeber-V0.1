@@ -3,12 +3,18 @@ import type { RegionFilter } from './zustand';
 
 const zahlFormat = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 2 });
 
+/** Zahl im deutschen Format, mit echtem Minuszeichen. */
+const zahl = (n: number) => zahlFormat.format(n).replace('-', '−');
+
 export function formatiereWert(w: Wert): string {
   switch (w.typ) {
     case 'zahl':
-      return zahlFormat.format(w.zahl);
+      return zahl(w.zahl);
     case 'spanne':
-      return `${zahlFormat.format(w.von)}–${zahlFormat.format(w.bis)}`;
+      // Mit negativen Zahlen „−4 bis −2“ statt „−4–−2“, das ist eindeutig lesbar.
+      return w.von < 0 || w.bis < 0
+        ? `${zahl(w.von)} bis ${zahl(w.bis)}`
+        : `${zahl(w.von)}–${zahl(w.bis)}`;
     case 'text':
       return w.text;
     case 'keineAngabe':

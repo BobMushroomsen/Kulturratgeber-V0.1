@@ -140,6 +140,14 @@
             }
           ]
         }
+      ],
+      "vorfrucht": [
+        "wt.standort.fruchtfolge.halmbruch",
+        "wt.standort.fruchtfolge.fusarium",
+        "wt.standort.fruchtfolge.schneeschimmel"
+      ],
+      "folgefrucht": [
+        "wg.standort.fruchtfolge.halmbruch"
       ]
     },
     "bodenbearbeitung": {

@@ -4,6 +4,7 @@ import { Runter, Zurueck } from '../symbole';
 import { AbschnittInhalt } from '../components/Abschnitt';
 import { ThemaSchalter } from '../components/ThemaSchalter';
 import { RegionWahl } from '../components/RegionWahl';
+import { AktuellerZustand, Kurzuebersicht, Zeitstrahl } from './Uebersicht';
 import type { RegionFilter, Thema } from '../zustand';
 
 interface Props {
@@ -16,9 +17,11 @@ interface Props {
 }
 
 export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, umschalten }: Props) {
-  const index = Math.max(0, ABSCHNITTE.findIndex((a) => a.slug === abschnittSlug));
-  const abschnitt = ABSCHNITTE[index];
-  const vorher = ABSCHNITTE[index - 1];
+  // Ohne Abschnitt (oder unbekannter Abschnitt) zeigt die Seite die Übersicht mit aktuellem Zustand (Schritt 00).
+  const index = ABSCHNITTE.findIndex((a) => a.slug === abschnittSlug);
+  const uebersicht = index < 0;
+  const abschnitt = uebersicht ? null : ABSCHNITTE[index];
+  const vorher = index > 0 ? ABSCHNITTE[index - 1] : null;
   const nachher = ABSCHNITTE[index + 1];
   const nr = (i: number) => String(i + 1).padStart(2, '0');
   const alle = sammleFachwerte(kultur.abschnitte);
@@ -48,6 +51,9 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
           </span>
         </div>
         <nav aria-label="Fortschritt durch die Abschnitte" className="fortschritt">
+          <a href={link.kultur(kultur.id)} aria-label="00 Übersicht und aktueller Zustand" aria-current={uebersicht ? 'step' : undefined} className={uebersicht ? undefined : 'erledigt'}>
+            <span />
+          </a>
           {ABSCHNITTE.map((a, i) => (
             <a
               key={a.slug}
@@ -61,13 +67,14 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
           ))}
         </nav>
         <label className="abschnittwahl">
-          <span className="marke">Abschnitt {nr(index)} / 07</span>
+          <span className="marke">{uebersicht ? 'Übersicht' : `Abschnitt ${nr(index)} / 07`}</span>
           <select
-            value={abschnitt.slug}
+            value={abschnitt?.slug ?? ''}
             onChange={(e) => {
-              window.location.hash = link.kultur(kultur.id, e.target.value);
+              window.location.hash = link.kultur(kultur.id, e.target.value || undefined);
             }}
           >
+            <option value="">00 Übersicht und aktueller Zustand</option>
             {ABSCHNITTE.map((a, i) => (
               <option key={a.slug} value={a.slug}>
                 {nr(i)} {a.titel}
@@ -80,8 +87,19 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
       </header>
 
       <main className="inhalt" id="abschnitt">
-        <h2 style={{ fontSize: 22, fontWeight: 500 }}>{abschnitt.titel}</h2>
-        <AbschnittInhalt kultur={kultur} abschnitt={abschnitt.key} region={region} />
+        {abschnitt ? (
+          <>
+            <h2 style={{ fontSize: 22, fontWeight: 500 }}>{abschnitt.titel}</h2>
+            <AbschnittInhalt kultur={kultur} abschnitt={abschnitt.key} region={region} />
+          </>
+        ) : (
+          <>
+            <h2 style={{ fontSize: 22, fontWeight: 500 }}>Übersicht</h2>
+            <AktuellerZustand kultur={kultur} region={region} />
+            <Zeitstrahl kultur={kultur} region={region} />
+            <Kurzuebersicht kultur={kultur} region={region} />
+          </>
+        )}
       </main>
 
       <nav className="blaettern" aria-label="Abschnitt wechseln">
@@ -89,6 +107,11 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
           <a className="zurueck-knopf" href={link.kultur(kultur.id, vorher.slug)}>
             <span className="klein">← ZURÜCK</span>
             <span>{nr(index - 1)} {vorher.kurz}</span>
+          </a>
+        ) : !uebersicht ? (
+          <a className="zurueck-knopf" href={link.kultur(kultur.id)}>
+            <span className="klein">← ZURÜCK</span>
+            <span>00 Übersicht</span>
           </a>
         ) : (
           <a className="zurueck-knopf" href={link.start()}>

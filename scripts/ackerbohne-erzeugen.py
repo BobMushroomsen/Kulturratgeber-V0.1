@@ -291,6 +291,10 @@ ernte = {
   ],
 }
 
+# Vor- und Folgefrucht: Verweise auf Fachwert-IDs (auch aus anderen Kulturen), angezeigt in Übersicht und Abschnitt 1.
+standort["vorfrucht"] = ['ab.standort.fruchtfolge.vorfrucht', 'ab.standort.fruchtfolge.pause', 'ab.standort.fruchtfolge.grund']
+standort["folgefrucht"] = ['ab.standort.vorfruchtwert.sh', 'ab.standort.vorfruchtwert.raps', 'wro.standort.fruchtfolge.sh', 'ab.standort.vorfruchtwert.duev']
+
 kultur = {"id": "ackerbohne", "name": "Ackerbohne", "lateinisch": "Vicia faba", "reihenfolge": 11,
           "bearbeitung": "in Arbeit",
           "abschnitte": {"standortFruchtfolge": standort, "bodenbearbeitung": boden, "aussaat": aussaat,

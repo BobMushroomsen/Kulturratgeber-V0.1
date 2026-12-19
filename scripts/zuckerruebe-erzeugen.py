@@ -344,6 +344,10 @@ ernte = {
   ],
 }
 
+# Vor- und Folgefrucht: Verweise auf Fachwert-IDs (auch aus anderen Kulturen), angezeigt in Übersicht und Abschnitt 1.
+standort["vorfrucht"] = ['zr.standort.fruchtfolge.rhizoctonia', 'zr.standort.fruchtfolge.moosknopf', 'zr.standort.fruchtfolge.nematoden']
+standort["folgefrucht"] = ['ww.standort.vorfrucht.sh', 'zr.standort.vorfruchtwert.ohne', 'zr.standort.vorfruchtwert.mit']
+
 kultur = {"id": "zuckerruebe", "name": "Zuckerrübe", "lateinisch": "Beta vulgaris var. altissima", "reihenfolge": 6,
           "bearbeitung": "in Arbeit",
           "abschnitte": {"standortFruchtfolge": standort, "bodenbearbeitung": boden, "aussaat": aussaat,

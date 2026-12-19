@@ -245,3 +245,11 @@ Mögliche Quellen (nicht freigegeben): Landwirtschaftskammer Niedersachsen, Kart
 - Die Beispielsorten stammen aus der Beschreibenden Sortenliste (S. 268); fehlende Noten sind weggelassen. Die LfL-Sortenempfehlung 2027 ist als Quelle eingetragen.
 - PlantwisePlus (CABI) antwortet mit 403 und konnte für Schadbilder nicht genutzt werden.
 - Der DWD beobachtet die Ackerbohne nicht; Saat- (ab Ende Februar) und Erntezeitraum (August bis Anfang September) stammen aus den LKSH-Quellen.
+
+## Übersicht „Aktueller Zustand“ (seit 19.12.2026)
+
+- **BBCH-Abbildungen:** In der Übersicht steht ein Platzhalter. Offen sind die Bilder selbst (Upload durch den Nutzer) und die Frage, ob die Nutzungsbedingungen der BBCH-Monografie eine Wiedergabe in der App erlauben.
+- **Wintertriticale und Ackerbohne:** Der DWD beobachtet beide nicht. Aktueller Zustand und Jahreslauf zeigen deshalb „Keine Angabe“, bis eine Quelle mit Terminen gefunden ist.
+- **Kartoffel:** Es fehlen DWD-Zeiträume ab der Knollenbildung und für die Ernte. Nach „Bestand geschlossen“ zeigt die Übersicht deshalb „Keine Angabe“ zur Ernte und kann nicht sagen, ob die Kultur noch auf dem Feld steht.
+- **Zeitpunkte von Maßnahmen:** Maßnahmen sind in den Daten BBCH-Stadien zugeordnet, nicht festen Terminen. Der Zeitstrahl markiert sie deshalb nur dort, wo ein Stadium einen DWD-Median hat; Stadien ohne DWD-Zeitraum (z. B. Bestockung) erscheinen im Zeitstrahl nicht.
+- **Vor- und Folgefrucht:** Die Angaben verweisen auf vorhandene, belegte Aussagen, teils aus anderen Steckbriefen (z. B. „gute Vorfrüchte für Weizen“ als Folgefrucht-Angabe bei Raps, Rüben, Kartoffeln und Hafer). Für Wintergerste und Wintertriticale fehlt eine ausdrückliche Empfehlung, welche Kultur danach gut passt; dort stehen nur Hinweise wie das Halmbruchrisiko und der N-Abschlag.

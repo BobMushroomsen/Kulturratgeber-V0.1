@@ -36,13 +36,22 @@ data/                 Inhalte – eine JSON-Datei pro Kultur, dazu quellen.json
   mais.json           (in Vorbereitung)
 src/schema.ts         Zod-Schema für alle Datendateien
 src/daten.ts          lädt und prüft alle Dateien aus data/ automatisch
-src/seiten/           Startseite, Kulturseite, Quellen, Info
+src/seiten/           Startseite, Kulturseite, Übersicht (aktueller Zustand, Jahreslauf, Kurzübersicht), Quellen, Info
+src/jahreslauf.ts     liest die DWD-Zeiträume der BBCH-Stadien und leitet Zustand und Zeitstrahl ab
 src/components/       Anzeige von Werten, Angaben, Abschnitten
 tests/                Vitest-Tests
 scripts/              375-px-Prüfung, Prüflisten-Erzeugung, Generatoren der Kulturdateien
 OFFENE_FRAGEN.md      Werte ohne belegte Quelle und offene Punkte
 PRUEFLISTE.md         erzeugte Liste aller Werte zum Abhaken
 ```
+
+## Übersicht je Kultur
+
+Nach der Auswahl einer Kultur erscheint zuerst die Übersicht (Schritt 00), danach die sieben Abschnitte:
+
+- **Aktueller Zustand:** übliches BBCH-Stadium zum heutigen Datum, Beschreibung des Stadiums, Maßnahmen jetzt und danach, Zeit bis zur Ernte. Grundlage sind nur die DWD-Mediane (`Phase (BBCH 00): Median TT.MM.; mittlere Hälfte der Meldungen TT.MM.–TT.MM.`). Liegt das Datum zwischen Ernte und Aussaat, zeigt die Seite BBCH 00 und die Aussaat als nächsten Schritt. Ohne DWD-Zeiträume steht dort „Keine Angabe“.
+- **Jahreslauf:** 12 Monate mit je zwei Kacheln (1.–15. und 16.–Monatsende); Aussaat, Feldzeit, Ernte, beobachtete Schritte mit Maßnahmen und heute sind markiert.
+- **Auf einen Blick:** Vorfrucht, Folgefrucht, Saatzeit, Saatstärke, Saattiefe, N-Bedarfswert, Krankheiten und Schädlinge als Stichpunkte, jeweils mit Region, Herausgeber und Prüfstatus.
 
 ## Eine Kultur hinzufügen
 
@@ -59,6 +68,8 @@ Es ist kein Code nötig. Jede JSON-Datei in `data/` (außer `quellen.json`) wird
 
 2. **Inhalte ergänzen:** `bearbeitung` auf `"in Arbeit"` setzen und ein Objekt `abschnitte` mit allen sieben Abschnitten anlegen. Am einfachsten `data/winterweizen.json` kopieren und die Werte ersetzen. Die sieben Abschnitte heißen:
    `standortFruchtfolge`, `bodenbearbeitung`, `aussaat`, `naehrstoffe`, `bbch`, `krankheitenSchaedlinge`, `ernteQualitaet`.
+
+   Im Abschnitt `standortFruchtfolge` verweisen zwei Listen `vorfrucht` und `folgefrucht` auf Fachwert-IDs, auch aus anderen Kulturen (z. B. `"ww.standort.vorfrucht.sh"` als Folgefrucht-Angabe beim Raps). Sie erscheinen in der Übersicht und oben in Abschnitt 1; ein Test meldet Verweise ohne Ziel.
 
 3. **Neue Quellen** in `data/quellen.json` eintragen und in den Werten über ihre `id` verweisen.
 

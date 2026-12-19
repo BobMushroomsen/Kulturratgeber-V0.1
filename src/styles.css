@@ -620,7 +620,7 @@ a.kachel:focus-visible {
 /* ---------- Abschnittsnavigation ---------- */
 .fortschritt {
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-columns: repeat(8, minmax(0, 1fr));
   gap: 4px;
 }
 
@@ -876,4 +876,150 @@ a.kachel:focus-visible {
   .blaettern a:active {
     transform: scale(0.98);
   }
+}
+
+/* ---------- Übersicht: aktueller Zustand, Jahreslauf, Kurzübersicht ---------- */
+.zustand-kopf {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.zustand-bbch {
+  flex: none;
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: var(--akzent);
+  color: var(--auf-akzent);
+  white-space: nowrap;
+}
+.ueberblick-zeile h4 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.punkte {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.punkte > li {
+  position: relative;
+  padding-left: 14px;
+  overflow-wrap: anywhere;
+}
+.punkte > li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.6em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--akzent);
+}
+.punkt {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.punkt-meta {
+  font-size: 11px;
+  color: var(--gedaempft);
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+.legende {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 12px;
+  color: var(--gedaempft);
+}
+.legende li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.legende .feld-kachel {
+  width: 14px;
+  height: 14px;
+}
+.zeitstrahl {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.zeitstrahl-monat {
+  display: grid;
+  grid-template-columns: 34px 58px 1fr;
+  gap: 8px;
+  align-items: center;
+  min-height: 26px;
+}
+.zeitstrahl-name {
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: 12px;
+  color: var(--gedaempft);
+  text-transform: uppercase;
+}
+.zeitstrahl-kacheln {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+.zeitstrahl-text {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.feld-kachel {
+  position: relative;
+  display: inline-block;
+  height: 22px;
+  border-radius: 6px;
+  border: 1px solid var(--linie);
+  background: transparent;
+}
+.feld-kachel--feld {
+  background: color-mix(in srgb, var(--akzent) 22%, transparent);
+  border-color: color-mix(in srgb, var(--akzent) 45%, transparent);
+}
+.feld-kachel--aussaat {
+  background: var(--akzent);
+  border-color: var(--akzent);
+}
+.feld-kachel--ernte {
+  background: var(--ikon-2);
+  border-color: var(--ikon-2);
+}
+.feld-kachel--heute {
+  outline: 2px solid var(--text);
+  outline-offset: 1px;
+}
+.punkt-marke {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--text);
+  border: 1px solid var(--grund);
+}
+.feld-kachel .punkt-marke {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }

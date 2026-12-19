@@ -39,8 +39,9 @@ class Kultur:
                        f"Taxon {code}", region="INT", url=f"https://gd.eppo.int/taxon/{code}")
 
     def dwd(self, quelle, kultur, id, phase, bbch, med, q1, q3):
-        text = (f"{phase} (BBCH {bbch}): Median {med}; mittlere Hälfte der Meldungen {q1}–{q3}." if bbch
-                else f"{phase}: Median {med}; mittlere Hälfte der Meldungen {q1}–{q3}.")
+        ende = "" if str(q3).endswith(".") else "."
+        text = (f"{phase} (BBCH {bbch}): Median {med}; mittlere Hälfte der Meldungen {q1}–{q3}{ende}" if bbch
+                else f"{phase}: Median {med}; mittlere Hälfte der Meldungen {q1}–{q3}{ende}")
         return self.fw(f"bbch.{id}.zeitraum", f"Beobachteter Zeitraum: {phase}", T(text), quelle,
                        f"Jahresmelder {kultur}, Phase {phase}",
                        hinweis="Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden.")

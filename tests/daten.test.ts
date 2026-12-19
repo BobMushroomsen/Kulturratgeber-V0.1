@@ -124,6 +124,12 @@ describe.each(KULTUREN_V1)('%s', (id, name) => {
     expect(e.some((x) => x.art === 'Schädling')).toBe(true);
   });
 
+  it('nennt Vorfrucht und Folgefrucht', () => {
+    const s = daten().abschnitte.standortFruchtfolge;
+    expect(s.vorfrucht?.length ?? 0).toBeGreaterThan(0);
+    expect(s.folgefrucht?.length ?? 0).toBeGreaterThan(0);
+  });
+
   it('hat 3 bis 5 Beispielsorten', () => {
     const n = daten().abschnitte.aussaat.beispielsorten.length;
     expect(n).toBeGreaterThanOrEqual(3);

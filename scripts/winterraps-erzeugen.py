@@ -395,6 +395,10 @@ ernte = {
   ],
 }
 
+# Vor- und Folgefrucht: Verweise auf Fachwert-IDs (auch aus anderen Kulturen), angezeigt in Übersicht und Abschnitt 1.
+standort["vorfrucht"] = ['wr.standort.fruchtfolge.sh', 'wr.standort.fruchtfolge.by']
+standort["folgefrucht"] = ['wr.standort.vorfruchtwert.de', 'ww.standort.vorfrucht.sh', 'wro.standort.fruchtfolge.sh', 'wr.standort.vorfruchtwert.duev']
+
 kultur = {"id": "winterraps", "name": "Winterraps", "lateinisch": "Brassica napus", "reihenfolge": 2,
           "bearbeitung": "in Arbeit",
           "abschnitte": {"standortFruchtfolge": standort, "bodenbearbeitung": boden, "aussaat": aussaat,

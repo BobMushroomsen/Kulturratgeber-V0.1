@@ -246,6 +246,16 @@
             }
           ]
         }
+      ],
+      "vorfrucht": [
+        "ww.standort.vorfrucht.sh",
+        "wr.standort.vorfruchtwert.de",
+        "ma.standort.vorfruchtwert.fusarium"
+      ],
+      "folgefrucht": [
+        "zr.standort.fruchtfolge.rhizoctonia",
+        "wro.standort.fruchtfolge.sh",
+        "wg.standort.fruchtfolge.halmbruch"
       ]
     },
     "bodenbearbeitung": {
@@ -1568,7 +1578,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Bestellung",
             "wert": {
               "typ": "text",
-              "text": "Bestellung (BBCH 00): Median 08.10.; mittlere Hälfte der Meldungen 30.09.–15.10.."
+              "text": "Bestellung (BBCH 00): Median 08.10.; mittlere Hälfte der Meldungen 30.09.–15.10."
             },
             "einheit": null,
             "region": "DE",
@@ -1620,7 +1630,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Auflaufen",
             "wert": {
               "typ": "text",
-              "text": "Auflaufen (BBCH 10): Median 21.10.; mittlere Hälfte der Meldungen 12.10.–29.10.."
+              "text": "Auflaufen (BBCH 10): Median 21.10.; mittlere Hälfte der Meldungen 12.10.–29.10."
             },
             "einheit": null,
             "region": "DE",
@@ -1740,7 +1750,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn des Schossens",
             "wert": {
               "typ": "text",
-              "text": "Beginn des Schossens (BBCH 31): Median 20.04.; mittlere Hälfte der Meldungen 12.04.–29.04.."
+              "text": "Beginn des Schossens (BBCH 31): Median 20.04.; mittlere Hälfte der Meldungen 12.04.–29.04."
             },
             "einheit": null,
             "region": "DE",
@@ -1874,7 +1884,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn des Ährenschiebens",
             "wert": {
               "typ": "text",
-              "text": "Beginn des Ährenschiebens (BBCH 51): Median 28.05.; mittlere Hälfte der Meldungen 22.05.–02.06.."
+              "text": "Beginn des Ährenschiebens (BBCH 51): Median 28.05.; mittlere Hälfte der Meldungen 22.05.–02.06."
             },
             "einheit": null,
             "region": "DE",
@@ -2027,7 +2037,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn der Milchreife",
             "wert": {
               "typ": "text",
-              "text": "Beginn der Milchreife (BBCH 75): Median 25.06.; mittlere Hälfte der Meldungen 18.06.–02.07.."
+              "text": "Beginn der Milchreife (BBCH 75): Median 25.06.; mittlere Hälfte der Meldungen 18.06.–02.07."
             },
             "einheit": null,
             "region": "DE",
@@ -2080,7 +2090,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn der Gelbreife",
             "wert": {
               "typ": "text",
-              "text": "Beginn der Gelbreife (BBCH 87): Median 11.07.; mittlere Hälfte der Meldungen 05.07.–18.07.."
+              "text": "Beginn der Gelbreife (BBCH 87): Median 11.07.; mittlere Hälfte der Meldungen 05.07.–18.07."
             },
             "einheit": null,
             "region": "DE",
@@ -2133,7 +2143,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Ernte",
             "wert": {
               "typ": "text",
-              "text": "Ernte: Median 30.07.; mittlere Hälfte der Meldungen 22.07.–07.08.."
+              "text": "Ernte: Median 30.07.; mittlere Hälfte der Meldungen 22.07.–07.08."
             },
             "einheit": null,
             "region": "DE",

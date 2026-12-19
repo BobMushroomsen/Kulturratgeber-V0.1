@@ -194,6 +194,18 @@
             }
           ]
         }
+      ],
+      "vorfrucht": [
+        "ma.standort.fruchtfolge.bw",
+        "ma.standort.fruchtfolge.sh",
+        "ma.standort.fruchtfolge.by"
+      ],
+      "folgefrucht": [
+        "ma.standort.vorfruchtwert.fusarium",
+        "wt.standort.fruchtfolge.fusarium",
+        "zr.standort.fruchtfolge.rhizoctonia",
+        "wro.standort.fruchtfolge.sh",
+        "ma.standort.vorfruchtwert.duev"
       ]
     },
     "bodenbearbeitung": {
@@ -1581,7 +1593,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Bestellung",
             "wert": {
               "typ": "text",
-              "text": "Bestellung (BBCH 00): Median 25.04.; mittlere Hälfte der Meldungen 20.04.–02.05.."
+              "text": "Bestellung (BBCH 00): Median 25.04.; mittlere Hälfte der Meldungen 20.04.–02.05."
             },
             "einheit": null,
             "region": "DE",
@@ -1648,7 +1660,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Auflaufen",
             "wert": {
               "typ": "text",
-              "text": "Auflaufen (BBCH 10): Median 12.05.; mittlere Hälfte der Meldungen 07.05.–17.05.."
+              "text": "Auflaufen (BBCH 10): Median 12.05.; mittlere Hälfte der Meldungen 07.05.–17.05."
             },
             "einheit": null,
             "region": "DE",
@@ -1717,7 +1729,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn des Längenwachstums",
             "wert": {
               "typ": "text",
-              "text": "Beginn des Längenwachstums (BBCH 31): Median 10.06.; mittlere Hälfte der Meldungen 02.06.–18.06.."
+              "text": "Beginn des Längenwachstums (BBCH 31): Median 10.06.; mittlere Hälfte der Meldungen 02.06.–18.06."
             },
             "einheit": null,
             "region": "DE",
@@ -1785,7 +1797,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn des Fahnenschiebens",
             "wert": {
               "typ": "text",
-              "text": "Beginn des Fahnenschiebens (BBCH 53): Median 15.07.; mittlere Hälfte der Meldungen 09.07.–20.07.."
+              "text": "Beginn des Fahnenschiebens (BBCH 53): Median 15.07.; mittlere Hälfte der Meldungen 09.07.–20.07."
             },
             "einheit": null,
             "region": "DE",
@@ -1837,7 +1849,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn der Blüte",
             "wert": {
               "typ": "text",
-              "text": "Beginn der Blüte (BBCH 61): Median 22.07.; mittlere Hälfte der Meldungen 16.07.–28.07.."
+              "text": "Beginn der Blüte (BBCH 61): Median 22.07.; mittlere Hälfte der Meldungen 16.07.–28.07."
             },
             "einheit": null,
             "region": "DE",
@@ -1890,7 +1902,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn der Milchreife",
             "wert": {
               "typ": "text",
-              "text": "Beginn der Milchreife (BBCH 75): Median 15.08.; mittlere Hälfte der Meldungen 08.08.–22.08.."
+              "text": "Beginn der Milchreife (BBCH 75): Median 15.08.; mittlere Hälfte der Meldungen 08.08.–22.08."
             },
             "einheit": null,
             "region": "DE",
@@ -1943,7 +1955,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn der Teigreife",
             "wert": {
               "typ": "text",
-              "text": "Beginn der Teigreife (BBCH 83): Median 28.08.; mittlere Hälfte der Meldungen 20.08.–05.09.."
+              "text": "Beginn der Teigreife (BBCH 83): Median 28.08.; mittlere Hälfte der Meldungen 20.08.–05.09."
             },
             "einheit": null,
             "region": "DE",
@@ -2011,7 +2023,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Ernte",
             "wert": {
               "typ": "text",
-              "text": "Ernte: Median 21.09.; mittlere Hälfte der Meldungen 11.09.–02.10.."
+              "text": "Ernte: Median 21.09.; mittlere Hälfte der Meldungen 11.09.–02.10."
             },
             "einheit": null,
             "region": "DE",

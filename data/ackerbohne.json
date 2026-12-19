@@ -200,6 +200,17 @@
             }
           ]
         }
+      ],
+      "vorfrucht": [
+        "ab.standort.fruchtfolge.vorfrucht",
+        "ab.standort.fruchtfolge.pause",
+        "ab.standort.fruchtfolge.grund"
+      ],
+      "folgefrucht": [
+        "ab.standort.vorfruchtwert.sh",
+        "ab.standort.vorfruchtwert.raps",
+        "wro.standort.fruchtfolge.sh",
+        "ab.standort.vorfruchtwert.duev"
       ]
     },
     "bodenbearbeitung": {

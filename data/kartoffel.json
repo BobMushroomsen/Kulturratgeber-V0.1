@@ -174,6 +174,16 @@
             }
           ]
         }
+      ],
+      "vorfrucht": [
+        "ka.standort.fruchtfolge.by",
+        "ka.standort.fruchtfolge.drahtwurm",
+        "ka.standort.fruchtfolge.krebs"
+      ],
+      "folgefrucht": [
+        "ww.standort.vorfrucht.sh",
+        "wr.standort.fruchtfolge.by",
+        "ka.standort.vorfruchtwert.duev"
       ]
     },
     "bodenbearbeitung": {
@@ -1467,7 +1477,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn der Bestellung",
             "wert": {
               "typ": "text",
-              "text": "Beginn der Bestellung (BBCH 00): Median 18.04.; mittlere Hälfte der Meldungen 10.04.–24.04.."
+              "text": "Beginn der Bestellung (BBCH 00): Median 18.04.; mittlere Hälfte der Meldungen 10.04.–24.04."
             },
             "einheit": null,
             "region": "DE",
@@ -1536,7 +1546,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Beginn des Auflaufens",
             "wert": {
               "typ": "text",
-              "text": "Beginn des Auflaufens (BBCH 10): Median 14.05.; mittlere Hälfte der Meldungen 08.05.–20.05.."
+              "text": "Beginn des Auflaufens (BBCH 10): Median 14.05.; mittlere Hälfte der Meldungen 08.05.–20.05."
             },
             "einheit": null,
             "region": "DE",
@@ -1620,7 +1630,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Bestand geschlossen",
             "wert": {
               "typ": "text",
-              "text": "Bestand geschlossen (BBCH 35): Median 09.06.; mittlere Hälfte der Meldungen 03.06.–16.06.."
+              "text": "Bestand geschlossen (BBCH 35): Median 09.06.; mittlere Hälfte der Meldungen 03.06.–16.06."
             },
             "einheit": null,
             "region": "DE",

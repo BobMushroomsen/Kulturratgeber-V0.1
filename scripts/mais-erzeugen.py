@@ -373,6 +373,10 @@ ernte = {
   ],
 }
 
+# Vor- und Folgefrucht: Verweise auf Fachwert-IDs (auch aus anderen Kulturen), angezeigt in Übersicht und Abschnitt 1.
+standort["vorfrucht"] = ['ma.standort.fruchtfolge.bw', 'ma.standort.fruchtfolge.sh', 'ma.standort.fruchtfolge.by']
+standort["folgefrucht"] = ['ma.standort.vorfruchtwert.fusarium', 'wt.standort.fruchtfolge.fusarium', 'zr.standort.fruchtfolge.rhizoctonia', 'wro.standort.fruchtfolge.sh', 'ma.standort.vorfruchtwert.duev']
+
 kultur = {"id": "mais", "name": "Mais", "lateinisch": "Zea mays", "reihenfolge": 3,
           "bearbeitung": "in Arbeit",
           "abschnitte": {"standortFruchtfolge": standort, "bodenbearbeitung": boden, "aussaat": aussaat,

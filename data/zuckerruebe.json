@@ -202,6 +202,16 @@
             }
           ]
         }
+      ],
+      "vorfrucht": [
+        "zr.standort.fruchtfolge.rhizoctonia",
+        "zr.standort.fruchtfolge.moosknopf",
+        "zr.standort.fruchtfolge.nematoden"
+      ],
+      "folgefrucht": [
+        "ww.standort.vorfrucht.sh",
+        "zr.standort.vorfruchtwert.ohne",
+        "zr.standort.vorfruchtwert.mit"
       ]
     },
     "bodenbearbeitung": {
@@ -1534,7 +1544,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Bestellung",
             "wert": {
               "typ": "text",
-              "text": "Bestellung (BBCH 00): Median 04.04.; mittlere Hälfte der Meldungen 27.03.–12.04.."
+              "text": "Bestellung (BBCH 00): Median 04.04.; mittlere Hälfte der Meldungen 27.03.–12.04."
             },
             "einheit": null,
             "region": "DE",
@@ -1587,7 +1597,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Auflaufen",
             "wert": {
               "typ": "text",
-              "text": "Auflaufen (BBCH 10): Median 25.04.; mittlere Hälfte der Meldungen 18.04.–03.05.."
+              "text": "Auflaufen (BBCH 10): Median 25.04.; mittlere Hälfte der Meldungen 18.04.–03.05."
             },
             "einheit": null,
             "region": "DE",
@@ -1688,7 +1698,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Bestand geschlossen",
             "wert": {
               "typ": "text",
-              "text": "Bestand geschlossen (BBCH 35): Median 10.06.; mittlere Hälfte der Meldungen 03.06.–16.06.."
+              "text": "Bestand geschlossen (BBCH 35): Median 10.06.; mittlere Hälfte der Meldungen 03.06.–16.06."
             },
             "einheit": null,
             "region": "DE",
@@ -1771,7 +1781,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Ernte",
             "wert": {
               "typ": "text",
-              "text": "Ernte: Median 12.10.; mittlere Hälfte der Meldungen 30.09.–25.10.."
+              "text": "Ernte: Median 12.10.; mittlere Hälfte der Meldungen 30.09.–25.10."
             },
             "einheit": null,
             "region": "DE",

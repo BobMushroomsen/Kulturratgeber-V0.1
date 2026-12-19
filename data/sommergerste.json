@@ -192,6 +192,16 @@
             }
           ]
         }
+      ],
+      "vorfrucht": [
+        "sg.standort.fruchtfolge.sh.hafer",
+        "sg.standort.fruchtfolge.sh.brau",
+        "sg.standort.fruchtfolge.by.nachbar"
+      ],
+      "folgefrucht": [
+        "ww.standort.vorfrucht.sh",
+        "wro.standort.fruchtfolge.sh",
+        "sg.standort.vorfruchtwert.duev"
       ]
     },
     "bodenbearbeitung": {
@@ -1606,7 +1616,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Bestellung",
             "wert": {
               "typ": "text",
-              "text": "Bestellung (BBCH 00): Median 26.03.; mittlere Hälfte der Meldungen 19.03.–05.04.."
+              "text": "Bestellung (BBCH 00): Median 26.03.; mittlere Hälfte der Meldungen 19.03.–05.04."
             },
             "einheit": null,
             "region": "DE",
@@ -1673,7 +1683,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Auflaufen",
             "wert": {
               "typ": "text",
-              "text": "Auflaufen (BBCH 10): Median 11.04.; mittlere Hälfte der Meldungen 04.04.–18.04.."
+              "text": "Auflaufen (BBCH 10): Median 11.04.; mittlere Hälfte der Meldungen 04.04.–18.04."
             },
             "einheit": null,
             "region": "DE",
@@ -1794,7 +1804,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Schossen",
             "wert": {
               "typ": "text",
-              "text": "Schossen (BBCH 31): Median 15.05.; mittlere Hälfte der Meldungen 07.05.–22.05.."
+              "text": "Schossen (BBCH 31): Median 15.05.; mittlere Hälfte der Meldungen 07.05.–22.05."
             },
             "einheit": null,
             "region": "DE",
@@ -1930,7 +1940,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Ährenschieben",
             "wert": {
               "typ": "text",
-              "text": "Ährenschieben (BBCH 51): Median 06.06.; mittlere Hälfte der Meldungen 31.05.–12.06.."
+              "text": "Ährenschieben (BBCH 51): Median 06.06.; mittlere Hälfte der Meldungen 31.05.–12.06."
             },
             "einheit": null,
             "region": "DE",
@@ -2118,7 +2128,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Gelbreife",
             "wert": {
               "typ": "text",
-              "text": "Gelbreife (BBCH 87): Median 12.07.; mittlere Hälfte der Meldungen 03.07.–19.07.."
+              "text": "Gelbreife (BBCH 87): Median 12.07.; mittlere Hälfte der Meldungen 03.07.–19.07."
             },
             "einheit": null,
             "region": "DE",
@@ -2154,7 +2164,7 @@
             "bezeichnung": "Beobachteter Zeitraum: Ernte",
             "wert": {
               "typ": "text",
-              "text": "Ernte: Median 31.07.; mittlere Hälfte der Meldungen 22.07.–08.08.."
+              "text": "Ernte: Median 31.07.; mittlere Hälfte der Meldungen 22.07.–08.08."
             },
             "einheit": null,
             "region": "DE",

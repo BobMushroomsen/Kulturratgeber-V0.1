@@ -306,6 +306,10 @@ ernte = {
   ],
 }
 
+# Vor- und Folgefrucht: Verweise auf Fachwert-IDs (auch aus anderen Kulturen), angezeigt in Übersicht und Abschnitt 1.
+standort["vorfrucht"] = ['wt.standort.fruchtfolge.halmbruch', 'wt.standort.fruchtfolge.fusarium', 'wt.standort.fruchtfolge.schneeschimmel']
+standort["folgefrucht"] = ['wg.standort.fruchtfolge.halmbruch']
+
 kultur = {"id": "wintertriticale", "name": "Wintertriticale", "lateinisch": "× Triticosecale", "reihenfolge": 10,
           "bearbeitung": "in Arbeit",
           "abschnitte": {"standortFruchtfolge": standort, "bodenbearbeitung": boden, "aussaat": aussaat,

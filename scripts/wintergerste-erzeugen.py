@@ -342,6 +342,10 @@ ernte = {
   ],
 }
 
+# Vor- und Folgefrucht: Verweise auf Fachwert-IDs (auch aus anderen Kulturen), angezeigt in Übersicht und Abschnitt 1.
+standort["vorfrucht"] = ['wg.standort.fruchtfolge.by', 'wg.standort.fruchtfolge.halmbruch', 'wg.standort.fruchtfolge.schneeschimmel']
+standort["folgefrucht"] = ['wro.standort.fruchtfolge.sh', 'wg.standort.vorfruchtwert.duev']
+
 kultur = {"id": "wintergerste", "name": "Wintergerste", "lateinisch": "Hordeum vulgare", "reihenfolge": 7,
           "bearbeitung": "in Arbeit",
           "abschnitte": {"standortFruchtfolge": standort, "bodenbearbeitung": boden, "aussaat": aussaat,

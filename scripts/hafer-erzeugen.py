@@ -327,6 +327,10 @@ ernte = {
   ],
 }
 
+# Vor- und Folgefrucht: Verweise auf Fachwert-IDs (auch aus anderen Kulturen), angezeigt in Übersicht und Abschnitt 1.
+standort["vorfrucht"] = ['ha.standort.fruchtfolge.by.nematoden', 'ha.standort.fruchtfolge.by.fusarium', 'ha.standort.fruchtfolge.sh']
+standort["folgefrucht"] = ['ha.standort.fruchtfolge.by.vorfrucht', 'ww.standort.vorfrucht.sh', 'wro.standort.fruchtfolge.sh', 'sg.standort.fruchtfolge.sh.hafer']
+
 kultur = {"id": "hafer", "name": "Hafer", "lateinisch": "Avena sativa", "reihenfolge": 9,
           "bearbeitung": "in Arbeit",
           "abschnitte": {"standortFruchtfolge": standort, "bodenbearbeitung": boden, "aussaat": aussaat,

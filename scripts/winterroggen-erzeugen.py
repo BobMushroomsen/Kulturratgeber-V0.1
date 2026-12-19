@@ -343,6 +343,10 @@ ernte = {
   ],
 }
 
+# Vor- und Folgefrucht: Verweise auf Fachwert-IDs (auch aus anderen Kulturen), angezeigt in Übersicht und Abschnitt 1.
+standort["vorfrucht"] = ['wro.standort.fruchtfolge.sh', 'wro.standort.fruchtfolge.by']
+standort["folgefrucht"] = ['wg.standort.fruchtfolge.halmbruch', 'wro.standort.vorfruchtwert.duev']
+
 kultur = {"id": "winterroggen", "name": "Winterroggen", "lateinisch": "Secale cereale", "reihenfolge": 4,
           "bearbeitung": "in Arbeit",
           "abschnitte": {"standortFruchtfolge": standort, "bodenbearbeitung": boden, "aussaat": aussaat,

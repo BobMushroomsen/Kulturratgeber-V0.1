@@ -47,11 +47,26 @@ export function ladeDaten(roh: Record<string, unknown> = dateien) {
     if (meldungen.length) fehler.push({ datei: `${k.id}.json`, meldungen });
   }
 
+  // Vor- und Folgefrucht verweisen auf Fachwerte, auch kulturübergreifend.
+  const index = new Map<string, { f: Fachwert; kultur: KulturT }>();
+  for (const k of kulturen) for (const f of sammleFachwerte(k)) index.set(f.id, { f, kultur: k });
+  for (const k of kulturen) {
+    if (k.bearbeitung === 'in Vorbereitung') continue;
+    const s = k.abschnitte.standortFruchtfolge;
+    const fehlend = [...(s.vorfrucht ?? []), ...(s.folgefrucht ?? [])].filter((id) => !index.has(id));
+    if (fehlend.length) fehler.push({ datei: `${k.id}.json`, meldungen: fehlend.map((id) => `Vor-/Folgefrucht: Verweis „${id}“ findet keinen Fachwert`) });
+  }
+
   kulturen.sort((a, b) => a.reihenfolge - b.reihenfolge);
-  return { kulturen, quellen, fehler };
+  return { kulturen, quellen, fehler, index };
 }
 
 export const daten = ladeDaten();
+
+/** Fachwert per ID (über alle Kulturen), mit der Kultur, zu der er gehört. */
+export function fachwertZu(id: string) {
+  return daten.index.get(id);
+}
 
 export function quelleZu(f: Fachwert): Quelle | undefined {
   return daten.quellen.find((q) => q.id === f.quelle);

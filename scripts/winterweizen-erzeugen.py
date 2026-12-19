@@ -263,8 +263,8 @@ naehr = {
 BB = "jki-bbch"
 def dwd(id, phase, bbch, med, q1, q3):
     return fw(f"bbch.{id}.zeitraum", f"Beobachteter Zeitraum: {phase}",
-              T(f"{phase} (BBCH {bbch}): Median {med}; mittlere Hälfte der Meldungen {q1}–{q3}." if bbch else
-                f"{phase}: Median {med}; mittlere Hälfte der Meldungen {q1}–{q3}."),
+              T(f"{phase} (BBCH {bbch}): Median {med}; mittlere Hälfte der Meldungen {q1}–{q3}" if bbch else
+                f"{phase}: Median {med}; mittlere Hälfte der Meldungen {q1}–{q3}"),
               "dwd-phaeno-ww", f"Jahresmelder Winterweizen, Phase {phase}",
               hinweis="Deutschlandweite DWD-Meldungen 2015–2024, eigene Auswertung. Regional und je Jahr verschieden.")
 def keinz(id, grund):
@@ -443,6 +443,10 @@ ernte = {
            hinweis="Ungefähre Spannweite („ca.“) laut Quelle.")),
   ],
 }
+
+# Vor- und Folgefrucht: Verweise auf Fachwert-IDs (auch aus anderen Kulturen), angezeigt in Übersicht und Abschnitt 1.
+standort["vorfrucht"] = ['ww.standort.vorfrucht.sh', 'wr.standort.vorfruchtwert.de', 'ma.standort.vorfruchtwert.fusarium']
+standort["folgefrucht"] = ['zr.standort.fruchtfolge.rhizoctonia', 'wro.standort.fruchtfolge.sh', 'wg.standort.fruchtfolge.halmbruch']
 
 kultur = {"id": "winterweizen", "name": "Winterweizen", "lateinisch": "Triticum aestivum", "reihenfolge": 1,
           "bearbeitung": "in Arbeit",

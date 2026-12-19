@@ -208,7 +208,7 @@ def m(id, bez, text, quelle, fund, region="BY"):
     return fw(f"bbch.{id}", bez, T(text), quelle, fund, region=region)
 def sof(id, phase, bbch, med, q1, q3):
     return fw(f"bbch.{id}.zeitraum", f"Beobachteter Zeitraum: {phase}",
-              T(f"{phase} (BBCH {bbch}): Median {med}; mittlere Hälfte der Meldungen {q1}–{q3}."), DQ,
+              T(f"{phase} (BBCH {bbch}): Median {med}; mittlere Hälfte der Meldungen {q1}–{q3}"), DQ,
               f"Sofortmelder Kartoffel, Phase {phase}",
               hinweis="Deutschlandweite DWD-Sofortmeldungen 2015–2024, eigene Auswertung. Sofortmelder melden den frühesten Termin im Gebiet; regional und je Jahr verschieden.")
 def keinz(id, grund):
@@ -345,6 +345,10 @@ ernte = {
            LK, "Steckbrief Schwarzbeinigkeit", einheit="°C", region="BY")),
   ],
 }
+
+# Vor- und Folgefrucht: Verweise auf Fachwert-IDs (auch aus anderen Kulturen), angezeigt in Übersicht und Abschnitt 1.
+standort["vorfrucht"] = ['ka.standort.fruchtfolge.by', 'ka.standort.fruchtfolge.drahtwurm', 'ka.standort.fruchtfolge.krebs']
+standort["folgefrucht"] = ['ww.standort.vorfrucht.sh', 'wr.standort.fruchtfolge.by', 'ka.standort.vorfruchtwert.duev']
 
 kultur = {"id": "kartoffel", "name": "Kartoffel", "lateinisch": "Solanum tuberosum", "reihenfolge": 5,
           "bearbeitung": "in Arbeit",
