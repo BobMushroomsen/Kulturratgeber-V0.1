@@ -2,9 +2,11 @@ import { quelleZu } from '../daten';
 import { formatiereStand, formatiereWert, regionName } from '../format';
 import type { Fachwert as FachwertT } from '../schema';
 
+/** Zeigt nur „ungeprüft“ an; geprüfte Werte brauchen kein Abzeichen. */
 export function StatusAbzeichen({ status }: { status: FachwertT['status'] }) {
+  if (status === 'geprüft') return null;
   return (
-    <span className={`abzeichen abzeichen--${status === 'geprüft' ? 'geprueft' : 'ungeprueft'}`} title="Prüfstatus">
+    <span className="abzeichen abzeichen--ungeprueft" title="Prüfstatus">
       {status}
     </span>
   );

@@ -18,7 +18,7 @@ export function InfoSeite() {
           <h3>So liest du die Werte</h3>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10, fontSize: 14 }}>
             <span><span className="abzeichen abzeichen--ungeprueft">ungeprüft</span> Wert aus der Quelle übernommen, fachlich noch nicht freigegeben.</span>
-            <span><span className="abzeichen abzeichen--geprueft">geprüft</span> Wert wurde fachlich geprüft und freigegeben.</span>
+            <span>Ohne Abzeichen: Wert wurde fachlich geprüft und freigegeben.</span>
             <span><span className="abzeichen abzeichen--platzhalter">Platzhalter</span> Noch nicht recherchiert.</span>
             <span><span className="keine-angabe" style={{ display: 'inline-block', padding: '0 8px' }}>Keine Angabe</span> Gesucht, aber keine belegte Quelle gefunden.</span>
           </div>
