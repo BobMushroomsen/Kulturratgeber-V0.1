@@ -4,7 +4,7 @@ Ratgeber für Ackerkulturen in Deutschland. Pro Kultur stehen die wichtigsten An
 
 **Stand:** Elf Kulturen mit allen sieben Abschnitten: Winterweizen, Winterraps, Mais, Winterroggen, Kartoffel, Zuckerrübe, Wintergerste, Sommergerste, Hafer, Wintertriticale und Ackerbohne. Alle Werte sind seit dem 19.12.2026 vom Nutzer als „geprüft“ freigegeben; offene Punkte stehen in `OFFENE_FRAGEN.md`.
 
-Dazu kommt der Reiter **Ertrag**: eine Ertragsschätzung für Winterweizen in 18 hessischen Landkreisen (Lernmodell, siehe unten).
+Dazu kommt der Reiter **Ertrag**: eine Ertragsschätzung für Winterweizen je Kreis in 13 Bundesländern (Lernmodell, siehe unten).
 
 Nicht enthalten: Login, Pflanzenschutzmittel und Aufwandmengen.
 
@@ -168,12 +168,14 @@ Standard ist das dunkle Design; über den Sonne/Mond-Knopf oben rechts lässt si
 
 ## Ertragsberechnung (Reiter „Ertrag“)
 
-**Navigation:** Hat eine Kultur eine Ertragsprognose (Liste `ERTRAGSPROGNOSEN` in `src/ertrag.ts`), führt die Kachel auf der Startseite zuerst zu einer Auswahl mit zwei großen Kacheln: oben **Steckbrief** (Kulturführung, `#/kultur/<id>/uebersicht`), unten **Ertragsprognose** (`#/kultur/<id>/ertrag`). Kulturen ohne Prognose öffnen direkt den Steckbrief. Die Info-Seite ist über die Fußzeile der Startseite erreichbar.
+**Navigation:** Hat eine Kultur eine Ertragsprognose (Liste `ERTRAGSPROGNOSEN` in `src/ertrag-liste.ts`), führt die Kachel auf der Startseite zuerst zu einer Auswahl mit zwei großen Kacheln: oben **Steckbrief** (Kulturführung, `#/kultur/<id>/uebersicht`), unten **Ertragsprognose** (`#/kultur/<id>/ertrag`). Kulturen ohne Prognose öffnen direkt den Steckbrief. Die Info-Seite ist über die Fußzeile der Startseite erreichbar.
 
 
-Schätzt den Winterweizenertrag für einen hessischen Landkreis und ein Erntejahr. Ackerzahl, Wetter, Sorte und Düngung sind freiwillig: Was fehlt, ersetzt das Modell durch den Normalwert des Kreises und macht das 80-%-Band entsprechend breiter.
+Schätzt den Winterweizenertrag für einen Kreis und ein Erntejahr. Zuerst wird das Bundesland gewählt, dann der Kreis. Die Seite und die Kreisdaten werden erst beim Öffnen geladen. Ackerzahl, Wetter, Sorte und Düngung sind freiwillig: Was fehlt, ersetzt das Modell durch den Normalwert des Kreises und macht das 80-%-Band entsprechend breiter.
 
 - `src/ertrag.ts` rechnet, `data/ertragsmodelle/winterweizen-hessen.json` enthält Modellparameter, Kreiserträge und Wettermerkmale je Kreis und Jahr (unverändert aus dem Artefakt „Weizen-Ertragsschätzer Hessen“, mit Quellen, Stand und Status „ungeprüft“), `src/seiten/Ertrag.tsx` ist die Seite, `tests/ertrag.test.ts` prüft die Rechnung, auch gegen fünf Ergebnisse des Original-Artefakts. Die Winterweizen-Übersicht verlinkt auf den Reiter.
-- Grundmodell: Panelregression über 18 Landkreise, 2005–2025 ohne 2009 (Erträge: Hessisches Statistisches Landesamt; Wetter: DWD-Tageswerte, je Kreis zwei Stationen). Merkmale: Trend, kältester Wintertag, Kahlfrost-Tage ohne Schneedecke, Mitteltemperatur Mai–Juni. Fehler bei weggelassenen Jahren: 5,3 dt/ha mit, 6,4 dt/ha ohne Wetter.
+- **Zwei Modelle:** Für die 18 hessischen Landkreise gilt das Original-Modell des Nutzers. Für alle übrigen 328 Kreise gilt `data/ertragsmodelle/winterweizen-deutschland.json`: gleiche Methode, neu geschätzt über alle Kreise mit mindestens 8 Ertragsjahren 2005–2025 (6.477 Kreisjahre). Fehler bei weggelassenen Jahren: 7,4 dt/ha mit, 7,8 dt/ha ohne Wetter; je Bundesland zwischen 5,8 (Hessen) und 8,6 dt/ha, die App rechnet mit dem Wert des Bundeslands. Ohne Kreisdaten: Berlin, Hamburg, Bremen und einzelne kreisfreie Städte.
+- **Bundesweites Modell neu erzeugen:** `scripts/ertragsmodell-deutschland.py` (Ablauf im Kopf der Datei). Erträge: Regionaldatenbank Tabelle 41241-01-03-4, abgerufen mit `scripts/regionalstatistik-holen.sh` über die Weboberfläche (die REST-Schnittstelle verlangt ein Konto). Kreise und Kreismittelpunkte: Destatis-Gemeindeverzeichnis 31.12.2025. Wetter: DWD-Tageswerte KL, Mittel der Stationen bis 30 km um den Kreismittelpunkt. Der Prüfstatus bleibt beim Neuerzeugen erhalten.
+- Hessen-Grundmodell: Panelregression über 18 Landkreise, 2005–2025 ohne 2009 (Erträge: Hessisches Statistisches Landesamt; Wetter: DWD-Tageswerte, je Kreis zwei Stationen). Merkmale: Trend, kältester Wintertag, Kahlfrost-Tage ohne Schneedecke, Mitteltemperatur Mai–Juni. Fehler bei weggelassenen Jahren: 5,3 dt/ha mit, 6,4 dt/ha ohne Wetter.
 - Bausteine: Boden +0,27 dt/ha je Bodenpunkt gegenüber dem Kreis-Vergleichswert; Düngung −2,5 dt/ha je 30 kg N/ha unter Bedarf (LfL Bayern, Versuchsserie 103); Sorte als Prozentfaktor.
 - Als Annahmen gekennzeichnet, nicht aus Daten geschätzt: Streuung zwischen Feldern ±4 dt/ha, Ackerzahl im Kreis ±10 Punkte, Sorten ±4 %.

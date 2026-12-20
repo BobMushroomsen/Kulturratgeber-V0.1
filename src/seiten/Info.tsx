@@ -26,7 +26,7 @@ export function InfoSeite() {
         <section className="karte">
           <h3>Was die App nicht enthält</h3>
           <p style={{ margin: 0 }}>
-            Keine Pflanzenschutzmittel und Aufwandmengen. Die Ertragsberechnung ist ein Lernmodell für Winterweizen in Hessen und
+            Keine Pflanzenschutzmittel und Aufwandmengen. Die Ertragsberechnung ist ein Lernmodell für Winterweizen je Kreis in Deutschland und
             keine Beratung. Der N-Bedarfswert ist ein Ausgangswert und ersetzt nicht die Düngebedarfsermittlung nach Düngeverordnung.
           </p>
         </section>

@@ -6,11 +6,14 @@ import { KulturSeite } from './seiten/Kultur';
 import { QuellenSeite } from './seiten/Quellen';
 import { InfoSeite } from './seiten/Info';
 import { WetterSeite } from './seiten/Wetter';
-import { ErtragSeite } from './seiten/Ertrag';
 import { KulturAuswahl } from './seiten/KulturAuswahl';
-import { hatErtragsprognose } from './ertrag';
+import { hatErtragsprognose } from './ertrag-liste';
 import { Hauptnav } from './components/Hauptnav';
 import { link } from './route';
+import { lazy, Suspense } from 'react';
+
+// Die Ertragsseite bringt die Kreisdaten mit (rund 350 KB) und wird erst bei Bedarf geladen.
+const ErtragSeite = lazy(() => import('./seiten/Ertrag').then((m) => ({ default: m.ErtragSeite })));
 
 export function App() {
   const route = useRoute();
@@ -23,7 +26,7 @@ export function App() {
     if (k && k.bearbeitung !== 'in Vorbereitung' && hatErtragsprognose(k.id) && route.abschnitt === null) {
       inhalt = <KulturAuswahl kultur={k} thema={thema} umschalten={umschalten} />;
     } else if (k && k.bearbeitung !== 'in Vorbereitung' && hatErtragsprognose(k.id) && route.abschnitt === 'ertrag') {
-      inhalt = <ErtragSeite kulturId={k.id} kulturName={k.name} />;
+      inhalt = <Suspense fallback={<main className="inhalt"><p className="gedaempft">Lade Ertragsmodell …</p></main>}><ErtragSeite kulturId={k.id} kulturName={k.name} /></Suspense>;
     } else if (k && k.bearbeitung !== 'in Vorbereitung') {
       inhalt = (
         <KulturSeite kultur={k} abschnittSlug={route.abschnitt} region={region} setRegion={setRegion} thema={thema} umschalten={umschalten} />
@@ -42,7 +45,7 @@ export function App() {
   } else if (route.seite === 'quellen') {
     inhalt = <QuellenSeite />;
   } else if (route.seite === 'ertrag') {
-    inhalt = <ErtragSeite />;
+    inhalt = <Suspense fallback={<main className="inhalt"><p className="gedaempft">Lade Ertragsmodell …</p></main>}><ErtragSeite /></Suspense>;
   } else if (route.seite === 'wetter') {
     inhalt = <WetterSeite />;
   } else if (route.seite === 'info') {

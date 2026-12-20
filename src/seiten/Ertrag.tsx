@@ -1,11 +1,16 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Hauptnav } from '../components/Hauptnav';
 import { link } from '../route';
-import { ANNAHMEN, KREISE, MODELL, schaetze, wetterAusJahr, type Duengung, type Eingabe, JAHRE, MODELL_INFO } from '../ertrag';
+import {
+  ANNAHMEN, EMZ_S, JAHRE, KREISE, LAENDER, LAENDER_OHNE_DATEN, MODELL_DEUTSCHLAND, MODELL_INFO, MODELL_INFO_DEUTSCHLAND,
+  schaetze, wetterAusJahr, type Duengung, type Eingabe,
+} from '../ertrag';
 import { Runter, Zurueck } from '../symbole';
 
 type WetterModus = 'unbekannt' | 'jahr' | 'eingabe';
 interface Formular {
+  land: string;
+  /** amtlicher Kreisschlüssel */
   kreis: string;
   erntejahr: string;
   modus: WetterModus;
@@ -20,9 +25,10 @@ interface Formular {
   kg: string;
 }
 
-const SCHLUESSEL = 'ks-ertrag';
+const SCHLUESSEL = 'ks-ertrag-2';
 const STANDARD: Formular = {
-  kreis: 'Werra-Meißner-Kreis',
+  land: '06',
+  kreis: '06636',
   erntejahr: '2027',
   modus: 'unbekannt',
   wetterjahr: '2026',
@@ -39,7 +45,7 @@ const STANDARD: Formular = {
 function lade(): Formular {
   try {
     const f = { ...STANDARD, ...JSON.parse(localStorage.getItem(SCHLUESSEL) ?? '{}') } as Formular;
-    return KREISE.includes(f.kreis) ? f : STANDARD;
+    return KREISE[f.kreis] ? { ...f, land: KREISE[f.kreis].land } : STANDARD;
   } catch {
     return STANDARD;
   }
@@ -64,9 +70,18 @@ export function ErtragSeite({ kulturId, kulturName }: { kulturId?: string; kultu
     }
   }, [f]);
 
-  const kreis = MODELL.kreise[f.kreis];
-  const jahre = useMemo(() => Object.keys(kreis.j).sort().reverse(), [kreis]);
+  const eintrag = KREISE[f.kreis];
+  const kreis = eintrag.daten;
+  const hessen = eintrag.quelle === 'hessen';
+  const land = LAENDER.find((l) => l.code === f.land) ?? LAENDER[0];
+  const jahre = useMemo(() => Object.keys(kreis.j).filter((j) => !kreis.j[j].every((x) => x == null)).sort().reverse(), [kreis]);
   const vergleich = zahl(f.vergleich) ?? kreis.emz;
+  const waehleLand = (code: string) => {
+    const l = LAENDER.find((x) => x.code === code);
+    if (!l) return;
+    setF((alt) => ({ ...alt, land: code, kreis: l.kreise.includes(alt.kreis) ? alt.kreis : l.kreise[0], vergleich: '' }));
+  };
+  const info = hessen ? MODELL_INFO : MODELL_INFO_DEUTSCHLAND;
 
   const ergebnis = useMemo(() => {
     let wetter: Eingabe['wetter'] = { Tmin_Winter: null, T_MaiJuni: null, Kahlfrost_Tage: null };
@@ -91,12 +106,12 @@ export function ErtragSeite({ kulturId, kulturName }: { kulturId?: string; kultu
         )}
         <div className="kopf-zeile">
           <h1 className="titel-gross" style={{ fontSize: 28 }}>{kulturId ? 'Ertragsprognose' : 'Ertrag'}</h1>
-          {MODELL_INFO.status === 'ungeprüft' && (
+          {info.status === 'ungeprüft' && (
             <span className="abzeichen abzeichen--ungeprueft" title="Modell noch nicht fachlich geprüft">Modell · ungeprüft</span>
           )}
         </div>
         <p className="gedaempft" style={{ margin: 0 }}>
-          Winterweizen in Hessen. Gib an, was du weißt. Was leer bleibt, ersetzt das Modell durch den Normalwert des Kreises, und das
+          Winterweizen je Kreis. Gib an, was du weißt. Was leer bleibt, ersetzt das Modell durch den Normalwert des Kreises, und das
           Band wird breiter.
         </p>
       </header>
@@ -110,10 +125,19 @@ export function ErtragSeite({ kulturId, kulturName }: { kulturId?: string; kultu
           <div className="karte-kopf"><h3>Region und Jahr</h3></div>
           <div className="ertrag-felder">
             <label className="ertrag-feld ertrag-feld--breit">
-              <span>Landkreis</span>
+              <span>Bundesland</span>
               <span className="wahl ertrag-wahl">
-                <select id="ertrag-kreis" value={f.kreis} onChange={(e) => setze('kreis', e.target.value)}>
-                  {KREISE.map((k) => <option key={k}>{k}</option>)}
+                <select id="ertrag-land" value={land.code} onChange={(e) => waehleLand(e.target.value)}>
+                  {LAENDER.map((l) => <option key={l.code} value={l.code}>{l.name}</option>)}
+                </select>
+                <Runter groesse={14} />
+              </span>
+            </label>
+            <label className="ertrag-feld ertrag-feld--breit">
+              <span>Kreis ({land.kreise.length})</span>
+              <span className="wahl ertrag-wahl">
+                <select id="ertrag-kreis" value={f.kreis} onChange={(e) => setF((alt) => ({ ...alt, kreis: e.target.value, vergleich: '' }))}>
+                  {land.kreise.map((k) => <option key={k} value={k}>{KREISE[k].name}</option>)}
                 </select>
                 <Runter groesse={14} />
               </span>
@@ -123,6 +147,12 @@ export function ErtragSeite({ kulturId, kulturName }: { kulturId?: string; kultu
               <input id="ertrag-jahr" inputMode="numeric" value={f.erntejahr} onChange={(e) => setze('erntejahr', e.target.value)} />
             </label>
           </div>
+          <p className="gedaempft ertrag-hinweis">
+            {hessen
+              ? 'Hessisches Modell (18 Landkreise, eigene Auswertung).'
+              : `Bundesweites Modell, Prüffehler in ${eintrag.landName} ±${dez(eintrag.rmse)} dt/ha.`}{' '}
+            Ohne Kreisdaten: {LAENDER_OHNE_DATEN.join(', ')} und einzelne Kreise, meist kreisfreie Städte.
+          </p>
         </section>
 
         <section className="karte">
@@ -167,11 +197,12 @@ export function ErtragSeite({ kulturId, kulturName }: { kulturId?: string; kultu
             <label className="ertrag-feld"><span>Ackerzahl deines Feldes</span>
               <input inputMode="numeric" placeholder="unbekannt" value={f.ackerzahl} onChange={(e) => setze('ackerzahl', e.target.value)} /></label>
             <label className="ertrag-feld"><span>Vergleichswert im Kreis</span>
-              <input inputMode="decimal" placeholder={dez(kreis.emz)} value={f.vergleich} onChange={(e) => setze('vergleich', e.target.value)} /></label>
+              <input inputMode="decimal" placeholder={kreis.emz != null ? dez(kreis.emz) : 'unbekannt'} value={f.vergleich} onChange={(e) => setze('vergleich', e.target.value)} /></label>
           </div>
           <p className="gedaempft ertrag-hinweis">
-            Voreingestellt sind die mittleren Bodenpunkte verkaufter Flächen im Kreis (HSL, 2015–2019). Darin steckt auch Grünland; für
-            Ackerflächen liegt der Wert meist höher. Kennst du die mittlere Ackerzahl im Kreis, trag sie ein.
+            {kreis.emz != null
+              ? 'Voreingestellt sind die mittleren Bodenpunkte verkaufter Flächen im Kreis (HSL, 2015–2019). Darin steckt auch Grünland; für Ackerflächen liegt der Wert meist höher. Kennst du die mittlere Ackerzahl im Kreis, trag sie ein.'
+              : 'Für diesen Kreis liegt kein Vergleichswert vor. Die Ackerzahl deines Feldes wirkt nur, wenn du auch die mittlere Ackerzahl im Kreis einträgst.'}
           </p>
           <div className="ertrag-felder">
             <label className="ertrag-feld"><span>Sorte: Relativertrag in %</span>
@@ -196,7 +227,7 @@ export function ErtragSeite({ kulturId, kulturName }: { kulturId?: string; kultu
         </section>
 
         <section className="karte ertrag-ergebnis">
-          <div className="karte-kopf"><h3>{r.bodenZuschlag != null ? `Dein Feld, Ernte ${jahr}` : `${f.kreis}, Ernte ${jahr}`}</h3></div>
+          <div className="karte-kopf"><h3>{r.bodenZuschlag != null ? `Dein Feld, Ernte ${jahr}` : `${eintrag.name}, Ernte ${jahr}`}</h3></div>
           <div className="ertrag-zahl">{dez(r.mittel)}<small>dt/ha</small></div>
           <p style={{ margin: 0 }}>Mit 80 % Wahrscheinlichkeit zwischen <strong>{dez(r.von, 0)}</strong> und <strong>{dez(r.bis, 0)}</strong> dt/ha.</p>
           <Achse ertraege={kreis.e} mittel={r.mittel} von={r.von} bis={r.bis} />
@@ -229,33 +260,44 @@ export function ErtragSeite({ kulturId, kulturName }: { kulturId?: string; kultu
 
         <section className="karte karte--offen">
           <div className="karte-kopf"><h3>So rechnet das Modell</h3><span className="abzeichen abzeichen--ungeprueft">Lernmodell</span></div>
-          <p style={{ margin: 0 }}>
-            Ein gemeinsames Modell für 18 hessische Landkreise, gelernt aus 347 Kreisjahren (2005–2025, ohne 2009). Jeder Kreis hat sein
-            eigenes Ertragsniveau, die Wetterwirkung wird aus allen Kreisen zusammen geschätzt.
-          </p>
+          {hessen ? (
+            <p style={{ margin: 0 }}>
+              Ein gemeinsames Modell für 18 hessische Landkreise, gelernt aus 347 Kreisjahren (2005–2025, ohne 2009). Jeder Kreis hat
+              sein eigenes Ertragsniveau, die Wetterwirkung wird aus allen Kreisen zusammen geschätzt.
+            </p>
+          ) : (
+            <p style={{ margin: 0 }}>
+              Ein gemeinsames Modell für {Object.keys(MODELL_DEUTSCHLAND.kreise).length} Kreise in Deutschland, gelernt aus{' '}
+              {MODELL_DEUTSCHLAND.kreisjahre} Kreisjahren (2005–2025, Kreise mit mindestens 8 Ertragsjahren). Gleiche Methode wie das
+              hessische Modell: Jeder Kreis hat sein eigenes Ertragsniveau, Trend und Wetterwirkung gelten für alle Kreise.
+            </p>
+          )}
           <ul className="ertrag-liste ertrag-liste--fakten">
-            <li>Trend: {dez(MODELL.trend, 2)} dt/ha je Jahr</li>
-            <li>Kältester Wintertag: +{dez(MODELL.beta.Tmin_Winter, 2)} dt/ha je °C milder</li>
-            <li>Kahlfrost: {dez(MODELL.beta.Kahlfrost_Tage, 2)} dt/ha je Tag</li>
-            <li>Mai–Juni: {dez(MODELL.beta.T_MaiJuni, 2)} dt/ha je °C wärmer</li>
+            <li>Trend: {dez(eintrag.modell.trend, 2)} dt/ha je Jahr</li>
+            <li>Kältester Wintertag: +{dez(eintrag.modell.beta.Tmin_Winter, 2)} dt/ha je °C milder</li>
+            <li>Kahlfrost: {dez(eintrag.modell.beta.Kahlfrost_Tage, 2)} dt/ha je Tag</li>
+            <li>Mai–Juni: {dez(eintrag.modell.beta.T_MaiJuni, 2)} dt/ha je °C wärmer</li>
           </ul>
           <p style={{ margin: 0 }}>
-            Getestet, indem jedes Jahr für alle Kreise weggelassen und vorhergesagt wurde: Fehler {dez(MODELL.rmseK)} dt/ha mit Wetter,{' '}
-            {dez(MODELL.rmseU)} dt/ha ohne Wetter. Trockenheit und Hitze verbesserten die Vorhersage auf Kreisebene nicht und fehlen deshalb.
+            Getestet, indem jedes Jahr für alle Kreise weggelassen und vorhergesagt wurde: Fehler {dez(eintrag.rmse)} dt/ha mit Wetter,{' '}
+            {dez(eintrag.rmseOhneWetter)} dt/ha ohne Wetter{hessen ? '' : ` (Kreise in ${eintrag.landName}; bundesweit ${dez(MODELL_DEUTSCHLAND.rmseK)} und ${dez(MODELL_DEUTSCHLAND.rmseU)} dt/ha)`}.
+            {hessen && ' Trockenheit und Hitze verbesserten die Vorhersage auf Kreisebene nicht und fehlen deshalb.'}
           </p>
           <p style={{ margin: 0 }}>
             <strong>Annahmen</strong> (nicht aus den Daten geschätzt): Felder gleicher Ackerzahl streuen um ±{ANNAHMEN.feldSd} dt/ha, die
-            Ackerzahl im Kreis um ±{ANNAHMEN.ackerzahlSd} Punkte, Sorten um ±{ANNAHMEN.sorteSdUnbekannt * 100} %. Boden: +{dez(MODELL.emzS, 2)} dt/ha
-            je Bodenpunkt, geschätzt aus den Unterschieden zwischen den Kreisen.
+            Ackerzahl im Kreis um ±{ANNAHMEN.ackerzahlSd} Punkte, Sorten um ±{ANNAHMEN.sorteSdUnbekannt * 100} %. Boden: +{dez(EMZ_S, 2)} dt/ha
+            je Bodenpunkt, geschätzt aus den Unterschieden zwischen den hessischen Kreisen{hessen ? '' : ' und hier übertragen'}.
+            {!hessen && ' Kreiswetter: Mittel der DWD-Stationen bis 30 km um den Kreismittelpunkt, Höhenunterschiede nicht ausgeglichen.'}
           </p>
           <p className="gedaempft" style={{ margin: 0, fontSize: 13 }}>
-            Quellen: Hessisches Statistisches Landesamt, Winterweizenertrag 2010–2025 nach Verwaltungsbezirken (2026), Statistische
-            Berichte C II 1 (2006–2009), Kaufwerte landwirtschaftlicher Grundstücke 2015–2019 · Deutscher Wetterdienst, Climate Data Center,
-            Tageswerte von 29 Stationen (CC BY 4.0) · LfL Bayern, Versuchsserie 103 zur N-Düngung (2021): −2,5 dt/ha je 30 kg N/ha unter
-            Bedarf.
+            Quellen:{' '}
+            {hessen
+              ? 'Hessisches Statistisches Landesamt, Winterweizenertrag 2010–2025 nach Verwaltungsbezirken (2026), Statistische Berichte C II 1 (2006–2009), Kaufwerte landwirtschaftlicher Grundstücke 2015–2019 · Deutscher Wetterdienst, Climate Data Center, Tageswerte von 29 Stationen (CC BY 4.0)'
+              : info.quellen.slice(0, 3).map((q) => `${q.herausgeber}, ${q.titel}`).join(' · ')}{' '}
+            · LfL Bayern, Versuchsserie 103 zur N-Düngung (2021): −2,5 dt/ha je 30 kg N/ha unter Bedarf.
           </p>
           <p className="gedaempft" style={{ margin: 0, fontSize: 12 }}>
-            {MODELL_INFO.art}. {MODELL_INFO.herkunft} Stand {MODELL_INFO.stand}, Status {MODELL_INFO.status}.
+            {info.art}. {info.herkunft} Stand {info.stand}, Status {info.status}.
           </p>
         </section>
       </main>

@@ -1,14 +1,21 @@
 /**
- * Ertragsschätzung Winterweizen (Hessen) nach dem Baukastenprinzip.
+ * Ertragsschätzung Winterweizen je Kreis nach dem Baukastenprinzip.
  *
- * Grundmodell: lineares Panelmodell über 18 hessische Landkreise, 2005–2025 (ohne 2009):
+ * Grundmodell: lineares Panelmodell
  *   Ertrag = Kreisniveau + Trend · (Jahr − 2015) + β · Wettermerkmale
- * Parameter und Kreisdaten stehen unverändert in data/ertragsmodelle/winterweizen-hessen.json, übernommen aus dem
- * Artefakt „Weizen-Ertragsschätzer Hessen“ des Nutzers, mit Quellen, Stand und Prüfstatus.
+ * Zwei Modelldateien, beide mit Quellen, Stand und Prüfstatus:
+ *  - data/ertragsmodelle/winterweizen-hessen.json: das Modell des Nutzers für 18 hessische Landkreise
+ *    (Artefakt „Weizen-Ertragsschätzer Hessen“, Daten unverändert). Gilt für diese 18 Kreise.
+ *  - data/ertragsmodelle/winterweizen-deutschland.json: gleiche Methode, neu geschätzt über alle Kreise Deutschlands
+ *    (scripts/ertragsmodell-deutschland.py). Gilt für alle übrigen Kreise.
+ * Kreise werden über den amtlichen Kreisschlüssel (AGS, 5 Stellen) angesprochen.
  * Jede fehlende Angabe wird durch den Normalwert des Kreises ersetzt und erhöht die Varianz
  * um den Anteil, den sie sonst erklärt hätte.
  */
-import modellDatei from '../data/ertragsmodelle/winterweizen-hessen.json';
+import hessenDatei from '../data/ertragsmodelle/winterweizen-hessen.json';
+import deutschlandDatei from '../data/ertragsmodelle/winterweizen-deutschland.json';
+
+export { ERTRAGSPROGNOSEN, hatErtragsprognose } from './ertrag-liste';
 
 export type WetterMerkmal = 'Tmin_Winter' | 'T_MaiJuni' | 'Kahlfrost_Tage';
 export const WETTERMERKMALE: WetterMerkmal[] = ['Tmin_Winter', 'T_MaiJuni', 'Kahlfrost_Tage'];
@@ -18,9 +25,10 @@ export const MERKMAL_NAME: Record<WetterMerkmal, string> = {
   Kahlfrost_Tage: 'Kahlfrost',
 };
 
-interface KreisDaten {
+export interface KreisDaten {
   c: number;
-  emz: number;
+  /** mittlere Bodenpunkte im Kreis; null = keine Angabe (außerhalb Hessens) */
+  emz: number | null;
   m: Record<WetterMerkmal, number>;
   s: Record<WetterMerkmal, number>;
   /** Wetter je Erntejahr: [Tmin_Winter, T_MaiJuni, Kahlfrost_Tage] */
@@ -28,28 +36,103 @@ interface KreisDaten {
   /** amtliche Kreiserträge in dt/ha */
   e: Record<string, number>;
 }
-interface Modell {
+export interface Modell {
   trend: number;
   bezug: number;
   beta: Record<WetterMerkmal, number>;
   rmseK: number;
   rmseU: number;
-  emzS: number;
+  emzS: number | null;
+  /** Fehler je Bundesland (nur bundesweites Modell) */
+  rmseLand?: Record<string, number>;
+  rmseLandU?: Record<string, number>;
+  kreisjahre?: number;
   kreise: Record<string, KreisDaten>;
 }
-export const MODELL = modellDatei.modell as unknown as Modell;
-/** Herkunft, Quellen und Prüfstatus des Modells (eigene Auswertung, keine Fachquelle). */
-export const MODELL_INFO = {
-  titel: modellDatei.titel,
-  art: modellDatei.art,
-  status: modellDatei.status as 'ungeprüft' | 'geprüft',
-  stand: modellDatei.stand,
-  herkunft: modellDatei.herkunft,
-  quellen: modellDatei.quellen,
+type ModellDatei = {
+  titel: string;
+  art: string;
+  status: string;
+  stand: string;
+  herkunft: string;
+  quellen: { titel: string; herausgeber: string; wofuer: string; url?: string }[];
+  modell: unknown;
 };
+const info = (d: ModellDatei) => ({
+  titel: d.titel,
+  art: d.art,
+  status: d.status as 'ungeprüft' | 'geprüft',
+  stand: d.stand,
+  herkunft: d.herkunft,
+  quellen: d.quellen,
+});
+
+export const MODELL_HESSEN = hessenDatei.modell as unknown as Modell;
+export const MODELL_DEUTSCHLAND = deutschlandDatei.modell as unknown as Modell & { laender: Record<string, string> };
+/** Hessen-Modell (Original des Nutzers); Name bleibt für ältere Aufrufe. */
+export const MODELL = MODELL_HESSEN;
+export const MODELL_INFO = info(hessenDatei as ModellDatei);
+export const MODELL_INFO_DEUTSCHLAND = info(deutschlandDatei as unknown as ModellDatei);
+/** Bodenzuschlag je Bodenpunkt: nur im Hessen-Modell geschätzt, für die übrigen Kreise übertragen. */
+export const EMZ_S = MODELL_HESSEN.emzS ?? 0;
+
+export type ModellQuelle = 'hessen' | 'deutschland';
+export interface Kreis {
+  ags: string;
+  name: string;
+  land: string;
+  landName: string;
+  quelle: ModellQuelle;
+  modell: Modell;
+  daten: KreisDaten;
+  /** Prüffehler (RMSE, dt/ha) des Modells für diesen Kreis: Bundesland-Wert, sonst gesamt */
+  rmse: number;
+  rmseOhneWetter: number;
+}
+
+const HESSEN_AGS = deutschlandDatei.hessenOriginal as Record<string, string>;
+const LAND_NAMEN = MODELL_DEUTSCHLAND.laender;
+
+export const KREISE: Record<string, Kreis> = {};
+for (const [ags, d] of Object.entries(MODELL_DEUTSCHLAND.kreise as Record<string, KreisDaten & { name: string; land: string }>)) {
+  const hName = HESSEN_AGS[ags];
+  const h = hName ? MODELL_HESSEN.kreise[hName] : undefined;
+  KREISE[ags] = h
+    ? { ags, name: hName, land: d.land, landName: LAND_NAMEN[d.land], quelle: 'hessen', modell: MODELL_HESSEN, daten: h, rmse: MODELL_HESSEN.rmseK, rmseOhneWetter: MODELL_HESSEN.rmseU }
+    : {
+        ags,
+        name: d.name,
+        land: d.land,
+        landName: LAND_NAMEN[d.land],
+        quelle: 'deutschland',
+        modell: MODELL_DEUTSCHLAND,
+        daten: d,
+        rmse: MODELL_DEUTSCHLAND.rmseLand?.[d.land] ?? MODELL_DEUTSCHLAND.rmseK,
+        rmseOhneWetter: MODELL_DEUTSCHLAND.rmseLandU?.[d.land] ?? MODELL_DEUTSCHLAND.rmseU,
+      };
+}
+const deSort = (a: string, b: string) => a.localeCompare(b, 'de');
+/** Bundesländer mit mindestens einem Kreis, je mit Kreisschlüsseln nach Namen sortiert. */
+export const LAENDER: { code: string; name: string; kreise: string[] }[] = Object.entries(LAND_NAMEN)
+  .map(([code, name]) => ({
+    code,
+    name,
+    kreise: Object.values(KREISE)
+      .filter((k) => k.land === code)
+      .sort((a, b) => deSort(a.name, b.name))
+      .map((k) => k.ags),
+  }))
+  .filter((l) => l.kreise.length > 0)
+  .sort((a, b) => deSort(a.name, b.name));
+/** Bundesländer ohne Kreisdaten (Stadtstaaten ohne veröffentlichte Kreiserträge). */
+export const LAENDER_OHNE_DATEN = Object.entries(LAND_NAMEN)
+  .filter(([code]) => !LAENDER.some((l) => l.code === code))
+  .map(([, name]) => name);
+/** Kreisschlüssel eines Kreises im Hessen-Modell anhand seines Namens. */
+export const agsHessen = (name: string) => Object.entries(HESSEN_AGS).find(([, n]) => n === name)?.[0];
+
 /** Gültige Erntejahre wie im Original-Artefakt. */
 export const JAHRE = { von: 2005, bis: 2028 };
-export const KREISE = Object.keys(MODELL.kreise).sort((a, b) => a.localeCompare(b, 'de'));
 
 /** Annahmen des Baukastens (nicht aus den Kreisdaten geschätzt). */
 export const ANNAHMEN = {
@@ -73,6 +156,7 @@ const Z80 = 1.2816;
 export type Duengung = { art: 'unbekannt' } | { art: 'bedarf' } | { art: 'rot' } | { art: 'kg'; kgUnterBedarf: number };
 
 export interface Eingabe {
+  /** amtlicher Kreisschlüssel (5 Stellen) */
   kreis: string;
   erntejahr: number;
   /** null = unbekannt, dann Normalwert des Kreises */
@@ -99,38 +183,42 @@ export interface Ergebnis {
 }
 
 export function wetterAusJahr(kreis: string, jahr: number): Record<WetterMerkmal, number | null> {
-  const a = MODELL.kreise[kreis]?.j[String(jahr)] ?? [];
+  const a = KREISE[kreis]?.daten.j[String(jahr)] ?? [];
   return { Tmin_Winter: a[0] ?? null, T_MaiJuni: a[1] ?? null, Kahlfrost_Tage: a[2] ?? null };
 }
 
 export function schaetze(e: Eingabe): Ergebnis {
-  const k = MODELL.kreise[e.kreis];
-  if (!k) throw new Error(`Unbekannter Kreis: ${e.kreis}`);
-  let mittel = k.c + MODELL.trend * (e.erntejahr - MODELL.bezug);
-  const v: { name: string; v: number; modell?: boolean }[] = [{ name: 'Modellfehler', v: MODELL.rmseK ** 2, modell: true }];
+  const kreis = KREISE[e.kreis];
+  if (!kreis) throw new Error(`Unbekannter Kreis: ${e.kreis}`);
+  const k = kreis.daten;
+  const M = kreis.modell;
+  let mittel = k.c + M.trend * (e.erntejahr - M.bezug);
+  const v: { name: string; v: number; modell?: boolean }[] = [{ name: 'Modellfehler', v: kreis.rmse ** 2, modell: true }];
   const bekannt: string[] = [];
   const unbekannt: string[] = [];
   let wetterVar = 0;
   for (const m of WETTERMERKMALE) {
     const x = e.wetter[m];
     if (x == null || !Number.isFinite(x)) {
-      mittel += MODELL.beta[m] * k.m[m];
-      wetterVar += (MODELL.beta[m] * k.s[m]) ** 2;
+      mittel += M.beta[m] * k.m[m];
+      wetterVar += (M.beta[m] * k.s[m]) ** 2;
       unbekannt.push(MERKMAL_NAME[m]);
     } else {
-      mittel += MODELL.beta[m] * x;
+      mittel += M.beta[m] * x;
       bekannt.push(MERKMAL_NAME[m]);
     }
   }
   if (wetterVar > 0) v.push({ name: 'Wetter unbekannt', v: wetterVar });
 
   let bodenZuschlag: number | null = null;
-  if (e.ackerzahl != null) {
-    bodenZuschlag = MODELL.emzS * (e.ackerzahl - (e.ackerzahlKreis ?? k.emz));
+  // Ohne Vergleichswert im Kreis (außerhalb Hessens keine Bodenpunkte) bleibt der Boden unbekannt.
+  const vergleich = e.ackerzahlKreis ?? k.emz;
+  if (e.ackerzahl != null && vergleich != null) {
+    bodenZuschlag = EMZ_S * (e.ackerzahl - vergleich);
     mittel += bodenZuschlag;
     v.push({ name: 'Feld vs. Kreis', v: ANNAHMEN.feldSd ** 2 });
   } else {
-    v.push({ name: 'Boden unbekannt', v: ANNAHMEN.feldSd ** 2 + (MODELL.emzS * ANNAHMEN.ackerzahlSd) ** 2 });
+    v.push({ name: 'Boden unbekannt', v: ANNAHMEN.feldSd ** 2 + (EMZ_S * ANNAHMEN.ackerzahlSd) ** 2 });
   }
 
   const kg =
@@ -160,12 +248,3 @@ export function schaetze(e: Eingabe): Ergebnis {
     duengAbzug,
   };
 }
-
-/** Kulturen mit Ertragsprognose. Für jede steht nach der Kulturwahl eine Auswahl Steckbrief / Ertragsprognose. */
-export const ERTRAGSPROGNOSEN: Record<string, { gebiet: string; beschreibung: string }> = {
-  winterweizen: {
-    gebiet: '18 Landkreise in Hessen',
-    beschreibung: 'Erwarteter Ertrag je Landkreis und Erntejahr, mit Unsicherheitsband. Modell aus Kreiserträgen und DWD-Wetter.',
-  },
-};
-export const hatErtragsprognose = (kulturId: string) => kulturId in ERTRAGSPROGNOSEN;

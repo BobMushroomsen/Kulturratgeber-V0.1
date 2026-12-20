@@ -7,7 +7,7 @@ import { RegionWahl } from '../components/RegionWahl';
 import { AktuellerZustand, Kurzuebersicht, Zeitstrahl } from './Uebersicht';
 import { WetterKarte } from '../components/Wetter';
 import { useWetter } from '../wetter';
-import { hatErtragsprognose } from '../ertrag';
+import { hatErtragsprognose } from '../ertrag-liste';
 import type { RegionFilter, Thema } from '../zustand';
 
 interface Props {

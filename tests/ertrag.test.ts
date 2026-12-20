@@ -1,8 +1,14 @@
 import { describe, expect, it } from 'vitest';
-import { KREISE, MODELL, MODELL_INFO, schaetze, wetterAusJahr, type Eingabe } from '../src/ertrag';
+import {
+  agsHessen, EMZ_S, KREISE, LAENDER, LAENDER_OHNE_DATEN, MODELL, MODELL_DEUTSCHLAND, MODELL_INFO, MODELL_INFO_DEUTSCHLAND, schaetze, wetterAusJahr,
+  type Eingabe,
+} from '../src/ertrag';
+import { ERTRAGSPROGNOSEN as LISTE } from '../src/ertrag-liste';
+
+const H = (name: string) => agsHessen(name)!;
 
 const leer: Eingabe = {
-  kreis: 'Werra-Meißner-Kreis',
+  kreis: H('Werra-Meißner-Kreis'),
   erntejahr: 2027,
   wetter: { Tmin_Winter: null, T_MaiJuni: null, Kahlfrost_Tage: null },
   ackerzahl: null,
@@ -12,12 +18,54 @@ const leer: Eingabe = {
 };
 
 describe('Ertragsschätzung', () => {
-  it('kennt 18 hessische Landkreise mit Erträgen und Wetter', () => {
-    expect(KREISE).toHaveLength(18);
-    for (const k of KREISE) {
-      expect(Object.keys(MODELL.kreise[k].e).length, k).toBeGreaterThanOrEqual(11);
-      expect(MODELL.kreise[k].j['2026'], k).toBeDefined();
+  it('ordnet die 18 hessischen Landkreise dem Original-Modell zu', () => {
+    const hessen = Object.values(KREISE).filter((k) => k.quelle === 'hessen');
+    expect(hessen).toHaveLength(18);
+    for (const k of hessen) {
+      expect(k.land).toBe('06');
+      expect(k.daten).toBe(MODELL.kreise[k.name]);
+      expect(Object.keys(k.daten.e).length, k.name).toBeGreaterThanOrEqual(11);
+      expect(k.daten.j['2026'], k.name).toBeDefined();
     }
+  });
+
+  it('kennt Kreise aller Flächenländer, gruppiert nach Bundesland', () => {
+    expect(LAENDER).toHaveLength(13);
+    expect(LAENDER_OHNE_DATEN.sort()).toEqual(['Berlin', 'Bremen', 'Hamburg']);
+    for (const l of LAENDER) {
+      const namen = l.kreise.map((a) => KREISE[a].name);
+      expect(new Set(namen).size, l.name).toBe(namen.length);
+    }
+    const alle = LAENDER.flatMap((l) => l.kreise);
+    expect(new Set(alle).size).toBe(alle.length);
+    expect(alle.length).toBe(Object.keys(KREISE).length);
+    expect(alle.length).toBeGreaterThan(300);
+    for (const l of LAENDER) for (const ags of l.kreise) expect(ags.slice(0, 2), ags).toBe(l.code);
+    for (const k of Object.values(KREISE)) {
+      expect(Object.keys(k.daten.e).length, k.name).toBeGreaterThanOrEqual(8);
+      expect(k.rmse, k.name).toBeGreaterThan(3);
+      const r = schaetze({ ...leer, kreis: k.ags });
+      expect(r.mittel, k.name).toBeGreaterThan(40);
+      expect(r.mittel, k.name).toBeLessThan(120);
+    }
+  });
+
+  it('bundesweites Modell: Quellen, Status und Wetterwirkung mit gleichem Vorzeichen wie in Hessen', () => {
+    expect(MODELL_INFO_DEUTSCHLAND.status).toBe('ungeprüft');
+    expect(MODELL_INFO_DEUTSCHLAND.quellen.length).toBeGreaterThanOrEqual(4);
+    expect(LISTE.winterweizen.status).toBe(MODELL_INFO_DEUTSCHLAND.status);
+    expect(MODELL_INFO.status).toBe(LISTE.winterweizen.status);
+    for (const m of ['Tmin_Winter', 'T_MaiJuni', 'Kahlfrost_Tage'] as const) {
+      expect(Math.sign(MODELL_DEUTSCHLAND.beta[m]), m).toBe(Math.sign(MODELL.beta[m]));
+    }
+  });
+
+  it('ohne Vergleichswert im Kreis bleibt der Boden außerhalb Hessens unbekannt', () => {
+    const ags = LAENDER.find((l) => l.code === '09')!.kreise[0];
+    const ohne = schaetze({ ...leer, kreis: ags, ackerzahl: 70 });
+    expect(ohne.bodenZuschlag).toBeNull();
+    const mit = schaetze({ ...leer, kreis: ags, ackerzahl: 70, ackerzahlKreis: 50 });
+    expect(mit.bodenZuschlag).toBeCloseTo(20 * EMZ_S, 6);
   });
 
   it('liefert ohne Angaben einen plausiblen Wert mit breitem Band', () => {
@@ -42,7 +90,7 @@ describe('Ertragsschätzung', () => {
 
   it('rechnet Boden, Sorte und Düngung in die richtige Richtung', () => {
     const basis = schaetze({ ...leer, ackerzahl: 40, ackerzahlKreis: 40 }).mittel;
-    expect(schaetze({ ...leer, ackerzahl: 60, ackerzahlKreis: 40 }).mittel).toBeCloseTo(basis + 20 * MODELL.emzS, 6);
+    expect(schaetze({ ...leer, ackerzahl: 60, ackerzahlKreis: 40 }).mittel).toBeCloseTo(basis + 20 * EMZ_S, 6);
     expect(schaetze({ ...leer, duengung: { art: 'rot' } }).duengAbzug).toBeCloseTo((2.5 / 30) * 40, 6);
     expect(schaetze({ ...leer, sorteProzent: 110 }).mittel).toBeGreaterThan(schaetze(leer).mittel);
     // strenger Kahlfrost senkt den Ertrag
@@ -61,11 +109,11 @@ describe('Ertragsschätzung wie im Original-Artefakt', () => {
   });
   // Sollwerte: mit dem Artefakt „Weizen-Ertragsschätzer Hessen“ (Version 1797781274-084d) im Browser berechnet.
   it.each([
-    [mit({ kreis: 'Werra-Meißner-Kreis', erntejahr: 2027 }), 69.1, 58, 80],
-    [mit({ kreis: 'Wetteraukreis', erntejahr: 2026, wetter: wetterAusJahr('Wetteraukreis', 2012) }), 69.4, 59, 80],
-    [mit({ kreis: 'Fulda', erntejahr: 2027, wetter: { Tmin_Winter: -15.5, T_MaiJuni: null, Kahlfrost_Tage: 3 }, ackerzahl: 62, sorteProzent: 104, duengung: { art: 'rot' } }), 74.2, 65, 83],
-    [mit({ kreis: 'Kassel', erntejahr: 2028, wetter: { Tmin_Winter: null, T_MaiJuni: 17.1, Kahlfrost_Tage: null }, ackerzahl: 30, ackerzahlKreis: 45, duengung: { art: 'kg', kgUnterBedarf: 50 } }), 61.5, 51, 72],
-    [mit({ kreis: 'Bergstraße', erntejahr: 2010, sorteProzent: 96, duengung: { art: 'bedarf' } }), 69.3, 59, 80],
+    [mit({ kreis: H('Werra-Meißner-Kreis'), erntejahr: 2027 }), 69.1, 58, 80],
+    [mit({ kreis: H('Wetteraukreis'), erntejahr: 2026, wetter: wetterAusJahr(H('Wetteraukreis'), 2012) }), 69.4, 59, 80],
+    [mit({ kreis: H('Fulda'), erntejahr: 2027, wetter: { Tmin_Winter: -15.5, T_MaiJuni: null, Kahlfrost_Tage: 3 }, ackerzahl: 62, sorteProzent: 104, duengung: { art: 'rot' } }), 74.2, 65, 83],
+    [mit({ kreis: H('Kassel'), erntejahr: 2028, wetter: { Tmin_Winter: null, T_MaiJuni: 17.1, Kahlfrost_Tage: null }, ackerzahl: 30, ackerzahlKreis: 45, duengung: { art: 'kg', kgUnterBedarf: 50 } }), 61.5, 51, 72],
+    [mit({ kreis: H('Bergstraße'), erntejahr: 2010, sorteProzent: 96, duengung: { art: 'bedarf' } }), 69.3, 59, 80],
   ])('Fall %#', (e, mittel, von, bis) => {
     const r = schaetze(e);
     expect(runde(r.mittel, 1)).toBe(mittel);

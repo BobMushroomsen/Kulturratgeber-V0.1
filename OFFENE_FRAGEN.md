@@ -273,6 +273,18 @@ Mögliche Quellen (nicht freigegeben): Landwirtschaftskammer Niedersachsen, Kart
 
 - Die Ertragsprognose war in Version 1 ausgeschlossen; der Nutzer hat am 20.12.2026 die Übernahme seines Modells gewünscht.
 - Das Modell ist eine eigene Auswertung, keine Fachquelle. Status „ungeprüft“, bis der Nutzer es freigibt (Feld `status` in `data/ertragsmodelle/winterweizen-hessen.json`).
-- Die Kreiserträge, Bodenpunkte und Wetterwerte im Modell sind nicht gegen die Originalquellen (HSL, DWD) geprüft; destatis.de und regionalstatistik.de sind in dieser Umgebung nicht freigegeben.
+- Kreiserträge gegengeprüft (20.12.2026): Die Regionaldatenbank (Tabelle 41241-01-03-4) stimmt in 288 von 290 Kreisjahren mit den HSL-Werten im Modell überein; Abweichungen je 0,1 dt/ha (Odenwaldkreis und Vogelsbergkreis 2023). Bodenpunkte sind nicht gegengeprüft.
+- Wetterwerte nachgerechnet: Aus den DWD-Tageswerten (Mittel der Stationen bis 30 km) ergeben sich für die 18 Kreise ähnliche, aber nicht gleiche Werte (Korrelation kältester Tag 0,96, Mai–Juni 0,95, Kahlfrost-Tage 0,87). Welche 29 Stationen das Original nutzt, ist nicht dokumentiert.
 - Angenommene Streuungen ohne eigene Quelle: Feld gegenüber Kreis ±4 dt/ha, Sorten ±4 % (bekannte Sorte ±2 %), Düngung unbekannt ±2 dt/ha, Ackerzahl im Kreis ±10 Punkte.
 - Offen: Wetterwerte des laufenden Winters automatisch aus der gewählten DWD-Station übernehmen. Dafür müsste feststehen, wie das Modell die Kreiswerte aus den Stationen gebildet hat (laut README je Kreis zwei Stationen).
+
+## Ertragsschätzung Winterweizen bundesweit, seit 20.12.2026
+
+- Eigene Auswertung mit der Methode des hessischen Modells, keine Fachquelle. Status „ungeprüft“ (`data/ertragsmodelle/winterweizen-deutschland.json`).
+- **Keine Kreisdaten:** Berlin, Hamburg und Bremen (keine Kreiserträge veröffentlicht) sowie 50 weitere Kreise, meist kreisfreie Städte, mit weniger als 8 Ertragsjahren seit 2005 oder ohne Wetterwerte. Kreise nach Gebietsreformen (Sachsen 2008, Sachsen-Anhalt 2007, Mecklenburg-Vorpommern 2011, Göttingen 2016, Wartburgkreis 2021) haben erst ab der Reform Werte.
+- **Lücken in der Statistik:** Viele Kreisjahre sind geheim („.“) oder nicht vorhanden („-“, „/“); sie fehlen im Modell.
+- **Boden:** Außerhalb Hessens gibt es keine mittleren Bodenpunkte je Kreis. Der Bodenzuschlag (0,27 dt/ha je Bodenpunkt) ist aus Hessen übertragen und wirkt nur, wenn der Nutzer selbst einen Vergleichswert im Kreis einträgt.
+- **Wetter je Kreis:** Mittel der DWD-Stationen bis 30 km um den flächengewichteten Kreismittelpunkt, sonst nächste Station bis 60 km. Höhenunterschiede zwischen Station und Ackerflächen sind nicht ausgeglichen. 1 von 26.400 Kreis-Jahr-Werten fehlt.
+- **Gleiche Wetterwirkung überall:** Trend und Wettereffekte gelten für alle Kreise gemeinsam. Regionale Unterschiede (z. B. Trockenheit im Osten) sind nicht abgebildet; das zeigt sich in den höheren Fehlern einzelner Länder (bis 8,6 dt/ha in Nordrhein-Westfalen und Sachsen-Anhalt).
+- **Trend:** Bundesweit +0,09 dt/ha je Jahr, in Hessen −0,25 dt/ha je Jahr. Die Erntejahre 2026–2028 schreiben diesen Trend fort.
+- **Kreisgrenzen:** Stand 31.12.2025 (Gemeindeverzeichnis). Gleichnamige Stadt und Landkreis heißen in der Auswahl „(Stadt)“ bzw. „(Landkreis)“.

@@ -1,6 +1,6 @@
 import { Hauptnav } from '../components/Hauptnav';
 import { ThemaSchalter } from '../components/ThemaSchalter';
-import { ERTRAGSPROGNOSEN, MODELL_INFO } from '../ertrag';
+import { ERTRAGSPROGNOSEN } from '../ertrag-liste';
 import { KulturSymbol } from '../kultursymbole';
 import { link } from '../route';
 import type { KulturMitDaten } from '../schema';
@@ -41,7 +41,7 @@ export function KulturAuswahl({ kultur, thema, umschalten }: { kultur: KulturMit
               <span className="marke">{prognose.gebiet}</span>
               <span className="wahl-kachel-titel">Ertrags&shy;prognose</span>
               <span className="gedaempft">{prognose.beschreibung}</span>
-              {MODELL_INFO.status === 'ungeprüft' && <span className="abzeichen abzeichen--ungeprueft" style={{ alignSelf: 'flex-start' }}>Modell · ungeprüft</span>}
+              {prognose.status === 'ungeprüft' && <span className="abzeichen abzeichen--ungeprueft" style={{ alignSelf: 'flex-start' }}>Modell · ungeprüft</span>}
             </span>
             <Pfeil />
           </a>
