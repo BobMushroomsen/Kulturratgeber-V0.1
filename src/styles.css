@@ -1137,3 +1137,133 @@ a.kachel:focus-visible {
 .wpunkt .punkt-meta {
   display: block;
 }
+
+/* ---------- Ertragsschätzung ---------- */
+.ertrag-link {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-decoration: none;
+  color: inherit;
+  border-color: var(--akzent);
+}
+.ertrag-zahl {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.ertrag-zahl small {
+  font-size: 18px;
+  color: var(--gedaempft);
+  margin-left: 4px;
+}
+.ertrag-achse {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.ertrag-balken {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ertrag-balken-zeile {
+  display: grid;
+  grid-template-columns: minmax(0, 8.5em) minmax(0, 1fr) 2.8em;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+}
+.ertrag-balken-zeile > span:last-child {
+  text-align: right;
+  color: var(--gedaempft);
+  font-variant-numeric: tabular-nums;
+}
+.ertrag-balken-spur {
+  height: 12px;
+  border-radius: 3px;
+  background: var(--flaeche-2);
+  overflow: hidden;
+}
+.ertrag-balken-spur i {
+  display: block;
+  height: 100%;
+  background: var(--akzent);
+}
+.ertrag-balken-spur i.modell {
+  background: var(--gedaempft);
+}
+.ertrag-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--gedaempft);
+}
+.ertrag-form input,
+.ertrag-form select {
+  min-height: 44px;
+  width: 100%;
+  padding: 0 12px;
+  border-radius: 12px;
+  border: 1px solid var(--linie);
+  background: transparent;
+  color: var(--text);
+  font-size: 16px;
+}
+.ertrag-form select option {
+  background: var(--flaeche);
+  color: var(--text);
+}
+.ertrag-reihe {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+}
+.ertrag-segment {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.ertrag-segment label {
+  flex-direction: row;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 12px;
+  border: 1px solid var(--linie);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ertrag-segment label.aktiv {
+  background: var(--akzent);
+  border-color: var(--akzent);
+  color: var(--grund);
+}
+.ertrag-segment input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  min-height: 0;
+}
+.ertrag-segment label:has(:focus-visible) {
+  outline: 2px solid var(--akzent);
+  outline-offset: 2px;
+}
+.ertrag-modell summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+.ertrag-modell p {
+  margin: 0;
+}
+.ertrag-reihe--kreis {
+  grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+}

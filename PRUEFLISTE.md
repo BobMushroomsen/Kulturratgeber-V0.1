@@ -1,6 +1,6 @@
 # Prüfliste
 
-Automatisch erzeugt mit `npm run pruefliste` am 2026-12-19. Nicht von Hand bearbeiten – Änderungen gehören in die Dateien unter `/data`.
+Automatisch erzeugt mit `npm run pruefliste` am 2026-12-20. Nicht von Hand bearbeiten – Änderungen gehören in die Dateien unter `/data`.
 
 ## Winterweizen
 

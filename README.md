@@ -137,6 +137,16 @@ Regeln für die Daten:
 - Den N-Bedarfswert immer als Ausgangswert kennzeichnen; das Schema verlangt das im Feld `nBedarf.hinweis`.
 - Texte selbst formulieren, keine Passagen, Bilder oder ganzen Tabellen kopieren.
 
+## Ertragsschätzung Winterweizen Hessen
+
+Seite `#/ertrag`, verlinkt in der Übersicht von Winterweizen. Übernommen aus dem Artefakt „Weizen-Ertragsschätzer Hessen“ des Nutzers:
+
+- Modelldaten unverändert in `data/ertragsmodelle/winterweizen-hessen.json` (Kreisniveaus, Trend, Wetterkoeffizienten, Kreiserträge
+  2005–2025, Wetterwerte je Kreis und Jahr, Annahmen und Quellen). Status `ungeprüft`.
+- Rechnung in `src/ertrag.ts`, Oberfläche in `src/seiten/Ertrag.tsx`.
+- `tests/ertrag.test.ts` vergleicht fünf Eingaben mit den Ergebnissen des Original-Artefakts.
+- Ein neues Modell (andere Kultur oder Region) braucht eine eigene Datei in `data/ertragsmodelle/` und eine Seite oder eine Auswahl.
+
 ## Wetter (DWD)
 
 `scripts/wetter-holen.py` holt die Wetterdaten vom Deutschen Wetterdienst (opendata.dwd.de) und schreibt sie nach `public/wetter/`:

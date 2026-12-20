@@ -49,6 +49,14 @@ export function InfoSeite() {
           </p>
         </section>
         <section className="karte">
+          <h3>Ertragsschätzung</h3>
+          <p style={{ margin: 0 }}>
+            Für Winterweizen in 18 hessischen Landkreisen gibt es eine Ertragsschätzung. Sie stammt aus einem eigenen Modell (Panelmodell aus
+            Kreiserträgen des Hessischen Statistischen Landesamts und DWD-Wetter) und ist eine Modellschätzung mit Unsicherheitsband, keine
+            Fachquelle und keine Beratung. Das Modell ist noch nicht fachlich geprüft.
+          </p>
+        </section>
+        <section className="karte">
           <h3>Wetter</h3>
           <p style={{ margin: 0 }}>
             Die Wetterdaten stammen vom Deutschen Wetterdienst (Open Data) und werden zweimal täglich abgerufen: Messwerte der

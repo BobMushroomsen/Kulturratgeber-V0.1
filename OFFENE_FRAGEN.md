@@ -268,3 +268,11 @@ Mögliche Quellen (nicht freigegeben): Landwirtschaftskammer Niedersachsen, Kart
 - **Frostgrenzen:** Verglichen wird nur mit Zahlwerten aus den Steckbriefen (Winterweizen, Winterroggen, Wintergerste, Winterraps, Mais, Kartoffel). Für Sommergerste, Hafer, Wintertriticale, Ackerbohne und Zuckerrübe steht kein Zahlwert zur Frostverträglichkeit im Steckbrief (bei der Ackerbohne nur als Text „bis etwa −5 °C“, Region SH). Die Grenzen gelten in den Quellen meist für Kahlfrost ohne Schneedecke und für abgehärtete Bestände; die App vergleicht nur die Lufttemperatur in 2 m Höhe.
 - **Bodentemperatur:** Verglichen wird nur bei Mais (Keimtemperatur 7 °C) und Kartoffel (Roden ab 10 °C, BY). Weitere Schwellen stehen nur als Text in den Steckbriefen (z. B. Sommergetreide, Stängelrüssler 6 °C).
 - **Kartoffel:** Ohne DWD-Zeitraum für die Ernte kann die App nicht sagen, ob die Kartoffel noch auf dem Feld steht; der Frostvergleich wird deshalb nicht als Warnung markiert.
+
+## Ertragsschätzung Winterweizen Hessen, seit 20.12.2026
+
+- Die Ertragsprognose war in Version 1 ausgeschlossen; der Nutzer hat am 20.12.2026 die Übernahme seines Modells gewünscht.
+- Das Modell ist eine eigene Auswertung aus einem anderen Chat, keine Fachquelle. Status „ungeprüft“, bis der Nutzer es freigibt.
+- Die Kreiserträge, Bodenpunkte und Wetterwerte im Modell habe ich nicht gegen die Originalquellen (HSL, DWD) geprüft; destatis.de und regionalstatistik.de sind in dieser Umgebung nicht freigegeben.
+- Angenommene Streuungen ohne eigene Quelle: Feld gegenüber Kreis ±4 dt/ha, Sorten ±4 % (bekannte Sorte ±2 %), Düngung unbekannt ±2 dt/ha, Ackerzahl im Kreis ±10 Punkte.
+- Offen: Wetterwerte des laufenden Winters automatisch aus der gewählten DWD-Station übernehmen. Dafür müsste bekannt sein, wie das Modell die Kreiswerte aus den 29 Stationen gebildet hat.

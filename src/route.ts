@@ -5,7 +5,8 @@ export type Route =
   | { seite: 'kultur'; id: string; abschnitt: string | null }
   | { seite: 'quellen' }
   | { seite: 'info' }
-  | { seite: 'wetter' };
+  | { seite: 'wetter' }
+  | { seite: 'ertrag' };
 
 /** Hash-Routing: funktioniert ohne Server und unter jedem Pfad (GitHub Pages). */
 export function parseHash(hash: string): Route {
@@ -17,6 +18,7 @@ export function parseHash(hash: string): Route {
   if (teile[0] === 'quellen') return { seite: 'quellen' };
   if (teile[0] === 'info') return { seite: 'info' };
   if (teile[0] === 'wetter') return { seite: 'wetter' };
+  if (teile[0] === 'ertrag') return { seite: 'ertrag' };
   return { seite: 'start', suche: new URLSearchParams(abfrage).get('q') ?? '' };
 }
 
@@ -26,6 +28,7 @@ export const link = {
   quellen: () => '#/quellen',
   info: () => '#/info',
   wetter: () => '#/wetter',
+  ertrag: () => '#/ertrag',
 };
 
 export function useRoute(): Route {

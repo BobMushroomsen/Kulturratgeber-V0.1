@@ -6,6 +6,7 @@ import { KulturSeite } from './seiten/Kultur';
 import { QuellenSeite } from './seiten/Quellen';
 import { InfoSeite } from './seiten/Info';
 import { WetterSeite } from './seiten/Wetter';
+import { ErtragSeite } from './seiten/Ertrag';
 import { Hauptnav } from './components/Hauptnav';
 import { link } from './route';
 
@@ -34,6 +35,8 @@ export function App() {
     }
   } else if (route.seite === 'quellen') {
     inhalt = <QuellenSeite />;
+  } else if (route.seite === 'ertrag') {
+    inhalt = <ErtragSeite thema={thema} umschalten={umschalten} />;
   } else if (route.seite === 'wetter') {
     inhalt = <WetterSeite />;
   } else if (route.seite === 'info') {
