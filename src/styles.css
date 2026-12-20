@@ -1499,3 +1499,26 @@ a.kachel:focus-visible {
   min-width: 0;
   overflow-wrap: break-word;
 }
+/* Aktueller Zustand: Titel links, Datum mittig, BBCH-Stadium rechts */
+.karte-kopf.zustand-titel {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+}
+.zustand-titel h3 {
+  hyphens: none;
+  overflow-wrap: normal;
+  white-space: nowrap;
+}
+.zustand-datum {
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.zustand-titel .zustand-bbch {
+  white-space: nowrap;
+  font-size: 12px;
+  padding: 6px 8px;
+}

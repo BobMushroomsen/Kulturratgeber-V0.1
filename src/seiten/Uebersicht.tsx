@@ -132,6 +132,7 @@ export function AktuellerZustand({ kultur: k, heute = new Date() }: Props) {
   const datum = heute.toLocaleDateString('de-DE', { day: 'numeric', month: 'long' });
 
   let inhalt: JSX.Element;
+  let bbch: string | null = null;
   if (z.art === 'ohneDaten') {
     inhalt = (
       <div className="keine-angabe">
@@ -142,10 +143,10 @@ export function AktuellerZustand({ kultur: k, heute = new Date() }: Props) {
     );
   } else if (z.art === 'nichtAufDemFeld') {
     const s0 = stadien[z.aussaat.stadium];
+    bbch = '00';
     inhalt = (
       <>
         <div className="zustand-kopf">
-          <span className="zustand-bbch">BBCH 00</span>
           <span>
             <strong>Nicht auf dem Feld.</strong> Die Ernte liegt üblicherweise {zeitraum(z.ernte)}. Als Nächstes steht die Aussaat
             an, {zeitraum(z.aussaat)}, also in etwa {z.tageBisAussaat} Tagen.
@@ -163,10 +164,10 @@ export function AktuellerZustand({ kultur: k, heute = new Date() }: Props) {
     const aktuell = z.stadien.map((i) => stadien[i]);
     const naechstesStadium = z.naechstes ? stadien[z.naechstes.stadium] : undefined;
     const codes = aktuell.length > 1 ? `${aktuell[0].code.split('–')[0]}–${aktuell[aktuell.length - 1].code.split('–').pop()}` : aktuell[0].code;
+    bbch = codes;
     inhalt = (
       <>
         <div className="zustand-kopf">
-          <span className="zustand-bbch">BBCH {codes}</span>
           <span>
             Letzter beobachteter Schritt: <strong>{z.letztes.phase}</strong> {zeitraum(z.letztes)}.
             {z.naechstes ? (
@@ -218,13 +219,11 @@ export function AktuellerZustand({ kultur: k, heute = new Date() }: Props) {
 
   return (
     <section className="karte" aria-labelledby="zustand">
-      <div className="karte-kopf">
-        <h3 id="zustand">Aktueller Zustand · {datum}</h3>
+      <div className="karte-kopf zustand-titel">
+        <h3 id="zustand">Aktueller<br />Zustand:</h3>
+        <span className="zustand-datum">{datum}</span>
+        {bbch ? <span className="zustand-bbch">BBCH {bbch}</span> : <span />}
       </div>
-      <p className="gedaempft" style={{ margin: 0, fontSize: 12 }}>
-        Abgeleitet aus den Medianen der DWD-Meldungen 2015–2024 (deutschlandweit). Der Bestand auf einem bestimmten Feld kann je nach
-        Region, Saattermin und Jahr deutlich abweichen.
-      </p>
       {inhalt}
     </section>
   );
