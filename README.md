@@ -179,3 +179,8 @@ Schätzt den Winterweizenertrag für einen Kreis und ein Erntejahr. Zuerst wird 
 - Hessen-Grundmodell: Panelregression über 18 Landkreise, 2005–2025 ohne 2009 (Erträge: Hessisches Statistisches Landesamt; Wetter: DWD-Tageswerte, je Kreis zwei Stationen). Merkmale: Trend, kältester Wintertag, Kahlfrost-Tage ohne Schneedecke, Mitteltemperatur Mai–Juni. Fehler bei weggelassenen Jahren: 5,3 dt/ha mit, 6,4 dt/ha ohne Wetter.
 - Bausteine: Boden +0,27 dt/ha je Bodenpunkt gegenüber dem Kreis-Vergleichswert; Düngung −2,5 dt/ha je 30 kg N/ha unter Bedarf (LfL Bayern, Versuchsserie 103); Sorte als Prozentfaktor.
 - Als Annahmen gekennzeichnet, nicht aus Daten geschätzt: Streuung zwischen Feldern ±4 dt/ha, Ackerzahl im Kreis ±10 Punkte, Sorten ±4 %.
+
+## Excel-Datenvorlage
+
+`vorlage/Kultur-Steckbriefe_Datenvorlage.xlsx`: alle Kulturen als Spalten, einheitliche Merkmale als Zeilen, vorbefüllt mit den Werten aus `data/*.json`; dazu Belege im gleichen Raster, Krankheiten/Schädlinge, Beispielsorten und Quellen als Listen. Neu erzeugen: `python3 -I scripts/excel-vorlage.py data vorlage/Kultur-Steckbriefe_Datenvorlage.xlsx`. Ein Import zurück in `data/*.json` folgt, sobald die Vorlage überarbeitet ist.
+
