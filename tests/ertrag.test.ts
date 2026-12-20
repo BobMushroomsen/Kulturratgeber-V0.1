@@ -73,3 +73,12 @@ describe('Ertragsschätzung wie im Original-Artefakt', () => {
     expect(runde(r.bis, 0)).toBe(bis);
   });
 });
+
+describe('Navigation mit Ertragsprognose', () => {
+  it('nur Kulturen mit Modell bekommen die Auswahl Steckbrief / Ertragsprognose', async () => {
+    const { hatErtragsprognose, ERTRAGSPROGNOSEN } = await import('../src/ertrag');
+    expect(hatErtragsprognose('winterweizen')).toBe(true);
+    expect(hatErtragsprognose('mais')).toBe(false);
+    expect(Object.keys(ERTRAGSPROGNOSEN)).toEqual(['winterweizen']);
+  });
+});

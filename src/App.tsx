@@ -7,6 +7,8 @@ import { QuellenSeite } from './seiten/Quellen';
 import { InfoSeite } from './seiten/Info';
 import { WetterSeite } from './seiten/Wetter';
 import { ErtragSeite } from './seiten/Ertrag';
+import { KulturAuswahl } from './seiten/KulturAuswahl';
+import { hatErtragsprognose } from './ertrag';
 import { Hauptnav } from './components/Hauptnav';
 import { link } from './route';
 
@@ -18,7 +20,11 @@ export function App() {
   let inhalt: JSX.Element;
   if (route.seite === 'kultur') {
     const k = daten.kulturen.find((x) => x.id === route.id);
-    if (k && k.bearbeitung !== 'in Vorbereitung') {
+    if (k && k.bearbeitung !== 'in Vorbereitung' && hatErtragsprognose(k.id) && route.abschnitt === null) {
+      inhalt = <KulturAuswahl kultur={k} thema={thema} umschalten={umschalten} />;
+    } else if (k && k.bearbeitung !== 'in Vorbereitung' && hatErtragsprognose(k.id) && route.abschnitt === 'ertrag') {
+      inhalt = <ErtragSeite kulturId={k.id} kulturName={k.name} />;
+    } else if (k && k.bearbeitung !== 'in Vorbereitung') {
       inhalt = (
         <KulturSeite kultur={k} abschnittSlug={route.abschnitt} region={region} setRegion={setRegion} thema={thema} umschalten={umschalten} />
       );

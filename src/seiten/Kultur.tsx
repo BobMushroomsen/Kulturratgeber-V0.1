@@ -7,6 +7,7 @@ import { RegionWahl } from '../components/RegionWahl';
 import { AktuellerZustand, Kurzuebersicht, Zeitstrahl } from './Uebersicht';
 import { WetterKarte } from '../components/Wetter';
 import { useWetter } from '../wetter';
+import { hatErtragsprognose } from '../ertrag';
 import type { RegionFilter, Thema } from '../zustand';
 
 interface Props {
@@ -27,6 +28,9 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
   const nachher = ABSCHNITTE[index + 1];
   const nr = (i: number) => String(i + 1).padStart(2, '0');
   const wetter = useWetter();
+  // Mit Ertragsprognose führt „zurück“ zur Auswahl Steckbrief / Ertragsprognose, sonst zur Kulturliste.
+  const auswahl = hatErtragsprognose(kultur.id);
+  const zurueckZiel = auswahl ? link.kultur(kultur.id) : link.start();
   const alle = sammleFachwerte(kultur.abschnitte);
   const ungeprueft = alle.filter((f) => f.status === 'ungeprüft').length;
 
@@ -34,8 +38,8 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
     <>
       <header className="kopf">
         <div className="kopf-zeile">
-          <a className="zurueck" href={link.start()}>
-            <Zurueck /> Kulturen
+          <a className="zurueck" href={zurueckZiel}>
+            <Zurueck /> {auswahl ? 'Auswahl' : 'Kulturen'}
           </a>
           <span style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
             {ungeprueft > 0 && (
@@ -54,7 +58,7 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
           </span>
         </div>
         <nav aria-label="Fortschritt durch die Abschnitte" className="fortschritt">
-          <a href={link.kultur(kultur.id)} aria-label="00 Übersicht und aktueller Zustand" aria-current={uebersicht ? 'step' : undefined} className={uebersicht ? undefined : 'erledigt'}>
+          <a href={link.uebersicht(kultur.id)} aria-label="00 Übersicht und aktueller Zustand" aria-current={uebersicht ? 'step' : undefined} className={uebersicht ? undefined : 'erledigt'}>
             <span />
           </a>
           {ABSCHNITTE.map((a, i) => (
@@ -74,7 +78,7 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
           <select
             value={abschnitt?.slug ?? ''}
             onChange={(e) => {
-              window.location.hash = link.kultur(kultur.id, e.target.value || undefined);
+              window.location.hash = e.target.value ? link.kultur(kultur.id, e.target.value) : link.uebersicht(kultur.id);
             }}
           >
             <option value="">00 Übersicht und aktueller Zustand</option>
@@ -101,13 +105,6 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
             <AktuellerZustand kultur={kultur} region={region} />
             <Zeitstrahl kultur={kultur} region={region} />
             <Kurzuebersicht kultur={kultur} region={region} />
-            {kultur.id === 'winterweizen' && (
-              <a className="karte ertrag-link" href={link.ertrag()}>
-                <span className="marke">Ertragsschätzung · Hessen</span>
-                <strong>Erwarteten Ertrag für einen hessischen Landkreis schätzen</strong>
-                <span className="gedaempft" style={{ fontSize: 12 }}>Modell aus Kreiserträgen und DWD-Wetter, mit Unsicherheitsband. Modellschätzung, ungeprüft.</span>
-              </a>
-            )}
             <WetterKarte kulturId={kultur.id} kulturName={kultur.name} w={wetter} />
           </>
         )}
@@ -120,14 +117,14 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
             <span>{nr(index - 1)} {vorher.kurz}</span>
           </a>
         ) : !uebersicht ? (
-          <a className="zurueck-knopf" href={link.kultur(kultur.id)}>
+          <a className="zurueck-knopf" href={link.uebersicht(kultur.id)}>
             <span className="klein">← ZURÜCK</span>
             <span>00 Übersicht</span>
           </a>
         ) : (
-          <a className="zurueck-knopf" href={link.start()}>
-            <span className="klein">← ÜBERSICHT</span>
-            <span>Kulturen</span>
+          <a className="zurueck-knopf" href={zurueckZiel}>
+            <span className="klein">← ZURÜCK</span>
+            <span>{auswahl ? 'Auswahl' : 'Kulturen'}</span>
           </a>
         )}
         {nachher ? (

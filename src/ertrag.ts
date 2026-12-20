@@ -160,3 +160,12 @@ export function schaetze(e: Eingabe): Ergebnis {
     duengAbzug,
   };
 }
+
+/** Kulturen mit Ertragsprognose. Für jede steht nach der Kulturwahl eine Auswahl Steckbrief / Ertragsprognose. */
+export const ERTRAGSPROGNOSEN: Record<string, { gebiet: string; beschreibung: string }> = {
+  winterweizen: {
+    gebiet: '18 Landkreise in Hessen',
+    beschreibung: 'Erwarteter Ertrag je Landkreis und Erntejahr, mit Unsicherheitsband. Modell aus Kreiserträgen und DWD-Wetter.',
+  },
+};
+export const hatErtragsprognose = (kulturId: string) => kulturId in ERTRAGSPROGNOSEN;

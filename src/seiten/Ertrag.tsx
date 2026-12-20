@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Hauptnav } from '../components/Hauptnav';
+import { link } from '../route';
 import { ANNAHMEN, KREISE, MODELL, schaetze, wetterAusJahr, type Duengung, type Eingabe, JAHRE, MODELL_INFO } from '../ertrag';
-import { Runter } from '../symbole';
+import { Runter, Zurueck } from '../symbole';
 
 type WetterModus = 'unbekannt' | 'jahr' | 'eingabe';
 interface Formular {
@@ -51,7 +52,8 @@ const zahl = (s: string): number | null => {
 };
 const dez = (x: number, d = 1) => x.toLocaleString('de-DE', { minimumFractionDigits: d, maximumFractionDigits: d }).replace('-', '−');
 
-export function ErtragSeite() {
+/** Mit kulturId (Aufruf über die Kultur) gibt es einen Zurück-Link zur Auswahl Steckbrief / Ertragsprognose. */
+export function ErtragSeite({ kulturId, kulturName }: { kulturId?: string; kulturName?: string } = {}) {
   const [f, setF] = useState<Formular>(lade);
   const setze = <K extends keyof Formular>(k: K, v: Formular[K]) => setF((alt) => ({ ...alt, [k]: v }));
   useEffect(() => {
@@ -82,8 +84,13 @@ export function ErtragSeite() {
   return (
     <>
       <header className="kopf">
+        {kulturId && (
+          <a className="zurueck" href={link.kultur(kulturId)}>
+            <Zurueck /> {kulturName ?? 'Auswahl'}
+          </a>
+        )}
         <div className="kopf-zeile">
-          <h1 className="titel-gross" style={{ fontSize: 28 }}>Ertrag</h1>
+          <h1 className="titel-gross" style={{ fontSize: 28 }}>{kulturId ? 'Ertragsprognose' : 'Ertrag'}</h1>
           {MODELL_INFO.status === 'ungeprüft' && (
             <span className="abzeichen abzeichen--ungeprueft" title="Modell noch nicht fachlich geprüft">Modell · ungeprüft</span>
           )}
@@ -252,7 +259,7 @@ export function ErtragSeite() {
           </p>
         </section>
       </main>
-      <Hauptnav aktiv="ertrag" />
+      <Hauptnav aktiv={kulturId ? "start" : "ertrag"} />
     </>
   );
 }

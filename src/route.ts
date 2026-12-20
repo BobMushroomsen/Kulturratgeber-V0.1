@@ -29,6 +29,10 @@ export const link = {
   info: () => '#/info',
   wetter: () => '#/wetter',
   ertrag: () => '#/ertrag',
+  /** Steckbrief einer Kultur, Schritt 00 (Übersicht und aktueller Zustand). */
+  uebersicht: (id: string) => `#/kultur/${encodeURIComponent(id)}/uebersicht`,
+  /** Ertragsprognose einer Kultur (nur wenn ein Modell vorliegt). */
+  kulturErtrag: (id: string) => `#/kultur/${encodeURIComponent(id)}/ertrag`,
 };
 
 export function useRoute(): Route {

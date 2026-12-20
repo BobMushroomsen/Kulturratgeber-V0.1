@@ -168,6 +168,9 @@ Standard ist das dunkle Design; über den Sonne/Mond-Knopf oben rechts lässt si
 
 ## Ertragsberechnung (Reiter „Ertrag“)
 
+**Navigation:** Hat eine Kultur eine Ertragsprognose (Liste `ERTRAGSPROGNOSEN` in `src/ertrag.ts`), führt die Kachel auf der Startseite zuerst zu einer Auswahl mit zwei großen Kacheln: oben **Steckbrief** (Kulturführung, `#/kultur/<id>/uebersicht`), unten **Ertragsprognose** (`#/kultur/<id>/ertrag`). Kulturen ohne Prognose öffnen direkt den Steckbrief. Die Info-Seite ist über die Fußzeile der Startseite erreichbar.
+
+
 Schätzt den Winterweizenertrag für einen hessischen Landkreis und ein Erntejahr. Ackerzahl, Wetter, Sorte und Düngung sind freiwillig: Was fehlt, ersetzt das Modell durch den Normalwert des Kreises und macht das 80-%-Band entsprechend breiter.
 
 - `src/ertrag.ts` rechnet, `data/ertragsmodelle/winterweizen-hessen.json` enthält Modellparameter, Kreiserträge und Wettermerkmale je Kreis und Jahr (unverändert aus dem Artefakt „Weizen-Ertragsschätzer Hessen“, mit Quellen, Stand und Status „ungeprüft“), `src/seiten/Ertrag.tsx` ist die Seite, `tests/ertrag.test.ts` prüft die Rechnung, auch gegen fünf Ergebnisse des Original-Artefakts. Die Winterweizen-Übersicht verlinkt auf den Reiter.

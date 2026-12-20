@@ -96,6 +96,8 @@ export function Start({ anfangsSuche, region, setRegion, thema, umschalten }: Pr
           Alle Werte sind fachlich freigegeben (Stand 19.12.2026).
           <br />
           Ohne Pflanzenschutzmittel und Aufwandmengen.
+          <br />
+          <a className="text-link" href={link.info()}>Info: Kennzeichnungen, Abbildungen, Wetter, Ertragsschätzung</a>
         </p>
       </main>
     </>

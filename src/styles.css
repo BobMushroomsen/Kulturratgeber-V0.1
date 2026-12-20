@@ -740,7 +740,7 @@ a.kachel:focus-visible {
   position: sticky;
   bottom: 0;
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   padding: 8px 8px calc(12px + env(safe-area-inset-bottom));
   border-top: 1px solid var(--linie);
   background: var(--flaeche);
@@ -1398,4 +1398,58 @@ a.kachel:focus-visible {
   text-decoration: none;
   color: inherit;
   border-color: var(--akzent);
+}
+
+/* ---------- Auswahl Steckbrief / Ertragsprognose ---------- */
+.wahl-kacheln {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.wahl-kachel {
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 180px;
+  padding: 20px 18px;
+  border: 1px solid var(--linie);
+  border-radius: 22px;
+  background: var(--flaeche);
+  color: var(--text);
+  text-decoration: none;
+}
+.wahl-kachel:hover,
+.wahl-kachel:focus-visible {
+  border-color: var(--akzent);
+}
+.wahl-kachel > svg {
+  color: var(--akzent-text);
+}
+.wahl-kachel-symbol {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.wahl-kachel-symbol--linie {
+  color: var(--akzent-text);
+}
+.wahl-kachel-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.wahl-kachel-titel {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--text);
+  overflow-wrap: normal;
+  hyphens: manual;
 }
