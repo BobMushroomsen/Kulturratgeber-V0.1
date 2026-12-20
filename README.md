@@ -4,7 +4,9 @@ Ratgeber für Ackerkulturen in Deutschland. Pro Kultur stehen die wichtigsten An
 
 **Stand:** Elf Kulturen mit allen sieben Abschnitten: Winterweizen, Winterraps, Mais, Winterroggen, Kartoffel, Zuckerrübe, Wintergerste, Sommergerste, Hafer, Wintertriticale und Ackerbohne. Alle Werte sind seit dem 19.12.2026 vom Nutzer als „geprüft“ freigegeben; offene Punkte stehen in `OFFENE_FRAGEN.md`.
 
-Nicht enthalten: Login, Ertragsprognose, Pflanzenschutzmittel und Aufwandmengen.
+Dazu kommt der Reiter **Ertrag**: eine Ertragsschätzung für Winterweizen in 18 hessischen Landkreisen (Lernmodell, siehe unten).
+
+Nicht enthalten: Login, Pflanzenschutzmittel und Aufwandmengen.
 
 ## Starten
 
@@ -163,3 +165,12 @@ Die Vorlagen liegen in `icons-quelle/` (normal und „maskable“ mit Schutzrand
 ## Darstellung
 
 Standard ist das dunkle Design; über den Sonne/Mond-Knopf oben rechts lässt sich auf Hell umstellen. Die Wahl und die Region werden auf dem Gerät gespeichert. Schriften sind eingebunden, es werden keine externen Schriftdienste aufgerufen.
+
+## Ertragsberechnung (Reiter „Ertrag“)
+
+Schätzt den Winterweizenertrag für einen hessischen Landkreis und ein Erntejahr. Ackerzahl, Wetter, Sorte und Düngung sind freiwillig: Was fehlt, ersetzt das Modell durch den Normalwert des Kreises und macht das 80-%-Band entsprechend breiter.
+
+- `src/ertrag.ts` rechnet, `src/ertragsmodell.json` enthält Modellparameter, Kreiserträge und Wettermerkmale je Kreis und Jahr, `src/seiten/Ertrag.tsx` ist die Seite, `tests/ertrag.test.ts` prüft die Rechnung.
+- Grundmodell: Panelregression über 18 Landkreise, 2005–2025 ohne 2009 (Erträge: Hessisches Statistisches Landesamt; Wetter: DWD-Tageswerte, je Kreis zwei Stationen). Merkmale: Trend, kältester Wintertag, Kahlfrost-Tage ohne Schneedecke, Mitteltemperatur Mai–Juni. Fehler bei weggelassenen Jahren: 5,3 dt/ha mit, 6,4 dt/ha ohne Wetter.
+- Bausteine: Boden +0,27 dt/ha je Bodenpunkt gegenüber dem Kreis-Vergleichswert; Düngung −2,5 dt/ha je 30 kg N/ha unter Bedarf (LfL Bayern, Versuchsserie 103); Sorte als Prozentfaktor.
+- Als Annahmen gekennzeichnet, nicht aus Daten geschätzt: Streuung zwischen Feldern ±4 dt/ha, Ackerzahl im Kreis ±10 Punkte, Sorten ±4 %.

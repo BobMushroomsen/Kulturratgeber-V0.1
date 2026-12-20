@@ -74,6 +74,13 @@ export const Mond = ({ groesse = 20 }: P) => (
     <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" />
   </svg>
 );
+/** Ähre über Balken: Ertragsberechnung */
+export const Ertrag = ({ groesse = 20 }: P) => (
+  <svg {...basis(groesse)}>
+    <path d="M4 21h16M7 21v-4M12 21v-7M17 21v-10" />
+    <path d="M17 8V3M17 5l-2-1.5M17 5l2-1.5M17 7.5l-2-1.5M17 7.5l2-1.5" />
+  </svg>
+);
 export const Wolke = ({ groesse = 20 }: P) => (
   <svg {...basis(groesse)}>
     <path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 11.1 3.5 3.5 0 0 0 7 18z" />

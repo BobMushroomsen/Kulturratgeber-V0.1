@@ -740,8 +740,8 @@ a.kachel:focus-visible {
   position: sticky;
   bottom: 0;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  padding: 8px 12px calc(12px + env(safe-area-inset-bottom));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  padding: 8px 8px calc(12px + env(safe-area-inset-bottom));
   border-top: 1px solid var(--linie);
   background: var(--flaeche);
 }
@@ -759,7 +759,7 @@ a.kachel:focus-visible {
 }
 
 .hauptnav a .pille {
-  padding: 4px 18px;
+  padding: 4px 14px;
   border-radius: 14px;
   display: flex;
 }
@@ -1136,4 +1136,257 @@ a.kachel:focus-visible {
 }
 .wpunkt .punkt-meta {
   display: block;
+}
+
+/* ---------- Ertragsberechnung ---------- */
+.ertrag-leiste {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 4px 12px;
+  margin: 12px 16px 0;
+  padding: 10px 14px;
+  border: 1px solid var(--akzent);
+  border-radius: 14px;
+  background: var(--flaeche);
+  font-size: 13px;
+}
+
+.ertrag-leiste strong {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 20px;
+  color: var(--akzent-text);
+}
+
+.ertrag-felder {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.ertrag-feld {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  font-size: 13px;
+  color: var(--gedaempft);
+}
+
+.ertrag-feld input {
+  height: 44px;
+  width: 100%;
+  min-width: 0;
+  padding: 0 12px;
+  border-radius: 12px;
+  border: 1px solid var(--linie);
+  background: var(--grund);
+  color: var(--text);
+  font-size: 16px;
+}
+
+.ertrag-feld input::placeholder {
+  color: var(--gedaempft);
+  opacity: 0.8;
+}
+
+.ertrag-wahl {
+  max-width: 100%;
+  width: 100%;
+}
+
+.ertrag-wahl select {
+  width: 100%;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.ertrag-hinweis {
+  margin: 0;
+  font-size: 12px;
+}
+
+.ertrag-segment {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ertrag-segment button {
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 22px;
+  border: 1px solid var(--linie);
+  background: transparent;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ertrag-segment button[aria-checked='true'] {
+  background: var(--akzent);
+  border-color: var(--akzent);
+  color: var(--auf-akzent);
+}
+
+.ertrag-ergebnis {
+  border-color: var(--akzent);
+}
+
+.ertrag-zahl {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--akzent-text);
+}
+
+.ertrag-zahl small {
+  font-size: 18px;
+  margin-left: 6px;
+  color: var(--gedaempft);
+}
+
+.ertrag-achse {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.ertrag-achse-flaeche {
+  position: relative;
+  height: 92px;
+  margin-bottom: 18px;
+}
+
+.ertrag-achse-flaeche .strich {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--linie);
+}
+
+.ertrag-achse-flaeche .strich em {
+  position: absolute;
+  top: 100%;
+  transform: translateX(-50%);
+  font-style: normal;
+  color: var(--gedaempft);
+  padding-top: 2px;
+}
+
+.ertrag-achse-flaeche .punkt {
+  position: absolute;
+  top: 18px;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  border-radius: 50%;
+  background: var(--gedaempft);
+  border: 2px solid var(--flaeche);
+}
+
+.ertrag-achse-flaeche .band {
+  position: absolute;
+  top: 54px;
+  height: 22px;
+  border-radius: 6px;
+  background: var(--akzent);
+  opacity: 0.3;
+}
+
+.ertrag-achse-flaeche .mitte {
+  position: absolute;
+  top: 48px;
+  width: 3px;
+  height: 34px;
+  margin-left: -1.5px;
+  border-radius: 2px;
+  background: var(--akzent-text);
+}
+
+.ertrag-unterkopf {
+  font-size: 16px;
+  margin-top: 4px;
+}
+
+.ertrag-balken {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ertrag-balken-zeile {
+  display: grid;
+  grid-template-columns: minmax(0, 9.5em) minmax(0, 1fr) 3em;
+  gap: 10px;
+  align-items: center;
+  font-size: 13px;
+}
+
+.ertrag-balken-zeile > :last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.ertrag-spur {
+  height: 12px;
+  border-radius: 6px;
+  background: var(--flaeche-2);
+  overflow: hidden;
+}
+
+.ertrag-spur i {
+  display: block;
+  height: 100%;
+  border-radius: 6px;
+  background: var(--ikon-2);
+}
+
+.ertrag-spur i.modell {
+  background: var(--gedaempft);
+}
+
+.ertrag-liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.ertrag-liste li {
+  display: flex;
+  gap: 8px;
+}
+
+.ertrag-liste li::before {
+  content: '';
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin-top: 6px;
+  border-radius: 50%;
+  background: var(--akzent);
+}
+
+.ertrag-liste li.offen::before {
+  background: transparent;
+  border: 1.5px solid var(--gedaempft);
+}
+
+.ertrag-liste--fakten {
+  font-size: 14px;
+}
+
+.ertrag-feld--breit {
+  grid-column: 1 / -1;
 }

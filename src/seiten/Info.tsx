@@ -26,8 +26,8 @@ export function InfoSeite() {
         <section className="karte">
           <h3>Was die App nicht enthält</h3>
           <p style={{ margin: 0 }}>
-            Keine Pflanzenschutzmittel und Aufwandmengen, keine Ertragsprognose. Der N-Bedarfswert ist ein Ausgangswert und ersetzt
-            nicht die Düngebedarfsermittlung nach Düngeverordnung.
+            Keine Pflanzenschutzmittel und Aufwandmengen. Die Ertragsberechnung ist ein Lernmodell für Winterweizen in Hessen und
+            keine Beratung. Der N-Bedarfswert ist ein Ausgangswert und ersetzt nicht die Düngebedarfsermittlung nach Düngeverordnung.
           </p>
         </section>
         <section className="karte">
