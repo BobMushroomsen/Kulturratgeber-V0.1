@@ -101,6 +101,13 @@ export function KulturSeite({ kultur, abschnittSlug, region, setRegion, thema, u
             <AktuellerZustand kultur={kultur} region={region} />
             <Zeitstrahl kultur={kultur} region={region} />
             <Kurzuebersicht kultur={kultur} region={region} />
+            {kultur.id === 'winterweizen' && (
+              <a className="karte ertrag-link" href={link.ertrag()}>
+                <span className="marke">Ertragsschätzung · Hessen</span>
+                <strong>Erwarteten Ertrag für einen hessischen Landkreis schätzen</strong>
+                <span className="gedaempft" style={{ fontSize: 12 }}>Modell aus Kreiserträgen und DWD-Wetter, mit Unsicherheitsband. Modellschätzung, ungeprüft.</span>
+              </a>
+            )}
             <WetterKarte kulturId={kultur.id} kulturName={kultur.name} w={wetter} />
           </>
         )}

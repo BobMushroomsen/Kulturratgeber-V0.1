@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { KREISE, MODELL, schaetze, wetterAusJahr, type Eingabe } from '../src/ertrag';
+import { KREISE, MODELL, MODELL_INFO, schaetze, wetterAusJahr, type Eingabe } from '../src/ertrag';
 
 const leer: Eingabe = {
   kreis: 'Werra-Meißner-Kreis',
@@ -49,5 +49,27 @@ describe('Ertragsschätzung', () => {
     const mild = schaetze({ ...leer, wetter: { Tmin_Winter: -8, T_MaiJuni: 15, Kahlfrost_Tage: 0 } }).mittel;
     const hart = schaetze({ ...leer, wetter: { Tmin_Winter: -20, T_MaiJuni: 15, Kahlfrost_Tage: 8 } }).mittel;
     expect(hart).toBeLessThan(mild);
+  });
+});
+
+describe('Ertragsschätzung wie im Original-Artefakt', () => {
+  const runde = (x: number, d: number) => Number(x.toFixed(d));
+  const mit = (e: Partial<Eingabe>): Eingabe => ({ ...leer, ...e });
+  it('Modelldatei: Status und Quellen', () => {
+    expect(MODELL_INFO.status).toBe('ungeprüft');
+    expect(MODELL_INFO.quellen.length).toBeGreaterThanOrEqual(4);
+  });
+  // Sollwerte: mit dem Artefakt „Weizen-Ertragsschätzer Hessen“ (Version 1797781274-084d) im Browser berechnet.
+  it.each([
+    [mit({ kreis: 'Werra-Meißner-Kreis', erntejahr: 2027 }), 69.1, 58, 80],
+    [mit({ kreis: 'Wetteraukreis', erntejahr: 2026, wetter: wetterAusJahr('Wetteraukreis', 2012) }), 69.4, 59, 80],
+    [mit({ kreis: 'Fulda', erntejahr: 2027, wetter: { Tmin_Winter: -15.5, T_MaiJuni: null, Kahlfrost_Tage: 3 }, ackerzahl: 62, sorteProzent: 104, duengung: { art: 'rot' } }), 74.2, 65, 83],
+    [mit({ kreis: 'Kassel', erntejahr: 2028, wetter: { Tmin_Winter: null, T_MaiJuni: 17.1, Kahlfrost_Tage: null }, ackerzahl: 30, ackerzahlKreis: 45, duengung: { art: 'kg', kgUnterBedarf: 50 } }), 61.5, 51, 72],
+    [mit({ kreis: 'Bergstraße', erntejahr: 2010, sorteProzent: 96, duengung: { art: 'bedarf' } }), 69.3, 59, 80],
+  ])('Fall %#', (e, mittel, von, bis) => {
+    const r = schaetze(e);
+    expect(runde(r.mittel, 1)).toBe(mittel);
+    expect(runde(r.von, 0)).toBe(von);
+    expect(runde(r.bis, 0)).toBe(bis);
   });
 });

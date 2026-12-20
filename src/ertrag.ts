@@ -3,11 +3,12 @@
  *
  * Grundmodell: lineares Panelmodell über 18 hessische Landkreise, 2005–2025 (ohne 2009):
  *   Ertrag = Kreisniveau + Trend · (Jahr − 2015) + β · Wettermerkmale
- * Parameter und Kreisdaten stehen in ertragsmodell.json (erzeugt im Projekt „Ertragsprognose“).
+ * Parameter und Kreisdaten stehen unverändert in data/ertragsmodelle/winterweizen-hessen.json, übernommen aus dem
+ * Artefakt „Weizen-Ertragsschätzer Hessen“ des Nutzers, mit Quellen, Stand und Prüfstatus.
  * Jede fehlende Angabe wird durch den Normalwert des Kreises ersetzt und erhöht die Varianz
  * um den Anteil, den sie sonst erklärt hätte.
  */
-import modell from './ertragsmodell.json';
+import modellDatei from '../data/ertragsmodelle/winterweizen-hessen.json';
 
 export type WetterMerkmal = 'Tmin_Winter' | 'T_MaiJuni' | 'Kahlfrost_Tage';
 export const WETTERMERKMALE: WetterMerkmal[] = ['Tmin_Winter', 'T_MaiJuni', 'Kahlfrost_Tage'];
@@ -36,7 +37,18 @@ interface Modell {
   emzS: number;
   kreise: Record<string, KreisDaten>;
 }
-export const MODELL = modell as unknown as Modell;
+export const MODELL = modellDatei.modell as unknown as Modell;
+/** Herkunft, Quellen und Prüfstatus des Modells (eigene Auswertung, keine Fachquelle). */
+export const MODELL_INFO = {
+  titel: modellDatei.titel,
+  art: modellDatei.art,
+  status: modellDatei.status as 'ungeprüft' | 'geprüft',
+  stand: modellDatei.stand,
+  herkunft: modellDatei.herkunft,
+  quellen: modellDatei.quellen,
+};
+/** Gültige Erntejahre wie im Original-Artefakt. */
+export const JAHRE = { von: 2005, bis: 2028 };
 export const KREISE = Object.keys(MODELL.kreise).sort((a, b) => a.localeCompare(b, 'de'));
 
 /** Annahmen des Baukastens (nicht aus den Kreisdaten geschätzt). */

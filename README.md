@@ -170,7 +170,7 @@ Standard ist das dunkle Design; über den Sonne/Mond-Knopf oben rechts lässt si
 
 Schätzt den Winterweizenertrag für einen hessischen Landkreis und ein Erntejahr. Ackerzahl, Wetter, Sorte und Düngung sind freiwillig: Was fehlt, ersetzt das Modell durch den Normalwert des Kreises und macht das 80-%-Band entsprechend breiter.
 
-- `src/ertrag.ts` rechnet, `src/ertragsmodell.json` enthält Modellparameter, Kreiserträge und Wettermerkmale je Kreis und Jahr, `src/seiten/Ertrag.tsx` ist die Seite, `tests/ertrag.test.ts` prüft die Rechnung.
+- `src/ertrag.ts` rechnet, `data/ertragsmodelle/winterweizen-hessen.json` enthält Modellparameter, Kreiserträge und Wettermerkmale je Kreis und Jahr (unverändert aus dem Artefakt „Weizen-Ertragsschätzer Hessen“, mit Quellen, Stand und Status „ungeprüft“), `src/seiten/Ertrag.tsx` ist die Seite, `tests/ertrag.test.ts` prüft die Rechnung, auch gegen fünf Ergebnisse des Original-Artefakts. Die Winterweizen-Übersicht verlinkt auf den Reiter.
 - Grundmodell: Panelregression über 18 Landkreise, 2005–2025 ohne 2009 (Erträge: Hessisches Statistisches Landesamt; Wetter: DWD-Tageswerte, je Kreis zwei Stationen). Merkmale: Trend, kältester Wintertag, Kahlfrost-Tage ohne Schneedecke, Mitteltemperatur Mai–Juni. Fehler bei weggelassenen Jahren: 5,3 dt/ha mit, 6,4 dt/ha ohne Wetter.
 - Bausteine: Boden +0,27 dt/ha je Bodenpunkt gegenüber dem Kreis-Vergleichswert; Düngung −2,5 dt/ha je 30 kg N/ha unter Bedarf (LfL Bayern, Versuchsserie 103); Sorte als Prozentfaktor.
 - Als Annahmen gekennzeichnet, nicht aus Daten geschätzt: Streuung zwischen Feldern ±4 dt/ha, Ackerzahl im Kreis ±10 Punkte, Sorten ±4 %.

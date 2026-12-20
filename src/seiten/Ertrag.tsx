@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Hauptnav } from '../components/Hauptnav';
-import { ANNAHMEN, KREISE, MODELL, schaetze, wetterAusJahr, type Duengung, type Eingabe } from '../ertrag';
+import { ANNAHMEN, KREISE, MODELL, schaetze, wetterAusJahr, type Duengung, type Eingabe, JAHRE, MODELL_INFO } from '../ertrag';
 import { Runter } from '../symbole';
 
 type WetterModus = 'unbekannt' | 'jahr' | 'eingabe';
@@ -71,7 +71,7 @@ export function ErtragSeite() {
     if (f.modus === 'jahr') wetter = wetterAusJahr(f.kreis, Number(f.wetterjahr));
     if (f.modus === 'eingabe') wetter = { Tmin_Winter: zahl(f.tmin), T_MaiJuni: zahl(f.tmj), Kahlfrost_Tage: zahl(f.kahl) };
     const duengung: Duengung = f.duengung === 'kg' ? { art: 'kg', kgUnterBedarf: zahl(f.kg) ?? 0 } : { art: f.duengung };
-    const jahr = Math.min(2030, Math.max(2005, Math.round(zahl(f.erntejahr) ?? 2027)));
+    const jahr = Math.min(JAHRE.bis, Math.max(JAHRE.von, Math.round(zahl(f.erntejahr) ?? 2027)));
     return {
       jahr,
       r: schaetze({ kreis: f.kreis, erntejahr: jahr, wetter, ackerzahl: zahl(f.ackerzahl), ackerzahlKreis: vergleich, sorteProzent: zahl(f.sorte), duengung }),
@@ -82,7 +82,12 @@ export function ErtragSeite() {
   return (
     <>
       <header className="kopf">
-        <h1 className="titel-gross" style={{ fontSize: 28 }}>Ertrag</h1>
+        <div className="kopf-zeile">
+          <h1 className="titel-gross" style={{ fontSize: 28 }}>Ertrag</h1>
+          {MODELL_INFO.status === 'ungeprüft' && (
+            <span className="abzeichen abzeichen--ungeprueft" title="Modell noch nicht fachlich geprüft">Modell · ungeprüft</span>
+          )}
+        </div>
         <p className="gedaempft" style={{ margin: 0 }}>
           Winterweizen in Hessen. Gib an, was du weißt. Was leer bleibt, ersetzt das Modell durch den Normalwert des Kreises, und das
           Band wird breiter.
@@ -241,6 +246,9 @@ export function ErtragSeite() {
             Berichte C II 1 (2006–2009), Kaufwerte landwirtschaftlicher Grundstücke 2015–2019 · Deutscher Wetterdienst, Climate Data Center,
             Tageswerte von 29 Stationen (CC BY 4.0) · LfL Bayern, Versuchsserie 103 zur N-Düngung (2021): −2,5 dt/ha je 30 kg N/ha unter
             Bedarf.
+          </p>
+          <p className="gedaempft" style={{ margin: 0, fontSize: 12 }}>
+            {MODELL_INFO.art}. {MODELL_INFO.herkunft} Stand {MODELL_INFO.stand}, Status {MODELL_INFO.status}.
           </p>
         </section>
       </main>

@@ -1390,3 +1390,12 @@ a.kachel:focus-visible {
 .ertrag-feld--breit {
   grid-column: 1 / -1;
 }
+
+.ertrag-link {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-decoration: none;
+  color: inherit;
+  border-color: var(--akzent);
+}
