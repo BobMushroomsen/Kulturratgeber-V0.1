@@ -11,7 +11,7 @@ export function InfoSeite() {
           <h3>Wofür ist die App?</h3>
           <p style={{ margin: 0 }}>
             Ratgeber für Ackerkulturen in Deutschland: pro Kultur die wichtigsten Anbaudaten, jeder Wert mit Quelle, Fundstelle,
-            Region und Stand.
+            Region und Stand. Die Quellen einer Infokarte öffnet der Knopf „Quellen“ neben ihrer Überschrift.
           </p>
         </section>
         <section className="karte">

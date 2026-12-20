@@ -1,6 +1,6 @@
 # Kultur-Steckbriefe
 
-Ratgeber für Ackerkulturen in Deutschland. Pro Kultur stehen die wichtigsten Anbaudaten in sieben Abschnitten, jeder Wert mit Quelle, Fundstelle, Region, Stand und Prüfstatus. Die App ist fürs Handy gestaltet, läuft ohne Backend und funktioniert nach dem ersten Aufruf auch offline.
+Ratgeber für Ackerkulturen in Deutschland. Pro Kultur stehen die wichtigsten Anbaudaten in sieben Abschnitten, jeder Wert mit Quelle, Fundstelle, Region, Stand und Prüfstatus. Die Quellen stehen nicht bei jedem Wert, sondern öffnen sich über den Knopf „Quellen“ neben der Überschrift jeder Infokarte (`KartenKopf` in `src/components/Fachwert.tsx`). Die App ist fürs Handy gestaltet, läuft ohne Backend und funktioniert nach dem ersten Aufruf auch offline.
 
 **Stand:** Elf Kulturen mit allen sieben Abschnitten: Winterweizen, Winterraps, Mais, Winterroggen, Kartoffel, Zuckerrübe, Wintergerste, Sommergerste, Hafer, Wintertriticale und Ackerbohne. Alle Werte sind seit dem 19.12.2026 vom Nutzer als „geprüft“ freigegeben; offene Punkte stehen in `OFFENE_FRAGEN.md`.
 

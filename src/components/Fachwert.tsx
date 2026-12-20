@@ -1,3 +1,4 @@
+import { useId, useState, type ReactNode } from 'react';
 import { quelleZu } from '../daten';
 import { formatiereStand, formatiereWert, regionName } from '../format';
 import type { Fachwert as FachwertT } from '../schema';
@@ -40,16 +41,15 @@ export function WertInhalt({ f, gross = false }: { f: FachwertT; gross?: boolean
   );
 }
 
-export function QuellenAngabe({ f }: { f: FachwertT }) {
+/** Quellenangaben eines Fachwerts (Quelle, Stelle, Region, Stand, URL). */
+export function QuellenDetails({ f, titel }: { f: FachwertT; titel?: string }) {
   const q = quelleZu(f);
   return (
-    <details className="quelle">
-      <summary>
-        Quelle: {q?.herausgeber ?? f.quelle} · {f.region}
-      </summary>
+    <div className="quelle quelle-eintrag">
+      {titel && <div className="quelle-titel">{titel}</div>}
       <dl>
         <dt>Quelle</dt>
-        <dd>{q?.titel ?? f.quelle}</dd>
+        <dd>{q ? `${q.herausgeber}: ${q.titel}` : f.quelle}</dd>
         <dt>Stelle</dt>
         <dd>{f.fundstelle}</dd>
         <dt>Region</dt>
@@ -69,7 +69,48 @@ export function QuellenAngabe({ f }: { f: FachwertT }) {
           </>
         )}
       </dl>
-    </details>
+    </div>
+  );
+}
+
+/**
+ * Kopf einer Infokarte: Überschrift, rechts der Knopf „Quellen“. Er klappt unter dem Kopf die Quellen
+ * aller Werte der Karte auf; einzelne Werte tragen keine eigene Quellenzeile mehr.
+ */
+export function KartenKopf({
+  titel,
+  id,
+  werte,
+  extra,
+}: {
+  titel: ReactNode;
+  id?: string;
+  werte: { f: FachwertT; titel?: string }[];
+  extra?: ReactNode;
+}) {
+  const [offen, setOffen] = useState(false);
+  const panel = useId();
+  return (
+    <>
+      <div className="karte-kopf">
+        <h3 id={id}>{titel}</h3>
+        <span className="karte-kopf-rechts">
+          {extra}
+          {werte.length > 0 && (
+            <button type="button" className="quellen-knopf" aria-expanded={offen} aria-controls={panel} onClick={() => setOffen((o) => !o)}>
+              Quellen{werte.length > 1 ? ` (${werte.length})` : ''}
+            </button>
+          )}
+        </span>
+      </div>
+      {offen && (
+        <div id={panel} className="quellen-liste">
+          {werte.map((w) => (
+            <QuellenDetails key={w.f.id} f={w.f} titel={w.titel ?? `${w.f.region} · ${w.f.bezeichnung}`} />
+          ))}
+        </div>
+      )}
+    </>
   );
 }
 
@@ -83,7 +124,6 @@ export function WertKachel({ f, titel, gross }: { f: FachwertT; titel?: string; 
       </div>
       <WertInhalt f={f} gross={gross} />
       {f.hinweis && <p className="gedaempft" style={{ margin: 0, fontSize: 12 }}>{f.hinweis}</p>}
-      <QuellenAngabe f={f} />
     </div>
   );
 }
