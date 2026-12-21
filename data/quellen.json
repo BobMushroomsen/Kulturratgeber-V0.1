@@ -688,5 +688,124 @@
     "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/immediate_reporters/crops/recent/",
     "art": "amtlich",
     "hinweis": "Wetterseite: Eintrittsdaten der Phasen im laufenden Jahr."
+  },
+  {
+    "id": "lwk-nrw-fruchtfolge",
+    "titel": "Tabellen Fruchtfolge (Tab. 1 Anbaukonzentration nach Baeumer 1990, Tab. 2 Vorfruchtwirkung, Tab. 3 Eigenschaften)",
+    "herausgeber": "Landwirtschaftskammer Nordrhein-Westfalen",
+    "art": "Kammer",
+    "hinweis": "Lokale Datei: 3 Wissenschaft/Pflanzenbauberater - Firmen/tabellen-fruchtfolge-pdf.pdf (Stand 01.02.2015); im GPT-Ordner auch als „Fruchtfolge Tabelle LWK Niedersachsen“ abgelegt."
+  },
+  {
+    "id": "grundstufe-landwirt",
+    "titel": "Agrarwirtschaft Grundstufe Landwirt, 7. Auflage 2023",
+    "herausgeber": "BLV / Ulmer (Lehrbuch)",
+    "art": "Lehrbuch",
+    "hinweis": "Lokale Datei: 6 GPT/eigener GPT - Professor Allwissend/Grundstufe Landwirtschaft.pdf. Nur Fakten zitiert; Weitergabe des Buches laut Vermerk nicht zulässig."
+  },
+  {
+    "id": "kws-getreide",
+    "titel": "Grundlagen des Getreideanbaus",
+    "herausgeber": "KWS LOCHOW GmbH",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: pflanzenbauberater-firmen/KWS_Grundlagen_Getreideanbau.pdf (Stand 02/2019). Einzelne Tabellen zitieren ältere Quellen (DLG 1979, LWK NRW 2015)."
+  },
+  {
+    "id": "lg-getreidefibel",
+    "titel": "Weizen – Getreidefibel",
+    "herausgeber": "Limagrain GmbH",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: pflanzenbauberater-firmen/LG_Getreidefibel.pdf (Stand 02/2019)."
+  },
+  {
+    "id": "kws-raps",
+    "titel": "Grundlagen des Rapsanbaus",
+    "herausgeber": "KWS SAAT SE & Co. KGaA",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: pflanzenbauberater-firmen/KWS_Grundlagen_des_Rapsanbaus.pdf (Stand 09/2024)."
+  },
+  {
+    "id": "kws-raps-anbauplaner",
+    "titel": "Anbauplaner Winterraps",
+    "herausgeber": "KWS SAAT SE",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: pflanzenbauberater-firmen/KWS_Anbauplaner_Winterraps.pdf (Stand 03/2016)."
+  },
+  {
+    "id": "lg-raps-fibel",
+    "titel": "Raps-Fibel",
+    "herausgeber": "Limagrain GmbH",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: pflanzenbauberater-firmen/LG_Raps-Fibel.pdf (Stand 06/2020)."
+  },
+  {
+    "id": "kws-mais",
+    "titel": "Anbauplaner Mais",
+    "herausgeber": "KWS SAAT SE",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: pflanzenbauberater-firmen/KWS_Anbauplaner_Mais.pdf (Stand 11/2016). Zitiert u. a. LWK NRW 2014 und BOKU Wien."
+  },
+  {
+    "id": "pioneer-mais",
+    "titel": "Maisbroschüre 2022",
+    "herausgeber": "Corteva Agriscience / Pioneer",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: pflanzenbauberater-firmen/Pioneer_Maisbroschuere_2022.pdf (Stand 08/2022)."
+  },
+  {
+    "id": "kws-ruebe",
+    "titel": "Grundlagen des Rübenanbaus (Berufsschulunterlage)",
+    "herausgeber": "KWS SAAT SE",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: pflanzenbauberater-firmen/KWS_Grundlagen_Ruebenanbau_Berufsschule.pdf (Stand 07/2020)."
+  },
+  {
+    "id": "kws-ruebe-leitfaden",
+    "titel": "Leitfaden Rübenanbau 2023",
+    "herausgeber": "KWS SAAT SE",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: pflanzenbauberater-firmen/KWS_Leitfaden_Ruebenanbau_2023.pdf (Stand 10/2023)."
+  },
+  {
+    "id": "kws-schaubild-zr",
+    "titel": "Schaubild Zuckerrübe",
+    "herausgeber": "KWS SAAT SE",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: pflanzenbauberater-firmen/KWS_Schaubild_Zuckerruebe.pdf (Stand 06/2025); Ertragsangabe dort nach BLE, Ernte 2024."
+  },
+  {
+    "id": "bat-oeko-2024",
+    "titel": "Öko-Ratgeber Ackerbau 2024",
+    "herausgeber": "BAT Agrar GmbH & Co. KG",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: 3 Wissenschaft/Allgemeine Naturwissenschaften/Broschüre Ackerbau.pdf (Stand 02/2024). Hinweise aus dem ökologischen Anbau."
+  },
+  {
+    "id": "baywa-2023",
+    "titel": "Pflanzenbau-Ratgeber 2023",
+    "herausgeber": "BayWa AG",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: 3 Wissenschaft/Allgemeine Naturwissenschaften/BayWa Pflanzenbau.pdf (Stand 06/2023)."
+  },
+  {
+    "id": "bat-pflanzenbau-abc-2026",
+    "titel": "Pflanzenbau ABC Frühjahr 2026, Handelsregion Nord-Ost",
+    "herausgeber": "BAT Agrar GmbH & Co. KG",
+    "art": "Firmenratgeber",
+    "hinweis": "Lokale Datei: 3 Wissenschaft/Pflanzenbauberater - Firmen/Pflanzenbau-ABC-Fruehjahr-Handelsregion-Nord-Ost.pdf (Stand 11/2025). Mittel- und Aufwandsangaben bewusst nicht übernommen."
+  },
+  {
+    "id": "agroscope-fruchtfolge",
+    "titel": "Optimale Fruchtfolgen im Feldbau, 4. Auflage (Jeangros & Courvoisier)",
+    "herausgeber": "Agroscope / AGRIDEA (Schweiz)",
+    "art": "Forschung",
+    "hinweis": "Lokale Datei: 3 Wissenschaft/Allgemeine Naturwissenschaften/Pflanzen/Fruchtfolge Schweiz.pdf. Schweizer Werte, daher als INT eingetragen (kein CH-Kürzel in „Regionen“)."
+  },
+  {
+    "id": "bbch-de-lokal",
+    "titel": "BBCH Deutsch – Codierung der phänologischen Entwicklungsstadien",
+    "herausgeber": "Biologische Bundesanstalt / Gemeinschaftsarbeit",
+    "art": "Forschung",
+    "hinweis": "Lokale Datei: 6 GPT/eigener GPT - Professor Allwissend/noch upzuloaden/BBCH-Skala_de.pdf (PDF von 1998)."
   }
 ]

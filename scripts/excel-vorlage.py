@@ -6,7 +6,8 @@ vorbefüllt mit den Werten aus data/*.json. Ein zweites Blatt mit identischem Ra
 wegen ihrer wechselnden Anzahl in eigenen Listen. Werte, die keiner Zeile eindeutig zugeordnet werden
 konnten, stehen im Blatt „Nicht zugeordnet“, damit nichts verloren geht.
 
-Aufruf: python3 -I scripts/excel-vorlage.py data vorlage/Kultur-Steckbriefe_Datenvorlage.xlsx
+Aufruf: python3 -I scripts/excel-vorlage.py data vorlage/Kultur-Steckbriefe_Daten.xlsx
+(Nur nötig, um die Excel-Datei neu aus den App-Daten aufzubauen; sonst die Datei direkt bearbeiten.)
 """
 import glob, json, os, re, sys
 from openpyxl import Workbook
@@ -191,7 +192,8 @@ for k in kulturen:
         if sec == 'naehrstoffe':
             gruppen += [('zu', g) for g in s['nBedarf']['zuUndAbschlaege']]
         for art, g in gruppen:
-            key = 'sortenkrit' if art == 'aussaat_krit' else zuordnen(art, g['thema'])
+            idkey = g['id'].split('.')[-1].replace('-', '_')
+            key = 'sortenkrit' if art == 'aussaat_krit' else idkey if idkey in ZEILEN else zuordnen(art, g['thema'])
             for f in g['werte']:
                 if key:
                     inhalt[(key, kid)].append((g['thema'], zeile_wert(f), f))
@@ -199,13 +201,11 @@ for k in kulturen:
                     nicht.append((k['name'], sec, g['thema'], zeile_wert(f), zeile_beleg(f)))
     for f in a['naehrstoffe']['nBedarf']['ausgangswert']['werte']:
         inhalt[('n_bedarf', kid)].append(('', zeile_wert(f), f))
-    for liste, key in (('vorfrucht', 'vf_gut'), ('folgefrucht', 'ff_gut')):
-        for fid in a['standortFruchtfolge'].get(liste) or []:
-            f = fachwert.get(fid)
-            if f:
-                aus = '' if herkunft[fid] == k['name'] else f' [aus Steckbrief {herkunft[fid]}]'
-                inhalt[(key, kid)].append(('', zeile_wert(f) + aus, f))
-                hinweise[(key, kid)] = 'Aus der App übernommen: enthält geeignete und ungeeignete Kulturen gemischt – bitte auf „geeignet“ und „ungeeignet“ aufteilen.'
+    for liste, eignung, key in (('vorfrucht', 'geeignet', 'vf_gut'), ('vorfrucht', 'ungeeignet', 'vf_schlecht'),
+                                ('folgefrucht', 'geeignet', 'ff_gut'), ('folgefrucht', 'ungeeignet', 'ff_schlecht')):
+        for f in a['standortFruchtfolge'][liste][eignung]:
+            standard = re.match(r'^(Vor|Folge)frucht (geeignet|ungeeignet)$', f['bezeichnung'])
+            inhalt[(key, kid)].append(('', zeile_wert(f, mit_bez=not standard), f))
     for st in a['bbch']['stadien']:
         m = re.match(r'(\d)', st['code'])
         if not m:
@@ -239,9 +239,11 @@ ws.title = 'Anleitung'
 ws.column_dimensions['A'].width = 26
 ws.column_dimensions['B'].width = 100
 zeilen = [
-    ('Kultur-Steckbriefe – Datenvorlage', None),
+    ('Kultur-Steckbriefe – Daten', None),
     ('', None),
-    ('Zweck', 'Einheitliche Datengrundlage für die App: jede Kultur hat dieselben Merkmale. Die Datei ist mit den Werten der App vorbefüllt (Stand siehe unten) und kann überarbeitet und ergänzt werden.'),
+    ('Zweck', 'Datengrundlage der App: jede Kultur hat dieselben Merkmale. Nach dem Bearbeiten liest scripts/excel-import.py die Datei ein und schreibt daraus data/*.json (Abschnitte 1–4, BBCH-Maßnahmen, Abschnitt 7).'),
+    ('Kurz schreiben', 'Stichpunkte statt Sätze. Vor- und Folgefrucht: nur Kulturen, Komma-getrennt; ein Grund darf als Bezeichnung in Klammern stehen.'),
+    ('Blatt „IDs“ (ausgeblendet)', 'Verbindet jede Zeile mit ihrem Wert in der App. Beim Umstellen von Zeilen die IDs mitziehen; neue Zeilen brauchen keine ID.'),
     ('Blatt „Werte“', 'Kulturen als Spalten, Merkmale als Zeilen. Gelbe Zellen sind zum Ausfüllen. Spalten A–D (Abschnitt, Merkmal, Einheit, Hinweis) bitte nicht ändern, damit die Datei wieder eingelesen werden kann.'),
     ('Blatt „Belege“', 'Gleiches Raster wie „Werte“. Zu jeder Zeile im Werte-Feld gehört eine Zeile im Beleg-Feld, in derselben Reihenfolge.'),
     ('Blatt „Krankheiten_Schädlinge“', 'Eine Zeile je Krankheit oder Schädling und Kultur: Erreger, Erkennung, Zeitraum, Vorbeugung, Beleg.'),
@@ -301,6 +303,8 @@ def raster(titel, je_zelle):
             teile = inhalt[(z['key'], k['id'])]
             text = je_zelle(teile)
             c = w.cell(r, j, text or None); c.font = f_norm; c.alignment = oben; c.fill = fill_eingabe; c.border = rahmen
+            if titel == 'IDs':
+                w.cell(r, 1, z['key'])
             if titel == 'Werte' and (z['key'], k['id']) in hinweise:
                 c.comment = Comment(hinweise[(z['key'], k['id'])], 'Vorlage')
         hoehe = max([1] + [sum(-(-len(t) // 44) or 1 for t in str(w.cell(r, j).value or '').split('\n')) for j in range(2, len(kopf) + 1)])
@@ -318,6 +322,8 @@ def raster(titel, je_zelle):
 
 raster('Werte', lambda teile: '\n'.join(t for _, t, _ in teile))
 raster('Belege', lambda teile: '\n'.join(zeile_beleg(f) for _, _, f in teile if f))
+# IDs: verbindet jede Zeile mit ihrem Fachwert (ausgeblendet; neue Zeilen ohne ID bekommen beim Import eine)
+raster('IDs', lambda teile: '\n'.join(f['id'] for _, _, f in teile if f)).sheet_state = 'hidden'
 
 # Krankheiten und Schädlinge
 w = wb.create_sheet('Krankheiten_Schädlinge')

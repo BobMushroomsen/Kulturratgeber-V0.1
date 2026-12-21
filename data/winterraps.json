@@ -6,18 +6,37 @@
   "bearbeitung": "in Arbeit",
   "abschnitte": {
     "standortFruchtfolge": {
-      "einleitung": "Welche Böden und Lagen Winterraps braucht, wie winterhart er ist und welche Anbaupausen die Fruchtfolgekrankheiten verlangen.",
       "angaben": [
         {
+          "id": "wr.standort.nutzung",
+          "thema": "Nutzung",
+          "werte": [
+            {
+              "id": "wr.x.nutzung.1",
+              "bezeichnung": "Verwendung",
+              "wert": {
+                "typ": "text",
+                "text": "Rapsöl; Rapskuchen, -schrot als Eiweißfutter"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-raps-anbauplaner",
+              "fundstelle": "S. 8–9",
+              "stand": "2016-03",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
           "id": "wr.standort.boden",
-          "thema": "Bodenansprüche",
+          "thema": "Boden",
           "werte": [
             {
               "id": "wr.standort.boden.de",
               "bezeichnung": "Geeignete Böden",
               "wert": {
                 "typ": "text",
-                "text": "Anspruchsvolle Kultur: am besten tiefgründige, schwere, aber nicht zu tonige Böden. Raps braucht viele Nährstoffe und vom Vegetationsbeginn bis zur Blüte reichlich Stickstoff."
+                "text": "tiefgründig, schwer, nicht zu tonig; hoher Nährstoff- und N-Bedarf bis zur Blüte"
               },
               "einheit": null,
               "region": "DE",
@@ -32,7 +51,7 @@
               "bezeichnung": "Geeignete Böden",
               "wert": {
                 "typ": "text",
-                "text": "Mittlere bis schwere Standorte; leichte Böden nur bei guter Wasserversorgung."
+                "text": "mittel bis schwer; leichte Böden nur mit guter Wasserversorgung"
               },
               "einheit": null,
               "region": "SH",
@@ -45,8 +64,85 @@
           ]
         },
         {
+          "id": "wr.standort.ph",
+          "thema": "pH-Wert",
+          "werte": [
+            {
+              "id": "wr.standort.ph.sh",
+              "bezeichnung": "pH-Wert",
+              "wert": {
+                "typ": "text",
+                "text": "standortoptimal halten; bei Kohlhernie Branntkalk ins Saatbett"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile pH-Wert",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "geprüft"
+            },
+            {
+              "id": "wr.standort.ph.by",
+              "bezeichnung": "pH und Kohlhernie",
+              "wert": {
+                "typ": "text",
+                "text": "saurer Boden fördert Kohlhernie; aufkalken"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbrief Kohlhernie",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
           "id": "wr.standort.klima",
-          "thema": "Winterhärte und Klima",
+          "thema": "Klima und Wärme",
+          "werte": [
+            {
+              "id": "wr.standort.klima.vegetation",
+              "bezeichnung": "Vegetationszeit",
+              "wert": {
+                "typ": "text",
+                "text": "fast ein Jahr (längste der überwinternden einjährigen Kulturen)"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.standort.wasser",
+          "thema": "Wasser",
+          "werte": [
+            {
+              "id": "wr.x.wasser.2",
+              "bezeichnung": "Transpirationskoeffizient",
+              "wert": {
+                "typ": "text",
+                "text": "600–700 l/kg TS"
+              },
+              "einheit": null,
+              "region": "INT",
+              "quelle": "kws-mais",
+              "fundstelle": "S. 19 (nach BOKU Wien)",
+              "stand": "2016-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.standort.frost",
+          "thema": "Winterhärte und Frost",
           "werte": [
             {
               "id": "wr.standort.klima.de",
@@ -80,71 +176,19 @@
               "stand": "2026-12",
               "status": "geprüft",
               "hinweis": "Schäden bei Kahlfrösten unter −15 °C; zusätzlich bei raschem Kälteeinbruch ohne Abhärtung und bei weichem Gewebe nach zu viel Stickstoff. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            },
-            {
-              "id": "wr.standort.klima.vegetation",
-              "bezeichnung": "Vegetationszeit",
-              "wert": {
-                "typ": "text",
-                "text": "Von der Saat bis zum Drusch vergeht fast ein Jahr – die längste Vegetationszeit unter den einjährigen überwinternden Kulturen."
-              },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "dwd-handbuch",
-              "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
-              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
-              "stand": "2015",
-              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "wr.standort.ph",
-          "thema": "pH-Wert und Kalkung",
-          "werte": [
-            {
-              "id": "wr.standort.ph.sh",
-              "bezeichnung": "pH-Wert",
-              "wert": {
-                "typ": "text",
-                "text": "pH im standortbedingt optimalen Bereich halten. Auf Flächen mit Kohlhernie Branntkalk in das Saatbett einarbeiten."
-              },
-              "einheit": null,
-              "region": "SH",
-              "quelle": "lksh-anbautelegramm-raps",
-              "fundstelle": "Zeile pH-Wert",
-              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
-              "stand": "2018-01",
-              "status": "geprüft"
-            },
-            {
-              "id": "wr.standort.ph.by",
-              "bezeichnung": "pH und Kohlhernie",
-              "wert": {
-                "typ": "text",
-                "text": "Saure Bodenreaktion fördert Kohlhernie; den pH-Wert durch Kalkung auf einen standortgerechten Wert anheben."
-              },
-              "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-rapskrankheiten",
-              "fundstelle": "Steckbrief Kohlhernie",
-              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "wr.standort.fruchtfolge",
-          "thema": "Fruchtfolge und Anbaupause",
+          "id": "wr.standort.pause",
+          "thema": "Anbaupause und Selbstverträglichkeit",
           "werte": [
             {
               "id": "wr.standort.fruchtfolge.sh",
               "bezeichnung": "Anbauabstand",
               "wert": {
                 "typ": "text",
-                "text": "Keine besonderen Ansprüche an die Vorfrucht. Wegen Fruchtfolgekrankheiten wie Kohlhernie mindestens 4 Jahre Abstand, auf Befallsflächen mindestens 5 Jahre."
+                "text": "mind. 4 Jahre, Kohlhernie-Flächen mind. 5 Jahre"
               },
               "einheit": null,
               "region": "SH",
@@ -156,10 +200,10 @@
             },
             {
               "id": "wr.standort.fruchtfolge.by",
-              "bezeichnung": "Kreuzblütler und andere Wirtspflanzen",
+              "bezeichnung": "Wirtspflanzen",
               "wert": {
                 "typ": "text",
-                "text": "Kreuzblütler nicht eng in der Fruchtfolge anbauen (Kohlhernie). Gegen Weißstängeligkeit weiter Rapsabstand und keine weiteren Wirtspflanzen wie Erbsen, Sonnenblumen oder Kartoffeln."
+                "text": "Kreuzblütler nicht eng (Kohlhernie); weiter Rapsabstand, keine Erbsen, Sonnenblumen, Kartoffeln dazwischen (Weißstängeligkeit)"
               },
               "einheit": null,
               "region": "BY",
@@ -167,33 +211,65 @@
               "fundstelle": "Steckbriefe Kohlhernie und Weißstängeligkeit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "wr.standort.vorfruchtwert",
-          "thema": "Vorfruchtwirkung",
+          "id": "wr.standort.ff-anteil",
+          "thema": "Maximaler Anteil in der Fruchtfolge",
           "werte": [
             {
-              "id": "wr.standort.vorfruchtwert.de",
-              "bezeichnung": "Raps als Vorfrucht",
+              "id": "wr.x.ff-anteil.11",
+              "bezeichnung": "max. Anbaukonzentration günstig / ungünstig",
               "wert": {
                 "typ": "text",
-                "text": "Sehr gute Vorfrucht, besonders für Winterweizen. Die stark verzweigte Pfahlwurzel durchwurzelt den Boden intensiv und fördert die Bodengare."
+                "text": "33 % / 25 %"
               },
               "einheit": null,
-              "region": "DE",
-              "quelle": "dwd-handbuch",
-              "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
-              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
-              "stand": "2015",
-              "status": "geprüft"
+              "region": "NW",
+              "quelle": "lwk-nrw-fruchtfolge",
+              "fundstelle": "Tab. 1 (nach Baeumer 1990)",
+              "stand": "2015-02",
+              "status": "ungeprüft"
             },
             {
+              "id": "wr.x.ff-anteil.12",
+              "bezeichnung": "Richtwert",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 25.0
+              },
+              "einheit": "%",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.28, S. 385",
+              "stand": "2023",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.x.ff-anteil.13",
+              "bezeichnung": "Schweiz",
+              "wert": {
+                "typ": "text",
+                "text": "25 %, Anbaupause 3/4"
+              },
+              "einheit": null,
+              "region": "INT",
+              "quelle": "agroscope-fruchtfolge",
+              "fundstelle": "Tabelle 1",
+              "stand": "2019",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.standort.vf-wert",
+          "thema": "Vorfruchtwert für die Folgekultur",
+          "werte": [
+            {
               "id": "wr.standort.vorfruchtwert.duev",
-              "bezeichnung": "N-Abschlag bei der Folgekultur nach Raps",
+              "bezeichnung": "N-Abschlag Folgekultur",
               "wert": {
                 "typ": "zahl",
                 "zahl": 10
@@ -206,24 +282,197 @@
               "stand": "2024-12-11",
               "status": "geprüft",
               "hinweis": "Mindestabschlag im N-Düngebedarf der folgenden Kultur."
+            },
+            {
+              "id": "wr.standort.vorfruchtwert.de",
+              "bezeichnung": "Vorfruchtwert",
+              "wert": {
+                "typ": "text",
+                "text": "sehr gut, v. a. für Winterweizen; Pfahlwurzel lockert, fördert Bodengare"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "geprüft"
             }
           ]
         }
       ],
-      "vorfrucht": [
-        "wr.standort.fruchtfolge.sh",
-        "wr.standort.fruchtfolge.by"
-      ],
-      "folgefrucht": [
-        "wr.standort.vorfruchtwert.de",
-        "ww.standort.vorfrucht.sh",
-        "wro.standort.fruchtfolge.sh",
-        "wr.standort.vorfruchtwert.duev"
-      ]
+      "vorfrucht": {
+        "geeignet": [
+          {
+            "id": "wr.x.vf-gut.3",
+            "bezeichnung": "Vorfrucht geeignet",
+            "wert": {
+              "typ": "text",
+              "text": "keine besonderen Ansprüche"
+            },
+            "einheit": null,
+            "region": "SH",
+            "quelle": "lksh-anbautelegramm-raps",
+            "fundstelle": "Zeile Fruchtfolge",
+            "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+            "stand": "2018-01",
+            "status": "ungeprüft"
+          }
+        ],
+        "ungeeignet": [
+          {
+            "id": "wr.x.vf-schlecht.4",
+            "bezeichnung": "Kohlhernie, Weißstängeligkeit",
+            "wert": {
+              "typ": "text",
+              "text": "Kreuzblütler, Erbsen, Sonnenblumen, Kartoffeln"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-rapskrankheiten",
+            "fundstelle": "Steckbriefe Kohlhernie und Weißstängeligkeit",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "wr.x.vf-schlecht.5",
+            "bezeichnung": "Vorfrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Silomais, Körnermais/CCM, Ackerbohnen, Spätkartoffeln, Winterraps, Zuckerrüben, Runkelrüben"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Zeichen −)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "wr.x.vf-schlecht.6",
+            "bezeichnung": "mit Einschränkungen",
+            "wert": {
+              "typ": "text",
+              "text": "Winterweizen, Sommerweizen, Winterroggen, Triticale, Hafer"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Zeichen o)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "wr.x.vf-schlecht.7",
+            "bezeichnung": "Vorfrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "spät räumendes Getreide"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "grundstufe-landwirt",
+            "fundstelle": "Tab. 4.27, S. 384",
+            "stand": "2023",
+            "status": "ungeprüft"
+          }
+        ]
+      },
+      "folgefrucht": {
+        "geeignet": [
+          {
+            "id": "wr.x.ff-gut.8",
+            "bezeichnung": "Folgefrucht geeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Winterweizen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-handbuch",
+            "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+            "stand": "2015",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "wr.x.ff-gut.9",
+            "bezeichnung": "Folgefrucht geeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Winterroggen"
+            },
+            "einheit": null,
+            "region": "SH",
+            "quelle": "lksh-anbautechnik-roggen",
+            "fundstelle": "Tabelle Anbautechnik",
+            "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+            "stand": "2022-03",
+            "status": "ungeprüft"
+          }
+        ],
+        "ungeeignet": [
+          {
+            "id": "wr.x.ff-schlecht.10",
+            "bezeichnung": "Folgefrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Winterraps, Zuckerrüben"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Spalte Winterraps, Zeichen −)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          }
+        ]
+      }
     },
     "bodenbearbeitung": {
-      "einleitung": "Saatbett, Sätechnik und Umgang mit Rapsstoppeln, die als Infektionsquelle für Krankheiten gelten.",
       "angaben": [
+        {
+          "id": "wr.boden.stoppel",
+          "thema": "Stoppelbearbeitung",
+          "werte": [
+            {
+              "id": "wr.boden.stoppeln.by",
+              "bezeichnung": "Rapsstoppeln",
+              "wert": {
+                "typ": "text",
+                "text": "Hauptinfektionsquelle für Phoma; sorgfältig einarbeiten (auch gegen Grauschimmel)"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-rapskrankheiten",
+              "fundstelle": "Steckbriefe Wurzelhals- und Stängelfäule, Grauschimmelfäule",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.boden.grund",
+          "thema": "Grundbodenbearbeitung",
+          "werte": [
+            {
+              "id": "wr.x.grund.14",
+              "bezeichnung": "Pflug",
+              "wert": {
+                "typ": "text",
+                "text": "25–35 cm; Mulchsaat möglich"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-raps",
+              "fundstelle": "S. 15–17",
+              "stand": "2024-09",
+              "status": "ungeprüft"
+            }
+          ]
+        },
         {
           "id": "wr.boden.saatbett",
           "thema": "Saatbett",
@@ -233,7 +482,7 @@
               "bezeichnung": "Anforderung",
               "wert": {
                 "typ": "text",
-                "text": "Das Saatbett muss eine gute Wurzelentwicklung zulassen – wichtig für die Winterfestigkeit."
+                "text": "gute Wurzelentwicklung ermöglichen (Winterfestigkeit)"
               },
               "einheit": null,
               "region": "BY",
@@ -241,15 +490,14 @@
               "fundstelle": "Steckbrief Auswinterung und Frost",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "wr.boden.saatbett.sh",
               "bezeichnung": "Kohlhernie-Flächen",
               "wert": {
                 "typ": "text",
-                "text": "Branntkalk in das Saatbett einarbeiten."
+                "text": "Branntkalk ins Saatbett"
               },
               "einheit": null,
               "region": "SH",
@@ -258,19 +506,13 @@
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "wr.boden.saettechnik",
-          "thema": "Sätechnik und Reihenabstand",
-          "werte": [
+            },
             {
               "id": "wr.boden.saettechnik.sh",
               "bezeichnung": "Sätechnik",
               "wert": {
                 "typ": "text",
-                "text": "Konventionelle Drillmaschine oder Einzelkornsaat. Reihenabstand wie bei Getreide; doppelter Getreideabstand bei niedriger Saatstärke oder Einzelkornsaat."
+                "text": "Drillmaschine oder Einzelkorn; Reihenabstand wie Getreide, doppelt bei niedriger Saatstärke oder Einzelkorn"
               },
               "einheit": null,
               "region": "SH",
@@ -283,37 +525,55 @@
           ]
         },
         {
-          "id": "wr.boden.stoppeln",
-          "thema": "Rapsstoppeln und Ernterückstände",
+          "id": "wr.boden.rueckstaende",
+          "thema": "Ernterückstände",
           "werte": [
             {
-              "id": "wr.boden.stoppeln.by",
-              "bezeichnung": "Infektionsquelle",
+              "id": "wr.x.rueckstaende.15",
+              "bezeichnung": "Rapsstoppel",
               "wert": {
                 "typ": "text",
-                "text": "Rapsstoppeln sind im Herbst die wichtigste Infektionsquelle für die Wurzelhals- und Stängelfäule (Phoma). Stoppelreste sorgfältig einarbeiten, um die Infektionskette von Sommer zu Herbst bei Grauschimmel zu unterbrechen."
+                "text": "nicht sofort bearbeiten, Ausfallraps keimen lassen, dann flach 2–4 cm; bis 100 kg N/ha in Rückständen"
               },
               "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-rapskrankheiten",
-              "fundstelle": "Steckbriefe Wurzelhals- und Stängelfäule, Grauschimmelfäule",
-              "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "region": "DE",
+              "quelle": "kws-raps",
+              "fundstelle": "S. 74–77",
+              "stand": "2024-09",
+              "status": "ungeprüft"
             }
           ]
         },
         {
-          "id": "wr.boden.staunaesse",
-          "thema": "Staunässe vermeiden",
+          "id": "wr.boden.unkraut",
+          "thema": "Unkraut und Ungras (ackerbaulich)",
+          "werte": [
+            {
+              "id": "wr.x.unkraut.16",
+              "bezeichnung": "Vor der Saat",
+              "wert": {
+                "typ": "text",
+                "text": "flache Stoppelbearbeitung 2–3 cm, danach 10–15 cm"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-raps",
+              "fundstelle": "S. 8–10",
+              "stand": "2024-09",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.boden.verdichtung",
+          "thema": "Verdichtung, Staunässe, Erosion",
           "werte": [
             {
               "id": "wr.boden.staunaesse.by",
-              "bezeichnung": "Bodenstruktur",
+              "bezeichnung": "Staunässe",
               "wert": {
                 "typ": "text",
-                "text": "Staunässe vermeiden; sie fördert Kohlhernie. Feuchte Standorte begünstigen außerdem Weißstängeligkeit, Rapsschwärze und Grauschimmel."
+                "text": "vermeiden (Kohlhernie); feuchte Lagen fördern Weißstängeligkeit, Rapsschwärze, Grauschimmel"
               },
               "einheit": null,
               "region": "BY",
@@ -321,15 +581,33 @@
               "fundstelle": "Steckbriefe Kohlhernie, Weißstängeligkeit, Rapsschwärze",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.boden.kalk",
+          "thema": "Kalkung und organische Dünger vor der Saat",
+          "werte": [
+            {
+              "id": "wr.x.kalk.17",
+              "bezeichnung": "Kalkung",
+              "wert": {
+                "typ": "text",
+                "text": "12–17 dt/ha CaO, möglichst auf Getreidestoppel vor der Saat"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-raps",
+              "fundstelle": "S. 59–61",
+              "stand": "2024-09",
+              "status": "ungeprüft"
             }
           ]
         }
       ]
     },
     "aussaat": {
-      "einleitung": "Saatzeit und Saatstärke steuern, wie kräftig der Raps in den Winter geht: weder zu schwach noch überwachsen.",
       "angaben": [
         {
           "id": "wr.aussaat.saatzeit",
@@ -337,10 +615,10 @@
           "werte": [
             {
               "id": "wr.aussaat.saatzeit.by",
-              "bezeichnung": "Optimale Saatzeit",
+              "bezeichnung": "Optimal",
               "wert": {
                 "typ": "text",
-                "text": "20. bis 25. August. Frühe Saat mit hoher Saatstärke birgt die Gefahr des Überwachsens und der Auswinterung; Saaten im September bilden vor Winter zu wenige Blätter."
+                "text": "20.–25.08.; früh + dicht: Überwachsen, Auswinterung; September: zu wenige Blätter vor Winter"
               },
               "einheit": null,
               "region": "BY",
@@ -348,15 +626,14 @@
               "fundstelle": "Abschnitt Winterraps, Saatzeit",
               "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "wr.aussaat.saatzeit.sh",
-              "bezeichnung": "Optimale Saatzeit",
+              "bezeichnung": "Optimal",
               "wert": {
                 "typ": "text",
-                "text": "Optimal 20. bis 30. August, möglich bis 10. September."
+                "text": "20.–30.08., möglich bis 10.09."
               },
               "einheit": null,
               "region": "SH",
@@ -368,10 +645,10 @@
             },
             {
               "id": "wr.aussaat.saatzeit.de",
-              "bezeichnung": "Beobachtete Bestellung (DWD-Meldungen 2015–2024)",
+              "bezeichnung": "Bestellung laut DWD 2015–2024",
               "wert": {
                 "typ": "text",
-                "text": "Median 26. August; die mittlere Hälfte der Meldungen lag zwischen 22. und 31. August."
+                "text": "Median 26.08.; mittlere Hälfte 22.–31.08."
               },
               "einheit": null,
               "region": "DE",
@@ -379,8 +656,7 @@
               "fundstelle": "Phase Bestellung (BBCH 00)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "geprüft",
-              "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
+              "status": "geprüft"
             }
           ]
         },
@@ -442,7 +718,7 @@
         },
         {
           "id": "wr.aussaat.bestand",
-          "thema": "Bestandesdichte zur Ernte",
+          "thema": "Bestandesdichte",
           "werte": [
             {
               "id": "wr.aussaat.bestand.by",
@@ -467,34 +743,109 @@
           "thema": "Saattiefe",
           "werte": [
             {
-              "id": "wr.aussaat.saattiefe.de",
+              "id": "wr.x.saattiefe.18",
               "bezeichnung": "Ablagetiefe",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "In den gelesenen Quellen (LfL, LKSH, DWD, Bundessortenamt) keine Saattiefe für Raps gefunden."
+                "typ": "text",
+                "text": "1–2 cm, bei Trockenheit 3–4 cm"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-raps",
+              "fundstelle": "S. 25–29",
+              "stand": "2024-09",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.aussaat.reihe",
+          "thema": "Reihenabstand",
+          "werte": [
+            {
+              "id": "wr.x.reihe.19",
+              "bezeichnung": "Drillsaat",
+              "wert": {
+                "typ": "spanne",
+                "von": 11.0,
+                "bis": 20.0
               },
               "einheit": "cm",
-              "region": "SH",
-              "quelle": "lksh-anbautelegramm-raps",
-              "fundstelle": "Anbautelegramm Winterraps",
-              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
-              "stand": "2018-01",
-              "status": "geprüft"
+              "region": "DE",
+              "quelle": "kws-raps",
+              "fundstelle": "S. 29",
+              "stand": "2024-09",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.x.reihe.20",
+              "bezeichnung": "Einzelkornsaat",
+              "wert": {
+                "typ": "text",
+                "text": "37,5–45 cm, 4–8 cm in der Reihe"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-raps",
+              "fundstelle": "S. 29",
+              "stand": "2024-09",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.aussaat.bodentemp",
+          "thema": "Bodentemperatur zur Saat",
+          "werte": [
+            {
+              "id": "wr.x.bodentemp.21",
+              "bezeichnung": "Keimtemperatur min.",
+              "wert": {
+                "typ": "spanne",
+                "von": 2.0,
+                "bis": 3.0
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.4, S. 294",
+              "stand": "2023",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.aussaat.saatgut",
+          "thema": "Saat- und Pflanzgut",
+          "werte": [
+            {
+              "id": "wr.x.saatgut.22",
+              "bezeichnung": "Saatgut",
+              "wert": {
+                "typ": "text",
+                "text": "Feinsämerei, geringe Triebkraft; flach, gleichmäßig ablegen"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-raps",
+              "fundstelle": "S. 33",
+              "stand": "2024-09",
+              "status": "ungeprüft"
             }
           ]
         }
       ],
       "sortenkriterien": [
         {
-          "id": "wr.sorte.winterhaerte",
-          "thema": "Winterhärte",
+          "id": "wr.aussaat.sortenkrit",
+          "thema": "Wichtige Kriterien",
           "werte": [
             {
               "id": "wr.sorte.winterhaerte.de",
-              "bezeichnung": "Sortenunterschiede",
+              "bezeichnung": "Winterhärte",
               "wert": {
                 "typ": "text",
-                "text": "Über Jahre und Orte lassen sich derzeit keine Sortenunterschiede in der Winterhärte beschreiben. Auch winterharte Sorten überleben nicht, wenn sie zu früh oder zu spät gesät werden."
+                "text": "keine beschreibbaren Sortenunterschiede; zu frühe oder späte Saat überleben auch winterharte Sorten nicht"
               },
               "einheit": null,
               "region": "DE",
@@ -503,19 +854,13 @@
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "wr.sorte.phoma",
-          "thema": "Phoma-Resistenz",
-          "werte": [
+            },
             {
               "id": "wr.sorte.phoma.de",
-              "bezeichnung": "Resistenzgene",
+              "bezeichnung": "Phoma-Resistenzgene",
               "wert": {
                 "typ": "text",
-                "text": "Mehrere Resistenzgene sind in Sorten vorhanden. Als besonders wirksam schätzen die Züchter Rlm3, Rlm7, Rlm12, RlmS und LepR1 ein. Eine amtliche Prüfung der Wirksamkeit gibt es nicht. Anfälligkeit für Phoma und Sclerotinia wird nicht beschrieben, weil zu wenige Bonituren vorliegen."
+                "text": "besonders wirksam laut Züchtern: Rlm3, Rlm7, Rlm12, RlmS, LepR1; keine amtliche Prüfung; Phoma-, Sclerotinia-Anfälligkeit nicht beschrieben"
               },
               "einheit": null,
               "region": "DE",
@@ -527,10 +872,10 @@
             },
             {
               "id": "wr.sorte.phoma.by",
-              "bezeichnung": "Bedeutung",
+              "bezeichnung": "Phoma",
               "wert": {
                 "typ": "text",
-                "text": "Der Anbau widerstandsfähiger Sorten ist die erfolgversprechendste Maßnahme gegen die Wurzelhals- und Stängelfäule."
+                "text": "resistente Sorten wichtigste Maßnahme"
               },
               "einheit": null,
               "region": "BY",
@@ -538,21 +883,14 @@
               "fundstelle": "Steckbrief Wurzelhals- und Stängelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "wr.sorte.tuyv",
-          "thema": "Resistenz gegen Wasserrübenvergilbungsvirus (TuYV)",
-          "werte": [
+              "status": "geprüft"
+            },
             {
               "id": "wr.sorte.tuyv.de",
-              "bezeichnung": "Wirkung",
+              "bezeichnung": "TuYV-Resistenz (z. B. R54)",
               "wert": {
                 "typ": "text",
-                "text": "Resistenzen wie R54 sind in vielen Sorten vorhanden. Sie senken die Befallsrate und die Vermehrung des Virus in der Pflanze."
+                "text": "in vielen Sorten; weniger Befall und Virusvermehrung"
               },
               "einheit": null,
               "region": "DE",
@@ -561,19 +899,13 @@
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "wr.sorte.kohlhernie",
-          "thema": "Kohlhernie-Resistenz",
-          "werte": [
+            },
             {
               "id": "wr.sorte.kohlhernie.de",
-              "bezeichnung": "Rassenspezifische Resistenz",
+              "bezeichnung": "Kohlhernie-Resistenz",
               "wert": {
                 "typ": "text",
-                "text": "Geprüft wird mit den derzeit häufigsten Erregerrassen P1 und P3. Die Resistenz schützt stark, aber nicht vollständig; auf manchen Feldern haben sich Erregertypen etabliert, die sie überwinden."
+                "text": "geprüft gegen Rassen P1, P3; schützt stark, nicht vollständig; teils überwunden"
               },
               "einheit": null,
               "region": "DE",
@@ -585,10 +917,10 @@
             },
             {
               "id": "wr.sorte.kohlhernie.by",
-              "bezeichnung": "Empfehlung bei Kohlhernieverdacht",
+              "bezeichnung": "Kohlhernie-Verdacht (Bayern)",
               "wert": {
                 "typ": "text",
-                "text": "Beste kohlhernieresistente Sorte im bayerischen Sortiment ist Crossfit (mehrjährig geprüft)."
+                "text": "beste resistente Sorte: Crossfit"
               },
               "einheit": null,
               "region": "BY",
@@ -596,21 +928,14 @@
               "fundstelle": "Empfohlene Sorten 2026/27",
               "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "wr.sorte.stroh",
-          "thema": "Reifeverzögerung des Strohs",
-          "werte": [
+              "status": "geprüft"
+            },
             {
               "id": "wr.sorte.stroh.de",
-              "bezeichnung": "Bedeutung",
+              "bezeichnung": "Reifeverzögerung des Strohs",
               "wert": {
                 "typ": "text",
-                "text": "Raps reift von oben nach unten ab. Günstig ist, wenn der Stängel zur Samenreife ebenfalls reif ist (Note 1). Bei hoher Note sind die Schoten druschreif, der Stängel aber noch grün: mehr Druschverluste, mehr Treibstoff, feuchteres Erntegut."
+                "text": "Note 1 günstig (Stängel reif mit Samen); hohe Note: mehr Druschverlust, Treibstoff, feuchteres Erntegut"
               },
               "einheit": null,
               "region": "DE",
@@ -619,19 +944,13 @@
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "wr.sorte.lsv",
-          "thema": "Regionale Prüfung",
-          "werte": [
+            },
             {
               "id": "wr.sorte.lsv.by",
               "bezeichnung": "Landessortenversuche Bayern",
               "wert": {
                 "typ": "text",
-                "text": "Empfehlungen getrennt nach Anbaugebieten, u. a. Fränkische Platten/Jura, Tertiärhügelland/Gäu und Verwitterungsstandorte Südost."
+                "text": "getrennt u. a. Fränkische Platten/Jura, Tertiärhügelland/Gäu, Verwitterungsstandorte Südost"
               },
               "einheit": null,
               "region": "BY",
@@ -639,15 +958,14 @@
               "fundstelle": "Empfohlene Sorten 2026/27",
               "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "wr.sorte.lsv.sh",
-              "bezeichnung": "Landessortenversuche Schleswig-Holstein",
+              "bezeichnung": "Landessortenversuche SH",
               "wert": {
                 "typ": "text",
-                "text": "Ergebnisse und Empfehlungen getrennt nach Marsch, Geest und Hügelland, mit gesonderter Auswertung für kohlhernieresistente Sorten."
+                "text": "getrennt Marsch, Geest, Hügelland; eigene Auswertung kohlhernieresistenter Sorten"
               },
               "einheit": null,
               "region": "SH",
@@ -655,8 +973,7 @@
               "fundstelle": "Seite Winterraps, Versuchsergebnisse",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterraps/",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         }
@@ -1050,11 +1367,10 @@
       ]
     },
     "naehrstoffe": {
-      "einleitung": "Der N-Bedarfswert der Düngeverordnung ist der Ausgangspunkt der Düngebedarfsermittlung. Raps nimmt schon im Herbst viel Stickstoff auf; diese Menge wird im Frühjahr angerechnet. Schwefel und Bor braucht Raps mehr als Getreide.",
       "nBedarf": {
         "ausgangswert": {
           "id": "wr.n.bedarf",
-          "thema": "N-Bedarfswert bei 40 dt/ha",
+          "thema": "N-Bedarfswert",
           "werte": [
             {
               "id": "wr.n.bedarf.de",
@@ -1077,7 +1393,7 @@
         "hinweis": "Ausgangswert, keine Düngeempfehlung: Der Düngebedarf ergibt sich erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
         "zuUndAbschlaege": [
           {
-            "id": "wr.n.ertrag",
+            "id": "wr.naehrstoffe.n-ertrag",
             "thema": "Abweichendes Ertragsniveau",
             "werte": [
               {
@@ -1114,7 +1430,7 @@
             ]
           },
           {
-            "id": "wr.n.nmin",
+            "id": "wr.naehrstoffe.n-nmin",
             "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
             "werte": [
               {
@@ -1122,7 +1438,7 @@
                 "bezeichnung": "Abschlag",
                 "wert": {
                   "typ": "text",
-                  "text": "Der im Frühjahr gemessene oder nach Richtwerten angesetzte Nmin-Gehalt wird abgezogen."
+                  "text": "Nmin im Frühjahr (gemessen oder Richtwert) abziehen"
                 },
                 "einheit": null,
                 "region": "DE",
@@ -1137,7 +1453,7 @@
                 "bezeichnung": "Probenahmetiefe",
                 "wert": {
                   "typ": "text",
-                  "text": "Mindestens 60 cm; der Nmin-Wert wird bis 90 cm berechnet."
+                  "text": "mind. 60 cm; Berechnung bis 90 cm"
                 },
                 "einheit": null,
                 "region": "BY",
@@ -1150,43 +1466,7 @@
             ]
           },
           {
-            "id": "wr.n.herbst",
-            "thema": "Im Herbst aufgenommener oder gedüngter Stickstoff",
-            "werte": [
-              {
-                "id": "wr.n.herbst.de",
-                "bezeichnung": "Anrechnung im Frühjahr",
-                "wert": {
-                  "typ": "text",
-                  "text": "Stickstoff, der im Herbst zu Winterraps gedüngt wurde, wird beim Düngebedarf im Frühjahr berücksichtigt."
-                },
-                "einheit": null,
-                "region": "DE",
-                "quelle": "duev",
-                "fundstelle": "§ 4 Absatz 1 Nr. 7",
-                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
-                "stand": "2024-12-11",
-                "status": "geprüft"
-              },
-              {
-                "id": "wr.n.herbst.sh",
-                "bezeichnung": "Frischmassemethode",
-                "wert": {
-                  "typ": "text",
-                  "text": "Mit der Frischmassemethode lässt sich die N-Aufnahme im Herbst schätzen und anteilig im Frühjahr anrechnen."
-                },
-                "einheit": null,
-                "region": "SH",
-                "quelle": "lksh-anbautelegramm-raps",
-                "fundstelle": "Zeile N",
-                "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
-                "stand": "2018-01",
-                "status": "geprüft"
-              }
-            ]
-          },
-          {
-            "id": "wr.n.humus",
+            "id": "wr.naehrstoffe.n-humus",
             "thema": "Hoher Humusgehalt",
             "werte": [
               {
@@ -1207,7 +1487,7 @@
             ]
           },
           {
-            "id": "wr.n.organisch",
+            "id": "wr.naehrstoffe.n-org",
             "thema": "Organische Düngung im Vorjahr",
             "werte": [
               {
@@ -1229,8 +1509,8 @@
             ]
           },
           {
-            "id": "wr.n.vorfrucht",
-            "thema": "Vorfrucht und Zwischenfrucht (Mindestabschläge)",
+            "id": "wr.naehrstoffe.n-vf",
+            "thema": "Vorfrucht und Zwischenfrucht",
             "werte": [
               {
                 "id": "wr.n.vorfrucht.gruenland",
@@ -1283,15 +1563,15 @@
       },
       "angaben": [
         {
-          "id": "wr.naehr.herbstn",
-          "thema": "N-Düngung im Herbst",
+          "id": "wr.naehrstoffe.n-herbst",
+          "thema": "Stickstoff im Herbst",
           "werte": [
             {
               "id": "wr.naehr.herbstn.de",
-              "bezeichnung": "Zulässige Herbstdüngung",
+              "bezeichnung": "Zulässig",
               "wert": {
                 "typ": "text",
-                "text": "Nach der Ernte der Hauptfrucht bis Ende 1. Oktober erlaubt, wenn der Raps bis 15. September gesät wurde: höchstens 30 kg Ammonium-N oder 60 kg Gesamt-N je Hektar."
+                "text": "nach Ernte Hauptfrucht bis 01.10., Saat bis 15.09.: max. 30 kg NH₄-N bzw. 60 kg Gesamt-N/ha"
               },
               "einheit": null,
               "region": "DE",
@@ -1303,10 +1583,10 @@
             },
             {
               "id": "wr.naehr.herbstn.rot",
-              "bezeichnung": "In nitratbelasteten Gebieten",
+              "bezeichnung": "Nitratbelastete Gebiete",
               "wert": {
                 "typ": "text",
-                "text": "Keine Herbstdüngung zu Winterraps, außer eine Bodenprobe zeigt höchstens 45 kg verfügbaren N je Hektar."
+                "text": "keine Herbstdüngung, außer Bodenprobe max. 45 kg N/ha"
               },
               "einheit": null,
               "region": "DE",
@@ -1321,7 +1601,7 @@
               "bezeichnung": "Frosthärte",
               "wert": {
                 "typ": "text",
-                "text": "Im Herbst nur mäßig Stickstoff geben, sonst bleibt das Gewebe zu wenig frosthart; Jauche und Gülle behutsam ausbringen."
+                "text": "im Herbst nur mäßig N; Jauche, Gülle behutsam"
               },
               "einheit": null,
               "region": "BY",
@@ -1329,14 +1609,77 @@
               "fundstelle": "Steckbrief Auswinterung und Frost",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
+            },
+            {
+              "id": "wr.n.herbst.de",
+              "bezeichnung": "Anrechnung",
+              "wert": {
+                "typ": "text",
+                "text": "Herbst-N im Frühjahr berücksichtigen"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "§ 4 Absatz 1 Nr. 7",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "geprüft"
+            },
+            {
+              "id": "wr.n.herbst.sh",
+              "bezeichnung": "Frischmassemethode",
+              "wert": {
+                "typ": "text",
+                "text": "N-Aufnahme im Herbst schätzen, anteilig im Frühjahr anrechnen"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-raps",
+              "fundstelle": "Zeile N",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "wr.naehr.n",
-          "thema": "Stickstoff im Korn",
+          "id": "wr.naehrstoffe.n-teilung",
+          "thema": "Aufteilung der N-Gaben",
+          "werte": [
+            {
+              "id": "wr.x.n-teilung.23",
+              "bezeichnung": "Frühjahr",
+              "wert": {
+                "typ": "text",
+                "text": "2 Gaben: Vegetationsbeginn 80–110, nach 3–4 Wochen 60–80 kg N/ha (spätestens Beginn Längenwachstum)"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-raps",
+              "fundstelle": "S. 40–46",
+              "stand": "2024-09",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.x.n-teilung.24",
+              "bezeichnung": "Händlerratgeber (Ertragsziel 50 dt/ha)",
+              "wert": {
+                "typ": "text",
+                "text": "Herbst 30–60, Frühjahr 80–100 und 60–80 kg N/ha"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 123–125",
+              "stand": "2025-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.naehrstoffe.abfuhr-n",
+          "thema": "Stickstoff im Erntegut",
           "werte": [
             {
               "id": "wr.naehr.n.by",
@@ -1357,7 +1700,7 @@
           ]
         },
         {
-          "id": "wr.naehr.p",
+          "id": "wr.naehrstoffe.abfuhr-p",
           "thema": "Phosphat (P₂O₅)",
           "werte": [
             {
@@ -1394,7 +1737,7 @@
           ]
         },
         {
-          "id": "wr.naehr.k",
+          "id": "wr.naehrstoffe.abfuhr-k",
           "thema": "Kalium (K₂O)",
           "werte": [
             {
@@ -1430,7 +1773,7 @@
           ]
         },
         {
-          "id": "wr.naehr.mg",
+          "id": "wr.naehrstoffe.abfuhr-mg",
           "thema": "Magnesium (MgO)",
           "werte": [
             {
@@ -1466,7 +1809,7 @@
           ]
         },
         {
-          "id": "wr.naehr.s",
+          "id": "wr.naehrstoffe.schwefel",
           "thema": "Schwefel (S)",
           "werte": [
             {
@@ -1534,13 +1877,7 @@
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
               "stand": "2018-01",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "wr.naehr.s.pflanze",
-          "thema": "Schwefel: ausreichende Versorgung der Pflanze",
-          "werte": [
+            },
             {
               "id": "wr.naehr.s.pflanze.by",
               "bezeichnung": "S-Gehalt in gerade voll entwickelten Blättern kurz vor dem Knospenstadium",
@@ -1560,8 +1897,8 @@
           ]
         },
         {
-          "id": "wr.naehr.bor",
-          "thema": "Bor (B)",
+          "id": "wr.naehrstoffe.spuren",
+          "thema": "Spurennährstoffe",
           "werte": [
             {
               "id": "wr.naehr.bor.leicht.a",
@@ -1615,15 +1952,15 @@
           ]
         },
         {
-          "id": "wr.naehr.organisch",
+          "id": "wr.naehrstoffe.organisch",
           "thema": "Organische Düngung",
           "werte": [
             {
               "id": "wr.naehr.organisch.sh",
-              "bezeichnung": "Gülle zu Raps",
+              "bezeichnung": "Gülle",
               "wert": {
                 "typ": "text",
-                "text": "Raps verwertet Gülle gut. Die hohe N-Aufnahme im Herbst und zeitigen Frühjahr schützt Stickstoff vor Auswaschung."
+                "text": "gut verwertet; hohe N-Aufnahme Herbst und Frühjahr mindert Auswaschung"
               },
               "einheit": null,
               "region": "SH",
@@ -1680,7 +2017,7 @@
               "bezeichnung": "Aussaat",
               "wert": {
                 "typ": "text",
-                "text": "Saat um den 20.–25. August; bei normalen Bedingungen reichen etwa 50 keimfähige Körner/m²."
+                "text": "20.–25.08.; normal ca. 50 keimf. Körner/m²"
               },
               "einheit": null,
               "region": "BY",
@@ -1688,8 +2025,7 @@
               "fundstelle": "Abschnitt Winterraps",
               "url": "https://www.lfl.bayern.de/ipz/oelfruechte/027585/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1733,7 +2069,7 @@
               "bezeichnung": "Rapserdfloh überwachen",
               "wert": {
                 "typ": "text",
-                "text": "Gelbschalen aufstellen. Schwelle: 50 (schwacher Bestand) bis 100 (guter Bestand) Rapserdflöhe je Gelbschale bis Anfang Oktober."
+                "text": "Gelbschalen; Schwelle 50 (schwacher) bis 100 (guter Bestand) je Schale bis Anfang Oktober"
               },
               "einheit": null,
               "region": "BY",
@@ -1741,15 +2077,14 @@
               "fundstelle": "Steckbrief Erdflöhe",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "wr.bbch.10.rosette",
-              "bezeichnung": "Rosette beobachten (DWD)",
+              "bezeichnung": "Rosettenbildung (BBCH 14) laut DWD",
               "wert": {
                 "typ": "text",
-                "text": "Beginn der Rosettenbildung (4. Laubblatt, BBCH 14): Median 28.09., mittlere Hälfte der Meldungen 20.09.–08.10."
+                "text": "Median 28.09.; mittlere Hälfte 20.09.–08.10."
               },
               "einheit": null,
               "region": "DE",
@@ -1800,7 +2135,7 @@
               "bezeichnung": "Vor Winter",
               "wert": {
                 "typ": "text",
-                "text": "Ziel ist eine kräftige Rosette ohne Längenwachstum im Herbst. Im Herbst nur mäßig Stickstoff geben."
+                "text": "kräftige Rosette ohne Längenwachstum; nur mäßig N"
               },
               "einheit": null,
               "region": "BY",
@@ -1808,8 +2143,7 @@
               "fundstelle": "Steckbrief Auswinterung und Frost",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1853,7 +2187,7 @@
               "bezeichnung": "Stängelrüssler überwachen",
               "wert": {
                 "typ": "text",
-                "text": "Erstanflug Ende Februar/Anfang März ab über 6 °C Bodentemperatur in 5 cm Tiefe. Gelbschalen zweimal pro Woche leeren. Schwelle Großer Rapsstängelrüssler: 10–15 Käfer je Schale in drei Tagen; Gefleckter Kohltriebrüssler wie dieser."
+                "text": "Zuflug ab > 6 °C Boden (5 cm), Ende Februar/März; Gelbschalen 2× je Woche; Schwelle 10–15 Käfer je Schale in 3 Tagen (auch Kohltriebrüssler)"
               },
               "einheit": null,
               "region": "BY",
@@ -1861,8 +2195,7 @@
               "fundstelle": "Steckbriefe Großer Rapsstängelrüssler und Gefleckter Kohltriebrüssler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1906,7 +2239,7 @@
               "bezeichnung": "Rapsglanzkäfer zählen",
               "wert": {
                 "typ": "text",
-                "text": "Schüttelprobe der Knospenstände innerhalb der ersten 10 m am Feldrand, am besten mittags. Schwelle Winterraps: mehr als 5 Käfer je Pflanze. Nur im Knospenstadium sinnvoll; ab Blühbeginn verursacht der Käfer keinen Knospenverlust mehr."
+                "text": "Schüttelprobe, erste 10 m Feldrand, mittags; Schwelle > 5 Käfer je Pflanze; nur im Knospenstadium"
               },
               "einheit": null,
               "region": "BY",
@@ -1914,8 +2247,7 @@
               "fundstelle": "Steckbrief Rapsglanzkäfer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1956,10 +2288,10 @@
           "massnahmen": [
             {
               "id": "wr.bbch.60.sclerotinia",
-              "bezeichnung": "Weißstängeligkeit: Risiko prüfen",
+              "bezeichnung": "Weißstängeligkeit",
               "wert": {
                 "typ": "text",
-                "text": "Entscheidend ist die Witterung zum Blütenblattfall; optimaler Zeitpunkt für Maßnahmen ist BBCH 64. Sklerotiendepots und Prognosemodelle wie SkleroPro geben Hinweise auf das Risiko."
+                "text": "Wetter zum Blütenblattfall entscheidend; Maßnahmen optimal BBCH 64; Sklerotiendepots, SkleroPro"
               },
               "einheit": null,
               "region": "BY",
@@ -1967,15 +2299,14 @@
               "fundstelle": "Steckbrief Weißstängeligkeit",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "wr.bbch.60.schotenruessler",
-              "bezeichnung": "Kohlschotenrüssler und Kohlschotenmücke",
+              "bezeichnung": "Kohlschotenrüssler, -mücke",
               "wert": {
                 "typ": "text",
-                "text": "Kohlschotenrüssler: etwa 1–2 Käfer je Pflanze. Kohlschotenmücke: ab Blühbeginn bis Vollblüte durchschnittlich 1 Mücke auf 3–4 Pflanzen. Bienenschutz beachten."
+                "text": "Rüssler ca. 1–2 je Pflanze; Mücke Blühbeginn bis Vollblüte 1 je 3–4 Pflanzen; Bienenschutz"
               },
               "einheit": null,
               "region": "BY",
@@ -1983,8 +2314,7 @@
               "fundstelle": "Steckbriefe Kohlschotenrüssler und Kohlschotenmücke",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/108004/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -2027,7 +2357,7 @@
               "bezeichnung": "Rapsschwärze beobachten",
               "wert": {
                 "typ": "text",
-                "text": "Schwarze Flecken an Stängeln und Schoten frühestens Ende Mai, meist im Juni und Juli; begünstigt durch feuchtwarmes Wetter."
+                "text": "schwarze Flecken an Stängel, Schoten ab Ende Mai, meist Juni–Juli; feuchtwarm"
               },
               "einheit": null,
               "region": "BY",
@@ -2035,8 +2365,7 @@
               "fundstelle": "Steckbrief Rapsschwärze",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -2080,7 +2409,7 @@
               "bezeichnung": "Druschtermin",
               "wert": {
                 "typ": "text",
-                "text": "Bei starkem Befall mit Rapsschwärze mindert ein frühestmöglicher Drusch Ertragsverluste."
+                "text": "bei starker Rapsschwärze frühestmöglich"
               },
               "einheit": null,
               "region": "BY",
@@ -2088,8 +2417,7 @@
               "fundstelle": "Steckbrief Rapsschwärze",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -2133,7 +2461,7 @@
               "bezeichnung": "Nach der Ernte",
               "wert": {
                 "typ": "text",
-                "text": "Stoppelreste sorgfältig einarbeiten; Rapsstoppeln sind Infektionsquelle für Phoma und Grauschimmel."
+                "text": "Stoppelreste einarbeiten (Phoma, Grauschimmel)"
               },
               "einheit": null,
               "region": "BY",
@@ -2141,8 +2469,7 @@
               "fundstelle": "Steckbriefe Wurzelhals- und Stängelfäule, Grauschimmelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         }
@@ -3157,18 +3484,17 @@
       ]
     },
     "ernteQualitaet": {
-      "einleitung": "Erntezeitpunkt, Ernteverfahren und die Qualitätsmerkmale, nach denen Rapssaat beschrieben wird.",
       "angaben": [
         {
-          "id": "wr.ernte.zeitpunkt",
-          "thema": "Erntezeitpunkt",
+          "id": "wr.ernte.erntezeit",
+          "thema": "Erntezeitraum",
           "werte": [
             {
               "id": "wr.ernte.zeitpunkt.de",
-              "bezeichnung": "Beobachteter Erntetermin (DWD 2015–2024)",
+              "bezeichnung": "Ernte laut DWD 2015–2024",
               "wert": {
                 "typ": "text",
-                "text": "Median 23. Juli; die mittlere Hälfte der Meldungen lag zwischen 17. und 29. Juli."
+                "text": "Median 23.07.; mittlere Hälfte 17.–29.07."
               },
               "einheit": null,
               "region": "DE",
@@ -3176,15 +3502,14 @@
               "fundstelle": "Phase Ernte",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "geprüft",
-              "hinweis": "Beobachtete Termine, eigene Auswertung; regional und je Jahr verschieden."
+              "status": "geprüft"
             },
             {
               "id": "wr.ernte.zeitpunkt.stroh",
-              "bezeichnung": "Abreife von Schoten und Stängel",
+              "bezeichnung": "Abreife Schoten und Stängel",
               "wert": {
                 "typ": "text",
-                "text": "Sind die Schoten druschreif, der Stängel aber noch grün, drohen Druschverluste und feuchteres Erntegut. Späteres Ernten gleicht das nicht aus, weil die Schoten dann aufplatzen."
+                "text": "Stängel grün bei reifen Schoten: Druschverlust, feuchtes Erntegut; später ernten hilft nicht (Schoten platzen)"
               },
               "einheit": null,
               "region": "DE",
@@ -3197,7 +3522,41 @@
           ]
         },
         {
-          "id": "wr.ernte.verfahren",
+          "id": "wr.ernte.erntereife",
+          "thema": "Erntereife",
+          "werte": [
+            {
+              "id": "wr.x.erntereife.25",
+              "bezeichnung": "Reife",
+              "wert": {
+                "typ": "text",
+                "text": "Schoten reifen von oben nach unten; zu früher Drusch 5–15 % Kornverlust"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "lg-raps-fibel",
+              "fundstelle": "S. 53",
+              "stand": "2020-06",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.x.erntereife.26",
+              "bezeichnung": "Reife",
+              "wert": {
+                "typ": "text",
+                "text": "nur ausgereift höchster Ertrag und Ölgehalt"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-raps",
+              "fundstelle": "S. 73",
+              "stand": "2024-09",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.ernte.ernteverf",
           "thema": "Ernteverfahren",
           "werte": [
             {
@@ -3205,7 +3564,7 @@
               "bezeichnung": "Drusch",
               "wert": {
                 "typ": "text",
-                "text": "In der Regel Standdrusch mit Rapsschneidwerk, in Einzelfällen Schwaddrusch."
+                "text": "meist Standdrusch mit Rapsschneidwerk, selten Schwaddrusch"
               },
               "einheit": null,
               "region": "SH",
@@ -3218,8 +3577,43 @@
           ]
         },
         {
-          "id": "wr.ernte.feuchte",
-          "thema": "Kornfeuchte für die Lagerung",
+          "id": "wr.ernte.ertrag",
+          "thema": "Ertragsniveau",
+          "werte": [
+            {
+              "id": "wr.x.ertrag.27",
+              "bezeichnung": "Ertragsniveau N-Bedarfswert",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 40.0
+              },
+              "einheit": "dt/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.x.ertrag.28",
+              "bezeichnung": "Ertragsziel Händlerratgeber",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 50.0
+              },
+              "einheit": "dt/ha",
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 123–125",
+              "stand": "2025-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.ernte.lagerfeuchte",
+          "thema": "Lagerfeuchte",
           "werte": [
             {
               "id": "wr.ernte.feuchte.de",
@@ -3236,44 +3630,6 @@
               "stand": "2026-12",
               "status": "geprüft",
               "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "wr.ernte.oel",
-          "thema": "Ölgehalt",
-          "werte": [
-            {
-              "id": "wr.ernte.oel.bsl",
-              "bezeichnung": "Ölgehalt jüngerer Spitzensorten",
-              "wert": {
-                "typ": "zahl",
-                "zahl": 45
-              },
-              "einheit": "%",
-              "region": "DE",
-              "quelle": "bsa-bsl-getreide-2026",
-              "fundstelle": "Erläuterungen Raps, Ölgehalt (S. 244)",
-              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
-              "stand": "2026-07-21",
-              "status": "geprüft",
-              "hinweis": "Im lufttrockenen Korn, dreijähriges Mittel über alle Standorte; vor 20 Jahren oft unter 40 %."
-            },
-            {
-              "id": "wr.ernte.oel.dwd",
-              "bezeichnung": "Ölgehalt der Samen",
-              "wert": {
-                "typ": "text",
-                "text": "Bis über 46 % Öl, dazu ein hoher Eiweißanteil (etwa 40 %)."
-              },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "dwd-handbuch",
-              "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
-              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
-              "stand": "2015",
-              "status": "geprüft",
-              "hinweis": "Allgemeine Pflanzenbeschreibung; Bezugsbasis nicht angegeben."
             }
           ]
         },
@@ -3316,9 +3672,40 @@
           ]
         },
         {
-          "id": "wr.ernte.eruca",
-          "thema": "Erucasäure",
+          "id": "wr.ernte.oel",
+          "thema": "Öl-, Stärke- bzw. Zuckergehalt",
           "werte": [
+            {
+              "id": "wr.ernte.oel.bsl",
+              "bezeichnung": "Ölgehalt jüngerer Spitzensorten",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 45
+              },
+              "einheit": "%",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Raps, Ölgehalt (S. 244)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "geprüft",
+              "hinweis": "Im lufttrockenen Korn, dreijähriges Mittel über alle Standorte; vor 20 Jahren oft unter 40 %."
+            },
+            {
+              "id": "wr.ernte.oel.dwd",
+              "bezeichnung": "Ölgehalt Samen",
+              "wert": {
+                "typ": "text",
+                "text": "bis über 46 %, Eiweiß ca. 40 %"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "geprüft"
+            },
             {
               "id": "wr.ernte.eruca.de",
               "bezeichnung": "Grenze für „erucasäurefrei“",
@@ -3334,13 +3721,7 @@
               "stand": "2026-07-21",
               "status": "geprüft",
               "hinweis": "In Deutschland sind derzeit keine erucasäurehaltigen Sorten zugelassen."
-            }
-          ]
-        },
-        {
-          "id": "wr.ernte.glucosinolat",
-          "thema": "Glucosinolate",
-          "werte": [
+            },
             {
               "id": "wr.ernte.glucosinolat.de",
               "bezeichnung": "Grenze für „glucosinolatfrei“",
@@ -3356,19 +3737,13 @@
               "stand": "2026-07-21",
               "status": "geprüft",
               "hinweis": "Bei 9 % Feuchte und 40 % Ölgehalt, Mittel über die Wertprüfungsjahre. Hohe Gehalte im Rapsschrot senken die Futteraufnahme."
-            }
-          ]
-        },
-        {
-          "id": "wr.ernte.holli",
-          "thema": "Sorten mit besonderem Fettsäuremuster (HOLLi)",
-          "werte": [
+            },
             {
               "id": "wr.ernte.holli.de",
-              "bezeichnung": "Fettsäuremuster",
+              "bezeichnung": "HOLLi-Sorten",
               "wert": {
                 "typ": "text",
-                "text": "Mehr als 75 % Ölsäure und weniger als 5 % Linolensäure im Öl; besonders hitzestabil, z. B. zum Braten und Frittieren."
+                "text": "> 75 % Ölsäure, < 5 % Linolensäure; hitzestabil (Braten, Frittieren)"
               },
               "einheit": null,
               "region": "DE",
@@ -3377,6 +3752,40 @@
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
               "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "wr.ernte.quali-sonst",
+          "thema": "Weitere Qualitätsmerkmale",
+          "werte": [
+            {
+              "id": "wr.x.quali-sonst.29",
+              "bezeichnung": "TuYV",
+              "wert": {
+                "typ": "text",
+                "text": "kann Erucasäure, Glucosinolate erhöhen, Öl senken; 5–15 % Ertragsverlust"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "lg-raps-fibel",
+              "fundstelle": "S. 47–49",
+              "stand": "2020-06",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wr.x.quali-sonst.30",
+              "bezeichnung": "Druschverluste",
+              "wert": {
+                "typ": "text",
+                "text": "unter 1 % anstreben"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "lg-raps-fibel",
+              "fundstelle": "S. 57",
+              "stand": "2020-06",
+              "status": "ungeprüft"
             }
           ]
         }

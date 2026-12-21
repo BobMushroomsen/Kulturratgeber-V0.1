@@ -52,7 +52,8 @@ export const Fachwert = z
     quelle: z.string().min(1),
     /** Genaue Fundstelle, z. B. „Anlage 4, Tabelle 2“ oder „S. 112“ */
     fundstelle: z.string().min(1),
-    url: z.string().url(),
+    /** Fehlt nur, wenn die Quelle keine öffentliche Adresse hat (lokale Datei, Buch). */
+    url: z.string().url().optional(),
     /** Stand der Quelle; „offen“ ist nur bei Platzhaltern erlaubt */
     stand: z.string().min(1),
     status: Status,
@@ -106,13 +107,13 @@ export const Schadursache = z.object({
   vorbeugung: z.array(Fachwert).min(1),
 });
 
-/** Verweise auf Fachwert-IDs, auch aus anderen Kulturen (z. B. „Weizen nach Raps“ als Folgefrucht von Raps). */
-const FachwertVerweise = z.array(z.string().regex(/^[a-z0-9.-]+$/)).min(1);
+/** Vor- oder Folgefrucht: Kulturen als kurze Liste, getrennt nach geeignet und ungeeignet. */
+const Eignung = z.object({ geeignet: z.array(Fachwert), ungeeignet: z.array(Fachwert) });
 
 export const Abschnitte = z.object({
   standortFruchtfolge: Textabschnitt.extend({
-    vorfrucht: FachwertVerweise.optional(),
-    folgefrucht: FachwertVerweise.optional(),
+    vorfrucht: Eignung,
+    folgefrucht: Eignung,
   }),
   bodenbearbeitung: Textabschnitt,
   aussaat: Textabschnitt.extend({
@@ -149,8 +150,9 @@ export const Quelle = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   titel: z.string().min(1),
   herausgeber: z.string().min(1),
-  url: z.string().url(),
-  art: z.enum(['amtlich', 'Landesanstalt', 'Kammer', 'Forschung', 'Verband', 'International']),
+  /** Fehlt bei Quellen ohne öffentliche Adresse (lokale Datei, Buch, Firmenbroschüre). */
+  url: z.string().url().optional(),
+  art: z.enum(['amtlich', 'Landesanstalt', 'Kammer', 'Forschung', 'Verband', 'International', 'Firmenratgeber', 'Lehrbuch']),
   hinweis: z.string().optional(),
 });
 export const Quellen = z.array(Quelle).min(1);

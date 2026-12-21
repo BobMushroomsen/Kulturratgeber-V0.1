@@ -37,10 +37,11 @@ describe('Fachwerte', () => {
     expect(alle.length).toBeGreaterThan(0);
   });
 
-  it('jeder Fachwert hat Quelle, URL und Stand', () => {
+  it('jeder Fachwert hat Quelle, URL und Stand (URL fehlt nur, wenn die Quelle keine hat)', () => {
     const maengel = alle.filter(({ f }) => {
       const quelleOk = typeof f.quelle === 'string' && quellUrl.has(f.quelle);
-      const urlOk = typeof f.url === 'string' && /^https?:\/\/\S+$/.test(f.url);
+      const qUrl = quellUrl.get(f.quelle);
+      const urlOk = qUrl ? typeof f.url === 'string' && /^https?:\/\/\S+$/.test(f.url) : f.url === undefined;
       const standOk =
         typeof f.stand === 'string' && (STAND_MUSTER.test(f.stand) || (f.stand === 'offen' && f.wert.typ === 'platzhalter'));
       return !(quelleOk && urlOk && standOk && f.fundstelle?.length > 0);
@@ -126,8 +127,8 @@ describe.each(KULTUREN_V1)('%s', (id, name) => {
 
   it('nennt Vorfrucht und Folgefrucht', () => {
     const s = daten().abschnitte.standortFruchtfolge;
-    expect(s.vorfrucht?.length ?? 0).toBeGreaterThan(0);
-    expect(s.folgefrucht?.length ?? 0).toBeGreaterThan(0);
+    expect(s.vorfrucht.geeignet.length + s.vorfrucht.ungeeignet.length).toBeGreaterThan(0);
+    expect(s.folgefrucht.geeignet.length + s.folgefrucht.ungeeignet.length).toBeGreaterThan(0);
   });
 
   it('hat 3 bis 5 Beispielsorten', () => {

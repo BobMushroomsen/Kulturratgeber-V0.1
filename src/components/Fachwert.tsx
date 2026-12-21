@@ -58,9 +58,13 @@ export function QuellenDetails({ f, titel }: { f: FachwertT; titel?: string }) {
         <dd>{f.stand === 'offen' ? 'offen (noch nicht recherchiert)' : formatiereStand(f.stand)}</dd>
         <dt>URL</dt>
         <dd>
-          <a className="text-link" href={f.url} target="_blank" rel="noopener noreferrer">
-            {f.url.replace(/^https?:\/\//, '')}
-          </a>
+          {f.url ? (
+            <a className="text-link" href={f.url} target="_blank" rel="noopener noreferrer">
+              {f.url.replace(/^https?:\/\//, '')}
+            </a>
+          ) : (
+            'keine öffentliche Adresse (Buch oder lokale Datei)'
+          )}
         </dd>
         {q?.hinweis && (
           <>

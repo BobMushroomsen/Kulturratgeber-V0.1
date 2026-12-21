@@ -1528,3 +1528,39 @@ a.kachel:focus-visible {
 .ertrag-vergleich table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 4px 0 8px; table-layout: fixed; }
 .ertrag-vergleich th, .ertrag-vergleich td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--linie); vertical-align: top; overflow-wrap: anywhere; }
 .ertrag-vergleich th:not(:first-child), .ertrag-vergleich td:not(:first-child) { width: 76px; text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Vor- und Folgefrucht: Kulturen als kurze Listen */
+.fruchtfolge-titel {
+  display: block;
+  margin: 6px 0 2px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--gedaempft);
+}
+.fruchtfolge-liste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+.fruchtfolge-liste > li {
+  display: grid;
+  gap: 1px;
+  padding-left: 22px;
+  position: relative;
+  overflow-wrap: anywhere;
+}
+.fruchtfolge-liste > li::before {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: 700;
+}
+.fruchtfolge-liste--geeignet > li::before { content: "✓"; color: var(--akzent-text); }
+.fruchtfolge-liste--ungeeignet > li::before { content: '✗'; color: var(--warnung); }
+.fruchtfolge-liste > li.gedaempft::before { content: ''; }
+.fruchtfolge-kulturen { font-weight: 500; }
+.fruchtfolge-paar { display: grid; gap: 6px; }

@@ -6,40 +6,38 @@
   "bearbeitung": "in Arbeit",
   "abschnitte": {
     "standortFruchtfolge": {
-      "einleitung": "Winterroggen ist die anspruchsloseste Wintergetreideart: sehr winterhart, mit geringem Wärme- und Wasserbedarf und auch auf leichten Sandböden anbauwürdig. Auf nassen, schweren Böden neigt er zu üppigem Wuchs und Lager.",
       "angaben": [
         {
-          "id": "wro.standort.winterhaerte",
-          "thema": "Winterhärte",
+          "id": "wro.standort.nutzung",
+          "thema": "Nutzung",
           "werte": [
             {
-              "id": "wro.standort.winterhaerte.de",
-              "bezeichnung": "Verträgliche Kahlfröste ohne Schaden",
+              "id": "wro.ernte.nutzung.de",
+              "bezeichnung": "Verwendung",
               "wert": {
-                "typ": "zahl",
-                "zahl": -25
+                "typ": "text",
+                "text": "über 80 % Futter und Energie (auch Ganzpflanzensilage)"
               },
-              "einheit": "°C",
+              "einheit": null,
               "region": "DE",
-              "quelle": "dwd-handbuch",
-              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
-              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
-              "stand": "2015",
-              "status": "geprüft",
-              "hinweis": "Die größte Winterhärte erreicht Roggen, wenn er vor der Vegetationsruhe in die Bestockung geht."
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 92)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "geprüft"
             }
           ]
         },
         {
           "id": "wro.standort.boden",
-          "thema": "Boden und Klima",
+          "thema": "Boden",
           "werte": [
             {
               "id": "wro.standort.boden.de",
               "bezeichnung": "Ansprüche",
               "wert": {
                 "typ": "text",
-                "text": "Geringer Wärmebedarf und Wasserverbrauch; auch auf ärmeren Böden mit geringer Wasserkapazität anbauwürdig. Auf nassen, schweren Böden reagiert er mit zu üppigem Wachstum und frühem Lager."
+                "text": "geringer Wärme- und Wasserbedarf; auch arme Böden mit geringer Wasserkapazität; nasse, schwere Böden: zu üppig, frühes Lager"
               },
               "einheit": null,
               "region": "DE",
@@ -51,10 +49,10 @@
             },
             {
               "id": "wro.standort.boden.leicht",
-              "bezeichnung": "Roggen im Vergleich zu Weizen",
+              "bezeichnung": "Vergleich",
               "wert": {
                 "typ": "text",
-                "text": "Auf leichten Böden bringt Roggen höhere Erträge als Triticale, auf schweren Böden ist Weizen überlegen."
+                "text": "leichte Böden: mehr Ertrag als Triticale; schwere Böden: Weizen überlegen"
               },
               "einheit": null,
               "region": "DE",
@@ -69,7 +67,7 @@
               "bezeichnung": "Bodenanspruch",
               "wert": {
                 "typ": "text",
-                "text": "Sandböden ab 25 Bodenpunkten."
+                "text": "Sand ab 25 Bodenpunkten"
               },
               "einheit": null,
               "region": "SH",
@@ -104,15 +102,119 @@
           ]
         },
         {
-          "id": "wro.standort.fruchtfolge",
-          "thema": "Fruchtfolge",
+          "id": "wro.standort.klima",
+          "thema": "Klima und Wärme",
+          "werte": [
+            {
+              "id": "wro.x.klima.1",
+              "bezeichnung": "Wachstumsbeginn",
+              "wert": {
+                "typ": "text",
+                "text": "+3 bis +5 °C"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 40 (nach DLG 1979)",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.x.klima.2",
+              "bezeichnung": "Temperatursumme",
+              "wert": {
+                "typ": "text",
+                "text": "ca. 1.800 °C"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 40 (nach DLG 1979)",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.x.klima.3",
+              "bezeichnung": "Vernalisation",
+              "wert": {
+                "typ": "text",
+                "text": "0 bis +5 °C, 30–50 Tage"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 40 (nach DLG 1979)",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.standort.wasser",
+          "thema": "Wasser",
+          "werte": [
+            {
+              "id": "wro.x.wasser.4",
+              "bezeichnung": "Transpirationskoeffizient",
+              "wert": {
+                "typ": "text",
+                "text": "400 l/kg TS"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 40 (nach DLG 1979)",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.x.wasser.5",
+              "bezeichnung": "Transpirationskoeffizient",
+              "wert": {
+                "typ": "text",
+                "text": "400–500 l/kg TS"
+              },
+              "einheit": null,
+              "region": "INT",
+              "quelle": "kws-mais",
+              "fundstelle": "S. 19 (nach BOKU Wien)",
+              "stand": "2016-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.standort.frost",
+          "thema": "Winterhärte und Frost",
+          "werte": [
+            {
+              "id": "wro.standort.winterhaerte.de",
+              "bezeichnung": "Verträgliche Kahlfröste ohne Schaden",
+              "wert": {
+                "typ": "zahl",
+                "zahl": -25
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "geprüft",
+              "hinweis": "Die größte Winterhärte erreicht Roggen, wenn er vor der Vegetationsruhe in die Bestockung geht."
+            }
+          ]
+        },
+        {
+          "id": "wro.standort.pause",
+          "thema": "Anbaupause und Selbstverträglichkeit",
           "werte": [
             {
               "id": "wro.standort.fruchtfolge.sh",
-              "bezeichnung": "Stellung in der Fruchtfolge",
+              "bezeichnung": "Stellung",
               "wert": {
                 "typ": "text",
-                "text": "Roggen kann als abtragende Frucht in einer Getreidefruchtfolge stehen. Geeignete Getreide-Vorfrüchte sind Weizen, Gerste und Hafer; gut geeignete Vorfrüchte sind Raps, Mais, Ackerbohne und Erbse."
+                "text": "abtragende Frucht in Getreidefolgen möglich"
               },
               "einheit": null,
               "region": "SH",
@@ -124,10 +226,10 @@
             },
             {
               "id": "wro.standort.fruchtfolge.by",
-              "bezeichnung": "Fruchtfolge und Krankheiten",
+              "bezeichnung": "Krankheiten",
               "wert": {
                 "typ": "text",
-                "text": "Enge Folgen von Wintergetreide fördern Halmbruch; Gerste und Roggen nicht zu eng nacheinander anbauen, weil der Erreger der Rhynchosporium-Blattflecken beide befällt."
+                "text": "enge Wintergetreidefolgen: Halmbruch; Gerste und Roggen nicht eng (Rhynchosporium)"
               },
               "einheit": null,
               "region": "BY",
@@ -135,18 +237,51 @@
               "fundstelle": "Steckbriefe Halmbruchkrankheit und Rhynchosporium-Blattfleckenkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "wro.standort.vorfruchtwert",
-          "thema": "Roggen als Vorfrucht",
+          "id": "wro.standort.ff-anteil",
+          "thema": "Maximaler Anteil in der Fruchtfolge",
+          "werte": [
+            {
+              "id": "wro.x.ff-anteil.13",
+              "bezeichnung": "max. Anbaukonzentration günstig / ungünstig (Roggen, Triticale)",
+              "wert": {
+                "typ": "text",
+                "text": "50 % / 33 %"
+              },
+              "einheit": null,
+              "region": "NW",
+              "quelle": "lwk-nrw-fruchtfolge",
+              "fundstelle": "Tab. 1 (nach Baeumer 1990)",
+              "stand": "2015-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.x.ff-anteil.14",
+              "bezeichnung": "Richtwert",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 100.0
+              },
+              "einheit": "%",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.28, S. 385",
+              "stand": "2023",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.standort.vf-wert",
+          "thema": "Vorfruchtwert für die Folgekultur",
           "werte": [
             {
               "id": "wro.standort.vorfruchtwert.duev",
-              "bezeichnung": "N-Abschlag bei der Folgekultur nach Getreide",
+              "bezeichnung": "N-Abschlag Folgekultur nach Getreide",
               "wert": {
                 "typ": "zahl",
                 "zahl": 0
@@ -162,28 +297,203 @@
           ]
         }
       ],
-      "vorfrucht": [
-        "wro.standort.fruchtfolge.sh",
-        "wro.standort.fruchtfolge.by"
-      ],
-      "folgefrucht": [
-        "wg.standort.fruchtfolge.halmbruch",
-        "wro.standort.vorfruchtwert.duev"
-      ]
+      "vorfrucht": {
+        "geeignet": [
+          {
+            "id": "wro.x.vf-gut.6",
+            "bezeichnung": "gut",
+            "wert": {
+              "typ": "text",
+              "text": "Raps, Mais, Ackerbohne, Erbse"
+            },
+            "einheit": null,
+            "region": "SH",
+            "quelle": "lksh-anbautechnik-roggen",
+            "fundstelle": "Tabelle Anbautechnik",
+            "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+            "stand": "2022-03",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "wro.x.vf-gut.7",
+            "bezeichnung": "geeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Weizen, Gerste, Hafer"
+            },
+            "einheit": null,
+            "region": "SH",
+            "quelle": "lksh-anbautechnik-roggen",
+            "fundstelle": "Tabelle Anbautechnik",
+            "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+            "stand": "2022-03",
+            "status": "ungeprüft"
+          }
+        ],
+        "ungeeignet": [
+          {
+            "id": "wro.x.vf-schlecht.8",
+            "bezeichnung": "Halmbruch, Rhynchosporium",
+            "wert": {
+              "typ": "text",
+              "text": "Wintergetreide eng, Gerste"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-roggenkrankheiten",
+            "fundstelle": "Steckbriefe Halmbruchkrankheit und Rhynchosporium-Blattfleckenkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "wro.x.vf-schlecht.9",
+            "bezeichnung": "Vorfrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Spätkartoffeln, Zuckerrüben"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Zeichen −)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "wro.x.vf-schlecht.10",
+            "bezeichnung": "mit Einschränkungen",
+            "wert": {
+              "typ": "text",
+              "text": "Winterroggen, Triticale, Körnermais/CCM"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Zeichen o)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          }
+        ]
+      },
+      "folgefrucht": {
+        "geeignet": [],
+        "ungeeignet": [
+          {
+            "id": "wro.x.ff-schlecht.11",
+            "bezeichnung": "Halmbruchrisiko",
+            "wert": {
+              "typ": "text",
+              "text": "Wintergerste"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Halmbruchkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "wro.x.ff-schlecht.12",
+            "bezeichnung": "mit Einschränkungen",
+            "wert": {
+              "typ": "text",
+              "text": "Winterweizen, Winterroggen, Winterraps"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Spalte Winterroggen, Zeichen o)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          }
+        ]
+      }
     },
     "bodenbearbeitung": {
-      "einleitung": "Ernterückstände und Ausfallgetreide gut einzuarbeiten ist beim Roggen die wichtigste ackerbauliche Vorbeugung gegen Schneeschimmel, Halmbruch, Rhynchosporium, Braunrost und Mutterkorn.",
       "angaben": [
+        {
+          "id": "wro.boden.stoppel",
+          "thema": "Stoppelbearbeitung",
+          "werte": [
+            {
+              "id": "wro.boden.stoppel.by",
+              "bezeichnung": "Ernterückstände",
+              "wert": {
+                "typ": "text",
+                "text": "einarbeiten, Rotte fördern, Ausfallgetreide beseitigen; nur flach fördert Rhynchosporium"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbriefe Schneeschimmel, Halmbruch, Rhynchosporium und Roggenbraunrost",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            },
+            {
+              "id": "wro.boden.stoppel.mutterkorn",
+              "bezeichnung": "Mutterkorn",
+              "wert": {
+                "typ": "text",
+                "text": "ausgefallene Mutterkörner tief einpflügen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            },
+            {
+              "id": "wro.boden.stoppel.brachfliege",
+              "bezeichnung": "Brachfliege",
+              "wert": {
+                "typ": "text",
+                "text": "tiefes Pflügen mindert Schäden"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-getreideschaedlinge",
+              "fundstelle": "Steckbrief Brachfliege",
+              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.boden.grund",
+          "thema": "Grundbodenbearbeitung",
+          "werte": [
+            {
+              "id": "wro.x.grund.15",
+              "bezeichnung": "Getreide allgemein",
+              "wert": {
+                "typ": "text",
+                "text": "Pflug 20–35 cm, nicht wendend oder Direktsaat"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "lg-getreidefibel",
+              "fundstelle": "S. 4",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            }
+          ]
+        },
         {
           "id": "wro.boden.saatbett",
           "thema": "Saatbett",
           "werte": [
             {
               "id": "wro.boden.saatbett.sh",
-              "bezeichnung": "Beschaffenheit",
+              "bezeichnung": "Saatbett",
               "wert": {
                 "typ": "text",
-                "text": "Unten fest, oben locker und feinkrümelig."
+                "text": "unten fest, oben locker, feinkrümelig"
               },
               "einheit": null,
               "region": "SH",
@@ -196,69 +506,35 @@
           ]
         },
         {
-          "id": "wro.boden.stoppel",
-          "thema": "Stoppel- und Grundbodenbearbeitung",
+          "id": "wro.boden.rueckstaende",
+          "thema": "Ernterückstände",
           "werte": [
             {
-              "id": "wro.boden.stoppel.by",
-              "bezeichnung": "Ernterückstände einarbeiten",
+              "id": "wro.x.rueckstaende.16",
+              "bezeichnung": "Getreide allgemein",
               "wert": {
                 "typ": "text",
-                "text": "Alle Getreideernterückstände und aufgelaufenes Ausfallgetreide sorgfältig einarbeiten und die Stoppelrotte beschleunigen; eine nur flache Stoppelbearbeitung fördert Rhynchosporium."
+                "text": "Ausfallsamen keimen lassen, Kapillarität brechen, Erntereste einarbeiten"
               },
               "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-roggenkrankheiten",
-              "fundstelle": "Steckbriefe Schneeschimmel, Halmbruch, Rhynchosporium und Roggenbraunrost",
-              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            },
-            {
-              "id": "wro.boden.stoppel.mutterkorn",
-              "bezeichnung": "Mutterkorn",
-              "wert": {
-                "typ": "text",
-                "text": "Ausgefallene Mutterkörner tief einpflügen."
-              },
-              "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-roggenkrankheiten",
-              "fundstelle": "Steckbrief Mutterkorn",
-              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            },
-            {
-              "id": "wro.boden.stoppel.brachfliege",
-              "bezeichnung": "Brachfliege",
-              "wert": {
-                "typ": "text",
-                "text": "Tiefes Pflügen kann Schäden durch die Brachfliege mindern."
-              },
-              "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-getreideschaedlinge",
-              "fundstelle": "Steckbrief Brachfliege",
-              "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 24",
+              "stand": "2019-02",
+              "status": "ungeprüft"
             }
           ]
         },
         {
-          "id": "wro.boden.ungras",
-          "thema": "Ungräser",
+          "id": "wro.boden.unkraut",
+          "thema": "Unkraut und Ungras (ackerbaulich)",
           "werte": [
             {
               "id": "wro.boden.ungras.by",
-              "bezeichnung": "Ungräser in allen Fruchtfolgegliedern bekämpfen",
+              "bezeichnung": "Ungräser",
               "wert": {
                 "typ": "text",
-                "text": "Quecken und andere Ungräser sind Wirte für Schneeschimmel, Halmbruch und Mutterkorn; sie sollten deshalb in der ganzen Fruchtfolge bekämpft werden."
+                "text": "in der ganzen Fruchtfolge bekämpfen (Wirte für Schneeschimmel, Halmbruch, Mutterkorn)"
               },
               "einheit": null,
               "region": "BY",
@@ -266,15 +542,33 @@
               "fundstelle": "Steckbriefe Schneeschimmel, Halmbruch und Mutterkorn",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.boden.verdichtung",
+          "thema": "Verdichtung, Staunässe, Erosion",
+          "werte": [
+            {
+              "id": "wro.x.verdichtung.17",
+              "bezeichnung": "Verdichtung",
+              "wert": {
+                "typ": "text",
+                "text": "nicht bei Nässe befahren, bodenschonende Bereifung, tief lockern, Humus und pH pflegen"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 25",
+              "stand": "2019-02",
+              "status": "ungeprüft"
             }
           ]
         }
       ]
     },
     "aussaat": {
-      "einleitung": "Roggen wird früher gesät als Weizen. Die Saatstärke richtet sich nach dem Saattermin: früh gesät dünner, spät gesät dichter. Zu frühe Saat fördert Mehltau, Braunrost, Rhynchosporium und Halmbruch.",
       "angaben": [
         {
           "id": "wro.aussaat.saatzeit",
@@ -285,7 +579,7 @@
               "bezeichnung": "Saattermine",
               "wert": {
                 "typ": "text",
-                "text": "Früh: 15. September; normal: 1.–15. Oktober; spät: ab 15. Oktober."
+                "text": "früh 15.09.; normal 01.–15.10.; spät ab 15.10."
               },
               "einheit": null,
               "region": "SH",
@@ -300,7 +594,7 @@
               "bezeichnung": "Übliche Saatzeit",
               "wert": {
                 "typ": "text",
-                "text": "Winterroggen wird Ende September bis Anfang Oktober gesät, nach der Wintergerste und vor dem Winterweizen."
+                "text": "Ende September bis Anfang Oktober (nach Wintergerste, vor Winterweizen)"
               },
               "einheit": null,
               "region": "DE",
@@ -312,10 +606,10 @@
             },
             {
               "id": "wro.aussaat.saatzeit.dwd",
-              "bezeichnung": "Beobachtete Bestellung (DWD-Meldungen 2015–2024)",
+              "bezeichnung": "Bestellung laut DWD 2015–2024",
               "wert": {
                 "typ": "text",
-                "text": "Median 30. September; die mittlere Hälfte der Meldungen lag zwischen 24. September und 7. Oktober."
+                "text": "Median 30.09.; mittlere Hälfte 24.09.–07.10."
               },
               "einheit": null,
               "region": "DE",
@@ -323,15 +617,14 @@
               "fundstelle": "Jahresmelder Winterroggen, Phase Bestellung (BBCH 00)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "geprüft",
-              "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
+              "status": "geprüft"
             },
             {
               "id": "wro.aussaat.saatzeit.by",
-              "bezeichnung": "Nicht zu früh säen",
+              "bezeichnung": "Nicht zu früh",
               "wert": {
                 "typ": "text",
-                "text": "Zu frühe Saat begünstigt Mehltau, Braunrost, Rhynchosporium und Halmbruch."
+                "text": "fördert Mehltau, Braunrost, Rhynchosporium, Halmbruch"
               },
               "einheit": null,
               "region": "BY",
@@ -339,8 +632,7 @@
               "fundstelle": "Steckbriefe Mehltau, Roggenbraunrost, Rhynchosporium und Halmbruch",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -399,10 +691,10 @@
             },
             {
               "id": "wro.aussaat.saatmenge",
-              "bezeichnung": "Saatmenge berechnen",
+              "bezeichnung": "Saatmenge (kg/ha)",
               "wert": {
                 "typ": "text",
-                "text": "Saatmenge (kg/ha) = keimfähige Körner je m² × Tausendkornmasse × 100 ÷ (Keimfähigkeit in % × Feldaufgang in %)."
+                "text": "keimf. Körner/m² × TKM × 100 ÷ (Keimfähigkeit % × Feldaufgang %)"
               },
               "einheit": null,
               "region": "SH",
@@ -411,6 +703,26 @@
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
               "stand": "2022-03",
               "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.aussaat.bestand",
+          "thema": "Bestandesdichte",
+          "werte": [
+            {
+              "id": "wro.x.bestand.18",
+              "bezeichnung": "Bestandesdichte",
+              "wert": {
+                "typ": "text",
+                "text": "500–550 Ähren/m²"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 33",
+              "stand": "2019-02",
+              "status": "ungeprüft"
             }
           ]
         },
@@ -439,7 +751,7 @@
               "bezeichnung": "Nicht zu tief",
               "wert": {
                 "typ": "text",
-                "text": "Wintergetreide nicht zu tief säen; das senkt das Halmbruchrisiko."
+                "text": "senkt Halmbruchrisiko"
               },
               "einheit": null,
               "region": "BY",
@@ -447,21 +759,62 @@
               "fundstelle": "Steckbrief Halmbruchkrankheit",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "wro.aussaat.beize",
-          "thema": "Saatgut",
+          "id": "wro.aussaat.tkm",
+          "thema": "Tausendkornmasse",
+          "werte": [
+            {
+              "id": "wro.x.tkm.19",
+              "bezeichnung": "TKG",
+              "wert": {
+                "typ": "spanne",
+                "von": 40.0,
+                "bis": 56.0
+              },
+              "einheit": "g",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.2, S. 290",
+              "stand": "2023",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.aussaat.bodentemp",
+          "thema": "Bodentemperatur zur Saat",
+          "werte": [
+            {
+              "id": "wro.x.bodentemp.20",
+              "bezeichnung": "Keimtemperatur min.",
+              "wert": {
+                "typ": "spanne",
+                "von": 1.0,
+                "bis": 2.0
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.4, S. 294",
+              "stand": "2023",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.aussaat.saatgut",
+          "thema": "Saat- und Pflanzgut",
           "werte": [
             {
               "id": "wro.aussaat.beize.sh",
-              "bezeichnung": "Ziel der Saatgutbehandlung",
+              "bezeichnung": "Beizung",
               "wert": {
                 "typ": "text",
-                "text": "Die Beizung richtet sich beim Roggen vor allem gegen Schneeschimmel und Roggenstängelbrand."
+                "text": "v. a. gegen Schneeschimmel, Roggenstängelbrand"
               },
               "einheit": null,
               "region": "SH",
@@ -469,15 +822,14 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterroggen",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "wro.aussaat.beize.by",
               "bezeichnung": "Gesundes Saatgut",
               "wert": {
                 "typ": "text",
-                "text": "Saatgut aus gesund abgereiften, nicht lagernden Beständen verwenden, scharf reinigen, möglichst zertifiziert und frei von Mutterkorn."
+                "text": "aus gesunden, nicht lagernden Beständen; scharf gereinigt, zertifiziert, frei von Mutterkorn"
               },
               "einheit": null,
               "region": "BY",
@@ -485,23 +837,22 @@
               "fundstelle": "Steckbriefe Schneeschimmel und Mutterkorn",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         }
       ],
       "sortenkriterien": [
         {
-          "id": "wro.sorte.typ",
-          "thema": "Hybrid- oder Populationssorte",
+          "id": "wro.aussaat.sortenkrit",
+          "thema": "Wichtige Kriterien",
           "werte": [
             {
               "id": "wro.sorte.typ.de",
-              "bezeichnung": "Einmischung von Populationssaatgut",
+              "bezeichnung": "Populationsbeimischung",
               "wert": {
                 "typ": "text",
-                "text": "Das Saatgut einiger Hybridsorten wird nur mit 10 % Beimischung einer Populationssorte verkauft. Das verbessert je nach Sorte die Befruchtung und senkt den Mutterkornbefall."
+                "text": "manche Hybriden nur mit 10 % Population: bessere Befruchtung, weniger Mutterkorn"
               },
               "einheit": null,
               "region": "DE",
@@ -510,19 +861,13 @@
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "wro.sorte.kriterien",
-          "thema": "Wichtige Merkmale",
-          "werte": [
+            },
             {
               "id": "wro.sorte.kriterien.by",
               "bezeichnung": "Auswahlkriterien",
               "wert": {
                 "typ": "text",
-                "text": "Bei der Sortenwahl zählen vor allem Standfestigkeit, Krankheitsresistenz und die Anfälligkeit für Mutterkorn."
+                "text": "Standfestigkeit, Krankheitsresistenz, Mutterkornanfälligkeit"
               },
               "einheit": null,
               "region": "BY",
@@ -530,15 +875,14 @@
               "fundstelle": "Abschnitt Landessortenversuche und Sortenberatung",
               "url": "https://www.lfl.bayern.de/ipz/getreide/021556/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "wro.sorte.kriterien.mutterkorn",
               "bezeichnung": "Mutterkorn",
               "wert": {
                 "typ": "text",
-                "text": "Sorten mit guter Pollenschüttung und kurzer, einheitlicher Blüte sind weniger anfällig für Mutterkorn."
+                "text": "gute Pollenschüttung, kurze einheitliche Blüte: weniger anfällig"
               },
               "einheit": null,
               "region": "BY",
@@ -546,21 +890,14 @@
               "fundstelle": "Steckbrief Mutterkorn",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "wro.sorte.stufen",
-          "thema": "Ertragsnoten lesen",
-          "werte": [
+              "status": "geprüft"
+            },
             {
               "id": "wro.sorte.stufen.de",
-              "bezeichnung": "Behandlungsstufen",
+              "bezeichnung": "Ertragsnoten",
               "wert": {
                 "typ": "text",
-                "text": "Stufe 1 ist der Anbau ohne Fungizid und Wachstumsregler, Stufe 2 der praxisübliche Anbau. Ist die Note in Stufe 2 höher als in Stufe 1, reagiert die Sorte überdurchschnittlich auf Pflanzenschutz."
+                "text": "Stufe 1 ohne Fungizid und Wachstumsregler, Stufe 2 praxisüblich; Stufe 2 höher: starke Reaktion auf Pflanzenschutz"
               },
               "einheit": null,
               "region": "DE",
@@ -1064,7 +1401,6 @@
       ]
     },
     "naehrstoffe": {
-      "einleitung": "Der N-Bedarfswert der Düngeverordnung gilt für ein Ertragsniveau von 70 dt/ha. Roggen gehört zu den Kulturen mit mittlerem Schwefelbedarf. Eine Stickstoffdüngung im Herbst ist für Roggen nicht vorgesehen.",
       "nBedarf": {
         "ausgangswert": {
           "id": "wro.n.bedarf",
@@ -1091,7 +1427,7 @@
         "hinweis": "Ausgangswert, keine Düngeempfehlung: Der Düngebedarf ergibt sich erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
         "zuUndAbschlaege": [
           {
-            "id": "wro.n.ertrag",
+            "id": "wro.naehrstoffe.n-ertrag",
             "thema": "Abweichendes Ertragsniveau",
             "werte": [
               {
@@ -1128,7 +1464,7 @@
             ]
           },
           {
-            "id": "wro.n.nmin",
+            "id": "wro.naehrstoffe.n-nmin",
             "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
             "werte": [
               {
@@ -1136,7 +1472,7 @@
                 "bezeichnung": "Abschlag",
                 "wert": {
                   "typ": "text",
-                  "text": "Der im Frühjahr gemessene oder nach Richtwerten angesetzte Nmin-Gehalt wird abgezogen."
+                  "text": "Nmin im Frühjahr (gemessen oder Richtwert) abziehen"
                 },
                 "einheit": null,
                 "region": "DE",
@@ -1151,7 +1487,7 @@
                 "bezeichnung": "Probenahmetiefe",
                 "wert": {
                   "typ": "text",
-                  "text": "Mindestens 60 cm; der Nmin-Wert wird bis 90 cm berechnet."
+                  "text": "mind. 60 cm; Berechnung bis 90 cm"
                 },
                 "einheit": null,
                 "region": "BY",
@@ -1164,7 +1500,7 @@
             ]
           },
           {
-            "id": "wro.n.humus",
+            "id": "wro.naehrstoffe.n-humus",
             "thema": "Hoher Humusgehalt",
             "werte": [
               {
@@ -1185,7 +1521,7 @@
             ]
           },
           {
-            "id": "wro.n.organisch",
+            "id": "wro.naehrstoffe.n-org",
             "thema": "Organische Düngung im Vorjahr",
             "werte": [
               {
@@ -1207,8 +1543,8 @@
             ]
           },
           {
-            "id": "wro.n.vorfrucht",
-            "thema": "Vorfrucht und Zwischenfrucht (Mindestabschläge)",
+            "id": "wro.naehrstoffe.n-vf",
+            "thema": "Vorfrucht und Zwischenfrucht",
             "werte": [
               {
                 "id": "wro.n.vorfrucht.gruenland",
@@ -1261,7 +1597,7 @@
       },
       "angaben": [
         {
-          "id": "wro.naehr.herbst",
+          "id": "wro.naehrstoffe.n-herbst",
           "thema": "Stickstoff im Herbst",
           "werte": [
             {
@@ -1269,7 +1605,7 @@
               "bezeichnung": "Herbstdüngung",
               "wert": {
                 "typ": "text",
-                "text": "Winterroggen gehört nicht zu den Kulturen, die nach der Ernte der Vorfrucht im Herbst noch Stickstoff erhalten dürfen; die Ausnahmen gelten nur für Zwischenfrüchte, Winterraps, Feldfutter und Wintergerste nach Getreide."
+                "text": "nicht zulässig; Ausnahmen nur Zwischenfrüchte, Winterraps, Feldfutter, Wintergerste nach Getreide"
               },
               "einheit": null,
               "region": "DE",
@@ -1282,7 +1618,7 @@
           ]
         },
         {
-          "id": "wro.naehr.verteilung",
+          "id": "wro.naehrstoffe.n-teilung",
           "thema": "Aufteilung der N-Gaben",
           "werte": [
             {
@@ -1290,7 +1626,7 @@
               "bezeichnung": "Gabenteilung",
               "wert": {
                 "typ": "text",
-                "text": "1. Gabe zu Vegetationsbeginn etwa 40 %, 2. Gabe zum Schossen (BBCH 30–32) 35–40 %, 3. Gabe (BBCH 39–47) 20–25 % der Gesamtmenge. Bei kleinen N-Mengen 2. und 3. Gabe eventuell zusammenlegen."
+                "text": "1. Vegetationsbeginn ca. 40 %, 2. BBCH 30–32 35–40 %, 3. BBCH 39–47 20–25 %; kleine Mengen: 2. und 3. zusammenlegen"
               },
               "einheit": null,
               "region": "SH",
@@ -1298,13 +1634,12 @@
               "fundstelle": "Tabelle Anbautechnik",
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
               "stand": "2022-03",
-              "status": "geprüft",
-              "hinweis": "Den aktuellen Vegetationsverlauf beachten."
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "wro.naehr.n",
+          "id": "wro.naehrstoffe.abfuhr-n",
           "thema": "Stickstoff im Erntegut",
           "werte": [
             {
@@ -1341,7 +1676,7 @@
           ]
         },
         {
-          "id": "wro.naehr.p",
+          "id": "wro.naehrstoffe.abfuhr-p",
           "thema": "Phosphat (P₂O₅)",
           "werte": [
             {
@@ -1377,7 +1712,7 @@
           ]
         },
         {
-          "id": "wro.naehr.k",
+          "id": "wro.naehrstoffe.abfuhr-k",
           "thema": "Kalium (K₂O)",
           "werte": [
             {
@@ -1413,7 +1748,7 @@
           ]
         },
         {
-          "id": "wro.naehr.mg",
+          "id": "wro.naehrstoffe.abfuhr-mg",
           "thema": "Magnesium (MgO)",
           "werte": [
             {
@@ -1449,7 +1784,7 @@
           ]
         },
         {
-          "id": "wro.naehr.s",
+          "id": "wro.naehrstoffe.schwefel",
           "thema": "Schwefel (S)",
           "werte": [
             {
@@ -1503,10 +1838,10 @@
             },
             {
               "id": "wro.naehr.s.pflanze",
-              "bezeichnung": "Ausreichender Gehalt in der Pflanze",
+              "bezeichnung": "Ausreichend in der Pflanze",
               "wert": {
                 "typ": "text",
-                "text": "Wintergetreide: mehr als 0,30 % S in der Trockenmasse der ganzen oberirdischen Pflanze zu Schossbeginn bzw. im 1-Knoten-Stadium."
+                "text": "> 0,30 % S i. TM (oberirdisch, Schossbeginn bzw. 1-Knoten)"
               },
               "einheit": null,
               "region": "BY",
@@ -1515,6 +1850,54 @@
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
               "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.naehrstoffe.spuren",
+          "thema": "Spurennährstoffe",
+          "werte": [
+            {
+              "id": "wro.x.spuren.21",
+              "bezeichnung": "Kupfer",
+              "wert": {
+                "typ": "text",
+                "text": "humose Sande (> 4 % Humus); Bedarf schon im Herbst"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 54–55",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.x.spuren.22",
+              "bezeichnung": "Mangan",
+              "wert": {
+                "typ": "text",
+                "text": "Mangel v. a. auf überkalkten Sanden"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 54–55",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "wro.x.spuren.23",
+              "bezeichnung": "Händlerratgeber",
+              "wert": {
+                "typ": "text",
+                "text": "Cu, Mn, Zn; Blattdüngung BBCH 13–37, Kupfer bis BBCH 31"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 123–130",
+              "stand": "2025-11",
+              "status": "ungeprüft"
             }
           ]
         }
@@ -1563,7 +1946,7 @@
               "bezeichnung": "Aussaat",
               "wert": {
                 "typ": "text",
-                "text": "Normaler Saattermin 1.–15. Oktober mit 160–220 keimfähigen Körnern/m² in 1,5–2 cm Tiefe."
+                "text": "01.–15.10., 160–220 keimf. Körner/m², 1,5–2 cm"
               },
               "einheit": null,
               "region": "SH",
@@ -1615,7 +1998,7 @@
               "bezeichnung": "Fritfliege",
               "wert": {
                 "typ": "text",
-                "text": "Frühe Herbstsaaten sind durch die Fritfliege gefährdet; die Eiablage erfolgt bis zum 3-Blatt-Stadium."
+                "text": "Frühsaaten gefährdet; Eiablage bis 3-Blatt"
               },
               "einheit": null,
               "region": "BY",
@@ -1623,8 +2006,7 @@
               "fundstelle": "Steckbrief Fritfliege",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1667,7 +2049,7 @@
               "bezeichnung": "Winterhärte",
               "wert": {
                 "typ": "text",
-                "text": "Vor der Vegetationsruhe geht Roggen in die Bestockung und erreicht dann seine größte Winterhärte."
+                "text": "am größten in der Bestockung vor Vegetationsruhe"
               },
               "einheit": null,
               "region": "DE",
@@ -1682,7 +2064,7 @@
               "bezeichnung": "1. N-Gabe",
               "wert": {
                 "typ": "text",
-                "text": "Zu Vegetationsbeginn etwa 40 % der geplanten N-Menge."
+                "text": "Vegetationsbeginn, ca. 40 % der N-Menge"
               },
               "einheit": null,
               "region": "SH",
@@ -1694,10 +2076,10 @@
             },
             {
               "id": "wro.bbch.20.schneeschimmel",
-              "bezeichnung": "Nach der Schneeschmelze",
+              "bezeichnung": "Nach Schneeschmelze",
               "wert": {
                 "typ": "text",
-                "text": "Bestände auf Schneeschimmel kontrollieren. Geschädigte Bestände früh mit Stickstoff versorgen; umbrechen nur bei weniger als 40 % des Sollbestands oder großen Lücken."
+                "text": "auf Schneeschimmel prüfen; geschädigte Bestände früh mit N; Umbruch nur unter 40 % Sollbestand oder bei großen Lücken"
               },
               "einheit": null,
               "region": "BY",
@@ -1705,8 +2087,7 @@
               "fundstelle": "Steckbrief Schneeschimmel",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1750,7 +2131,7 @@
               "bezeichnung": "2. N-Gabe",
               "wert": {
                 "typ": "text",
-                "text": "Zu BBCH 30–32 etwa 35–40 % der geplanten N-Menge."
+                "text": "BBCH 30–32, ca. 35–40 % der N-Menge"
               },
               "einheit": null,
               "region": "SH",
@@ -1765,7 +2146,7 @@
               "bezeichnung": "Mehltau kontrollieren",
               "wert": {
                 "typ": "text",
-                "text": "In der Schossphase kann sich Mehltau beim Roggen gefährlich ausbreiten. Schwelle in Anlehnung an das Weizenmodell Bayern: 60 % Befallshäufigkeit auf den Indikationsblättern."
+                "text": "Schwelle (nach Weizenmodell Bayern) 60 % Befallshäufigkeit auf Indikationsblättern"
               },
               "einheit": null,
               "region": "BY",
@@ -1773,15 +2154,14 @@
               "fundstelle": "Steckbrief Mehltau",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "wro.bbch.30.blatt",
               "bezeichnung": "Blattkrankheiten",
               "wert": {
                 "typ": "text",
-                "text": "Rhynchosporium und Braunrost beobachten; Warndiensthinweise beachten."
+                "text": "Rhynchosporium, Braunrost beobachten; Warndienst"
               },
               "einheit": null,
               "region": "SH",
@@ -1789,8 +2169,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterroggen",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1833,7 +2212,7 @@
               "bezeichnung": "3. N-Gabe",
               "wert": {
                 "typ": "text",
-                "text": "Zu BBCH 39–47 etwa 20–25 % der geplanten N-Menge."
+                "text": "BBCH 39–47, ca. 20–25 % der N-Menge"
               },
               "einheit": null,
               "region": "SH",
@@ -1885,7 +2264,7 @@
               "bezeichnung": "Wasserversorgung",
               "wert": {
                 "typ": "text",
-                "text": "Zwischen Schossen und Blüte ist der Wasserbedarf des Getreides am höchsten."
+                "text": "Bedarf am höchsten Schossen bis Blüte"
               },
               "einheit": null,
               "region": "DE",
@@ -1900,7 +2279,7 @@
               "bezeichnung": "Mutterkorn vorbeugen",
               "wert": {
                 "typ": "text",
-                "text": "Feldraine vor der Getreideblüte mähen, damit frühblühende Gräser nicht zur Infektionsquelle werden."
+                "text": "Feldraine vor der Blüte mähen"
               },
               "einheit": null,
               "region": "BY",
@@ -1908,15 +2287,14 @@
               "fundstelle": "Steckbrief Mutterkorn",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "wro.bbch.50.haehnchen",
               "bezeichnung": "Getreidehähnchen",
               "wert": {
                 "typ": "text",
-                "text": "Schwelle beim Roggen: 0,5–1,5 Eier oder Larven je Fahnenblatt."
+                "text": "Schwelle 0,5–1,5 Eier oder Larven je Fahnenblatt"
               },
               "einheit": null,
               "region": "BY",
@@ -1924,8 +2302,7 @@
               "fundstelle": "Steckbrief Getreidehähnchen",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1966,10 +2343,10 @@
           "massnahmen": [
             {
               "id": "wro.bbch.60.voll",
-              "bezeichnung": "Vollblüte (DWD)",
+              "bezeichnung": "Vollblüte (BBCH 65) laut DWD",
               "wert": {
                 "typ": "text",
-                "text": "Vollblüte (BBCH 65): Median 01.06., mittlere Hälfte der Meldungen 27.05.–08.06."
+                "text": "Median 01.06.; mittlere Hälfte 27.05.–08.06."
               },
               "einheit": null,
               "region": "DE",
@@ -1984,7 +2361,7 @@
               "bezeichnung": "Bestäubung",
               "wert": {
                 "typ": "text",
-                "text": "Roggen ist Fremdbefruchter. Nässe, Kälte und frühes Lager verzögern die Bestäubung; der Kornansatz wird dann geringer."
+                "text": "Fremdbefruchter; Nässe, Kälte, frühes Lager: weniger Kornansatz"
               },
               "einheit": null,
               "region": "DE",
@@ -1999,7 +2376,7 @@
               "bezeichnung": "Mutterkorn-Risiko",
               "wert": {
                 "typ": "text",
-                "text": "Infektion nur über offene Blüten. Regnerisches oder sehr heißes, trockenes Wetter zur Blüte und lange Blühdauer in lückigen Beständen erhöhen das Risiko."
+                "text": "Infektion über offene Blüten; Regen oder Hitze zur Blüte, lange Blüte in lückigen Beständen erhöhen Risiko"
               },
               "einheit": null,
               "region": "BY",
@@ -2007,8 +2384,7 @@
               "fundstelle": "Steckbrief Mutterkorn",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -2051,7 +2427,7 @@
               "bezeichnung": "Thripse",
               "wert": {
                 "typ": "text",
-                "text": "Schwelle: mehr als 30 Larven oder Thripse je Ähre zu Beginn der Kornentwicklung."
+                "text": "Schwelle > 30 Larven oder Thripse je Ähre zu Beginn Kornentwicklung"
               },
               "einheit": null,
               "region": "BY",
@@ -2059,15 +2435,14 @@
               "fundstelle": "Steckbrief Blasenfüße – Thripse",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "wro.bbch.70.thripse.sh",
-              "bezeichnung": "Thripse in Schleswig-Holstein",
+              "bezeichnung": "Bedeutung Thripse",
               "wert": {
                 "typ": "text",
-                "text": "Die LKSH nennt Thripse als besonders bedeutenden Schädling im Winterroggen; die LfL Bayern stuft die Gruppe allgemein als wenig bedeutend ein."
+                "text": "SH: besonders bedeutend; BY: allgemein wenig bedeutend"
               },
               "einheit": null,
               "region": "SH",
@@ -2075,8 +2450,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterroggen",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -2117,10 +2491,10 @@
           "massnahmen": [
             {
               "id": "wro.bbch.80.rand",
-              "bezeichnung": "Ränder getrennt ernten",
+              "bezeichnung": "Randstreifen",
               "wert": {
                 "typ": "text",
-                "text": "Stärker mit Mutterkorn befallene Randstreifen getrennt ernten und aufbereiten."
+                "text": "mit Mutterkorn getrennt ernten und aufbereiten"
               },
               "einheit": null,
               "region": "BY",
@@ -2128,8 +2502,7 @@
               "fundstelle": "Steckbrief Mutterkorn",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -2173,7 +2546,7 @@
               "bezeichnung": "Nach der Ernte",
               "wert": {
                 "typ": "text",
-                "text": "Ernterückstände und Ausfallgetreide sorgfältig einarbeiten; ausgefallene Mutterkörner tief einpflügen."
+                "text": "Rückstände, Ausfallgetreide einarbeiten; Mutterkörner tief einpflügen"
               },
               "einheit": null,
               "region": "BY",
@@ -2181,8 +2554,7 @@
               "fundstelle": "Steckbriefe Schneeschimmel, Roggenbraunrost und Mutterkorn",
               "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         }
@@ -3239,18 +3611,17 @@
       ]
     },
     "ernteQualitaet": {
-      "einleitung": "Roggen wird überwiegend als Futter und zur Energiegewinnung genutzt. Für Brotroggen zählen Hektolitergewicht, Fallzahl und Amylogramm; bei jeder Verwendung ist der Mutterkornbesatz entscheidend.",
       "angaben": [
         {
-          "id": "wro.ernte.zeitpunkt",
-          "thema": "Erntezeitpunkt (beobachtet)",
+          "id": "wro.ernte.erntezeit",
+          "thema": "Erntezeitraum",
           "werte": [
             {
               "id": "wro.ernte.zeitpunkt.de",
-              "bezeichnung": "Beobachteter Erntetermin (DWD 2015–2024)",
+              "bezeichnung": "Ernte laut DWD 2015–2024",
               "wert": {
                 "typ": "text",
-                "text": "Median 28. Juli; die mittlere Hälfte der Meldungen lag zwischen 20. Juli und 7. August."
+                "text": "Median 28.07.; mittlere Hälfte 20.07.–07.08."
               },
               "einheit": null,
               "region": "DE",
@@ -3258,132 +3629,92 @@
               "fundstelle": "Jahresmelder Winterroggen, Phase Ernte",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "geprüft",
-              "hinweis": "Beobachtete Termine, eigene Auswertung."
-            }
-          ]
-        },
-        {
-          "id": "wro.ernte.nutzung",
-          "thema": "Verwendung",
-          "werte": [
-            {
-              "id": "wro.ernte.nutzung.de",
-              "bezeichnung": "Anteile",
-              "wert": {
-                "typ": "text",
-                "text": "Über 80 % des Roggens werden als Futter und zur Energiegewinnung (auch als Ganzpflanzensilage) genutzt."
-              },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "bsa-bsl-getreide-2026",
-              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 92)",
-              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
-              "stand": "2026-07-21",
               "status": "geprüft"
             }
           ]
         },
         {
-          "id": "wro.ernte.mutterkorn",
-          "thema": "Mutterkorn im Erntegut (Höchstwerte)",
+          "id": "wro.ernte.ertrag",
+          "thema": "Ertragsniveau",
           "werte": [
             {
-              "id": "wro.ernte.mutterkorn.de",
-              "bezeichnung": "Grenzwerte im Handel (Bundessortenamt)",
+              "id": "wro.x.ertrag.24",
+              "bezeichnung": "Ertragsniveau N-Bedarfswert",
               "wert": {
-                "typ": "text",
-                "text": "Lebensmittel: 0,02 Gewichtsprozent (entspricht 0,2 g/kg); Futtermittel: 0,1 Gewichtsprozent (1 g/kg)."
+                "typ": "zahl",
+                "zahl": 70.0
               },
-              "einheit": null,
+              "einheit": "dt/ha",
               "region": "DE",
-              "quelle": "bsa-bsl-getreide-2026",
-              "fundstelle": "Erläuterungen, Mutterkorn (S. 23)",
-              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
-              "stand": "2026-07-21",
-              "status": "geprüft"
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
             },
             {
-              "id": "wro.ernte.mutterkorn.by",
-              "bezeichnung": "Zulässige Höchstwerte (LfL Bayern)",
+              "id": "wro.x.ertrag.25",
+              "bezeichnung": "Praxis-Durchschnitt 2018",
               "wert": {
-                "typ": "text",
-                "text": "Konsumgetreide: 0,5 g je kg; Futtergetreide: 1 g je kg."
+                "typ": "zahl",
+                "zahl": 56.7
               },
-              "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-roggenkrankheiten",
-              "fundstelle": "Steckbrief Mutterkorn",
-              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Widerspricht beim Konsumgetreide der Angabe des Bundessortenamts (0,2 g/kg). Möglicherweise unterschiedlicher Rechtsstand; siehe OFFENE_FRAGEN.md. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "wro.ernte.hlg",
-          "thema": "Hektolitergewicht",
-          "werte": [
+              "einheit": "dt/ha",
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 96 (nach Destatis)",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            },
             {
-              "id": "wro.ernte.hlg.de",
-              "bezeichnung": "Spanne der Sorten",
+              "id": "wro.x.ertrag.26",
+              "bezeichnung": "Ertragsziel Händlerratgeber (Wintergetreide)",
               "wert": {
                 "typ": "spanne",
-                "von": 74,
-                "bis": 80
+                "von": 60.0,
+                "bis": 100.0
               },
-              "einheit": "kg/hl",
+              "einheit": "dt/ha",
               "region": "DE",
-              "quelle": "bsa-bsl-getreide-2026",
-              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 92)",
-              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
-              "stand": "2026-07-21",
-              "status": "geprüft",
-              "hinweis": "Mittel über Orte und Jahre. Nur in kritischen Jahren werden die Mindestwerte von Handel und Verarbeitung nicht erreicht."
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 123–125",
+              "stand": "2025-11",
+              "status": "ungeprüft"
             }
           ]
         },
         {
-          "id": "wro.ernte.backqualitaet",
-          "thema": "Backqualität (Brotroggen)",
+          "id": "wro.ernte.lagerfeuchte",
+          "thema": "Lagerfeuchte",
           "werte": [
             {
-              "id": "wro.ernte.backqualitaet.fallzahl",
-              "bezeichnung": "Fallzahl",
+              "id": "wro.ernte.lagerung.de",
+              "bezeichnung": "Maximale Kornfeuchte für die Lagerung",
               "wert": {
-                "typ": "text",
-                "text": "Eine hohe Fallzahl zeigt eine geringe Alpha-Amylase-Aktivität an und umgekehrt; sie ist eine wichtige Schnellmethode in der Roggenverarbeitung."
+                "typ": "keineAngabe",
+                "grund": "In den gelesenen Quellen keine Angabe für Roggen gefunden."
               },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "bsa-bsl-getreide-2026",
-              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 92)",
-              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
-              "stand": "2026-07-21",
-              "status": "geprüft"
-            },
-            {
-              "id": "wro.ernte.backqualitaet.amylo",
-              "bezeichnung": "Amylogramm: ungünstig hohe Werte",
-              "wert": {
-                "typ": "text",
-                "text": "Viskosität über 800 Amylogrammeinheiten oder Verkleisterungstemperatur über 72 °C deuten auf enzymarmes Mehl hin; zu niedrige Werte auf schlechtes Backverhalten."
-              },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "bsa-bsl-getreide-2026",
-              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 93)",
-              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
-              "stand": "2026-07-21",
-              "status": "geprüft"
-            },
+              "einheit": "%",
+              "region": "BY",
+              "quelle": "lfl-ipz-roggen",
+              "fundstelle": "Seite Winterroggen",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/021556/index.php",
+              "stand": "2026-12",
+              "status": "geprüft",
+              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+            }
+          ]
+        },
+        {
+          "id": "wro.ernte.protein",
+          "thema": "Rohprotein",
+          "werte": [
             {
               "id": "wro.ernte.backqualitaet.protein",
               "bezeichnung": "Rohprotein",
               "wert": {
                 "typ": "text",
-                "text": "Für Futter ist ein hoher Proteingehalt günstig; bei Brotroggen kann er die Mehlausbeute senken."
+                "text": "hoch günstig für Futter; bei Brotroggen geringere Mehlausbeute"
               },
               "einheit": null,
               "region": "DE",
@@ -3411,24 +3742,103 @@
           ]
         },
         {
-          "id": "wro.ernte.lagerung",
-          "thema": "Lagerfeuchte",
+          "id": "wro.ernte.fallzahl",
+          "thema": "Fallzahl",
           "werte": [
             {
-              "id": "wro.ernte.lagerung.de",
-              "bezeichnung": "Maximale Kornfeuchte für die Lagerung",
+              "id": "wro.ernte.backqualitaet.fallzahl",
+              "bezeichnung": "Fallzahl",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "In den gelesenen Quellen keine Angabe für Roggen gefunden."
+                "typ": "text",
+                "text": "hoch = geringe Alpha-Amylase; Schnellmethode in der Verarbeitung"
               },
-              "einheit": "%",
-              "region": "BY",
-              "quelle": "lfl-ipz-roggen",
-              "fundstelle": "Seite Winterroggen",
-              "url": "https://www.lfl.bayern.de/ipz/getreide/021556/index.php",
-              "stand": "2026-12",
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 92)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.ernte.hlg",
+          "thema": "Hektolitergewicht",
+          "werte": [
+            {
+              "id": "wro.ernte.hlg.de",
+              "bezeichnung": "Spanne der Sorten",
+              "wert": {
+                "typ": "spanne",
+                "von": 74,
+                "bis": 80
+              },
+              "einheit": "kg/hl",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 92)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
               "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "hinweis": "Mittel über Orte und Jahre. Nur in kritischen Jahren werden die Mindestwerte von Handel und Verarbeitung nicht erreicht."
+            }
+          ]
+        },
+        {
+          "id": "wro.ernte.quali-sonst",
+          "thema": "Weitere Qualitätsmerkmale",
+          "werte": [
+            {
+              "id": "wro.ernte.backqualitaet.amylo",
+              "bezeichnung": "Amylogramm",
+              "wert": {
+                "typ": "text",
+                "text": "> 800 AE oder > 72 °C Verkleisterung: enzymarmes Mehl; zu niedrig: schlechtes Backverhalten"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Qualitätseigenschaften der Roggensorten (S. 93)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "wro.ernte.myko",
+          "thema": "Mykotoxine und Mutterkorn",
+          "werte": [
+            {
+              "id": "wro.ernte.mutterkorn.de",
+              "bezeichnung": "Mutterkorn, Handel (Bundessortenamt)",
+              "wert": {
+                "typ": "text",
+                "text": "Lebensmittel 0,02 % (0,2 g/kg); Futter 0,1 % (1 g/kg)"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen, Mutterkorn (S. 23)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "geprüft"
+            },
+            {
+              "id": "wro.ernte.mutterkorn.by",
+              "bezeichnung": "Mutterkorn, Höchstwerte (LfL)",
+              "wert": {
+                "typ": "text",
+                "text": "Konsumgetreide 0,5 g/kg; Futtergetreide 1 g/kg"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-roggenkrankheiten",
+              "fundstelle": "Steckbrief Mutterkorn",
+              "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
             }
           ]
         }

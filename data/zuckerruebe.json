@@ -6,18 +6,51 @@
   "bearbeitung": "in Arbeit",
   "abschnitte": {
     "standortFruchtfolge": {
-      "einleitung": "Zuckerrüben brauchen tiefgründige, biologisch aktive Böden mit guter Wasserspeicherung und ausreichend Kalk. Die Fruchtfolge entscheidet über Nematoden, Späte Rübenfäule und viele Bodenschädlinge.",
       "angaben": [
         {
-          "id": "zr.standort.boden",
-          "thema": "Boden und Wasser",
+          "id": "zr.standort.nutzung",
+          "thema": "Nutzung",
           "werte": [
+            {
+              "id": "zr.x.nutzung.1",
+              "bezeichnung": "Verwendung",
+              "wert": {
+                "typ": "text",
+                "text": "Zucker; Rübe ca. 76 % Wasser, 18 % Zucker, 4 % Mark, 2 % Nichtzucker"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-schaubild-zr",
+              "fundstelle": "Schaubild",
+              "stand": "2025-06",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.standort.boden",
+          "thema": "Boden",
+          "werte": [
+            {
+              "id": "zr.x.boden.2",
+              "bezeichnung": "Geeignet",
+              "wert": {
+                "typ": "text",
+                "text": "tiefgründiger Löss"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 7",
+              "stand": "2020-07",
+              "status": "ungeprüft"
+            },
             {
               "id": "zr.standort.boden.de",
               "bezeichnung": "Bodenansprüche",
               "wert": {
                 "typ": "text",
-                "text": "Tiefgründiger, nicht zu schwerer, biologisch aktiver Boden mit guter Wasserkapazität und genügend Kalk."
+                "text": "tiefgründig, nicht zu schwer, biologisch aktiv, gute Wasserkapazität, genug Kalk"
               },
               "einheit": null,
               "region": "DE",
@@ -26,13 +59,60 @@
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
               "status": "geprüft"
-            },
+            }
+          ]
+        },
+        {
+          "id": "zr.standort.ph",
+          "thema": "pH-Wert",
+          "werte": [
+            {
+              "id": "zr.x.ph.3",
+              "bezeichnung": "Ziel-pH",
+              "wert": {
+                "typ": "text",
+                "text": "über 7,0"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 11",
+              "stand": "2020-07",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.standort.klima",
+          "thema": "Klima und Wärme",
+          "werte": [
+            {
+              "id": "zr.standort.biologie.de",
+              "bezeichnung": "Zweijährig",
+              "wert": {
+                "typ": "text",
+                "text": "1. Jahr Blätter, Rübenkörper; 2. Jahr Blüte, Samen; Schosser im 1. Jahr durch Kälte in der Jugend oder Erbänderung"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Rübe (S. 116)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.standort.wasser",
+          "thema": "Wasser",
+          "werte": [
             {
               "id": "zr.standort.boden.wasser",
               "bezeichnung": "Wasserbedarf",
               "wert": {
                 "typ": "text",
-                "text": "Im Juli und August haben Zuckerrüben einen erheblichen Wasserbedarf; der Bodenwasserhaushalt kann den Ertrag begrenzen."
+                "text": "hoch im Juli und August; Bodenwasser kann Ertrag begrenzen"
               },
               "einheit": null,
               "region": "DE",
@@ -41,56 +121,39 @@
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
               "status": "geprüft"
-            },
-            {
-              "id": "zr.standort.boden.struktur",
-              "bezeichnung": "Bodenstruktur",
-              "wert": {
-                "typ": "text",
-                "text": "Verdichtungen und Staunässe – etwa entlang von Fahrgassen, Vorgewende und Senken – fördern Späte Rübenfäule und Gürtelschorf."
-              },
-              "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-spaete-ruebenfaeule",
-              "fundstelle": "Abschnitte Symptome und Kontrollmöglichkeiten",
-              "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
             }
           ]
         },
         {
-          "id": "zr.standort.biologie",
-          "thema": "Entwicklung",
+          "id": "zr.standort.frost",
+          "thema": "Winterhärte und Frost",
           "werte": [
             {
-              "id": "zr.standort.biologie.de",
-              "bezeichnung": "Zweijährige Pflanze",
+              "id": "zr.x.frost.4",
+              "bezeichnung": "Jugendstadium",
               "wert": {
                 "typ": "text",
-                "text": "Im ersten Jahr bilden sich Blätter und Rübenkörper, erst im zweiten Jahr Blütenstand und Samen. Schosser im ersten Jahr entstehen durch Kälte im Jugendstadium oder durch Erbänderungen."
+                "text": "Spätfröste unter −5 °C schädlich"
               },
               "einheit": null,
               "region": "DE",
-              "quelle": "dwd-handbuch",
-              "fundstelle": "Beschreibung der Pflanzen, Rübe (S. 116)",
-              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
-              "stand": "2015",
-              "status": "geprüft"
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 7",
+              "stand": "2020-07",
+              "status": "ungeprüft"
             }
           ]
         },
         {
-          "id": "zr.standort.fruchtfolge",
-          "thema": "Fruchtfolge",
+          "id": "zr.standort.pause",
+          "thema": "Anbaupause und Selbstverträglichkeit",
           "werte": [
             {
               "id": "zr.standort.fruchtfolge.nematoden",
               "bezeichnung": "Rübenzystennematoden",
               "wert": {
                 "typ": "text",
-                "text": "Mindestens drei Jahre Abstand zwischen Rüben einhalten; bei dichter Rübenfolge keinen Raps anbauen. Spezielle Ölrettichsorten können den Befall eindämmen."
+                "text": "mind. 3 Jahre zwischen Rüben; bei dichter Rübenfolge kein Raps; spezielle Ölrettichsorten mindern Befall"
               },
               "einheit": null,
               "region": "BY",
@@ -98,15 +161,14 @@
               "fundstelle": "Steckbrief Rübenzystennematoden",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "zr.standort.fruchtfolge.wirte",
-              "bezeichnung": "Wirts- und Neutralpflanzen der Nematoden",
+              "bezeichnung": "Nematoden-Wirte",
               "wert": {
                 "typ": "text",
-                "text": "Wirte (vermehren die Nematoden): alle Beta-Rüben und viele Kreuzblütler wie Kohl, Raps, Rübsen, Ölrettich und Weißer Senf sowie einige Unkräuter. Neutral: Getreide, Gräser, Phazelie und Leguminosen."
+                "text": "alle Beta-Rüben, viele Kreuzblütler (Kohl, Raps, Rübsen, Ölrettich, Weißer Senf), einige Unkräuter; neutral: Getreide, Gräser, Phacelia, Leguminosen"
               },
               "einheit": null,
               "region": "DE",
@@ -121,7 +183,7 @@
               "bezeichnung": "Späte Rübenfäule",
               "wert": {
                 "typ": "text",
-                "text": "Körnermais nicht direkt vor Zuckerrüben stellen, weil Mais den Erreger anreichert; Winterweizen ist als Vorfrucht günstig. Eine weite Fruchtfolge mit wenigen Wirtspflanzen beugt vor."
+                "text": "weite Fruchtfolge mit wenigen Wirtspflanzen"
               },
               "einheit": null,
               "region": "BY",
@@ -129,15 +191,14 @@
               "fundstelle": "Abschnitt Kontrollmöglichkeiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "zr.standort.fruchtfolge.moosknopf",
               "bezeichnung": "Rüben nach Rüben",
               "wert": {
                 "typ": "text",
-                "text": "Keinesfalls Rüben nach Rüben anbauen; besonders gefährdet für den Moosknopfkäfer sind auch Feldseiten neben Rübenfeldern des Vorjahres."
+                "text": "nie; Moosknopfkäfer auch an Feldrändern neben Vorjahresrüben"
               },
               "einheit": null,
               "region": "BY",
@@ -145,15 +206,14 @@
               "fundstelle": "Steckbrief Moosknopfkäfer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "zr.standort.fruchtfolge.sh",
               "bezeichnung": "Schleswig-Holstein",
               "wert": {
                 "typ": "text",
-                "text": "Gegen Drahtwürmer und Nematoden sind günstige Fruchtfolgen besonders wichtig; resistente Sorten gewinnen an Bedeutung."
+                "text": "günstige Fruchtfolge gegen Drahtwurm, Nematoden; resistente Sorten zunehmend wichtig"
               },
               "einheit": null,
               "region": "SH",
@@ -161,18 +221,65 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/zuckerrueben",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "zr.standort.vorfruchtwert",
-          "thema": "Zuckerrübe als Vorfrucht",
+          "id": "zr.standort.ff-anteil",
+          "thema": "Maximaler Anteil in der Fruchtfolge",
+          "werte": [
+            {
+              "id": "zr.x.ff-anteil.12",
+              "bezeichnung": "max. Anbaukonzentration günstig / ungünstig (Beta-Rüben)",
+              "wert": {
+                "typ": "text",
+                "text": "33 % / 25 %"
+              },
+              "einheit": null,
+              "region": "NW",
+              "quelle": "lwk-nrw-fruchtfolge",
+              "fundstelle": "Tab. 1 (nach Baeumer 1990)",
+              "stand": "2015-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "zr.x.ff-anteil.13",
+              "bezeichnung": "Richtwert",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 33.0
+              },
+              "einheit": "%",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.28, S. 385",
+              "stand": "2023",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "zr.x.ff-anteil.14",
+              "bezeichnung": "Schweiz",
+              "wert": {
+                "typ": "text",
+                "text": "25 %, Anbaupause 3/4"
+              },
+              "einheit": null,
+              "region": "INT",
+              "quelle": "agroscope-fruchtfolge",
+              "fundstelle": "Tabelle 1",
+              "stand": "2019",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.standort.vf-wert",
+          "thema": "Vorfruchtwert für die Folgekultur",
           "werte": [
             {
               "id": "zr.standort.vorfruchtwert.ohne",
-              "bezeichnung": "N-Abschlag bei der Folgekultur, Rüben ohne Blattbergung",
+              "bezeichnung": "N-Abschlag Folgekultur, ohne Blattbergung",
               "wert": {
                 "typ": "zahl",
                 "zahl": 10
@@ -187,7 +294,7 @@
             },
             {
               "id": "zr.standort.vorfruchtwert.mit",
-              "bezeichnung": "N-Abschlag bei der Folgekultur, Rüben mit Blattbergung",
+              "bezeichnung": "N-Abschlag Folgekultur, mit Blattbergung",
               "wert": {
                 "typ": "zahl",
                 "zahl": 0
@@ -203,106 +310,187 @@
           ]
         }
       ],
-      "vorfrucht": [
-        "zr.standort.fruchtfolge.rhizoctonia",
-        "zr.standort.fruchtfolge.moosknopf",
-        "zr.standort.fruchtfolge.nematoden"
-      ],
-      "folgefrucht": [
-        "ww.standort.vorfrucht.sh",
-        "zr.standort.vorfruchtwert.ohne",
-        "zr.standort.vorfruchtwert.mit"
-      ]
+      "vorfrucht": {
+        "geeignet": [
+          {
+            "id": "zr.x.vf-gut.5",
+            "bezeichnung": "gut",
+            "wert": {
+              "typ": "text",
+              "text": "Winterweizen"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-spaete-ruebenfaeule",
+            "fundstelle": "Abschnitt Kontrollmöglichkeiten",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft"
+          }
+        ],
+        "ungeeignet": [
+          {
+            "id": "zr.x.vf-schlecht.6",
+            "bezeichnung": "Späte Rübenfäule",
+            "wert": {
+              "typ": "text",
+              "text": "Körnermais"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-spaete-ruebenfaeule",
+            "fundstelle": "Abschnitt Kontrollmöglichkeiten",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "zr.x.vf-schlecht.7",
+            "bezeichnung": "Moosknopfkäfer, Selbstfolge",
+            "wert": {
+              "typ": "text",
+              "text": "Rüben"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-ruebenschaedlinge",
+            "fundstelle": "Steckbrief Moosknopfkäfer",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "zr.x.vf-schlecht.8",
+            "bezeichnung": "Vorfrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Silomais, Körnermais/CCM, Ackerbohnen, Winterraps, Zuckerrüben, Runkelrüben"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Zeichen −)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "zr.x.vf-schlecht.9",
+            "bezeichnung": "Vorfrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Körner- und Futterleguminosen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "grundstufe-landwirt",
+            "fundstelle": "Tab. 4.27, S. 384",
+            "stand": "2023",
+            "status": "ungeprüft"
+          }
+        ]
+      },
+      "folgefrucht": {
+        "geeignet": [
+          {
+            "id": "zr.x.ff-gut.10",
+            "bezeichnung": "Folgefrucht geeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Winterweizen"
+            },
+            "einheit": null,
+            "region": "SH",
+            "quelle": "lksh-anbautechnik",
+            "fundstelle": "Tabelle Anbautechnik, Zeile Vorfrucht",
+            "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterweizen/Winterweizen_Anbautechnik.pdf",
+            "stand": "2022-03",
+            "status": "ungeprüft"
+          }
+        ],
+        "ungeeignet": [
+          {
+            "id": "zr.x.ff-schlecht.11",
+            "bezeichnung": "Folgefrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Wintergerste, Winterroggen, Triticale, Winterraps, Zuckerrüben"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Spalte Zuckerrüben, Zeichen −)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          }
+        ]
+      }
     },
     "bodenbearbeitung": {
-      "einleitung": "Eine gute Bodengare ohne Verdichtung und Verkrustung ist bei Rüben die wichtigste Vorbeugung gegen Späte Rübenfäule, Gürtelschorf und Schäden durch Bodentiere.",
       "angaben": [
         {
-          "id": "zr.boden.verdichtung",
-          "thema": "Verdichtungen vermeiden",
+          "id": "zr.boden.stoppel",
+          "thema": "Stoppelbearbeitung",
           "werte": [
             {
-              "id": "zr.boden.verdichtung.by",
-              "bezeichnung": "Befahren und Saatbett",
+              "id": "zr.x.stoppel.15",
+              "bezeichnung": "Nach Getreide",
               "wert": {
                 "typ": "text",
-                "text": "Befahren mit schweren Maschinen in der Vorfrucht (vor allem Mais), eine Pflugsohle und Säen in nassen Boden sind Risikofaktoren. Alles, was Bodengare und Bodenleben fördert, ist günstig."
+                "text": "flach, fein, rückverfestigt"
               },
               "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-spaete-ruebenfaeule",
-              "fundstelle": "Abschnitt Kontrollmöglichkeiten",
-              "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            },
-            {
-              "id": "zr.boden.verdichtung.guertelschorf",
-              "bezeichnung": "Gürtelschorf",
-              "wert": {
-                "typ": "text",
-                "text": "Eine direkte Bekämpfung ist kaum möglich; nur Maßnahmen, die Bodenstruktur und Durchlüftung verbessern und Staunässe verhindern, senken das Risiko."
-              },
-              "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-guertelschorf",
-              "fundstelle": "Abschnitt Direkte Bekämpfung kaum möglich",
-              "url": "https://www.lfl.bayern.de/ips/blattfruechte/060887/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 13–14",
+              "stand": "2020-07",
+              "status": "ungeprüft"
             }
           ]
         },
         {
-          "id": "zr.boden.rueckstaende",
-          "thema": "Ernterückstände der Vorfrucht",
+          "id": "zr.boden.grund",
+          "thema": "Grundbodenbearbeitung",
           "werte": [
             {
-              "id": "zr.boden.rueckstaende.by",
-              "bezeichnung": "Zerkleinern und einarbeiten",
+              "id": "zr.x.grund.16",
+              "bezeichnung": "Lockerung",
               "wert": {
                 "typ": "text",
-                "text": "Ernterückstände gleichmäßig verteilen, zerkleinern und einarbeiten, damit sie zügig verrotten; vor allem Maisstoppeln mulchen."
+                "text": "bis 30 cm"
               },
               "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-spaete-ruebenfaeule",
-              "fundstelle": "Abschnitt Kontrollmöglichkeiten",
-              "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 16",
+              "stand": "2020-07",
+              "status": "ungeprüft"
             }
           ]
         },
         {
-          "id": "zr.boden.organisch",
-          "thema": "Organische Dünger und Kalk",
+          "id": "zr.boden.saatbett",
+          "thema": "Saatbett",
           "werte": [
             {
-              "id": "zr.boden.organisch.by",
-              "bezeichnung": "Vorsicht vor großen Mengen",
+              "id": "zr.x.saatbett.17",
+              "bezeichnung": "Saatbett",
               "wert": {
                 "typ": "text",
-                "text": "Vor Rüben keine größeren Mengen Stallmist, Stroh oder Gründüngung einarbeiten, wenn Winter oder Frühjahr trocken sind (Springschwänze, Tausendfüßler). Standortgerecht kalken, damit der Boden nicht verkrustet."
+                "text": "flach, 3 bis max. 10 cm"
               },
               "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-ruebenschaedlinge",
-              "fundstelle": "Steckbriefe Springschwänze und Tausendfüßler",
-              "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 19",
+              "stand": "2020-07",
+              "status": "ungeprüft"
             },
             {
               "id": "zr.boden.organisch.bodenschluss",
               "bezeichnung": "Bodenschluss",
               "wert": {
                 "typ": "text",
-                "text": "Zur Saat auf guten Bodenschluss achten."
+                "text": "zur Saat gut"
               },
               "einheit": null,
               "region": "BY",
@@ -310,15 +498,106 @@
               "fundstelle": "Steckbrief Tausendfüßler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.boden.rueckstaende",
+          "thema": "Ernterückstände",
+          "werte": [
+            {
+              "id": "zr.boden.rueckstaende.by",
+              "bezeichnung": "Vorfrucht-Rückstände",
+              "wert": {
+                "typ": "text",
+                "text": "verteilen, zerkleinern, einarbeiten; v. a. Maisstoppeln mulchen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-spaete-ruebenfaeule",
+              "fundstelle": "Abschnitt Kontrollmöglichkeiten",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.boden.verdichtung",
+          "thema": "Verdichtung, Staunässe, Erosion",
+          "werte": [
+            {
+              "id": "zr.standort.boden.struktur",
+              "bezeichnung": "Bodenstruktur",
+              "wert": {
+                "typ": "text",
+                "text": "Verdichtung, Staunässe (Fahrgassen, Vorgewende, Senken) fördern Späte Rübenfäule, Gürtelschorf"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-spaete-ruebenfaeule",
+              "fundstelle": "Abschnitte Symptome und Kontrollmöglichkeiten",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            },
+            {
+              "id": "zr.boden.verdichtung.by",
+              "bezeichnung": "Verdichtung",
+              "wert": {
+                "typ": "text",
+                "text": "Risiko: schwere Maschinen in der Vorfrucht (v. a. Mais), Pflugsohle, Saat in nassen Boden; Bodengare fördern"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-spaete-ruebenfaeule",
+              "fundstelle": "Abschnitt Kontrollmöglichkeiten",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            },
+            {
+              "id": "zr.boden.verdichtung.guertelschorf",
+              "bezeichnung": "Gürtelschorf",
+              "wert": {
+                "typ": "text",
+                "text": "nur über Bodenstruktur, Durchlüftung, keine Staunässe"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-guertelschorf",
+              "fundstelle": "Abschnitt Direkte Bekämpfung kaum möglich",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/060887/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.boden.kalk",
+          "thema": "Kalkung und organische Dünger vor der Saat",
+          "werte": [
+            {
+              "id": "zr.boden.organisch.by",
+              "bezeichnung": "Organische Dünger, Kalk",
+              "wert": {
+                "typ": "text",
+                "text": "bei trockenem Winter/Frühjahr keine großen Mengen Mist, Stroh, Gründüngung (Springschwänze, Tausendfüßler); standortgerecht kalken (Verkrustung)"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ruebenschaedlinge",
+              "fundstelle": "Steckbriefe Springschwänze und Tausendfüßler",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
             }
           ]
         }
       ]
     },
     "aussaat": {
-      "einleitung": "Rüben werden früh im Jahr gesät; eine frühe Saat und rasche Jugendentwicklung helfen gegen Rübenfliege, Erdflöhe und Blattläuse. Für Saatstärke und Saattiefe fand sich in den frei erreichbaren Quellen keine Zahl.",
       "angaben": [
         {
           "id": "zr.aussaat.saatzeit",
@@ -329,7 +608,7 @@
               "bezeichnung": "Übliche Saatzeit",
               "wert": {
                 "typ": "text",
-                "text": "Zu Beginn des phänologischen Erstfrühlings."
+                "text": "Beginn phänologischer Erstfrühling"
               },
               "einheit": null,
               "region": "DE",
@@ -341,10 +620,10 @@
             },
             {
               "id": "zr.aussaat.saatzeit.dwd",
-              "bezeichnung": "Beobachtete Bestellung (DWD-Meldungen 2015–2024)",
+              "bezeichnung": "Bestellung laut DWD 2015–2024",
               "wert": {
                 "typ": "text",
-                "text": "Median 4. April; die mittlere Hälfte der Meldungen lag zwischen 27. März und 12. April."
+                "text": "Median 04.04.; mittlere Hälfte 27.03.–12.04."
               },
               "einheit": null,
               "region": "DE",
@@ -352,15 +631,14 @@
               "fundstelle": "Jahresmelder Zuckerrübe, Phase Bestellung (BBCH 00)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "geprüft",
-              "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
+              "status": "geprüft"
             },
             {
               "id": "zr.aussaat.saatzeit.by",
               "bezeichnung": "Frühe Saat",
               "wert": {
                 "typ": "text",
-                "text": "Frühe Saat und gutes Saatbett verschaffen den Rüben einen Wachstumsvorsprung vor Rübenfliege und Erdflöhen und fördern die Altersresistenz gegen virusbedingte Vergilbung."
+                "text": "Vorsprung vor Rübenfliege, Erdflöhen; Altersresistenz gegen Vergilbungsviren"
               },
               "einheit": null,
               "region": "BY",
@@ -368,18 +646,17 @@
               "fundstelle": "Steckbriefe Rübenfliege, Erdflöhe und Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
         {
           "id": "zr.aussaat.saatstaerke",
-          "thema": "Saatstärke und Ablage",
+          "thema": "Saatstärke",
           "werte": [
             {
               "id": "zr.aussaat.saatstaerke.de",
-              "bezeichnung": "Ablageweite in der Reihe (bei 45 cm Reihenabstand)",
+              "bezeichnung": "Ablageweite (45 cm Reihe)",
               "wert": {
                 "typ": "spanne",
                 "von": 19,
@@ -412,8 +689,29 @@
               "hinweis": "Ohne Überlappungen bei der Saat; je kleiner die Ablageweite, desto mehr Saatgut."
             },
             {
+              "id": "zr.aussaat.saatstaerke.endabstand",
+              "bezeichnung": "Endabstandssaat",
+              "wert": {
+                "typ": "text",
+                "text": "bei Drahtwurm, Moosknopfkäfer meiden; lückige Bestände ziehen Blattläuse an"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ruebenschaedlinge",
+              "fundstelle": "Steckbriefe Drahtwürmer, Moosknopfkäfer und Blattläuse",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.aussaat.bestand",
+          "thema": "Bestandesdichte",
+          "werte": [
+            {
               "id": "zr.aussaat.saatstaerke.bestand",
-              "bezeichnung": "Anzustrebende Bestandesdichte",
+              "bezeichnung": "Anzustreben",
               "wert": {
                 "typ": "spanne",
                 "von": 85000,
@@ -429,20 +727,18 @@
               "hinweis": "Aus der Farbmarkierung der Tabelle abgelesen (kräftig markierte Felder rund 84.700–91.800). Heller markierte Nachbarfelder reichen von rund 80.800 bis 96.000; die Tabelle erklärt die zwei Farbtöne nicht. Bitte am Original prüfen."
             },
             {
-              "id": "zr.aussaat.saatstaerke.endabstand",
-              "bezeichnung": "Endabstandssaat",
+              "id": "zr.x.bestand.18",
+              "bezeichnung": "Zur Ernte",
               "wert": {
                 "typ": "text",
-                "text": "Wo Drahtwürmer oder Moosknopfkäfer drohen, möglichst keine Endabstandssaat; lückige Bestände werden zudem bevorzugt von Blattläusen besiedelt."
+                "text": "80.000–100.000 Pflanzen/ha (Aussaat ca. 110.000 Pillen/ha)"
               },
               "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-ruebenschaedlinge",
-              "fundstelle": "Steckbriefe Drahtwürmer, Moosknopfkäfer und Blattläuse",
-              "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 30",
+              "stand": "2020-07",
+              "status": "ungeprüft"
             }
           ]
         },
@@ -451,35 +747,124 @@
           "thema": "Saattiefe",
           "werte": [
             {
-              "id": "zr.aussaat.saattiefe.de",
+              "id": "zr.x.saattiefe.19",
               "bezeichnung": "Ablagetiefe",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "In den gelesenen Quellen keine Saattiefe für Zuckerrüben gefunden; die einschlägigen LIZ-Broschüren (z. B. Sägeräte-Check) sind nur mit Login zugänglich."
+                "typ": "spanne",
+                "von": 2.0,
+                "bis": 3.0
               },
               "einheit": "cm",
-              "region": "BY",
-              "quelle": "lfl-ruebenschaedlinge",
-              "fundstelle": "Rübenschädlinge – Integrierter Pflanzenschutz",
-              "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 29",
+              "stand": "2020-07",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "zr.x.saattiefe.20",
+              "bezeichnung": "Ablagetiefe",
+              "wert": {
+                "typ": "spanne",
+                "von": 1.0,
+                "bis": 3.0
+              },
+              "einheit": "cm",
+              "region": "DE",
+              "quelle": "kws-ruebe-leitfaden",
+              "fundstelle": "Abschnitt Aussaat",
+              "stand": "2023-10",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.aussaat.reihe",
+          "thema": "Reihenabstand",
+          "werte": [
+            {
+              "id": "zr.x.reihe.21",
+              "bezeichnung": "Reihenabstand",
+              "wert": {
+                "typ": "text",
+                "text": "45 bzw. 50 cm"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 31",
+              "stand": "2020-07",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.aussaat.bodentemp",
+          "thema": "Bodentemperatur zur Saat",
+          "werte": [
+            {
+              "id": "zr.x.bodentemp.22",
+              "bezeichnung": "Keimtemperatur min.",
+              "wert": {
+                "typ": "spanne",
+                "von": 6.0,
+                "bis": 8.0
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.4, S. 294",
+              "stand": "2023",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "zr.x.bodentemp.23",
+              "bezeichnung": "Bodentemperatur",
+              "wert": {
+                "typ": "text",
+                "text": "Keimung ab 5–6 °C, zügig 10–12 °C"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 32",
+              "stand": "2020-07",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.aussaat.saatgut",
+          "thema": "Saat- und Pflanzgut",
+          "werte": [
+            {
+              "id": "zr.x.saatgut.24",
+              "bezeichnung": "Saatgut",
+              "wert": {
+                "typ": "text",
+                "text": "pilliert, Ablage 2–3 cm"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 29",
+              "stand": "2020-07",
+              "status": "ungeprüft"
             }
           ]
         }
       ],
       "sortenkriterien": [
         {
-          "id": "zr.sorte.grund",
-          "thema": "Grundeigenschaften",
+          "id": "zr.aussaat.sortenkrit",
+          "thema": "Wichtige Kriterien",
           "werte": [
             {
               "id": "zr.sorte.grund.de",
-              "bezeichnung": "Monogerm und rizomaniatolerant",
+              "bezeichnung": "Grundeigenschaften",
               "wert": {
                 "typ": "text",
-                "text": "Die Sortenübersicht enthält monogerme, rizomaniatolerante Sorten; Saatgut rizomaniaanfälliger Sorten wird in Deutschland nicht mehr angeboten. Der Zuckergehalt wurde durch Züchtung von etwa 3 auf rund 20 % gesteigert."
+                "text": "monogerm, rizomaniatolerant (anfällige nicht mehr im Handel); Zucker durch Züchtung von ca. 3 auf 20 %"
               },
               "einheit": null,
               "region": "DE",
@@ -488,19 +873,13 @@
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "zr.sorte.nematoden",
-          "thema": "Nematoden: tolerant oder resistent",
-          "werte": [
+            },
             {
               "id": "zr.sorte.nematoden.tolerant",
-              "bezeichnung": "Tolerante Sorten",
+              "bezeichnung": "Nematoden-tolerant",
               "wert": {
                 "typ": "text",
-                "text": "Tolerante Sorten sichern den Ertrag unter Befall; auf Schwerbefallsflächen liefern sie rund 20 % mehr bereinigten Zuckerertrag als anfällige Sorten, senken die Nematodenzahl aber nicht."
+                "text": "sichert Ertrag; Schwerbefall ca. +20 % bereinigter Zuckerertrag; senkt Nematodenzahl nicht"
               },
               "einheit": null,
               "region": "DE",
@@ -512,10 +891,10 @@
             },
             {
               "id": "zr.sorte.nematoden.resistent",
-              "bezeichnung": "Resistente Sorten",
+              "bezeichnung": "Nematoden-resistent",
               "wert": {
                 "typ": "text",
-                "text": "Resistente Sorten senken die Nematodenpopulation. Weil die Resistenz auf nur einem Gen beruht, sollten sie nicht zu häufig auf derselben Fläche stehen."
+                "text": "senkt Population; Ein-Gen-Resistenz: nicht zu oft auf derselben Fläche"
               },
               "einheit": null,
               "region": "DE",
@@ -524,19 +903,13 @@
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "zr.sorte.krankheiten",
-          "thema": "Weitere Toleranzen",
-          "werte": [
+            },
             {
               "id": "zr.sorte.krankheiten.sbr",
-              "bezeichnung": "SBR und Vergilbungsviren",
+              "bezeichnung": "SBR, Vergilbungsviren",
               "wert": {
                 "typ": "text",
-                "text": "Toleranz gegen den Krankheitskomplex SBR und gegen Vergilbungsviren ist in der Sortenübersicht per Fußnote gekennzeichnet; die erste virustolerante Sorte wurde 2023 zugelassen."
+                "text": "Toleranz per Fußnote gekennzeichnet; erste virustolerante Sorte 2023"
               },
               "einheit": null,
               "region": "DE",
@@ -551,7 +924,7 @@
               "bezeichnung": "Rhizoctonia",
               "wert": {
                 "typ": "text",
-                "text": "Unter künstlicher Schwerstinfektion sterben bei weniger anfälligen Sorten im Mittel rund 20 % der Rüben ab, bei den besten 12–15 %, bei der anfälligen Vergleichssorte etwa 50 %."
+                "text": "Schwerstinfektion: weniger anfällige Sorten ca. 20 % Ausfall (beste 12–15 %), anfällige ca. 50 %"
               },
               "einheit": null,
               "region": "DE",
@@ -563,10 +936,10 @@
             },
             {
               "id": "zr.sorte.krankheiten.rhizoctonia.by",
-              "bezeichnung": "Rhizoctonia-tolerante Sorten bei geringem Befall",
+              "bezeichnung": "Rhizoctonia-tolerant bei geringem Befall",
               "wert": {
                 "typ": "text",
-                "text": "In Jahren mit für den Pilz ungünstiger Witterung und auf Flächen mit geringem Befallsdruck liegt das Ertragspotenzial toleranter Sorten bis zu 20 % unter dem anfälliger Sorten."
+                "text": "bis 20 % weniger Ertragspotenzial als anfällige Sorten"
               },
               "einheit": null,
               "region": "BY",
@@ -574,15 +947,14 @@
               "fundstelle": "Abschnitt Kontrollmöglichkeiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "zr.sorte.krankheiten.cercospora",
               "bezeichnung": "Cercospora",
               "wert": {
                 "typ": "text",
-                "text": "Geringer anfällige Sorten helfen, Fungizide einzusparen."
+                "text": "weniger anfällige Sorten sparen Fungizide"
               },
               "einheit": null,
               "region": "DE",
@@ -1020,7 +1392,6 @@
       ]
     },
     "naehrstoffe": {
-      "einleitung": "Der N-Bedarfswert gilt für 650 dt/ha Rüben. Zuckerrüben haben einen geringen Schwefel-, aber einen hohen Borbedarf; Bormangel führt zur Herz- und Trockenfäule.",
       "nBedarf": {
         "ausgangswert": {
           "id": "zr.n.bedarf",
@@ -1047,7 +1418,7 @@
         "hinweis": "Ausgangswert, keine Düngeempfehlung: Der Düngebedarf ergibt sich erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
         "zuUndAbschlaege": [
           {
-            "id": "zr.n.ertrag",
+            "id": "zr.naehrstoffe.n-ertrag",
             "thema": "Abweichendes Ertragsniveau",
             "werte": [
               {
@@ -1084,7 +1455,7 @@
             ]
           },
           {
-            "id": "zr.n.nmin",
+            "id": "zr.naehrstoffe.n-nmin",
             "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
             "werte": [
               {
@@ -1092,7 +1463,7 @@
                 "bezeichnung": "Abschlag",
                 "wert": {
                   "typ": "text",
-                  "text": "Der im Frühjahr gemessene oder nach Richtwerten angesetzte Nmin-Gehalt wird abgezogen."
+                  "text": "Nmin im Frühjahr (gemessen oder Richtwert) abziehen"
                 },
                 "einheit": null,
                 "region": "DE",
@@ -1107,7 +1478,7 @@
                 "bezeichnung": "Probenahmetiefe",
                 "wert": {
                   "typ": "text",
-                  "text": "Mindestens 60 cm; der Nmin-Wert wird bis 90 cm berechnet."
+                  "text": "mind. 60 cm; Berechnung bis 90 cm"
                 },
                 "einheit": null,
                 "region": "BY",
@@ -1120,7 +1491,7 @@
             ]
           },
           {
-            "id": "zr.n.humus",
+            "id": "zr.naehrstoffe.n-humus",
             "thema": "Hoher Humusgehalt",
             "werte": [
               {
@@ -1141,7 +1512,7 @@
             ]
           },
           {
-            "id": "zr.n.organisch",
+            "id": "zr.naehrstoffe.n-org",
             "thema": "Organische Düngung im Vorjahr",
             "werte": [
               {
@@ -1163,8 +1534,8 @@
             ]
           },
           {
-            "id": "zr.n.vorfrucht",
-            "thema": "Vorfrucht und Zwischenfrucht (Mindestabschläge)",
+            "id": "zr.naehrstoffe.n-vf",
+            "thema": "Vorfrucht und Zwischenfrucht",
             "werte": [
               {
                 "id": "zr.n.vorfrucht.gruenland",
@@ -1213,10 +1584,10 @@
               },
               {
                 "id": "zr.n.vorfrucht.zf",
-                "bezeichnung": "Zwischenfrüchte",
+                "bezeichnung": "Zwischenfrüchte, kg N/ha",
                 "wert": {
                   "typ": "text",
-                  "text": "Nichtleguminosen: abgefroren 0, nicht abgefroren und im Frühjahr eingearbeitet 20, im Herbst eingearbeitet 0. Leguminosen: abgefroren 10, nicht abgefroren im Frühjahr 40, im Herbst 10."
+                  "text": "Nichtleguminosen: abgefroren 0, Frühjahr eingearbeitet 20, Herbst 0; Leguminosen: abgefroren 10, Frühjahr 40, Herbst 10"
                 },
                 "einheit": null,
                 "region": "DE",
@@ -1232,7 +1603,41 @@
       },
       "angaben": [
         {
-          "id": "zr.naehr.n",
+          "id": "zr.naehrstoffe.n-teilung",
+          "thema": "Aufteilung der N-Gaben",
+          "werte": [
+            {
+              "id": "zr.x.n-teilung.25",
+              "bezeichnung": "Eine Gabe",
+              "wert": {
+                "typ": "text",
+                "text": "bis 80–100 kg N/ha zur Saat"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 42–48",
+              "stand": "2020-07",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "zr.x.n-teilung.26",
+              "bezeichnung": "Teilung",
+              "wert": {
+                "typ": "text",
+                "text": "über 100 kg N/ha; 2. Gabe 6-Blatt-Stadium"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-ruebe-leitfaden",
+              "fundstelle": "Abschnitt Düngung",
+              "stand": "2023-10",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.naehrstoffe.abfuhr-n",
           "thema": "Stickstoff im Erntegut",
           "werte": [
             {
@@ -1269,7 +1674,7 @@
           ]
         },
         {
-          "id": "zr.naehr.p",
+          "id": "zr.naehrstoffe.abfuhr-p",
           "thema": "Phosphat (P₂O₅)",
           "werte": [
             {
@@ -1305,7 +1710,7 @@
           ]
         },
         {
-          "id": "zr.naehr.k",
+          "id": "zr.naehrstoffe.abfuhr-k",
           "thema": "Kalium (K₂O)",
           "werte": [
             {
@@ -1341,7 +1746,7 @@
           ]
         },
         {
-          "id": "zr.naehr.mg",
+          "id": "zr.naehrstoffe.abfuhr-mg",
           "thema": "Magnesium (MgO)",
           "werte": [
             {
@@ -1377,7 +1782,7 @@
           ]
         },
         {
-          "id": "zr.naehr.s",
+          "id": "zr.naehrstoffe.schwefel",
           "thema": "Schwefel (S)",
           "werte": [
             {
@@ -1430,10 +1835,10 @@
             },
             {
               "id": "zr.naehr.s.pflanze",
-              "bezeichnung": "Ausreichender Gehalt in der Pflanze",
+              "bezeichnung": "Ausreichend in der Pflanze",
               "wert": {
                 "typ": "text",
-                "text": "Mehr als 0,30 % S in der Trockenmasse der Blattspreiten aus dem mittleren Blattkranz zum Bestandesschluss."
+                "text": "> 0,30 % S i. TM (mittlere Blätter, Bestandesschluss)"
               },
               "einheit": null,
               "region": "BY",
@@ -1446,15 +1851,15 @@
           ]
         },
         {
-          "id": "zr.naehr.bor",
-          "thema": "Bor (B)",
+          "id": "zr.naehrstoffe.spuren",
+          "thema": "Spurennährstoffe",
           "werte": [
             {
               "id": "zr.naehr.bor.mangel",
               "bezeichnung": "Bormangel",
               "wert": {
                 "typ": "text",
-                "text": "Rüben haben einen hohen Borbedarf. Mangel zeigt sich als Herz- und Trockenfäule, besonders nach hoher Aufkalkung, in trockenen Jahren und auf kalkreichen, stark tonhaltigen oder sandigen Böden."
+                "text": "hoher Bedarf; Herz- und Trockenfäule; v. a. nach starker Kalkung, Trockenheit, kalkreiche, tonige oder sandige Böden"
               },
               "einheit": null,
               "region": "BY",
@@ -1500,7 +1905,7 @@
             },
             {
               "id": "zr.naehr.bor.entzug",
-              "bezeichnung": "Borentzug mit der Rübe (600 dt/ha)",
+              "bezeichnung": "Borentzug Rübe (600 dt/ha)",
               "wert": {
                 "typ": "spanne",
                 "von": 250,
@@ -1513,6 +1918,26 @@
               "url": "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/informationen/2022_08_iab_info_gelbes_heft.pdf",
               "stand": "2022-08",
               "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.naehrstoffe.organisch",
+          "thema": "Organische Düngung",
+          "werte": [
+            {
+              "id": "zr.x.organisch.27",
+              "bezeichnung": "Organische Düngung",
+              "wert": {
+                "typ": "text",
+                "text": "gut geeignet; mineralischer Start 30–60 kg N/ha"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 42–48",
+              "stand": "2020-07",
+              "status": "ungeprüft"
             }
           ]
         }
@@ -1561,7 +1986,7 @@
               "bezeichnung": "Aussaat",
               "wert": {
                 "typ": "text",
-                "text": "Früh säen und ein gutes Saatbett schaffen; bei Drahtwurm- oder Moosknopfkäfer-Gefahr möglichst keine Endabstandssaat."
+                "text": "früh, gutes Saatbett; bei Drahtwurm, Moosknopfkäfer keine Endabstandssaat"
               },
               "einheit": null,
               "region": "BY",
@@ -1569,8 +1994,7 @@
               "fundstelle": "Steckbriefe Rübenfliege, Drahtwürmer, Moosknopfkäfer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1614,7 +2038,7 @@
               "bezeichnung": "Erdflöhe",
               "wert": {
                 "typ": "text",
-                "text": "Ab April Fensterfraß an den Blättern; Schwelle: 20 % der Blattfläche zerstört und weiterer Fraß. Nur bis etwa zum 6. Laubblatt bedeutsam."
+                "text": "ab April Fensterfraß; Schwelle 20 % Blattfläche zerstört + weiterer Fraß; bis ca. 6. Blatt"
               },
               "einheit": null,
               "region": "BY",
@@ -1622,15 +2046,14 @@
               "fundstelle": "Steckbrief Erdflöhe",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "zr.bbch.10.fliege",
               "bezeichnung": "Rübenfliege",
               "wert": {
                 "typ": "text",
-                "text": "Eiablage ab Anfang Mai. Schwelle: durchschnittlich zwei minierende Maden je Blatt bis zum 6. Laubblatt."
+                "text": "Eiablage ab Anfang Mai; Schwelle Ø 2 Maden je Blatt bis 6. Blatt"
               },
               "einheit": null,
               "region": "BY",
@@ -1638,15 +2061,14 @@
               "fundstelle": "Steckbrief Rübenfliege",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "zr.bbch.10.laus",
               "bezeichnung": "Blattläuse",
               "wert": {
                 "typ": "text",
-                "text": "Zuflug im Mai. Schwelle Grüne Pfirsichblattlaus: eine Laus auf zehn Pflanzen; Warndienst beachten."
+                "text": "Zuflug im Mai; Schwelle Grüne Pfirsichblattlaus 1 je 10 Pflanzen; Warndienst"
               },
               "einheit": null,
               "region": "BY",
@@ -1654,15 +2076,14 @@
               "fundstelle": "Steckbrief Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "zr.bbch.10.sh",
-              "bezeichnung": "Unkraut in der Jugend",
+              "bezeichnung": "Unkraut",
               "wert": {
                 "typ": "text",
-                "text": "Unkrautkonkurrenz im Jugendstadium konsequent beseitigen; auf vielen Betrieben gewinnt die mechanische Unkrautbekämpfung an Bedeutung."
+                "text": "in der Jugend konsequent beseitigen; mechanisch zunehmend"
               },
               "einheit": null,
               "region": "SH",
@@ -1670,8 +2091,7 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/zuckerrueben",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1715,7 +2135,7 @@
               "bezeichnung": "Wasserversorgung",
               "wert": {
                 "typ": "text",
-                "text": "Mit dem Bestandesschluss beginnt eine Zeit hoher Verdunstung und großen Wasserbedarfs."
+                "text": "ab Bestandesschluss hohe Verdunstung, großer Bedarf"
               },
               "einheit": null,
               "region": "DE",
@@ -1730,7 +2150,7 @@
               "bezeichnung": "Schwarze Rübenlaus",
               "wert": {
                 "typ": "text",
-                "text": "Schwelle: 20 % der Pflanzen befallen, bei Reihenschluss 50 %."
+                "text": "Schwelle 20 % befallene Pflanzen, bei Reihenschluss 50 %"
               },
               "einheit": null,
               "region": "BY",
@@ -1738,15 +2158,14 @@
               "fundstelle": "Steckbrief Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "zr.bbch.30.schwefel",
               "bezeichnung": "Schwefel prüfen",
               "wert": {
                 "typ": "text",
-                "text": "Pflanzenanalyse zum Bestandesschluss: mehr als 0,30 % S in den mittleren Blättern gilt als ausreichend."
+                "text": "Pflanzenanalyse Bestandesschluss: > 0,30 % S (mittlere Blätter)"
               },
               "einheit": null,
               "region": "BY",
@@ -1795,10 +2214,10 @@
           "massnahmen": [
             {
               "id": "zr.bbch.40.faeule",
-              "bezeichnung": "Späte Rübenfäule beobachten",
+              "bezeichnung": "Späte Rübenfäule",
               "wert": {
                 "typ": "text",
-                "text": "Ab Juli auf nesterweise Welke und sternförmig abgelegte Blätter achten, zuerst entlang von Fahrgassen und in Senken."
+                "text": "ab Juli nesterweise Welke, sternförmig liegende Blätter (Fahrgassen, Senken)"
               },
               "einheit": null,
               "region": "BY",
@@ -1806,15 +2225,14 @@
               "fundstelle": "Abschnitt Symptome",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "zr.bbch.40.sbr",
               "bezeichnung": "SBR",
               "wert": {
                 "typ": "text",
-                "text": "Ab August können Symptome von SBR auftreten; sie ähneln Vergilbungsviren und Trockenstress, deshalb im Labor abklären lassen."
+                "text": "ab August; ähnelt Vergilbung, Trockenstress: Laborbefund"
               },
               "einheit": null,
               "region": "DE",
@@ -1826,10 +2244,10 @@
             },
             {
               "id": "zr.bbch.40.kampagne",
-              "bezeichnung": "Ernte und Kampagne",
+              "bezeichnung": "Kampagne",
               "wert": {
                 "typ": "text",
-                "text": "Die Zuckerrübenkampagne beginnt nach den Verträgen der Zuckerfabriken etwa ab der zweiten Septemberdekade."
+                "text": "ab ca. zweiter Septemberdekade (Verträge Zuckerfabrik)"
               },
               "einheit": null,
               "region": "DE",
@@ -3018,18 +3436,17 @@
       ]
     },
     "ernteQualitaet": {
-      "einleitung": "Den Erntetermin bestimmt vor allem die Kampagne der Zuckerfabrik. Bezahlt wird nach Zuckergehalt; Kalium, Natrium und Aminostickstoff mindern den Anteil an gewinnbarem Zucker.",
       "angaben": [
         {
-          "id": "zr.ernte.zeitpunkt",
-          "thema": "Erntezeitpunkt",
+          "id": "zr.ernte.erntezeit",
+          "thema": "Erntezeitraum",
           "werte": [
             {
               "id": "zr.ernte.zeitpunkt.de",
-              "bezeichnung": "Beginn der Kampagne",
+              "bezeichnung": "Kampagnebeginn",
               "wert": {
                 "typ": "text",
-                "text": "Etwa ab der zweiten Septemberdekade, nach den Verträgen der Zuckerfabriken; der Beginn schwankt mit der Witterung."
+                "text": "ca. zweite Septemberdekade; witterungsabhängig"
               },
               "einheit": null,
               "region": "DE",
@@ -3041,10 +3458,10 @@
             },
             {
               "id": "zr.ernte.zeitpunkt.dwd",
-              "bezeichnung": "Beobachteter Erntetermin (DWD 2015–2024)",
+              "bezeichnung": "Ernte laut DWD 2015–2024",
               "wert": {
                 "typ": "text",
-                "text": "Median 12. Oktober; die mittlere Hälfte der Meldungen lag zwischen 30. September und 25. Oktober."
+                "text": "Median 12.10.; mittlere Hälfte 30.09.–25.10."
               },
               "einheit": null,
               "region": "DE",
@@ -3052,12 +3469,11 @@
               "fundstelle": "Jahresmelder Zuckerrübe, Phase Ernte",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "geprüft",
-              "hinweis": "Beobachtete Termine, eigene Auswertung."
+              "status": "geprüft"
             },
             {
               "id": "zr.ernte.zeitpunkt.zucker",
-              "bezeichnung": "Zuckereinlagerung im Herbst",
+              "bezeichnung": "Zuckereinlagerung im Herbst bis Tagesmittel ca.",
               "wert": {
                 "typ": "zahl",
                 "zahl": 6
@@ -3074,23 +3490,157 @@
           ]
         },
         {
-          "id": "zr.ernte.qualitaet",
-          "thema": "Qualitätsparameter",
+          "id": "zr.ernte.ernteverf",
+          "thema": "Ernteverfahren",
           "werte": [
             {
-              "id": "zr.ernte.qualitaet.de",
-              "bezeichnung": "Beschriebene Merkmale",
+              "id": "zr.x.ernteverf.28",
+              "bezeichnung": "Ernte",
               "wert": {
                 "typ": "text",
-                "text": "Zuckergehalt und bereinigter Zuckergehalt, Gehalte an Kalium + Natrium und Aminostickstoff; daraus ergibt sich der bereinigte Zuckerertrag."
+                "text": "Rodung, Lagerung in Mieten"
               },
               "einheit": null,
               "region": "DE",
-              "quelle": "bsa-bsl-getreide-2026",
-              "fundstelle": "Sortenübersicht Zuckerrübe (S. 290)",
-              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
-              "stand": "2026-07-21",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 74–90",
+              "stand": "2020-07",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.ernte.ertrag",
+          "thema": "Ertragsniveau",
+          "werte": [
+            {
+              "id": "zr.x.ertrag.29",
+              "bezeichnung": "Ertragsniveau N-Bedarfswert",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 650.0
+              },
+              "einheit": "dt/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "zr.x.ertrag.30",
+              "bezeichnung": "Ernte 2024",
+              "wert": {
+                "typ": "text",
+                "text": "Ø 83,9 t/ha"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-schaubild-zr",
+              "fundstelle": "Schaubild (nach BLE)",
+              "stand": "2025-06",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "zr.x.ertrag.31",
+              "bezeichnung": "Ertragsziel Händlerratgeber",
+              "wert": {
+                "typ": "spanne",
+                "von": 750.0,
+                "bis": 850.0
+              },
+              "einheit": "dt/ha",
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 123–125",
+              "stand": "2025-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.ernte.lagerung",
+          "thema": "Lagerung",
+          "werte": [
+            {
+              "id": "zr.ernte.lagerung.de",
+              "bezeichnung": "Zuckerverluste in der Miete",
+              "wert": {
+                "typ": "text",
+                "text": "Atmung verbraucht Zucker, mehr bei Wärme; verletzte Rüben 3–4× mehr Verlust (britische Daten); Erde, Blattreste: warme Stellen; schonend roden, sauber lagern"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "liz-miete-vlies",
+              "fundstelle": "Abschnitt Was in der Rübe passiert",
+              "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/was-in-der-miete-passiert-und-was-das-vlies-dabei-leistet",
+              "stand": "2026-11-27",
               "status": "geprüft"
+            },
+            {
+              "id": "zr.ernte.lagerung.vlies",
+              "bezeichnung": "Vlies",
+              "wert": {
+                "typ": "text",
+                "text": "puffert Temperatur, schützt vor Frost-Tau-Wechsel und Regen, lässt CO₂, Feuchte durch; kann Verluste in kalten Perioden mehr als halbieren"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "liz-miete-vlies",
+              "fundstelle": "Abschnitt Wo das Vlies ansetzt",
+              "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/was-in-der-miete-passiert-und-was-das-vlies-dabei-leistet",
+              "stand": "2026-11-27",
+              "status": "geprüft"
+            },
+            {
+              "id": "zr.ernte.lagerung.frost",
+              "bezeichnung": "Frost",
+              "wert": {
+                "typ": "text",
+                "text": "gefroren gerodete Rüben nicht lagerfähig; Langzeitmieten vor schädlichem Frost abdecken, danach nicht mehr"
+              },
+              "einheit": null,
+              "region": "NW",
+              "quelle": "liz-mietenabdeckung-2026",
+              "fundstelle": "Meldung vom 23.11.2026",
+              "url": "https://www.liz-online.de/meldungen/meldung-rheinland/start-der-mietenabdeckung-im-rheinland-erfolgt-1",
+              "stand": "2026-11-23",
+              "status": "geprüft"
+            },
+            {
+              "id": "zr.x.lagerung.32",
+              "bezeichnung": "Miete",
+              "wert": {
+                "typ": "text",
+                "text": "A-Form, 2–3,5 m hoch, Vlies; Schutz vor Frost unter −3 °C"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-ruebe",
+              "fundstelle": "S. 74–90",
+              "stand": "2020-07",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "zr.ernte.oel",
+          "thema": "Öl-, Stärke- bzw. Zuckergehalt",
+          "werte": [
+            {
+              "id": "zr.x.oel.33",
+              "bezeichnung": "Zuckergehalt",
+              "wert": {
+                "typ": "text",
+                "text": "ca. 18 %"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-schaubild-zr",
+              "fundstelle": "Schaubild",
+              "stand": "2025-06",
+              "status": "ungeprüft"
             },
             {
               "id": "zr.ernte.qualitaet.gehalt",
@@ -3107,10 +3657,31 @@
               "stand": "2026-07-21",
               "status": "geprüft",
               "hinweis": "Rundwert; durch Züchtung von ursprünglich etwa 3 % gesteigert."
+            }
+          ]
+        },
+        {
+          "id": "zr.ernte.quali-sonst",
+          "thema": "Weitere Qualitätsmerkmale",
+          "werte": [
+            {
+              "id": "zr.ernte.qualitaet.de",
+              "bezeichnung": "Beschriebene Merkmale",
+              "wert": {
+                "typ": "text",
+                "text": "Zucker, bereinigter Zucker, K + Na, Amino-N → bereinigter Zuckerertrag"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Sortenübersicht Zuckerrübe (S. 290)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "geprüft"
             },
             {
               "id": "zr.ernte.qualitaet.tm",
-              "bezeichnung": "Trockenmasse der Rübe",
+              "bezeichnung": "Trockenmasse Rübe",
               "wert": {
                 "typ": "zahl",
                 "zahl": 23
@@ -3122,19 +3693,13 @@
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "zr.ernte.schaeden",
-          "thema": "Qualitätsmindernde Krankheiten",
-          "werte": [
+            },
             {
               "id": "zr.ernte.schaeden.by",
               "bezeichnung": "Fäulen",
               "wert": {
                 "typ": "text",
-                "text": "Späte Rübenfäule senkt Zuckergehalt und gewinnbaren Zucker und macht Partien weniger lagerfähig; auch Gürtelschorf mindert die Lagerfähigkeit."
+                "text": "Späte Rübenfäule: weniger Zucker, schlechter lagerfähig; Gürtelschorf: schlechter lagerfähig"
               },
               "einheit": null,
               "region": "BY",
@@ -3142,74 +3707,6 @@
               "fundstelle": "Abschnitt Wirtschaftliche Bedeutung",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "zr.ernte.lagerung",
-          "thema": "Lagerung (Miete)",
-          "werte": [
-            {
-              "id": "zr.ernte.lagerung.de",
-              "bezeichnung": "Zuckerverluste in der Miete",
-              "wert": {
-                "typ": "text",
-                "text": "Die Rübe atmet nach der Rodung weiter und verbraucht dabei Zucker, umso mehr, je wärmer es ist. Verletzte Rüben verlieren nach britischen Daten drei- bis viermal so viel Zucker wie unbeschädigte; Erde und Blattreste in der Miete behindern den Luftaustausch und lassen warme Stellen entstehen. Schonend roden und sauber lagern ist deshalb entscheidend."
-              },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "liz-miete-vlies",
-              "fundstelle": "Abschnitt Was in der Rübe passiert",
-              "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/was-in-der-miete-passiert-und-was-das-vlies-dabei-leistet",
-              "stand": "2026-11-27",
-              "status": "geprüft"
-            },
-            {
-              "id": "zr.ernte.lagerung.vlies",
-              "bezeichnung": "Abdeckung mit Vlies",
-              "wert": {
-                "typ": "text",
-                "text": "Vlies puffert die Temperatur, schützt vor Durchfrieren und Auftauen und vor Regen, lässt aber CO₂ und Feuchte entweichen. In kalten oder wechselhaften Lagerperioden kann es die Zuckerverluste auf weniger als die Hälfte senken."
-              },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "liz-miete-vlies",
-              "fundstelle": "Abschnitt Wo das Vlies ansetzt",
-              "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/was-in-der-miete-passiert-und-was-das-vlies-dabei-leistet",
-              "stand": "2026-11-27",
-              "status": "geprüft"
-            },
-            {
-              "id": "zr.ernte.lagerung.frost",
-              "bezeichnung": "Frost",
-              "wert": {
-                "typ": "text",
-                "text": "Gefroren gerodete Rüben sind weder lager- noch nach wenigen Tagen verarbeitungsfähig. Mieten für die Langzeitlagerung werden abgedeckt, bevor rübenschädigender Frost einsetzt; nach dem Frosteintritt nicht mehr abdecken."
-              },
-              "einheit": null,
-              "region": "NW",
-              "quelle": "liz-mietenabdeckung-2026",
-              "fundstelle": "Meldung vom 23.11.2026",
-              "url": "https://www.liz-online.de/meldungen/meldung-rheinland/start-der-mietenabdeckung-im-rheinland-erfolgt-1",
-              "stand": "2026-11-23",
-              "status": "geprüft",
-              "hinweis": "Aktuelle Meldung für das Rheinland; Termine und Fristen gelten nur für die Kampagne 2026."
-            },
-            {
-              "id": "zr.ernte.lagerung.temp",
-              "bezeichnung": "Lagertemperatur und Lagerdauer",
-              "wert": {
-                "typ": "keineAngabe",
-                "grund": "Keine Zahlenwerte zu Temperatur oder Lagerdauer gefunden; die LIZ-Broschüre „Ernte und Lagerung“ ist nur mit Login zugänglich."
-              },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "liz-miete-vlies",
-              "fundstelle": "Hinweis auf die Broschüre „Ernte und Lagerung“",
-              "url": "https://www.liz-online.de/meldungen/meldung-ueberregional/was-in-der-miete-passiert-und-was-das-vlies-dabei-leistet",
-              "stand": "2026-11-27",
               "status": "geprüft"
             }
           ]

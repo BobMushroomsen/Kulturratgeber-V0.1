@@ -1,4 +1,4 @@
-import { fachwertZu, quelleZu } from '../daten';
+import { quelleZu } from '../daten';
 import { formatiereWert, sichtbar } from '../format';
 import { datumText, MONATE, tagVon, zeitstrahl, zustandAm, type Ereignis } from '../jahreslauf';
 import { link } from '../route';
@@ -6,6 +6,7 @@ import type { Angabe, Fachwert, KulturMitDaten } from '../schema';
 import type { RegionFilter } from '../zustand';
 import { StatusAbzeichen } from '../components/Fachwert';
 import { BbchAbbildungen } from '../components/BbchAbbildungen';
+import { KulturListe, type Eignung } from '../components/Fruchtfolge';
 
 interface Props {
   kultur: KulturMitDaten;
@@ -70,18 +71,22 @@ function Zeile({ titel, werte: alle, region, ziel }: { titel: string; werte: Fac
   );
 }
 
-function Verweise({ titel, ids, k, region }: { titel: string; ids?: string[]; k: KulturMitDaten; region: RegionFilter }) {
-  const eintraege = (ids ?? []).map((id) => fachwertZu(id)).filter((x) => !!x && sichtbar(x.f, region));
+function Fruchtfolge({ titel, eignung, region }: { titel: string; eignung: Eignung; region: RegionFilter }) {
+  const gut = eignung.geeignet.filter((f) => sichtbar(f, region));
+  const schlecht = eignung.ungeeignet.filter((f) => sichtbar(f, region));
   return (
     <div className="ueberblick-zeile">
       <h4>{titel}</h4>
-      <ul className="punkte">
-        {eintraege.length === 0 ? (
-          <li className="gedaempft">Keine Angabe.</li>
-        ) : (
-          eintraege.map((x) => <Punkt key={x!.f.id} f={x!.f} kultur={x!.kultur.id === k.id ? undefined : x!.kultur.name} />)
-        )}
-      </ul>
+      <div className="fruchtfolge-paar">
+        <div>
+          <span className="fruchtfolge-titel">Geeignet</span>
+          <KulturListe werte={gut} art="geeignet" />
+        </div>
+        <div>
+          <span className="fruchtfolge-titel">Ungeeignet</span>
+          <KulturListe werte={schlecht} art="ungeeignet" />
+        </div>
+      </div>
     </div>
   );
 }
@@ -96,8 +101,8 @@ export function Kurzuebersicht({ kultur: k, region }: Props) {
       <div className="karte-kopf">
         <h3 id="kurz">Auf einen Blick</h3>
       </div>
-      <Verweise titel="Vorfrucht" ids={a.standortFruchtfolge.vorfrucht} k={k} region={region} />
-      <Verweise titel="Folgefrucht" ids={a.standortFruchtfolge.folgefrucht} k={k} region={region} />
+      <Fruchtfolge titel="Vorfrucht" eignung={a.standortFruchtfolge.vorfrucht} region={region} />
+      <Fruchtfolge titel="Folgefrucht" eignung={a.standortFruchtfolge.folgefrucht} region={region} />
       <Zeile titel="Saatzeit" werte={werte(angabeMit(k, 'aussaat.saatzeit'))} region={region} ziel={link.kultur(k.id, 'aussaat')} />
       <Zeile titel="Saatstärke" werte={werte(angabeMit(k, 'aussaat.saatstaerke'))} region={region} ziel={link.kultur(k.id, 'aussaat')} />
       <Zeile titel="Saattiefe" werte={werte(angabeMit(k, 'aussaat.saattiefe'))} region={region} ziel={link.kultur(k.id, 'aussaat')} />

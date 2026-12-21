@@ -6,41 +6,59 @@
   "bearbeitung": "in Arbeit",
   "abschnitte": {
     "standortFruchtfolge": {
-      "einleitung": "Die Ackerbohne ist eine Körnerleguminose, die sich über Knöllchenbakterien selbst mit Stickstoff versorgt. Sie braucht Wasser, vor allem zur Blüte, und lockert enge Getreide-Raps-Fruchtfolgen auf.",
       "angaben": [
         {
-          "id": "ab.standort.boden",
-          "thema": "Boden und Wasser",
+          "id": "ab.standort.nutzung",
+          "thema": "Nutzung",
           "werte": [
             {
-              "id": "ab.standort.boden.sh",
-              "bezeichnung": "Bodenansprüche",
+              "id": "ab.ernte.verwertung.sh",
+              "bezeichnung": "Absatz",
               "wert": {
                 "typ": "text",
-                "text": "Mittlere bis schwere Standorte mit ausreichender Wasserversorgung."
+                "text": "Mischfutter, Eiweißträger; Preisvorteil bei eigener Verfütterung"
               },
               "einheit": null,
               "region": "SH",
               "quelle": "lksh-anbautelegramm-ab",
-              "fundstelle": "Anbautelegramm",
+              "fundstelle": "Hinweise zum Anbau",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
               "status": "geprüft"
-            },
+            }
+          ]
+        },
+        {
+          "id": "ab.standort.boden",
+          "thema": "Boden",
+          "werte": [
             {
-              "id": "ab.standort.boden.sh.geest",
-              "bezeichnung": "Leichte Böden",
+              "id": "ab.x.boden.1",
+              "bezeichnung": "Geeignet",
               "wert": {
                 "typ": "text",
-                "text": "Marsch- und Lehmböden erfüllen die Ansprüche gut. Leichtere Geestböden sind wegen der unsicheren Wasserversorgung im Sommer nicht zu empfehlen; dort eher Futtererbsen oder Blaue Lupinen."
+                "text": "mittlere bis schwere Böden"
               },
               "einheit": null,
-              "region": "SH",
-              "quelle": "lksh-ackerbohnen-2018",
-              "fundstelle": "Abschnitt Ansprüche an den Standort",
-              "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
-              "stand": "2018-01-27",
-              "status": "geprüft"
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 84 Ackerbohne",
+              "stand": "2025-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ab.x.boden.2",
+              "bezeichnung": "Eignung leichter Böden",
+              "wert": {
+                "typ": "text",
+                "text": "unsicher"
+              },
+              "einheit": null,
+              "region": "NW",
+              "quelle": "lwk-nrw-fruchtfolge",
+              "fundstelle": "Tab. 3 Sommerungen",
+              "stand": "2015-02",
+              "status": "ungeprüft"
             }
           ]
         },
@@ -68,15 +86,71 @@
           ]
         },
         {
-          "id": "ab.standort.fruchtfolge",
-          "thema": "Fruchtfolge",
+          "id": "ab.standort.wasser",
+          "thema": "Wasser",
+          "werte": [
+            {
+              "id": "ab.standort.boden.sh",
+              "bezeichnung": "Ansprüche",
+              "wert": {
+                "typ": "text",
+                "text": "mittlere bis schwere Standorte, ausreichend Wasser"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-ab",
+              "fundstelle": "Anbautelegramm",
+              "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "geprüft"
+            },
+            {
+              "id": "ab.standort.boden.sh.geest",
+              "bezeichnung": "Leichte Böden",
+              "wert": {
+                "typ": "text",
+                "text": "Marsch, Lehm gut; leichte Geest nicht (Sommertrockenheit), eher Erbse, Blaue Lupine"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-ackerbohnen-2018",
+              "fundstelle": "Abschnitt Ansprüche an den Standort",
+              "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
+              "stand": "2018-01-27",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ab.standort.frost",
+          "thema": "Winterhärte und Frost",
+          "werte": [
+            {
+              "id": "ab.x.frost.3",
+              "bezeichnung": "Sommerform",
+              "wert": {
+                "typ": "text",
+                "text": "Spätfröste unter −5 °C schädlich; Winterackerbohne Herbstsaat"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 84 Ackerbohne",
+              "stand": "2025-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ab.standort.pause",
+          "thema": "Anbaupause und Selbstverträglichkeit",
           "werte": [
             {
               "id": "ab.standort.fruchtfolge.pause",
               "bezeichnung": "Anbaupause",
               "wert": {
                 "typ": "text",
-                "text": "Mindestens vier Jahre, je länger, desto besser (Bodenmüdigkeit)."
+                "text": "mind. 4 Jahre, länger besser"
               },
               "einheit": null,
               "region": "SH",
@@ -88,10 +162,10 @@
             },
             {
               "id": "ab.standort.fruchtfolge.grund",
-              "bezeichnung": "Grund der Anbaupause",
+              "bezeichnung": "Grund",
               "wert": {
                 "typ": "text",
-                "text": "Bodenmüdigkeit, unter anderem durch bodenbürtige Fuß- und Wurzelkrankheiten wie Fusarium und Rhizoctonia."
+                "text": "Bodenmüdigkeit, u. a. Fusarium, Rhizoctonia"
               },
               "einheit": null,
               "region": "SH",
@@ -102,26 +176,11 @@
               "status": "geprüft"
             },
             {
-              "id": "ab.standort.fruchtfolge.vorfrucht",
-              "bezeichnung": "Ansprüche an die Vorfrucht",
-              "wert": {
-                "typ": "text",
-                "text": "Keine besonderen Ansprüche an die Vorfrucht."
-              },
-              "einheit": null,
-              "region": "SH",
-              "quelle": "lksh-anbautelegramm-ab",
-              "fundstelle": "Anbautelegramm",
-              "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
-              "stand": "2018-01",
-              "status": "geprüft"
-            },
-            {
               "id": "ab.standort.fruchtfolge.raps",
               "bezeichnung": "Alternative zu Raps",
               "wert": {
                 "typ": "text",
-                "text": "Fruchtfolgealternative für Winterraps auf Flächen mit starker Kohlhernie; lockert enge Getreide-Raps-Folgen auf."
+                "text": "bei starker Kohlhernie; lockert Getreide-Raps-Folgen"
               },
               "einheit": null,
               "region": "SH",
@@ -136,7 +195,7 @@
               "bezeichnung": "Beispielfruchtfolge",
               "wert": {
                 "typ": "text",
-                "text": "Statt Raps – Weizen – Gerste etwa Raps – Weizen – Ackerbohne – Weizen – Gerste; Raps und Ackerbohne stehen dann nur alle fünf Jahre auf der Fläche."
+                "text": "Raps – Weizen – Ackerbohne – Weizen – Gerste"
               },
               "einheit": null,
               "region": "SH",
@@ -149,15 +208,63 @@
           ]
         },
         {
-          "id": "ab.standort.vorfruchtwert",
-          "thema": "Ackerbohne als Vorfrucht",
+          "id": "ab.standort.ff-anteil",
+          "thema": "Maximaler Anteil in der Fruchtfolge",
+          "werte": [
+            {
+              "id": "ab.x.ff-anteil.10",
+              "bezeichnung": "max. Anbaukonzentration günstig / ungünstig",
+              "wert": {
+                "typ": "text",
+                "text": "25 % / 20 %"
+              },
+              "einheit": null,
+              "region": "NW",
+              "quelle": "lwk-nrw-fruchtfolge",
+              "fundstelle": "Tab. 1 (nach Baeumer 1990)",
+              "stand": "2015-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ab.x.ff-anteil.11",
+              "bezeichnung": "Richtwert (großkörnige Leguminosen)",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 25.0
+              },
+              "einheit": "%",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.28, S. 385",
+              "stand": "2023",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ab.x.ff-anteil.12",
+              "bezeichnung": "Schweiz",
+              "wert": {
+                "typ": "text",
+                "text": "25 %, Anbaupause 3/4"
+              },
+              "einheit": null,
+              "region": "INT",
+              "quelle": "agroscope-fruchtfolge",
+              "fundstelle": "Tabelle 1",
+              "stand": "2019",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ab.standort.vf-wert",
+          "thema": "Vorfruchtwert für die Folgekultur",
           "werte": [
             {
               "id": "ab.standort.vorfruchtwert.sh",
               "bezeichnung": "Vorfruchtwirkung",
               "wert": {
                 "typ": "text",
-                "text": "Sehr gute Vorfruchtwirkung für Getreide, vor allem Winterweizen – vergleichbar mit Winterraps und besser."
+                "text": "sehr gut für Getreide, v. a. Winterweizen; wie Winterraps oder besser"
               },
               "einheit": null,
               "region": "SH",
@@ -169,7 +276,7 @@
             },
             {
               "id": "ab.standort.vorfruchtwert.duev",
-              "bezeichnung": "N-Abschlag bei der Folgekultur nach Körnerleguminosen",
+              "bezeichnung": "N-Abschlag Folgekultur nach Körnerleguminosen",
               "wert": {
                 "typ": "zahl",
                 "zahl": 10
@@ -184,48 +291,151 @@
               "hinweis": "Mindestabschlag bei der Düngebedarfsermittlung der Folgekultur."
             },
             {
-              "id": "ab.standort.vorfruchtwert.raps",
-              "bezeichnung": "Raps als Folgekultur",
+              "id": "ab.n.folge.by",
+              "bezeichnung": "N-Abschlag Folgekultur",
               "wert": {
-                "typ": "text",
-                "text": "Winterraps könnte den hinterlassenen Stickstoff vor Winter am besten nutzen; das gelingt in Schleswig-Holstein aber selten, weil die Bohnen oft erst nach dem spätesten Rapssaattermin gedroschen werden."
+                "typ": "zahl",
+                "zahl": 10
               },
-              "einheit": null,
-              "region": "SH",
-              "quelle": "lksh-ackerbohnen-2018",
-              "fundstelle": "Abschnitt Aufnahme in die Fruchtfolge",
-              "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
-              "stand": "2018-01-27",
+              "einheit": "kg N/ha",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 9a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "geprüft"
+            },
+            {
+              "id": "ab.n.folge.duev",
+              "bezeichnung": "N-Abschlag Folgekultur, min.",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 10
+              },
+              "einheit": "kg N/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 7",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
               "status": "geprüft"
             }
           ]
         }
       ],
-      "vorfrucht": [
-        "ab.standort.fruchtfolge.vorfrucht",
-        "ab.standort.fruchtfolge.pause",
-        "ab.standort.fruchtfolge.grund"
-      ],
-      "folgefrucht": [
-        "ab.standort.vorfruchtwert.sh",
-        "ab.standort.vorfruchtwert.raps",
-        "wro.standort.fruchtfolge.sh",
-        "ab.standort.vorfruchtwert.duev"
-      ]
+      "vorfrucht": {
+        "geeignet": [
+          {
+            "id": "ab.x.vf-gut.4",
+            "bezeichnung": "keine besonderen Ansprüche",
+            "wert": {
+              "typ": "text",
+              "text": "alle Kulturen außer Leguminosen"
+            },
+            "einheit": null,
+            "region": "SH",
+            "quelle": "lksh-anbautelegramm-ab",
+            "fundstelle": "Anbautelegramm",
+            "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
+            "stand": "2018-01",
+            "status": "ungeprüft"
+          }
+        ],
+        "ungeeignet": [
+          {
+            "id": "ab.x.vf-schlecht.5",
+            "bezeichnung": "Vorfrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Ackerbohnen, Erbsen"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Zeichen −)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          }
+        ]
+      },
+      "folgefrucht": {
+        "geeignet": [
+          {
+            "id": "ab.x.ff-gut.6",
+            "bezeichnung": "sehr gut",
+            "wert": {
+              "typ": "text",
+              "text": "Getreide, v. a. Winterweizen"
+            },
+            "einheit": null,
+            "region": "SH",
+            "quelle": "lksh-anbautelegramm-ab",
+            "fundstelle": "Anbautelegramm",
+            "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
+            "stand": "2018-01",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ab.x.ff-gut.7",
+            "bezeichnung": "N-Nutzung am besten, in SH selten möglich (Ernte nach letztem Rapssaattermin)",
+            "wert": {
+              "typ": "text",
+              "text": "Winterraps"
+            },
+            "einheit": null,
+            "region": "SH",
+            "quelle": "lksh-ackerbohnen-2018",
+            "fundstelle": "Abschnitt Aufnahme in die Fruchtfolge",
+            "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
+            "stand": "2018-01-27",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ab.x.ff-gut.8",
+            "bezeichnung": "Folgefrucht geeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Winterroggen"
+            },
+            "einheit": null,
+            "region": "SH",
+            "quelle": "lksh-anbautechnik-roggen",
+            "fundstelle": "Tabelle Anbautechnik",
+            "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+            "stand": "2022-03",
+            "status": "ungeprüft"
+          }
+        ],
+        "ungeeignet": [
+          {
+            "id": "ab.x.ff-schlecht.9",
+            "bezeichnung": "Folgefrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Ackerbohnen, Winterraps, Zuckerrüben"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Spalte Ackerbohnen, Zeichen −)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          }
+        ]
+      }
     },
     "bodenbearbeitung": {
-      "einleitung": "Die Ackerbohne kommt mit Pflug und Mulchsaat zurecht. Wichtig ist ein gut abgetrocknetes Saatbett ohne Verdichtungen und Schmierschichten.",
       "angaben": [
         {
-          "id": "ab.boden.verfahren",
-          "thema": "Bestellverfahren",
+          "id": "ab.boden.grund",
+          "thema": "Grundbodenbearbeitung",
           "werte": [
             {
               "id": "ab.boden.verfahren.sh",
               "bezeichnung": "Pflug oder Mulchsaat",
               "wert": {
                 "typ": "text",
-                "text": "Pflugfurche oder Lockerung mit dem Grubber als Mulchsaat sind betriebsindividuell zu wählen; die Ackerbohne kommt mit beiden zurecht. Für Neueinsteiger eher die Bestellung nach Pflugfurche."
+                "text": "beides möglich; für Einsteiger Pflug"
               },
               "einheit": null,
               "region": "SH",
@@ -237,10 +447,10 @@
             },
             {
               "id": "ab.boden.verfahren.saatbett",
-              "bezeichnung": "Saatbett vor Saatzeit",
+              "bezeichnung": "Bodenzustand vor Saattermin",
               "wert": {
                 "typ": "text",
-                "text": "Ein guter Bodenzustand zur Saat geht vor einem frühen Termin; Verdichtungen und Schmierschichten durch zu nasse Bedingungen vermeiden."
+                "text": "keine Verdichtung, Schmierschichten durch Nässe"
               },
               "einheit": null,
               "region": "SH",
@@ -253,30 +463,15 @@
           ]
         },
         {
-          "id": "ab.boden.technik",
-          "thema": "Sätechnik",
+          "id": "ab.boden.saatbett",
+          "thema": "Saatbett",
           "werte": [
             {
               "id": "ab.boden.technik.sh",
-              "bezeichnung": "Geeignete Technik",
+              "bezeichnung": "Sätechnik",
               "wert": {
                 "typ": "text",
-                "text": "Drillmaschine mit Rollscharen (Ablagetiefe beachten), Einzelkornsätechnik oder Direktsämaschine."
-              },
-              "einheit": null,
-              "region": "SH",
-              "quelle": "lksh-anbautelegramm-ab",
-              "fundstelle": "Anbautelegramm",
-              "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
-              "stand": "2018-01",
-              "status": "geprüft"
-            },
-            {
-              "id": "ab.boden.technik.reihe",
-              "bezeichnung": "Reihenabstand",
-              "wert": {
-                "typ": "text",
-                "text": "Einfacher oder doppelter Getreideabstand, je nach Drilltechnik."
+                "text": "Drillmaschine mit Rollscharen, Einzelkorn- oder Direktsaat"
               },
               "einheit": null,
               "region": "SH",
@@ -289,15 +484,15 @@
           ]
         },
         {
-          "id": "ab.boden.ungras",
-          "thema": "Unkraut und Ungras",
+          "id": "ab.boden.unkraut",
+          "thema": "Unkraut und Ungras (ackerbaulich)",
           "werte": [
             {
               "id": "ab.boden.ungras.sh",
               "bezeichnung": "Spät schließende Bestände",
               "wert": {
                 "typ": "text",
-                "text": "Weil sich die Bestände spät schließen, hat die Unkrautbekämpfung große Bedeutung. Auf stark mit Ackerfuchsschwanz belasteten Flächen ist die Ackerbohne nicht ohne Weiteres die beste Sommerung."
+                "text": "Unkrautbekämpfung wichtig; bei starkem Ackerfuchsschwanz ungünstig"
               },
               "einheit": null,
               "region": "SH",
@@ -309,10 +504,10 @@
             },
             {
               "id": "ab.boden.ungras.mechanisch",
-              "bezeichnung": "Mechanische Bekämpfung",
+              "bezeichnung": "Mechanisch",
               "wert": {
                 "typ": "text",
-                "text": "Unter trockenen Bedingungen auf leichten bis mittleren Böden möglich."
+                "text": "bei Trockenheit auf leichten bis mittleren Böden"
               },
               "einheit": null,
               "region": "SH",
@@ -320,15 +515,13 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         }
       ]
     },
     "aussaat": {
-      "einleitung": "Ackerbohnen werden früh, tief und mit wenigen, großen Körnern gesät. Die tiefe Ablage sichert Wasser für Keimung und Blüte und schützt vor Vogelfraß.",
       "angaben": [
         {
           "id": "ab.aussaat.saatzeit",
@@ -339,7 +532,7 @@
               "bezeichnung": "Saatzeit",
               "wert": {
                 "typ": "text",
-                "text": "So früh wie möglich; die Ackerbohne verträgt Frost bis etwa −5 °C."
+                "text": "so früh wie möglich; Frost bis ca. −5 °C"
               },
               "einheit": null,
               "region": "SH",
@@ -354,7 +547,7 @@
               "bezeichnung": "Frühester Termin",
               "wert": {
                 "typ": "text",
-                "text": "Wegen der Frosttoleranz ist die Saat ab Ende Februar möglich. Langjährig zeigt sich aber kein direkter Zusammenhang zwischen früher Saat und Ertrag; die Witterung im Sommer wiegt schwerer."
+                "text": "ab Ende Februar; früher Termin langfristig ohne klaren Ertragsvorteil"
               },
               "einheit": null,
               "region": "SH",
@@ -365,20 +558,18 @@
               "status": "geprüft"
             },
             {
-              "id": "ab.aussaat.saatzeit.dwd",
-              "bezeichnung": "Beobachtete Bestellung (DWD)",
+              "id": "ab.x.saatzeit.13",
+              "bezeichnung": "Sommerform",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "Der DWD beobachtet die Ackerbohne nicht."
+                "typ": "text",
+                "text": "Mitte/Ende Februar bis Anfang April"
               },
               "einheit": null,
               "region": "DE",
-              "quelle": "dwd-phaenologie",
-              "fundstelle": "Jahresmelder Kulturpflanzen",
-              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 84 Ackerbohne",
+              "stand": "2025-11",
+              "status": "ungeprüft"
             }
           ]
         },
@@ -388,7 +579,7 @@
           "werte": [
             {
               "id": "ab.aussaat.saatstaerke.sh",
-              "bezeichnung": "Empfohlene Saatstärke",
+              "bezeichnung": "Saatstärke",
               "wert": {
                 "typ": "spanne",
                 "von": 45,
@@ -429,15 +620,57 @@
           ]
         },
         {
+          "id": "ab.aussaat.reihe",
+          "thema": "Reihenabstand",
+          "werte": [
+            {
+              "id": "ab.boden.technik.reihe",
+              "bezeichnung": "Reihenabstand",
+              "wert": {
+                "typ": "text",
+                "text": "einfacher oder doppelter Getreideabstand"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautelegramm-ab",
+              "fundstelle": "Anbautelegramm",
+              "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
+              "stand": "2018-01",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ab.aussaat.bodentemp",
+          "thema": "Bodentemperatur zur Saat",
+          "werte": [
+            {
+              "id": "ab.x.bodentemp.14",
+              "bezeichnung": "Keimtemperatur min.",
+              "wert": {
+                "typ": "spanne",
+                "von": 2.0,
+                "bis": 3.0
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.4, S. 294",
+              "stand": "2023",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
           "id": "ab.aussaat.saatgut",
-          "thema": "Saatgut",
+          "thema": "Saat- und Pflanzgut",
           "werte": [
             {
               "id": "ab.aussaat.saatgut.impfung",
-              "bezeichnung": "Impfung mit Knöllchenbakterien",
+              "bezeichnung": "Impfung",
               "wert": {
                 "typ": "text",
-                "text": "In Schleswig-Holstein nach bisherigen Erfahrungen nicht nötig, auch nach sehr langen Anbaupausen."
+                "text": "in SH nicht nötig, auch nach langer Pause"
               },
               "einheit": null,
               "region": "SH",
@@ -445,15 +678,14 @@
               "fundstelle": "Abschnitt Düngung",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ab.aussaat.saatgut.beize",
               "bezeichnung": "Beizung",
               "wert": {
                 "typ": "text",
-                "text": "Das Saatgut kann gegen Auflaufkrankheiten gebeizt werden."
+                "text": "gegen Auflaufkrankheiten möglich"
               },
               "einheit": null,
               "region": "SH",
@@ -461,23 +693,22 @@
               "fundstelle": "Abschnitt Pflanzenschutz",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         }
       ],
       "sortenkriterien": [
         {
-          "id": "ab.sorte.kriterien",
-          "thema": "Wichtige Merkmale",
+          "id": "ab.aussaat.sortenkrit",
+          "thema": "Wichtige Kriterien",
           "werte": [
             {
               "id": "ab.sorte.kriterien.sh",
-              "bezeichnung": "Ertrag, Standfestigkeit, Abreife",
+              "bezeichnung": "Kriterien",
               "wert": {
                 "typ": "text",
-                "text": "Neben dem Ertrag zählen Standfestigkeit und Abreife; für die eigene Verfütterung auch Tannin- und Proteingehalt."
+                "text": "Ertrag, Standfestigkeit, Abreife; für Verfütterung Tannin, Protein"
               },
               "einheit": null,
               "region": "SH",
@@ -485,21 +716,14 @@
               "fundstelle": "Abschnitt Sortenwahl",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "ab.sorte.tannin",
-          "thema": "Tannin und Vicin",
-          "werte": [
+              "status": "geprüft"
+            },
             {
               "id": "ab.sorte.tannin.sh",
-              "bezeichnung": "Tanninhaltig oder tanninfrei",
+              "bezeichnung": "Tannin",
               "wert": {
                 "typ": "text",
-                "text": "Tanninhaltige Sorten eignen sich besser für Wiederkäuer, tanninfreie besser für Schweine."
+                "text": "tanninhaltig für Wiederkäuer, tanninfrei für Schweine"
               },
               "einheit": null,
               "region": "SH",
@@ -507,15 +731,14 @@
               "fundstelle": "Abschnitt Sortenwahl",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/ackerbohnen/",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ab.sorte.tannin.feldaufgang",
-              "bezeichnung": "Nachteil tanninfreier Sorten",
+              "bezeichnung": "Tanninfrei",
               "wert": {
                 "typ": "text",
-                "text": "Tanninfreie Sorten sind empfindlicher, was sich vor allem in schlechterem Feldaufgang zeigt."
+                "text": "empfindlicher, schlechterer Feldaufgang"
               },
               "einheit": null,
               "region": "SH",
@@ -527,10 +750,10 @@
             },
             {
               "id": "ab.sorte.vicin",
-              "bezeichnung": "Vicin- und convicinarme Sorten",
+              "bezeichnung": "Vicin-/convicinarm",
               "wert": {
                 "typ": "text",
-                "text": "Besonders für die Fütterung von Legehennen geeignet."
+                "text": "v. a. für Legehennen"
               },
               "einheit": null,
               "region": "SH",
@@ -542,10 +765,10 @@
             },
             {
               "id": "ab.sorte.tannin.bsl",
-              "bezeichnung": "Tanningehalt in der Sortenliste",
+              "bezeichnung": "Sortenliste",
               "wert": {
                 "typ": "text",
-                "text": "Fast alle gelisteten Sorten enthalten Tannin; die Sortenliste kennzeichnet vicinarme Sorten eigens."
+                "text": "fast alle tanninhaltig; vicinarme gekennzeichnet"
               },
               "einheit": null,
               "region": "DE",
@@ -554,19 +777,13 @@
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "ab.sorte.empfehlung",
-          "thema": "Sortenempfehlung Bayern",
-          "werte": [
+            },
             {
               "id": "ab.sorte.empfehlung.by",
-              "bezeichnung": "Standardsorten für 2027",
+              "bezeichnung": "Standardsorten BY 2027",
               "wert": {
                 "typ": "text",
-                "text": "Birgit, Allison und in einem Teil der Gebiete Stella; Hammer im Einlauf, Allison im Auslauf."
+                "text": "Birgit, Allison, teils Stella; Hammer im Einlauf, Allison im Auslauf"
               },
               "einheit": null,
               "region": "BY",
@@ -574,8 +791,7 @@
               "fundstelle": "Tabelle Sortenempfehlung",
               "url": "https://www.lfl.bayern.de/mam/cms07/ipz/dateien/sortenempfehlung_ackerbohnen_2027.pdf",
               "stand": "2026-12-01",
-              "status": "geprüft",
-              "hinweis": "Empfehlung der LfL nach Dienstgebieten; hier nur als Hinweis, die App gibt selbst keine Sortenempfehlung."
+              "status": "geprüft"
             }
           ]
         }
@@ -1100,7 +1316,6 @@
       ]
     },
     "naehrstoffe": {
-      "einleitung": "Ackerbohnen versorgen sich über Knöllchenbakterien selbst mit Stickstoff. Nach Düngeverordnung haben sie keinen Stickstoffdüngebedarf; Grundnährstoffe werden nach Abfuhr gedüngt.",
       "nBedarf": {
         "ausgangswert": {
           "id": "ab.n.bedarf",
@@ -1108,7 +1323,7 @@
           "werte": [
             {
               "id": "ab.n.bedarf.by",
-              "bezeichnung": "Körnerleguminosen in Reinkultur",
+              "bezeichnung": "Körnerleguminosen Reinkultur",
               "wert": {
                 "typ": "zahl",
                 "zahl": 0
@@ -1124,7 +1339,7 @@
             },
             {
               "id": "ab.n.bedarf.tab",
-              "bezeichnung": "Eintrag in den LfL-Basisdaten bei 35 dt/ha",
+              "bezeichnung": "LfL-Basisdaten, 35 dt/ha",
               "wert": {
                 "typ": "text",
                 "text": "0 – (60) kg N/ha"
@@ -1139,31 +1354,30 @@
               "hinweis": "Die Bedeutung des Klammerwerts (60) wird in der Tabelle nicht erläutert; siehe OFFENE_FRAGEN.md."
             },
             {
-              "id": "ab.n.bedarf.duev",
-              "bezeichnung": "Düngeverordnung, Anlage 4 Tabelle 2",
+              "id": "ab.x.n-bedarf.15",
+              "bezeichnung": "Händlerratgeber, 45 dt/ha",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "Ackerbohnen sind in der Tabelle der N-Bedarfswerte nicht aufgeführt."
+                "typ": "zahl",
+                "zahl": 0.0
               },
-              "einheit": null,
+              "einheit": "kg N/ha",
               "region": "DE",
-              "quelle": "duev",
-              "fundstelle": "Anlage 4, Tabelle 2",
-              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
-              "stand": "2024-12-11",
-              "status": "geprüft"
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 134",
+              "stand": "2025-11",
+              "status": "ungeprüft"
             }
           ]
         },
         "hinweis": "Ausgangswert, keine Düngeempfehlung. Bei einem Bedarfswert von null entfallen die üblichen Zu- und Abschläge; wichtig ist die N-Nachwirkung für die Folgekultur.",
         "zuUndAbschlaege": [
           {
-            "id": "ab.n.ertrag",
+            "id": "ab.naehrstoffe.n-ertrag",
             "thema": "Abweichendes Ertragsniveau",
             "werte": [
               {
                 "id": "ab.n.ertrag.by",
-                "bezeichnung": "Zu- und Abschlag je 10 dt/ha",
+                "bezeichnung": "Zu-/Abschlag je 10 dt/ha",
                 "wert": {
                   "typ": "zahl",
                   "zahl": 0
@@ -1177,69 +1391,33 @@
                 "status": "geprüft"
               }
             ]
-          },
-          {
-            "id": "ab.n.folge",
-            "thema": "Nachwirkung für die Folgekultur",
-            "werte": [
-              {
-                "id": "ab.n.folge.by",
-                "bezeichnung": "Abschlag bei der Folgekultur",
-                "wert": {
-                  "typ": "zahl",
-                  "zahl": 10
-                },
-                "einheit": "kg N/ha",
-                "region": "BY",
-                "quelle": "lfl-basisdaten",
-                "fundstelle": "Tabelle 9a",
-                "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
-                "stand": "2024-11",
-                "status": "geprüft"
-              },
-              {
-                "id": "ab.n.folge.duev",
-                "bezeichnung": "Mindestabschlag nach Körnerleguminosen",
-                "wert": {
-                  "typ": "zahl",
-                  "zahl": 10
-                },
-                "einheit": "kg N/ha",
-                "region": "DE",
-                "quelle": "duev",
-                "fundstelle": "Anlage 4, Tabelle 7",
-                "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
-                "stand": "2024-12-11",
-                "status": "geprüft"
-              }
-            ]
-          },
-          {
-            "id": "ab.n.sh",
-            "thema": "Praxis in Schleswig-Holstein",
-            "werte": [
-              {
-                "id": "ab.n.sh.keine",
-                "bezeichnung": "Keine N-Düngung",
-                "wert": {
-                  "typ": "text",
-                  "text": "Mineralische oder organische N-Düngung ist nicht nötig, weil die Knöllchen bei mehr N-Angebot weniger fixieren; auch eine N-Startgabe lohnt sich laut Versuchen nicht. Organische Dünger mit später N-Nachlieferung sind für die Knöllchenbildung eher ungünstig."
-                },
-                "einheit": null,
-                "region": "SH",
-                "quelle": "lksh-ackerbohnen-2018",
-                "fundstelle": "Abschnitt Nährstoffversorgung und Übersicht 1",
-                "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
-                "stand": "2018-01-27",
-                "status": "geprüft"
-              }
-            ]
           }
         ]
       },
       "angaben": [
         {
-          "id": "ab.naehr.n",
+          "id": "ab.naehrstoffe.n-teilung",
+          "thema": "Aufteilung der N-Gaben",
+          "werte": [
+            {
+              "id": "ab.n.sh.keine",
+              "bezeichnung": "Keine N-Düngung",
+              "wert": {
+                "typ": "text",
+                "text": "Knöllchen fixieren bei N-Angebot weniger; Startgabe ohne Nutzen; spät wirkende org. Dünger ungünstig"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-ackerbohnen-2018",
+              "fundstelle": "Abschnitt Nährstoffversorgung und Übersicht 1",
+              "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
+              "stand": "2018-01-27",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ab.naehrstoffe.abfuhr-n",
           "thema": "Stickstoff im Erntegut",
           "werte": [
             {
@@ -1291,7 +1469,7 @@
           ]
         },
         {
-          "id": "ab.naehr.p",
+          "id": "ab.naehrstoffe.abfuhr-p",
           "thema": "Phosphat (P₂O₅)",
           "werte": [
             {
@@ -1326,7 +1504,7 @@
             },
             {
               "id": "ab.naehr.p.sh",
-              "bezeichnung": "Bedarf bei mittlerer Versorgung und 45 dt/ha",
+              "bezeichnung": "Bedarf SH, mittlere Versorgung, 45 dt/ha",
               "wert": {
                 "typ": "zahl",
                 "zahl": 45
@@ -1343,7 +1521,7 @@
           ]
         },
         {
-          "id": "ab.naehr.k",
+          "id": "ab.naehrstoffe.abfuhr-k",
           "thema": "Kalium (K₂O)",
           "werte": [
             {
@@ -1378,7 +1556,7 @@
             },
             {
               "id": "ab.naehr.k.sh",
-              "bezeichnung": "Bedarf bei mittlerer Versorgung und 45 dt/ha",
+              "bezeichnung": "Bedarf SH, mittlere Versorgung, 45 dt/ha",
               "wert": {
                 "typ": "zahl",
                 "zahl": 120
@@ -1394,7 +1572,7 @@
           ]
         },
         {
-          "id": "ab.naehr.mg",
+          "id": "ab.naehrstoffe.abfuhr-mg",
           "thema": "Magnesium (MgO)",
           "werte": [
             {
@@ -1429,7 +1607,7 @@
             },
             {
               "id": "ab.naehr.mg.sh",
-              "bezeichnung": "Bedarf bei mittlerer Versorgung und 45 dt/ha",
+              "bezeichnung": "Bedarf SH, mittlere Versorgung, 45 dt/ha",
               "wert": {
                 "typ": "zahl",
                 "zahl": 30
@@ -1445,12 +1623,12 @@
           ]
         },
         {
-          "id": "ab.naehr.s",
+          "id": "ab.naehrstoffe.schwefel",
           "thema": "Schwefel (S)",
           "werte": [
             {
               "id": "ab.naehr.s.leicht",
-              "bezeichnung": "Düngebedarf, leichte Böden",
+              "bezeichnung": "Bedarf leichte Böden",
               "wert": {
                 "typ": "spanne",
                 "von": 20,
@@ -1467,7 +1645,7 @@
             },
             {
               "id": "ab.naehr.s.mittel",
-              "bezeichnung": "Düngebedarf, mittlere Böden",
+              "bezeichnung": "Bedarf mittlere Böden",
               "wert": {
                 "typ": "spanne",
                 "von": 10,
@@ -1483,7 +1661,7 @@
             },
             {
               "id": "ab.naehr.s.schwer",
-              "bezeichnung": "Düngebedarf, schwere Böden",
+              "bezeichnung": "Bedarf schwere Böden",
               "wert": {
                 "typ": "spanne",
                 "von": 5,
@@ -1499,7 +1677,7 @@
             },
             {
               "id": "ab.naehr.s.sh",
-              "bezeichnung": "Bedarf bei mittlerer Versorgung und 45 dt/ha",
+              "bezeichnung": "Bedarf SH, mittlere Versorgung, 45 dt/ha",
               "wert": {
                 "typ": "zahl",
                 "zahl": 20
@@ -1515,7 +1693,7 @@
           ]
         },
         {
-          "id": "ab.naehr.spuren",
+          "id": "ab.naehrstoffe.spuren",
           "thema": "Spurennährstoffe",
           "werte": [
             {
@@ -1523,7 +1701,7 @@
               "bezeichnung": "Bedarf",
               "wert": {
                 "typ": "text",
-                "text": "Mittlerer Bedarf an Bor, Kupfer, Zink und Molybdän."
+                "text": "mittel an B, Cu, Zn, Mo"
               },
               "einheit": null,
               "region": "SH",
@@ -1580,7 +1758,7 @@
               "bezeichnung": "Aussaat",
               "wert": {
                 "typ": "text",
-                "text": "45–50 keimfähige Körner/m² in 6–10 cm Tiefe."
+                "text": "45–50 Körner/m², 6–10 cm"
               },
               "einheit": null,
               "region": "SH",
@@ -1632,7 +1810,7 @@
               "bezeichnung": "Blattrandkäfer",
               "wert": {
                 "typ": "text",
-                "text": "In der Auflaufphase auf bogenförmige Fraßstellen an den Blatträndern achten."
+                "text": "bogenförmiger Fraß an Blatträndern"
               },
               "einheit": null,
               "region": "SH",
@@ -1647,7 +1825,7 @@
               "bezeichnung": "Grüne Blattläuse",
               "wert": {
                 "typ": "text",
-                "text": "Nach dem Auflaufen bei wärmerer Witterung regelmäßig auf grüne Blattläuse achten; sie übertragen Nanoviren."
+                "text": "bei Wärme kontrollieren; übertragen Nanoviren"
               },
               "einheit": null,
               "region": "SH",
@@ -1735,7 +1913,7 @@
               "bezeichnung": "Schwarze Bohnenlaus",
               "wert": {
                 "typ": "text",
-                "text": "Bei warmem, trockenem Wetter kann sie sich innerhalb weniger Tage explosionsartig ausbreiten; Bestände kontrollieren."
+                "text": "bei warm-trocken explosionsartig; kontrollieren"
               },
               "einheit": null,
               "region": "SH",
@@ -1781,7 +1959,22 @@
             "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
-          "massnahmen": []
+          "massnahmen": [
+            {
+              "id": "ab.x.bbch5-mass.16",
+              "bezeichnung": "Vor der Blüte",
+              "wert": {
+                "typ": "text",
+                "text": "Bor-Blattdüngung bei Bedarf"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 134",
+              "stand": "2025-11",
+              "status": "ungeprüft"
+            }
+          ]
         },
         {
           "code": "60–69",
@@ -1820,10 +2013,10 @@
           "massnahmen": [
             {
               "id": "ab.bbch.60.krankheiten",
-              "bezeichnung": "Pilzkrankheiten beobachten",
+              "bezeichnung": "Pilzkrankheiten",
               "wert": {
                 "typ": "text",
-                "text": "Krankheiten treten oft erst ab Blühbeginn auf; bis zur Druschreife sind die Bedingungen für Pilze oft am besten. Auf erste kleine braune Flecken der Schokoladenfleckenkrankheit achten."
+                "text": "ab Blühbeginn; erste braune Flecken (Schokoladenflecken)"
               },
               "einheit": null,
               "region": "SH",
@@ -1835,10 +2028,10 @@
             },
             {
               "id": "ab.bbch.60.wasser",
-              "bezeichnung": "Wasserversorgung",
+              "bezeichnung": "Wasserbedarf",
               "wert": {
                 "typ": "text",
-                "text": "Hohe Erträge setzen eine gute Wasserversorgung während der Blüte voraus."
+                "text": "hoch zur Blüte"
               },
               "einheit": null,
               "region": "SH",
@@ -1890,7 +2083,7 @@
               "bezeichnung": "Ackerbohnenkäfer",
               "wert": {
                 "typ": "text",
-                "text": "Die Larven entwickeln sich in den Samen und mindern Tausendkornmasse und Keimfähigkeit; das Risiko steigt mit dem Ackerbohnenanteil in der Fruchtfolge."
+                "text": "Larven im Samen senken TKM, Keimfähigkeit; Risiko steigt mit Bohnenanteil"
               },
               "einheit": null,
               "region": "SH",
@@ -1936,7 +2129,22 @@
             "status": "geprüft",
             "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
           },
-          "massnahmen": []
+          "massnahmen": [
+            {
+              "id": "ab.x.bbch8-mass.17",
+              "bezeichnung": "Erntereife",
+              "wert": {
+                "typ": "text",
+                "text": "Hülsen schwarz, Kornfeuchte 14–20 %"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 84 Ackerbohne",
+              "stand": "2025-11",
+              "status": "ungeprüft"
+            }
+          ]
         },
         {
           "code": "93–99",
@@ -1977,7 +2185,7 @@
               "bezeichnung": "Mähdrusch",
               "wert": {
                 "typ": "text",
-                "text": "Weiter Korbabstand, Trommeldrehzahl 700–900 U/min und je nach Fabrikat so gering wie möglich, hohe Fahrgeschwindigkeit, Rapsschneidwerk ohne Seitenmesser."
+                "text": "weiter Korb, 700–900 U/min, hohe Fahrgeschwindigkeit, Rapsschneidwerk ohne Seitenmesser"
               },
               "einheit": null,
               "region": "SH",
@@ -2698,18 +2906,17 @@
       ]
     },
     "ernteQualitaet": {
-      "einleitung": "Ackerbohnen werden meist nach dem Weizen gedroschen. Für die Verwertung zählen Rohprotein, Tannin- und Vicingehalt.",
       "angaben": [
         {
-          "id": "ab.ernte.zeitpunkt",
-          "thema": "Erntezeitpunkt",
+          "id": "ab.ernte.erntezeit",
+          "thema": "Erntezeitraum",
           "werte": [
             {
               "id": "ab.ernte.zeitpunkt.sh",
-              "bezeichnung": "Übliche Erntezeit",
+              "bezeichnung": "Übliche Erntezeit SH",
               "wert": {
                 "typ": "text",
-                "text": "In der Regel August bis Anfang September; die Druschreife folgt meist erst nach der Weizenernte."
+                "text": "August bis Anfang September; nach Weizen"
               },
               "einheit": null,
               "region": "SH",
@@ -2720,33 +2927,51 @@
               "status": "geprüft"
             },
             {
-              "id": "ab.ernte.zeitpunkt.dwd",
-              "bezeichnung": "Beobachteter Erntetermin (DWD)",
+              "id": "ab.x.erntezeit.18",
+              "bezeichnung": "Ernte",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "Der DWD beobachtet die Ackerbohne nicht."
+                "typ": "text",
+                "text": "ab Mitte August"
               },
               "einheit": null,
               "region": "DE",
-              "quelle": "dwd-phaenologie",
-              "fundstelle": "Jahresmelder Kulturpflanzen",
-              "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 84 Ackerbohne",
+              "stand": "2025-11",
+              "status": "ungeprüft"
             }
           ]
         },
         {
-          "id": "ab.ernte.drusch",
-          "thema": "Mähdrusch",
+          "id": "ab.ernte.erntereife",
+          "thema": "Erntereife",
+          "werte": [
+            {
+              "id": "ab.x.erntereife.19",
+              "bezeichnung": "Reife",
+              "wert": {
+                "typ": "text",
+                "text": "Hülsen schwarz, Kornfeuchte 14–20 %"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 84 Ackerbohne",
+              "stand": "2025-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ab.ernte.ernteverf",
+          "thema": "Ernteverfahren",
           "werte": [
             {
               "id": "ab.ernte.drusch.sh",
-              "bezeichnung": "Einstellung",
+              "bezeichnung": "Mähdrusch",
               "wert": {
                 "typ": "text",
-                "text": "Weiter Korbabstand, Trommel 700–900 U/min, hohe Fahrgeschwindigkeit, Rapsschneidwerk ohne Seitenmesser."
+                "text": "weiter Korb, 700–900 U/min, hohe Fahrgeschwindigkeit, Rapsschneidwerk ohne Seitenmesser"
               },
               "einheit": null,
               "region": "SH",
@@ -2761,7 +2986,7 @@
               "bezeichnung": "Standfestigkeit",
               "wert": {
                 "typ": "text",
-                "text": "Gute Mähdruschfähigkeit durch sehr gute Standfestigkeit."
+                "text": "sehr gut, gut zu dreschen"
               },
               "einheit": null,
               "region": "SH",
@@ -2774,87 +2999,28 @@
           ]
         },
         {
-          "id": "ab.ernte.protein",
-          "thema": "Rohprotein",
+          "id": "ab.ernte.ertrag",
+          "thema": "Ertragsniveau",
           "werte": [
             {
-              "id": "ab.ernte.protein.by",
-              "bezeichnung": "Rohprotein im Korn",
+              "id": "ab.x.ertrag.20",
+              "bezeichnung": "Ertragspotenzial",
               "wert": {
-                "typ": "zahl",
-                "zahl": 29.8
+                "typ": "spanne",
+                "von": 30.0,
+                "bis": 70.0
               },
-              "einheit": "% der Trockenmasse",
-              "region": "BY",
-              "quelle": "lfl-basisdaten",
-              "fundstelle": "Tabelle 1a",
-              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
-              "stand": "2024-11",
-              "status": "geprüft",
-              "hinweis": "Durchschnittswert für die Nährstoffbilanz."
-            },
-            {
-              "id": "ab.ernte.protein.sh",
-              "bezeichnung": "Rohprotein empfohlener Sorten (LSV 2015–2017)",
-              "wert": {
-                "typ": "text",
-                "text": "Je nach Sorte etwa 26,6–28,0 % bei 86 % Trockenmasse."
-              },
-              "einheit": null,
-              "region": "SH",
-              "quelle": "lksh-ackerbohnen-2018",
-              "fundstelle": "Übersicht 3",
-              "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
-              "stand": "2018-01-27",
-              "status": "geprüft",
-              "hinweis": "Ältere Versuchsergebnisse; die Sorten sind teils nicht mehr im Handel."
-            }
-          ]
-        },
-        {
-          "id": "ab.ernte.verwertung",
-          "thema": "Verwertung",
-          "werte": [
-            {
-              "id": "ab.ernte.verwertung.sh",
-              "bezeichnung": "Absatz",
-              "wert": {
-                "typ": "text",
-                "text": "Gesicherte Nachfrage im Mischfutter und steigende Bedeutung als Eiweißträger; Preisvorteil bei Verwertung im eigenen Betrieb."
-              },
-              "einheit": null,
-              "region": "SH",
-              "quelle": "lksh-anbautelegramm-ab",
-              "fundstelle": "Hinweise zum Anbau",
-              "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
-              "stand": "2018-01",
-              "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "ab.ernte.merkmale",
-          "thema": "Qualitätsmerkmale der Sortenliste",
-          "werte": [
-            {
-              "id": "ab.ernte.merkmale.de",
-              "bezeichnung": "Beschriebene Merkmale",
-              "wert": {
-                "typ": "text",
-                "text": "Die Sortenliste beschreibt Tanningehalt, Tausendkornmasse, Rohproteinertrag und Rohproteingehalt und kennzeichnet vicinarme Sorten."
-              },
-              "einheit": null,
+              "einheit": "dt/ha",
               "region": "DE",
-              "quelle": "bsa-bsl-getreide-2026",
-              "fundstelle": "Tabelle Ackerbohne, S. 268",
-              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
-              "stand": "2026-07-21",
-              "status": "geprüft"
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 84 Ackerbohne",
+              "stand": "2025-11",
+              "status": "ungeprüft"
             }
           ]
         },
         {
-          "id": "ab.ernte.lagerung",
+          "id": "ab.ernte.lagerfeuchte",
           "thema": "Lagerfeuchte",
           "werte": [
             {
@@ -2870,6 +3036,64 @@
               "fundstelle": "Anbautelegramm",
               "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
               "stand": "2018-01",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ab.ernte.protein",
+          "thema": "Rohprotein",
+          "werte": [
+            {
+              "id": "ab.ernte.protein.by",
+              "bezeichnung": "Rohprotein",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 29.8
+              },
+              "einheit": "% der Trockenmasse",
+              "region": "BY",
+              "quelle": "lfl-basisdaten",
+              "fundstelle": "Tabelle 1a",
+              "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
+              "stand": "2024-11",
+              "status": "geprüft",
+              "hinweis": "Durchschnittswert für die Nährstoffbilanz."
+            },
+            {
+              "id": "ab.ernte.protein.sh",
+              "bezeichnung": "Empfohlene Sorten SH (LSV 2015–2017)",
+              "wert": {
+                "typ": "text",
+                "text": "ca. 26,6–28,0 % bei 86 % TM"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-ackerbohnen-2018",
+              "fundstelle": "Übersicht 3",
+              "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
+              "stand": "2018-01-27",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ab.ernte.quali-sonst",
+          "thema": "Weitere Qualitätsmerkmale",
+          "werte": [
+            {
+              "id": "ab.ernte.merkmale.de",
+              "bezeichnung": "Sortenliste beschreibt",
+              "wert": {
+                "typ": "text",
+                "text": "Tannin, TKM, Rohproteinertrag, -gehalt; vicinarme Sorten"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Tabelle Ackerbohne, S. 268",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
               "status": "geprüft"
             }
           ]

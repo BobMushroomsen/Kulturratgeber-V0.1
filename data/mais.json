@@ -6,11 +6,84 @@
   "bearbeitung": "in Arbeit",
   "abschnitte": {
     "standortFruchtfolge": {
-      "einleitung": "Mais braucht Wärme, verträgt kaum Frost und hat zur Blüte und Kornfüllung einen hohen Wasserbedarf. Die Fruchtfolge ist der wichtigste Schutz gegen den Maiswurzelbohrer.",
       "angaben": [
         {
-          "id": "ma.standort.temperatur",
-          "thema": "Wärmeansprüche",
+          "id": "ma.standort.nutzung",
+          "thema": "Nutzung",
+          "werte": [
+            {
+              "id": "ma.x.nutzung.1",
+              "bezeichnung": "Verwendung",
+              "wert": {
+                "typ": "text",
+                "text": "Silomais Futter; Körnermais Nahrung, Futter; Energiemais Biogas"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-mais",
+              "fundstelle": "S. 3",
+              "stand": "2016-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.standort.boden",
+          "thema": "Boden",
+          "werte": [
+            {
+              "id": "ma.x.boden.2",
+              "bezeichnung": "Geeignet",
+              "wert": {
+                "typ": "text",
+                "text": "warm, locker, ohne Verdichtung"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-mais",
+              "fundstelle": "S. 9",
+              "stand": "2016-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ma.x.boden.3",
+              "bezeichnung": "Ungünstig",
+              "wert": {
+                "typ": "text",
+                "text": "schwer, staunass, Moor"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-mais",
+              "fundstelle": "S. 9",
+              "stand": "2016-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.standort.ph",
+          "thema": "pH-Wert",
+          "werte": [
+            {
+              "id": "ma.x.ph.4",
+              "bezeichnung": "Ziel-pH nach Bodenart",
+              "wert": {
+                "typ": "text",
+                "text": "humusarme Sande 5,6; lS, sU 6,0; ssL, lU 6,4; sL, uL, L 6,8; utL, tL, T 7,0"
+              },
+              "einheit": null,
+              "region": "NW",
+              "quelle": "kws-mais",
+              "fundstelle": "S. 15 (nach LWK NRW 2014)",
+              "stand": "2016-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.standort.klima",
+          "thema": "Klima und Wärme",
           "werte": [
             {
               "id": "ma.standort.temperatur.keim",
@@ -46,8 +119,29 @@
           ]
         },
         {
+          "id": "ma.standort.wasser",
+          "thema": "Wasser",
+          "werte": [
+            {
+              "id": "ma.standort.wasser.de",
+              "bezeichnung": "Wasserbedarf",
+              "wert": {
+                "typ": "text",
+                "text": "besonders hoch Rispenschieben bis Gelbreife; sonst geringe Bodenansprüche; bis Blüte windempfindlich"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Mais (S. 97)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
           "id": "ma.standort.frost",
-          "thema": "Frostempfindlichkeit",
+          "thema": "Winterhärte und Frost",
           "werte": [
             {
               "id": "ma.standort.frost.de",
@@ -69,52 +163,15 @@
           ]
         },
         {
-          "id": "ma.standort.wasser",
-          "thema": "Wasser und Boden",
-          "werte": [
-            {
-              "id": "ma.standort.wasser.de",
-              "bezeichnung": "Wasserbedarf und Bodenansprüche",
-              "wert": {
-                "typ": "text",
-                "text": "Zwischen Rispenschieben und Gelbreife ist der Wasserbedarf besonders hoch; fehlt Regen, muss der Boden ausreichend Wasser speichern. Sonst stellt Mais wenig Ansprüche an den Boden. Bis zur Blüte ist er sehr windempfindlich."
-              },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "dwd-handbuch",
-              "fundstelle": "Beschreibung der Pflanzen, Mais (S. 97)",
-              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
-              "stand": "2015",
-              "status": "geprüft"
-            },
-            {
-              "id": "ma.standort.wasser.by",
-              "bezeichnung": "Kalk und Magnesium auf leichten Böden",
-              "wert": {
-                "typ": "text",
-                "text": "Auf Urgesteinsböden und leichten, kalkarmen Böden treten Kalk- und Magnesiummangel oft gemeinsam auf. Grundlage ist eine Bodenuntersuchung; regelmäßig mit magnesiumhaltigem Kalk aufkalken."
-              },
-              "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-maiskrankheiten",
-              "fundstelle": "Steckbrief Kalk-Magnesium-Mangel",
-              "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "ma.standort.fruchtfolge",
-          "thema": "Fruchtfolge",
+          "id": "ma.standort.pause",
+          "thema": "Anbaupause und Selbstverträglichkeit",
           "werte": [
             {
               "id": "ma.standort.fruchtfolge.bw",
-              "bezeichnung": "Maiswurzelbohrer und Maisanteil",
+              "bezeichnung": "Maiswurzelbohrer",
               "wert": {
                 "typ": "text",
-                "text": "Steht Mais nur alle 2–3 Jahre auf derselben Fläche, baut sich keine hohe Käferpopulation auf. Zwei Jahre Mais in Folge sind mit geringerem Risiko verbunden; bei mehr als zwei Jahren steigt die Käferzahl stark und Verluste sind zu erwarten."
+                "text": "Mais nur alle 2–3 Jahre: keine hohe Käferzahl; 2 Jahre Folge geringes Risiko; mehr: starke Zunahme, Verluste"
               },
               "einheit": null,
               "region": "BW",
@@ -129,7 +186,7 @@
               "bezeichnung": "Silomais in Selbstfolge",
               "wert": {
                 "typ": "text",
-                "text": "Silomais in Selbstfolge vermeiden. Wird Silomais doch nachgebaut, vor allem auf leichten Standorten ganzjährig begrünen."
+                "text": "vermeiden; sonst ganzjährig begrünen (v. a. leichte Böden)"
               },
               "einheit": null,
               "region": "SH",
@@ -141,10 +198,10 @@
             },
             {
               "id": "ma.standort.fruchtfolge.by",
-              "bezeichnung": "Stängelälchen und Drahtwurm",
+              "bezeichnung": "Grünlandumbruch",
               "wert": {
                 "typ": "text",
-                "text": "Auf Flächen mit Stängelälchen Rüben und Mais nicht gemeinsam in der Fruchtfolge anbauen. Nach Grünlandumbruch zwei bis drei Jahre nur Getreide anbauen (Drahtwürmer)."
+                "text": "danach 2–3 Jahre nur Getreide (Drahtwurm)"
               },
               "einheit": null,
               "region": "BY",
@@ -152,18 +209,79 @@
               "fundstelle": "Steckbriefe Stängelälchen und Drahtwürmer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "ma.standort.vorfruchtwert",
-          "thema": "Mais als Vorfrucht",
+          "id": "ma.standort.ff-anteil",
+          "thema": "Maximaler Anteil in der Fruchtfolge",
+          "werte": [
+            {
+              "id": "ma.x.ff-anteil.14",
+              "bezeichnung": "max. Anbaukonzentration günstig / ungünstig, Körnermais",
+              "wert": {
+                "typ": "text",
+                "text": "50 % / 33 %"
+              },
+              "einheit": null,
+              "region": "NW",
+              "quelle": "lwk-nrw-fruchtfolge",
+              "fundstelle": "Tab. 1 (nach Baeumer 1990)",
+              "stand": "2015-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ma.x.ff-anteil.15",
+              "bezeichnung": "max. Anbaukonzentration günstig / ungünstig, Silomais",
+              "wert": {
+                "typ": "text",
+                "text": "40 % / 25 %"
+              },
+              "einheit": null,
+              "region": "NW",
+              "quelle": "lwk-nrw-fruchtfolge",
+              "fundstelle": "Tab. 1 (nach Baeumer 1990)",
+              "stand": "2015-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ma.x.ff-anteil.16",
+              "bezeichnung": "Richtwert Silomais / Körnermais",
+              "wert": {
+                "typ": "text",
+                "text": "50 % / 66 %"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.28, S. 385",
+              "stand": "2023",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ma.x.ff-anteil.17",
+              "bezeichnung": "Schweiz",
+              "wert": {
+                "typ": "text",
+                "text": "40 % ohne, 50 % mit Bodenschutzmaßnahmen"
+              },
+              "einheit": null,
+              "region": "INT",
+              "quelle": "agroscope-fruchtfolge",
+              "fundstelle": "Tabelle 1",
+              "stand": "2019",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.standort.vf-wert",
+          "thema": "Vorfruchtwert für die Folgekultur",
           "werte": [
             {
               "id": "ma.standort.vorfruchtwert.duev",
-              "bezeichnung": "N-Abschlag bei der Folgekultur nach Silo- oder Körnermais",
+              "bezeichnung": "N-Abschlag Folgekultur nach Silo- oder Körnermais",
               "wert": {
                 "typ": "zahl",
                 "zahl": 0
@@ -181,7 +299,7 @@
               "bezeichnung": "Weizen nach Mais",
               "wert": {
                 "typ": "text",
-                "text": "Maisstoppeln an der Bodenoberfläche sind die wichtigste Infektionsquelle für Ährenfusarium im folgenden Weizen."
+                "text": "Maisstoppeln wichtigste Quelle für Ährenfusarium"
               },
               "einheit": null,
               "region": "BY",
@@ -189,38 +307,166 @@
               "fundstelle": "Einleitung",
               "url": "https://www.lfl.bayern.de/ips/getreide/072198/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         }
       ],
-      "vorfrucht": [
-        "ma.standort.fruchtfolge.bw",
-        "ma.standort.fruchtfolge.sh",
-        "ma.standort.fruchtfolge.by"
-      ],
-      "folgefrucht": [
-        "ma.standort.vorfruchtwert.fusarium",
-        "wt.standort.fruchtfolge.fusarium",
-        "zr.standort.fruchtfolge.rhizoctonia",
-        "wro.standort.fruchtfolge.sh",
-        "ma.standort.vorfruchtwert.duev"
-      ]
+      "vorfrucht": {
+        "geeignet": [],
+        "ungeeignet": [
+          {
+            "id": "ma.x.vf-schlecht.5",
+            "bezeichnung": "Stängelälchen-Flächen",
+            "wert": {
+              "typ": "text",
+              "text": "Rüben"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-maisschaedlinge",
+            "fundstelle": "Steckbriefe Stängelälchen und Drahtwürmer",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ma.x.vf-schlecht.6",
+            "bezeichnung": "mit Einschränkungen",
+            "wert": {
+              "typ": "text",
+              "text": "Silomais, Körnermais/CCM"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Zeichen o)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ma.x.vf-schlecht.7",
+            "bezeichnung": "Vorfrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Körnerleguminosen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "grundstufe-landwirt",
+            "fundstelle": "Tab. 4.27, S. 384",
+            "stand": "2023",
+            "status": "ungeprüft"
+          }
+        ]
+      },
+      "folgefrucht": {
+        "geeignet": [
+          {
+            "id": "ma.x.ff-gut.8",
+            "bezeichnung": "Folgefrucht geeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Winterroggen"
+            },
+            "einheit": null,
+            "region": "SH",
+            "quelle": "lksh-anbautechnik-roggen",
+            "fundstelle": "Tabelle Anbautechnik",
+            "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+            "stand": "2022-03",
+            "status": "ungeprüft"
+          }
+        ],
+        "ungeeignet": [
+          {
+            "id": "ma.x.ff-schlecht.9",
+            "bezeichnung": "Fusariumrisiko",
+            "wert": {
+              "typ": "text",
+              "text": "Weizen"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-fusarium",
+            "fundstelle": "Einleitung",
+            "url": "https://www.lfl.bayern.de/ips/getreide/072198/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ma.x.ff-schlecht.10",
+            "bezeichnung": "Fusariumrisiko",
+            "wert": {
+              "typ": "text",
+              "text": "Triticale"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-triticale-ueberblick",
+            "fundstelle": "Überblick aus der Praxis",
+            "url": "https://www.lfl.bayern.de/ipz/getreide/049713/index.php",
+            "stand": "2026",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ma.x.ff-schlecht.11",
+            "bezeichnung": "Späte Rübenfäule (Körnermais)",
+            "wert": {
+              "typ": "text",
+              "text": "Zuckerrübe"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-spaete-ruebenfaeule",
+            "fundstelle": "Abschnitt Kontrollmöglichkeiten",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ma.x.ff-schlecht.12",
+            "bezeichnung": "nach Silomais",
+            "wert": {
+              "typ": "text",
+              "text": "Winterraps, Zuckerrüben"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Spalte Silomais, Zeichen −)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ma.x.ff-schlecht.13",
+            "bezeichnung": "nach Körnermais/CCM",
+            "wert": {
+              "typ": "text",
+              "text": "Wintergerste, Winterraps, Zuckerrüben"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Spalte CCM/Körnermais, Zeichen −)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          }
+        ]
+      }
     },
     "bodenbearbeitung": {
-      "einleitung": "Nach der Maisernte stehen zwei Ziele nebeneinander: Ernterückstände gegen Schädlinge und Krankheiten einarbeiten und den Boden gegen Auswaschung und Erosion schützen. Die Quellen gewichten das je nach Region verschieden.",
       "angaben": [
         {
-          "id": "ma.boden.nachernte",
-          "thema": "Bodenbearbeitung nach der Ernte",
+          "id": "ma.boden.stoppel",
+          "thema": "Stoppelbearbeitung",
           "werte": [
             {
               "id": "ma.boden.nachernte.sh",
-              "bezeichnung": "Schonende Bearbeitung",
+              "bezeichnung": "Schonend",
               "wert": {
                 "typ": "text",
-                "text": "Nach der Ernte nur flach bearbeiten (höchstens 5 cm), um unerwünschte Stickstoff-Mineralisation zu vermeiden. Ist keine Winterbegrünung möglich, im Herbst gar nicht bearbeiten."
+                "text": "nur flach (max. 5 cm) gegen N-Mineralisation; ohne Winterbegrünung im Herbst gar nicht"
               },
               "einheit": null,
               "region": "SH",
@@ -232,10 +478,10 @@
             },
             {
               "id": "ma.boden.nachernte.by",
-              "bezeichnung": "Stoppeln und Stroh einarbeiten",
+              "bezeichnung": "Stoppeln, Stroh",
               "wert": {
                 "typ": "text",
-                "text": "Befallene Maisstoppeln tief unterpflügen, damit die Maiszünsler-Falter im nächsten Jahr nicht an die Oberfläche gelangen. Maisstroh sauber unterpflügen senkt auch Blattfleckenkrankheiten und Kolbenfäulen."
+                "text": "befallene Stoppeln tief unterpflügen (Maiszünsler); Stroh sauber unterpflügen (Blattflecken, Kolbenfäulen)"
               },
               "einheit": null,
               "region": "BY",
@@ -243,21 +489,97 @@
               "fundstelle": "Steckbrief Maiszünsler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "ma.boden.begruenung",
-          "thema": "Winterbegrünung",
+          "id": "ma.boden.grund",
+          "thema": "Grundbodenbearbeitung",
+          "werte": [
+            {
+              "id": "ma.boden.gruenland.sh",
+              "bezeichnung": "Grünlandumbruch",
+              "wert": {
+                "typ": "text",
+                "text": "nicht auf Moor (> 30 % org. Substanz) und Anmoor (15–30 %)"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-mais-optimierung",
+              "fundstelle": "Abschnitt 2d Grünlandumbruch",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
+              "stand": "2011-09-30",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.boden.saatbett",
+          "thema": "Saatbett",
+          "werte": [
+            {
+              "id": "ma.boden.struktur.by",
+              "bezeichnung": "Durchwurzelung",
+              "wert": {
+                "typ": "text",
+                "text": "gute Ackertechnik, Kalk, Humus: tiefgründig, ohne Staunässe (beugt Phosphatmangel-Bild vor)"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-maiskrankheiten",
+              "fundstelle": "Steckbrief Phosphatmangel",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            },
+            {
+              "id": "ma.boden.struktur.schnecken",
+              "bezeichnung": "Schnecken",
+              "wert": {
+                "typ": "text",
+                "text": "Stoppelbearbeitung, Pflugfurche bei Trockenheit in der Vorfrucht"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-maisschaedlinge",
+              "fundstelle": "Steckbrief Schnecken",
+              "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.boden.rueckstaende",
+          "thema": "Ernterückstände",
+          "werte": [
+            {
+              "id": "ma.x.rueckstaende.18",
+              "bezeichnung": "Maisstoppel",
+              "wert": {
+                "typ": "text",
+                "text": "zerkleinern, sauber unterpflügen (Maiszünsler)"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 78",
+              "stand": "2025-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.boden.verdichtung",
+          "thema": "Verdichtung, Staunässe, Erosion",
           "werte": [
             {
               "id": "ma.boden.begruenung.sh",
-              "bezeichnung": "Aussaat der Winterbegrünung",
+              "bezeichnung": "Winterbegrünung",
               "wert": {
                 "typ": "text",
-                "text": "Möglichst bald nach der Ernte säen: anzustreben bis Anfang Oktober, spätestens Mitte Oktober."
+                "text": "bald nach Ernte säen: bis Anfang, spätestens Mitte Oktober"
               },
               "einheit": null,
               "region": "SH",
@@ -270,68 +592,43 @@
           ]
         },
         {
-          "id": "ma.boden.struktur",
-          "thema": "Bodenstruktur und Saatbett",
+          "id": "ma.boden.kalk",
+          "thema": "Kalkung und organische Dünger vor der Saat",
           "werte": [
             {
-              "id": "ma.boden.struktur.by",
-              "bezeichnung": "Gute Durchwurzelung",
+              "id": "ma.standort.wasser.by",
+              "bezeichnung": "Kalk und Mg auf leichten Böden",
               "wert": {
                 "typ": "text",
-                "text": "Gute Ackertechnik sowie ausreichende Kalk- und Humusversorgung sorgen für eine tiefgründige Bodenstruktur ohne Staunässe. Das beugt dem Phosphatmangel-Bild bei Kälte und Nässe vor."
+                "text": "auf Urgestein und kalkarmen Böden oft beides knapp; nach Bodenuntersuchung mit Mg-Kalk kalken"
               },
               "einheit": null,
               "region": "BY",
               "quelle": "lfl-maiskrankheiten",
-              "fundstelle": "Steckbrief Phosphatmangel",
+              "fundstelle": "Steckbrief Kalk-Magnesium-Mangel",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
-              "id": "ma.boden.struktur.schnecken",
-              "bezeichnung": "Schnecken vorbeugen",
+              "id": "ma.x.kalk.19",
+              "bezeichnung": "Vorsaatkalkung",
               "wert": {
                 "typ": "text",
-                "text": "Stoppelbearbeitung und Pflugfurche bei trockenen Bedingungen in der Vorfrucht verringern Ackerschnecken."
+                "text": "ca. 1,7 t CaO/ha"
               },
               "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-maisschaedlinge",
-              "fundstelle": "Steckbrief Schnecken",
-              "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "ma.boden.gruenland",
-          "thema": "Grünlandumbruch",
-          "werte": [
-            {
-              "id": "ma.boden.gruenland.sh",
-              "bezeichnung": "Moor und Anmoor",
-              "wert": {
-                "typ": "text",
-                "text": "Grünland auf Moor- (über 30 % organische Substanz) und Anmoorstandorten (15–30 %) nicht umbrechen."
-              },
-              "einheit": null,
-              "region": "SH",
-              "quelle": "lksh-mais-optimierung",
-              "fundstelle": "Abschnitt 2d Grünlandumbruch",
-              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
-              "stand": "2011-09-30",
-              "status": "geprüft"
+              "region": "DE",
+              "quelle": "kws-mais",
+              "fundstelle": "S. 15",
+              "stand": "2016-11",
+              "status": "ungeprüft"
             }
           ]
         }
       ]
     },
     "aussaat": {
-      "einleitung": "Die Sorte richtet sich nach Reifegruppe, Standort und Verwertung (Silage für Rinder, Biogas oder Körner). Für Saatstärke und Saattiefe fand sich in den frei erreichbaren Landesquellen keine allgemeine Angabe.",
       "angaben": [
         {
           "id": "ma.aussaat.saatzeit",
@@ -339,10 +636,10 @@
           "werte": [
             {
               "id": "ma.aussaat.saatzeit.de",
-              "bezeichnung": "Beobachtete Bestellung (DWD-Meldungen 2015–2024)",
+              "bezeichnung": "Bestellung laut DWD 2015–2024",
               "wert": {
                 "typ": "text",
-                "text": "Median 25. April; die mittlere Hälfte der Meldungen lag zwischen 20. April und 2. Mai."
+                "text": "Median 25.04.; mittlere Hälfte 20.04.–02.05."
               },
               "einheit": null,
               "region": "DE",
@@ -350,15 +647,14 @@
               "fundstelle": "Phase Bestellung (BBCH 00)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "geprüft",
-              "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten; Silo- und Körnermais zusammen."
+              "status": "geprüft"
             },
             {
               "id": "ma.aussaat.saatzeit.temp",
               "bezeichnung": "Bodentemperatur",
               "wert": {
                 "typ": "text",
-                "text": "Mais keimt erst ab etwa 7 °C Bodentemperatur."
+                "text": "Keimung ab ca. 7 °C"
               },
               "einheit": null,
               "region": "DE",
@@ -370,10 +666,10 @@
             },
             {
               "id": "ma.aussaat.saatzeit.by",
-              "bezeichnung": "Späte Saat",
+              "bezeichnung": "Spätsaat (Mai)",
               "wert": {
                 "typ": "text",
-                "text": "Spätsaaten im Mai sind durch die Fritfliege besonders gefährdet."
+                "text": "stark durch Fritfliege gefährdet"
               },
               "einheit": null,
               "region": "BY",
@@ -381,15 +677,14 @@
               "fundstelle": "Steckbrief Fritfliegen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ma.aussaat.saatzeit.dmk",
               "bezeichnung": "Günstigste Saatzeit",
               "wert": {
                 "typ": "text",
-                "text": "Die zweite Aprilhälfte; dann sind meist 8–10 °C Keimtemperatur im Boden erreicht. Je nach Standort und Jahr ist das schon Anfang April oder erst Anfang Mai der Fall; in Spätfrostlagen später säen und die Sorte darauf abstimmen."
+                "text": "zweite Aprilhälfte (8–10 °C Boden); je nach Lage Anfang April bis Anfang Mai; Spätfrostlagen später, Sorte anpassen"
               },
               "einheit": null,
               "region": "DE",
@@ -397,8 +692,7 @@
               "fundstelle": "Eintrag Aussaat",
               "url": "https://www.maiskomitee.de/presse-medien/lexikon/a",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -408,7 +702,7 @@
           "werte": [
             {
               "id": "ma.aussaat.saatstaerke.de",
-              "bezeichnung": "Empfohlene Bestandesdichte",
+              "bezeichnung": "Bestandesdichte (Empfehlung)",
               "wert": {
                 "typ": "spanne",
                 "von": 6,
@@ -428,7 +722,7 @@
               "bezeichnung": "Silo- und Körnermais",
               "wert": {
                 "typ": "text",
-                "text": "Früher wurde für Silomais eine höhere Pflanzenzahl empfohlen als für Körnermais; der Unterschied verschwindet zunehmend, weil auch für Silomais ein hoher Kornanteil zählt."
+                "text": "früher mehr Pflanzen für Silomais; Unterschied schwindet (Kornanteil zählt)"
               },
               "einheit": null,
               "region": "DE",
@@ -436,8 +730,43 @@
               "fundstelle": "Eintrag Bestandesdichte",
               "url": "https://www.maiskomitee.de/presse-medien/lexikon/b",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.aussaat.bestand",
+          "thema": "Bestandesdichte",
+          "werte": [
+            {
+              "id": "ma.x.bestand.20",
+              "bezeichnung": "Silomais",
+              "wert": {
+                "typ": "spanne",
+                "von": 8.0,
+                "bis": 10.0
+              },
+              "einheit": "Pflanzen/m²",
+              "region": "DE",
+              "quelle": "pioneer-mais",
+              "fundstelle": "Kapitel Bestandesdichte",
+              "stand": "2022-08",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ma.x.bestand.21",
+              "bezeichnung": "Körnermais",
+              "wert": {
+                "typ": "spanne",
+                "von": 8.0,
+                "bis": 9.0
+              },
+              "einheit": "Pflanzen/m²",
+              "region": "DE",
+              "quelle": "pioneer-mais",
+              "fundstelle": "Kapitel Bestandesdichte",
+              "stand": "2022-08",
+              "status": "ungeprüft"
             }
           ]
         },
@@ -465,15 +794,77 @@
           ]
         },
         {
-          "id": "ma.aussaat.unterfuss",
-          "thema": "Unterfußdüngung",
+          "id": "ma.aussaat.reihe",
+          "thema": "Reihenabstand",
+          "werte": [
+            {
+              "id": "ma.x.reihe.22",
+              "bezeichnung": "Standard",
+              "wert": {
+                "typ": "text",
+                "text": "75 cm; Engsaat 45 bzw. 37,5 cm"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-mais",
+              "fundstelle": "S. 23",
+              "stand": "2016-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.aussaat.tkm",
+          "thema": "Tausendkornmasse",
+          "werte": [
+            {
+              "id": "ma.x.tkm.23",
+              "bezeichnung": "TKG",
+              "wert": {
+                "typ": "spanne",
+                "von": 150.0,
+                "bis": 450.0
+              },
+              "einheit": "g",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.2, S. 290",
+              "stand": "2023",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.aussaat.bodentemp",
+          "thema": "Bodentemperatur zur Saat",
+          "werte": [
+            {
+              "id": "ma.x.bodentemp.24",
+              "bezeichnung": "Keimtemperatur",
+              "wert": {
+                "typ": "spanne",
+                "von": 8.0,
+                "bis": 10.0
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.4, S. 294",
+              "stand": "2023",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.aussaat.saatgut",
+          "thema": "Saat- und Pflanzgut",
           "werte": [
             {
               "id": "ma.aussaat.unterfuss.sh",
-              "bezeichnung": "Ziel und Zusammensetzung",
+              "bezeichnung": "Unterfußdüngung",
               "wert": {
                 "typ": "text",
-                "text": "Die Unterfußdüngung soll die Jugendentwicklung über Phosphor fördern; den Stickstoffanteil deutlich verringern oder ganz weglassen."
+                "text": "P für Jugendentwicklung; N-Anteil stark senken oder weglassen"
               },
               "einheit": null,
               "region": "SH",
@@ -488,15 +879,15 @@
       ],
       "sortenkriterien": [
         {
-          "id": "ma.sorte.reife",
-          "thema": "Reifegruppe und Reifezahl",
+          "id": "ma.aussaat.sortenkrit",
+          "thema": "Wichtige Kriterien",
           "werte": [
             {
               "id": "ma.sorte.reife.de",
-              "bezeichnung": "Einteilung",
+              "bezeichnung": "Reifezahl",
               "wert": {
                 "typ": "text",
-                "text": "Früh: bis S 220 bzw. K 220; mittelfrüh: S 230–S 250 bzw. K 230–K 250; mittelspät bis spät: ab S 260 bzw. K 260. Die Siloreifezahl beruht auf der Trockensubstanz der Gesamtpflanze, die Körnerreifezahl auf der des Korns; 1 %-Punkt Unterschied entspricht 10 Reifeeinheiten."
+                "text": "früh bis S/K 220; mittelfrüh S/K 230–250; mittelspät–spät ab S/K 260; S = TS Gesamtpflanze, K = TS Korn; 1 %-Punkt = 10 Einheiten"
               },
               "einheit": null,
               "region": "DE",
@@ -511,7 +902,7 @@
               "bezeichnung": "Abreifetyp",
               "wert": {
                 "typ": "text",
-                "text": "Sorten mit geringerer Blattabreife (Stay-green-Typen) gelten beim Erntetermin als flexibler."
+                "text": "Stay-green: flexibler beim Erntetermin"
               },
               "einheit": null,
               "region": "DE",
@@ -523,10 +914,10 @@
             },
             {
               "id": "ma.sorte.reife.sh",
-              "bezeichnung": "Früh abreifende Silomaissorten",
+              "bezeichnung": "Ackerfutter-Fruchtfolgen",
               "wert": {
                 "typ": "text",
-                "text": "Für Ackerfutter-Fruchtfolgen sind früh abreifende Silomaissorten Voraussetzung, die im Ertrag nicht hinter späten Sorten zurückstehen."
+                "text": "früh reifende Silomaissorten ohne Ertragsnachteil"
               },
               "einheit": null,
               "region": "SH",
@@ -535,19 +926,13 @@
               "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
               "stand": "2011-09-30",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "ma.sorte.verwertung",
-          "thema": "Verwertungsrichtung (Silomais)",
-          "werte": [
+            },
             {
               "id": "ma.sorte.verwertung.biogas",
               "bezeichnung": "Biogas",
               "wert": {
                 "typ": "text",
-                "text": "Hoher Trockenmasseertrag zusammen mit guter Gasausbeute; dafür muss die ganze organische Substanz, auch die Faser der Restpflanze, gut abbaubar sein."
+                "text": "hoher TM-Ertrag, gute Gasausbeute, gut abbaubare Restpflanze"
               },
               "einheit": null,
               "region": "BY",
@@ -555,15 +940,14 @@
               "fundstelle": "Abschnitt Biogaserzeugung",
               "url": "https://www.lfl.bayern.de/ipz/mais/178968/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ma.sorte.verwertung.rind",
               "bezeichnung": "Rinderfütterung",
               "wert": {
                 "typ": "text",
-                "text": "Bei grasbetonter Ration stärkereiche Sorten bevorzugen. Besteht das Grundfutter zu 70 % und mehr aus Maissilage, eher stärkeärmere Sorten mit hoher Zellwandverdaulichkeit wählen, um zu viel Stärke in der Ration zu vermeiden."
+                "text": "grasbetont: stärkereich; ≥ 70 % Maissilage: stärkeärmer, hohe Zellwandverdaulichkeit"
               },
               "einheit": null,
               "region": "BY",
@@ -571,21 +955,14 @@
               "fundstelle": "Abschnitt Rinderfütterung",
               "url": "https://www.lfl.bayern.de/ipz/mais/178968/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "ma.sorte.krankheit",
-          "thema": "Krankheitsanfälligkeit",
-          "werte": [
+              "status": "geprüft"
+            },
             {
               "id": "ma.sorte.krankheit.by",
-              "bezeichnung": "Sortenwahl als Vorbeugung",
+              "bezeichnung": "Krankheiten",
               "wert": {
                 "typ": "text",
-                "text": "Wenig anfällige Sorten sind die wichtigste Vorbeugung gegen Kolbenfäulen und helfen auch gegen Beulenbrand, Stängelfäule und Blattflecken (Helminthosporium)."
+                "text": "wenig anfällige Sorten: wichtigste Vorbeugung gegen Kolbenfäulen; auch Beulenbrand, Stängelfäule, Blattflecken"
               },
               "einheit": null,
               "region": "BY",
@@ -593,8 +970,7 @@
               "fundstelle": "Steckbriefe Kolbenfäulen, Maisbeulenbrand, Auflaufkrankheiten, Blattfleckenkrankheiten",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         }
@@ -994,7 +1370,6 @@
       ]
     },
     "naehrstoffe": {
-      "einleitung": "Silo- und Körnermais haben in der Düngeverordnung denselben N-Bedarfswert, aber unterschiedliche Bezugserträge. Phosphat ist für die Jugendentwicklung wichtig, Schwefelbedarf gering.",
       "nBedarf": {
         "ausgangswert": {
           "id": "ma.n.bedarf",
@@ -1037,7 +1412,7 @@
         "hinweis": "Ausgangswert, keine Düngeempfehlung: Der Düngebedarf ergibt sich erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
         "zuUndAbschlaege": [
           {
-            "id": "ma.n.ertrag",
+            "id": "ma.naehrstoffe.n-ertrag",
             "thema": "Abweichendes Ertragsniveau",
             "werte": [
               {
@@ -1104,7 +1479,7 @@
             ]
           },
           {
-            "id": "ma.n.nmin",
+            "id": "ma.naehrstoffe.n-nmin",
             "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
             "werte": [
               {
@@ -1112,7 +1487,7 @@
                 "bezeichnung": "Abschlag",
                 "wert": {
                   "typ": "text",
-                  "text": "Der im Frühjahr gemessene oder nach Richtwerten angesetzte Nmin-Gehalt wird abgezogen."
+                  "text": "Nmin im Frühjahr (gemessen oder Richtwert) abziehen"
                 },
                 "einheit": null,
                 "region": "DE",
@@ -1127,7 +1502,7 @@
                 "bezeichnung": "Probenahmetiefe",
                 "wert": {
                   "typ": "text",
-                  "text": "Mindestens 60 cm; der Nmin-Wert wird bis 90 cm berechnet."
+                  "text": "mind. 60 cm; Berechnung bis 90 cm"
                 },
                 "einheit": null,
                 "region": "BY",
@@ -1140,7 +1515,7 @@
             ]
           },
           {
-            "id": "ma.n.humus",
+            "id": "ma.naehrstoffe.n-humus",
             "thema": "Hoher Humusgehalt",
             "werte": [
               {
@@ -1161,7 +1536,7 @@
             ]
           },
           {
-            "id": "ma.n.organisch",
+            "id": "ma.naehrstoffe.n-org",
             "thema": "Organische Düngung im Vorjahr",
             "werte": [
               {
@@ -1183,8 +1558,8 @@
             ]
           },
           {
-            "id": "ma.n.vorfrucht",
-            "thema": "Vorfrucht und Zwischenfrucht (Mindestabschläge)",
+            "id": "ma.naehrstoffe.n-vf",
+            "thema": "Vorfrucht und Zwischenfrucht",
             "werte": [
               {
                 "id": "ma.n.vorfrucht.gruenland",
@@ -1233,10 +1608,10 @@
               },
               {
                 "id": "ma.n.vorfrucht.zf",
-                "bezeichnung": "Zwischenfrüchte",
+                "bezeichnung": "Zwischenfrüchte, kg N/ha",
                 "wert": {
                   "typ": "text",
-                  "text": "Nichtleguminosen: abgefroren 0, nicht abgefroren und im Frühjahr eingearbeitet 20, im Herbst eingearbeitet 0. Leguminosen: abgefroren 10, nicht abgefroren im Frühjahr 40, im Herbst 10."
+                  "text": "Nichtleguminosen: abgefroren 0, Frühjahr eingearbeitet 20, Herbst 0; Leguminosen: abgefroren 10, Frühjahr 40, Herbst 10"
                 },
                 "einheit": null,
                 "region": "DE",
@@ -1252,7 +1627,28 @@
       },
       "angaben": [
         {
-          "id": "ma.naehr.n",
+          "id": "ma.naehrstoffe.n-teilung",
+          "thema": "Aufteilung der N-Gaben",
+          "werte": [
+            {
+              "id": "ma.naehr.nkontrolle.sh",
+              "bezeichnung": "Kontrolle Silomais",
+              "wert": {
+                "typ": "text",
+                "text": "Rohprotein deutlich über 7 %: N über Bedarf"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-mais-optimierung",
+              "fundstelle": "Abschnitt 2c Düngung",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
+              "stand": "2011-09-30",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.naehrstoffe.abfuhr-n",
           "thema": "Stickstoff im Erntegut",
           "werte": [
             {
@@ -1290,28 +1686,7 @@
           ]
         },
         {
-          "id": "ma.naehr.nkontrolle",
-          "thema": "Stickstoff-Versorgung im Nachhinein prüfen",
-          "werte": [
-            {
-              "id": "ma.naehr.nkontrolle.sh",
-              "bezeichnung": "Kritischer Rohproteingehalt (Silomais)",
-              "wert": {
-                "typ": "text",
-                "text": "Rohproteingehalte deutlich über 7 % weisen auf eine Stickstoffversorgung über den Bedarf hinaus hin."
-              },
-              "einheit": null,
-              "region": "SH",
-              "quelle": "lksh-mais-optimierung",
-              "fundstelle": "Abschnitt 2c Düngung",
-              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Mais/Mais_Empfehlungen_zur_Optimierung_des_Maisanbaus.pdf",
-              "stand": "2011-09-30",
-              "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "ma.naehr.p",
+          "id": "ma.naehrstoffe.abfuhr-p",
           "thema": "Phosphat (P₂O₅)",
           "werte": [
             {
@@ -1346,10 +1721,10 @@
             },
             {
               "id": "ma.naehr.p.mangel",
-              "bezeichnung": "Blauverfärbung",
+              "bezeichnung": "Blauverfärbung Jugend",
               "wert": {
                 "typ": "text",
-                "text": "Rot- bis blauviolette Blätter in der Jugend zeigen meist keinen echten Phosphatmangel im Boden, sondern eine durch Kälte, Nässe oder Trockenheit gehemmte Aufnahme. Bei wüchsigem Wetter verwächst sich das meist; Blattdüngung ist meist überflüssig."
+                "text": "meist kein Bodenmangel, sondern Aufnahme gehemmt (Kälte, Nässe, Trockenheit); verwächst sich; Blattdüngung meist unnötig"
               },
               "einheit": null,
               "region": "BY",
@@ -1357,13 +1732,12 @@
               "fundstelle": "Steckbrief Phosphatmangel",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "ma.naehr.k",
+          "id": "ma.naehrstoffe.abfuhr-k",
           "thema": "Kalium (K₂O)",
           "werte": [
             {
@@ -1398,10 +1772,10 @@
             },
             {
               "id": "ma.naehr.k.faeule",
-              "bezeichnung": "Kalium und Stängelfäule",
+              "bezeichnung": "Kalium",
               "wert": {
                 "typ": "text",
-                "text": "Auf ausreichende Kaliversorgung achten; das hilft gegen Stängel- und Wurzelfäulen."
+                "text": "ausreichend versorgen (gegen Stängel-, Wurzelfäulen)"
               },
               "einheit": null,
               "region": "BY",
@@ -1409,13 +1783,12 @@
               "fundstelle": "Steckbrief Auflaufkrankheiten, Stängel- und Wurzelfäule",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/118874/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "ma.naehr.mg",
+          "id": "ma.naehrstoffe.abfuhr-mg",
           "thema": "Magnesium (MgO)",
           "werte": [
             {
@@ -1451,7 +1824,7 @@
           ]
         },
         {
-          "id": "ma.naehr.s",
+          "id": "ma.naehrstoffe.schwefel",
           "thema": "Schwefel (S)",
           "werte": [
             {
@@ -1505,8 +1878,8 @@
           ]
         },
         {
-          "id": "ma.naehr.bor",
-          "thema": "Bor (B)",
+          "id": "ma.naehrstoffe.spuren",
+          "thema": "Spurennährstoffe",
           "werte": [
             {
               "id": "ma.naehr.bor.leicht.a",
@@ -1545,15 +1918,15 @@
           ]
         },
         {
-          "id": "ma.naehr.guelle",
-          "thema": "Gülle",
+          "id": "ma.naehrstoffe.organisch",
+          "thema": "Organische Düngung",
           "werte": [
             {
               "id": "ma.naehr.guelle.sh",
-              "bezeichnung": "Zeitpunkt",
+              "bezeichnung": "Gülle",
               "wert": {
                 "typ": "text",
-                "text": "Gülle möglichst zeitnah zur Silomaissaat ausbringen, um Verluste gering zu halten; Nährstoffgehalte der Gülle regelmäßig untersuchen lassen."
+                "text": "zeitnah zur Saat; Nährstoffgehalt regelmäßig untersuchen"
               },
               "einheit": null,
               "region": "SH",
@@ -1610,7 +1983,7 @@
               "bezeichnung": "Aussaat",
               "wert": {
                 "typ": "text",
-                "text": "Erst bei ausreichend warmem Boden säen; die minimale Keimtemperatur liegt bei etwa 7 °C."
+                "text": "erst bei warmem Boden (min. ca. 7 °C)"
               },
               "einheit": null,
               "region": "DE",
@@ -1625,7 +1998,7 @@
               "bezeichnung": "Gülle",
               "wert": {
                 "typ": "text",
-                "text": "Gülle möglichst zeitnah zur Saat ausbringen."
+                "text": "zeitnah zur Saat"
               },
               "einheit": null,
               "region": "SH",
@@ -1677,7 +2050,7 @@
               "bezeichnung": "Schnecken kontrollieren",
               "wert": {
                 "typ": "text",
-                "text": "Mit Schneckenfolie oder Jutesack kontrollieren. Ab durchschnittlich 1 Schnecke je Kontrollstelle (5 Stellen) wird eine Behandlung angeraten. Stark gefährdet nur bis zum 4-Blatt-Stadium."
+                "text": "Folie oder Jutesack, 5 Stellen; ab Ø 1 Schnecke je Stelle Behandlung angeraten; gefährdet bis 4-Blatt"
               },
               "einheit": null,
               "region": "BY",
@@ -1685,15 +2058,14 @@
               "fundstelle": "Steckbrief Schnecken",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ma.bbch.10.fritfliege",
               "bezeichnung": "Fritfliege",
               "wert": {
                 "typ": "text",
-                "text": "Eiablage nur im 1- bis 2-Blatt-Stadium, ab dem 4. Blatt nicht mehr. Sind Schäden sichtbar, kommt jede Maßnahme zu spät."
+                "text": "Eiablage 1–2-Blatt, ab 4. Blatt nicht mehr; sichtbare Schäden: zu spät"
               },
               "einheit": null,
               "region": "BY",
@@ -1701,8 +2073,7 @@
               "fundstelle": "Steckbrief Fritfliegen",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1743,10 +2114,10 @@
           "massnahmen": [
             {
               "id": "ma.bbch.30.zuensler",
-              "bezeichnung": "Maiszünsler: Flug beobachten",
+              "bezeichnung": "Maiszünsler-Flug",
               "wert": {
                 "typ": "text",
-                "text": "Falter legen von Juni bis Mitte Juli Eier an mittleren und oberen Blättern ab. Biologische Bekämpfung mit Trichogramma-Schlupfwespen (Kärtchen oder Kapseln) zur Eiablage; Warndienst genau beachten."
+                "text": "Eiablage Juni bis Mitte Juli; Trichogramma zur Eiablage; Warndienst"
               },
               "einheit": null,
               "region": "BY",
@@ -1754,15 +2125,14 @@
               "fundstelle": "Steckbrief Maiszünsler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ma.bbch.30.wurzelbohrer",
               "bezeichnung": "Maiswurzelbohrer",
               "wert": {
                 "typ": "text",
-                "text": "Larven schlüpfen ab Anfang Juni und fressen an den Wurzeln; ab Juli erscheinen die Käfer."
+                "text": "Larven ab Anfang Juni an Wurzeln; Käfer ab Juli"
               },
               "einheit": null,
               "region": "BW",
@@ -1814,7 +2184,7 @@
               "bezeichnung": "Wasserversorgung",
               "wert": {
                 "typ": "text",
-                "text": "Ab dem Rispenschieben bis zur Gelbreife ist der Wasserbedarf besonders hoch."
+                "text": "Bedarf hoch Rispenschieben bis Gelbreife"
               },
               "einheit": null,
               "region": "DE",
@@ -1866,7 +2236,7 @@
               "bezeichnung": "Maiswurzelbohrer-Käfer",
               "wert": {
                 "typ": "text",
-                "text": "Käfer fressen an Narbenfäden und beeinträchtigen so die Befruchtung; weniger Körner je Kolben."
+                "text": "Fraß an Narbenfäden: weniger Körner je Kolben"
               },
               "einheit": null,
               "region": "BY",
@@ -1874,8 +2244,7 @@
               "fundstelle": "Steckbrief Westlicher Maiswurzelbohrer",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1916,10 +2285,10 @@
           "massnahmen": [
             {
               "id": "ma.bbch.70.reife",
-              "bezeichnung": "Silomais: Reife verfolgen",
+              "bezeichnung": "Silomais-Reife verfolgen",
               "wert": {
                 "typ": "text",
-                "text": "Ab Mitte August misst die LfL wöchentlich die Trockensubstanz ausgewählter Sorten in Bayern (Reifemonitoring); den eigenen Bestand trotzdem regelmäßig prüfen."
+                "text": "LfL-Reifemonitoring ab Mitte August; eigenen Bestand prüfen"
               },
               "einheit": null,
               "region": "BY",
@@ -1927,8 +2296,7 @@
               "fundstelle": "Einleitung und Abschnitt Reifeeinschätzung",
               "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1972,7 +2340,7 @@
               "bezeichnung": "Silomais ernten",
               "wert": {
                 "typ": "text",
-                "text": "Optimal bei etwa 32–35 % Trockensubstanz in der Gesamtpflanze. Ab etwa 58 % TS im Korn wird kaum noch Stärke eingelagert."
+                "text": "32–35 % TS Gesamtpflanze; ab ca. 58 % TS im Korn kaum Stärkeeinlagerung"
               },
               "einheit": null,
               "region": "BY",
@@ -1980,15 +2348,14 @@
               "fundstelle": "Berichte zum Reifemonitoring",
               "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ma.bbch.80.gelbreife",
-              "bezeichnung": "Beobachtete Gelbreife (DWD)",
+              "bezeichnung": "Gelbreife (BBCH 87) laut DWD",
               "wert": {
                 "typ": "text",
-                "text": "Beginn der Gelbreife (BBCH 87): Median 09.09., mittlere Hälfte der Meldungen 30.08.–17.09."
+                "text": "Median 09.09.; mittlere Hälfte 30.08.–17.09."
               },
               "einheit": null,
               "region": "DE",
@@ -2040,7 +2407,7 @@
               "bezeichnung": "Nach der Ernte (Bayern)",
               "wert": {
                 "typ": "text",
-                "text": "Befallene Maisstoppeln tief unterpflügen (Maiszünsler); Maisstroh sauber einarbeiten (Blattflecken, Kolbenfäulen)."
+                "text": "Stoppeln tief unterpflügen (Maiszünsler); Stroh einarbeiten (Blattflecken, Kolbenfäulen)"
               },
               "einheit": null,
               "region": "BY",
@@ -2048,15 +2415,14 @@
               "fundstelle": "Steckbrief Maiszünsler",
               "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ma.bbch.90.begruenung",
-              "bezeichnung": "Nach der Ernte (Schleswig-Holstein)",
+              "bezeichnung": "Nach der Ernte (SH)",
               "wert": {
                 "typ": "text",
-                "text": "Winterbegrünung bis Anfang Oktober, spätestens Mitte Oktober säen; nur flach (höchstens 5 cm) bearbeiten."
+                "text": "Winterbegrünung bis Anfang, spätestens Mitte Oktober; nur flach (max. 5 cm)"
               },
               "einheit": null,
               "region": "SH",
@@ -3128,18 +3494,17 @@
       ]
     },
     "ernteQualitaet": {
-      "einleitung": "Mais wird je nach Nutzung zu ganz verschiedenen Zeitpunkten geerntet: Silomais nach der Trockensubstanz der Gesamtpflanze, Körnermais nach der Kornfeuchte.",
       "angaben": [
         {
-          "id": "ma.ernte.zeitpunkt",
-          "thema": "Erntezeitpunkt (beobachtet)",
+          "id": "ma.ernte.erntezeit",
+          "thema": "Erntezeitraum",
           "werte": [
             {
               "id": "ma.ernte.zeitpunkt.de",
-              "bezeichnung": "Beobachteter Erntetermin (DWD 2015–2024)",
+              "bezeichnung": "Ernte laut DWD 2015–2024",
               "wert": {
                 "typ": "text",
-                "text": "Median 21. September; die mittlere Hälfte der Meldungen lag zwischen 11. September und 2. Oktober."
+                "text": "Median 21.09.; mittlere Hälfte 11.09.–02.10."
               },
               "einheit": null,
               "region": "DE",
@@ -3147,18 +3512,17 @@
               "fundstelle": "Phase Ernte",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "geprüft",
-              "hinweis": "Beobachtete Termine, eigene Auswertung; Silo-, CCM- und Körnermais nicht getrennt."
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "ma.ernte.silo",
-          "thema": "Silomais: Trockensubstanz der Gesamtpflanze",
+          "id": "ma.ernte.erntereife",
+          "thema": "Erntereife",
           "werte": [
             {
               "id": "ma.ernte.silo.by",
-              "bezeichnung": "Optimaler Bereich",
+              "bezeichnung": "Silomais, TS Gesamtpflanze optimal",
               "wert": {
                 "typ": "spanne",
                 "von": 32,
@@ -3175,7 +3539,7 @@
             },
             {
               "id": "ma.ernte.silo.de",
-              "bezeichnung": "Günstigster Schnittzeitpunkt",
+              "bezeichnung": "Silomais, günstigster Schnitt",
               "wert": {
                 "typ": "spanne",
                 "von": 30,
@@ -3192,7 +3556,7 @@
             },
             {
               "id": "ma.ernte.silo.dmk",
-              "bezeichnung": "Zum Erntezeitpunkt",
+              "bezeichnung": "Silomais, TS zur Ernte",
               "wert": {
                 "typ": "spanne",
                 "von": 30,
@@ -3209,10 +3573,10 @@
             },
             {
               "id": "ma.ernte.silo.trocken",
-              "bezeichnung": "Bei Trockenstress",
+              "bezeichnung": "Silomais bei Trockenstress",
               "wert": {
                 "typ": "text",
-                "text": "Bleiben Wachstum und Kornfüllung aus, die Ernte ab etwa 30 % TS nicht unnötig hinauszögern; eine zu trockene Restpflanze lässt sich schlecht verdichten. Ab etwa 58 % TS im Korn wird kaum noch Stärke eingelagert."
+                "text": "ohne Kornfüllung ab ca. 30 % TS nicht warten; zu trocken schlecht verdichtbar; ab ca. 58 % TS im Korn kaum Stärke"
               },
               "einheit": null,
               "region": "BY",
@@ -3220,59 +3584,14 @@
               "fundstelle": "Berichte zum Reifemonitoring 2026",
               "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "ma.ernte.silierung",
-          "thema": "Silierung",
-          "werte": [
-            {
-              "id": "ma.ernte.silierung.by",
-              "bezeichnung": "Häcksellänge und Verdichtung",
-              "wert": {
-                "typ": "text",
-                "text": "Je trockener, desto kürzer häckseln, bei über 37 % TM etwa 5 mm. In gleichmäßigen Schichten von höchstens 30 cm befüllen; das Walzgewicht soll etwa ein Viertel der stündlich angelieferten Menge betragen. Silo sechs bis acht Wochen geschlossen lassen."
-              },
-              "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-silomais-reife",
-              "fundstelle": "Abschnitt Ernteprozess",
-              "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
-            {
-              "id": "ma.ernte.silierung.gas",
-              "bezeichnung": "Sicherheit",
-              "wert": {
-                "typ": "text",
-                "text": "Lebensgefahr: Beim Silieren trockenheitsgeschädigter Pflanzen können nitrose Gase entstehen (bräunlich, schwer)."
-              },
-              "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-silomais-reife",
-              "fundstelle": "Abschnitt Ernteprozess",
-              "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "ma.ernte.koerner",
-          "thema": "Körnermais und CCM: Kornfeuchte",
-          "werte": [
             {
               "id": "ma.ernte.koerner.de",
               "bezeichnung": "Körnermais",
               "wert": {
                 "typ": "text",
-                "text": "Ernte bei höchstens 35 % Kornfeuchte, besser 25 %."
+                "text": "Kornfeuchte max. 35 %, besser 25 %"
               },
               "einheit": null,
               "region": "DE",
@@ -3300,10 +3619,10 @@
             },
             {
               "id": "ma.ernte.koerner.ccm",
-              "bezeichnung": "Corn-Cob-Mix (CCM)",
+              "bezeichnung": "CCM",
               "wert": {
                 "typ": "text",
-                "text": "Ernte ab 55 % Kornfeuchte möglich."
+                "text": "ab 55 % Kornfeuchte möglich"
               },
               "einheit": null,
               "region": "DE",
@@ -3311,18 +3630,88 @@
               "fundstelle": "Beschreibung der Pflanzen, Mais (S. 98)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
               "stand": "2015",
-              "status": "geprüft",
-              "hinweis": "So in der Quelle; die Angabe ist bei der Prüfung besonders zu kontrollieren."
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "ma.ernte.lagerung",
-          "thema": "Lagerfeuchte Körnermais",
+          "id": "ma.ernte.ernteverf",
+          "thema": "Ernteverfahren",
+          "werte": [
+            {
+              "id": "ma.ernte.silierung.by",
+              "bezeichnung": "Silierung",
+              "wert": {
+                "typ": "text",
+                "text": "je trockener, desto kürzer häckseln (> 37 % TM ca. 5 mm); Schichten max. 30 cm; Walzgewicht ca. ¼ der Stundenanlieferung; 6–8 Wochen geschlossen"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-silomais-reife",
+              "fundstelle": "Abschnitt Ernteprozess",
+              "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            },
+            {
+              "id": "ma.ernte.silierung.gas",
+              "bezeichnung": "Sicherheit",
+              "wert": {
+                "typ": "text",
+                "text": "Lebensgefahr: nitrose Gase bei trockengeschädigtem Mais (bräunlich, schwer)"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-silomais-reife",
+              "fundstelle": "Abschnitt Ernteprozess",
+              "url": "https://www.lfl.bayern.de/ipz/mais/028154/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.ernte.ertrag",
+          "thema": "Ertragsniveau",
+          "werte": [
+            {
+              "id": "ma.x.ertrag.25",
+              "bezeichnung": "Ertragsniveau N-Bedarfswert",
+              "wert": {
+                "typ": "text",
+                "text": "Körnermais 90 dt/ha; Silomais 450 dt/ha"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ma.x.ertrag.26",
+              "bezeichnung": "Ertragsziel Händlerratgeber",
+              "wert": {
+                "typ": "text",
+                "text": "Körnermais 110 dt/ha; Silomais 550 dt/ha"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 123–125",
+              "stand": "2025-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.ernte.lagerfeuchte",
+          "thema": "Lagerfeuchte",
           "werte": [
             {
               "id": "ma.ernte.lagerung.de",
-              "bezeichnung": "Maximale Kornfeuchte für die Lagerung",
+              "bezeichnung": "Körnermais, max. Kornfeuchte",
               "wert": {
                 "typ": "zahl",
                 "zahl": 15
@@ -3335,13 +3724,19 @@
               "stand": "2026-12",
               "status": "geprüft",
               "hinweis": "Wird bei der Ernte meist nicht erreicht, deshalb wird getrocknet. Alternative: Feuchtmais-Silierung bei über 25 % Feuchte. Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            },
+            }
+          ]
+        },
+        {
+          "id": "ma.ernte.lagerung",
+          "thema": "Lagerung",
+          "werte": [
             {
               "id": "ma.ernte.lagerung.silo",
               "bezeichnung": "Silomais: Silo öffnen",
               "wert": {
                 "typ": "text",
-                "text": "Frühestens nach drei, besser nach zwölf Wochen verfüttern. Das Silo so bemessen, dass im Winter etwa 2,5 m und im Sommer 1,5 m pro Woche entnommen werden; sonst drohen Nacherwärmung und Schimmel an der Anschnittfläche."
+                "text": "frühestens nach 3, besser 12 Wochen; Vorschub Winter ca. 2,5 m, Sommer 1,5 m je Woche (Nacherwärmung, Schimmel)"
               },
               "einheit": null,
               "region": "DE",
@@ -3349,33 +3744,17 @@
               "fundstelle": "Eintrag Konservierung Silomais",
               "url": "https://www.maiskomitee.de/presse-medien/lexikon/k",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
         {
-          "id": "ma.ernte.qualitaet",
-          "thema": "Qualität von Silomais",
+          "id": "ma.ernte.protein",
+          "thema": "Rohprotein",
           "werte": [
             {
-              "id": "ma.ernte.qualitaet.de",
-              "bezeichnung": "Bewertung",
-              "wert": {
-                "typ": "text",
-                "text": "Die Qualität von Silomais wird über die Energiedichte beschrieben; geschätzt wird sie über Parameter wie Kolbenanteil, Stärke, Verdaulichkeit und Inhaltsstoffe. Für Biogas zählen zusätzlich Gasausbeute und Biogasertrag."
-              },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "bsa-bsl-getreide-2026",
-              "fundstelle": "Erläuterungen Mais, Qualität zur Silonutzung (S. 180)",
-              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
-              "stand": "2026-07-21",
-              "status": "geprüft"
-            },
-            {
               "id": "ma.ernte.qualitaet.rp",
-              "bezeichnung": "Rohprotein im Korn (Körnermais)",
+              "bezeichnung": "Rohprotein Korn (Körnermais)",
               "wert": {
                 "typ": "zahl",
                 "zahl": 10
@@ -3386,6 +3765,27 @@
               "fundstelle": "Tabelle 1a",
               "url": "https://www.lfl.bayern.de/mam/cms07/iab/dateien/bas25_internet_20241125_neu.pdf",
               "stand": "2024-11",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ma.ernte.quali-sonst",
+          "thema": "Weitere Qualitätsmerkmale",
+          "werte": [
+            {
+              "id": "ma.ernte.qualitaet.de",
+              "bezeichnung": "Silomais-Qualität",
+              "wert": {
+                "typ": "text",
+                "text": "Energiedichte (Kolbenanteil, Stärke, Verdaulichkeit, Inhaltsstoffe); Biogas: Gasausbeute, -ertrag"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Erläuterungen Mais, Qualität zur Silonutzung (S. 180)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
               "status": "geprüft"
             }
           ]

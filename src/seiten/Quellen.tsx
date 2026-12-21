@@ -15,16 +15,20 @@ export function QuellenSeite() {
       </header>
       <main className="inhalt">
         {daten.quellen.map((q) => (
-          <section key={q.id} className="karte">
+          <section key={q.id} className="karte" style={{ overflowWrap: 'anywhere' }}>
             <div className="karte-kopf">
               <h3 style={{ fontSize: 15 }}>{q.titel}</h3>
               <span className="chip">{nutzung.get(q.id) ?? 0} Werte</span>
             </div>
             <span className="gedaempft" style={{ fontSize: 13 }}>{q.herausgeber} · {q.art}</span>
             {q.hinweis && <p style={{ margin: 0, fontSize: 13 }}>{q.hinweis}</p>}
-            <a className="text-link" style={{ fontSize: 13 }} href={q.url} target="_blank" rel="noopener noreferrer">
-              {q.url.replace(/^https?:\/\//, '')}
-            </a>
+            {q.url ? (
+              <a className="text-link" style={{ fontSize: 13 }} href={q.url} target="_blank" rel="noopener noreferrer">
+                {q.url.replace(/^https?:\/\//, '')}
+              </a>
+            ) : (
+              <span className="gedaempft" style={{ fontSize: 13 }}>Keine öffentliche Adresse (Buch oder lokale Datei)</span>
+            )}
           </section>
         ))}
       </main>

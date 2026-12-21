@@ -1,6 +1,6 @@
 import type { AbschnittKey, KulturMitDaten } from '../schema';
 import { sichtbar } from '../format';
-import { fachwertZu } from '../daten';
+import { FruchtfolgeKarte } from './Fruchtfolge';
 import { BbchAbbildungen } from './BbchAbbildungen';
 import type { RegionFilter } from '../zustand';
 import { AngabeKarte } from './Angabe';
@@ -22,35 +22,11 @@ export function AbschnittInhalt({ kultur, abschnitt, region }: Props) {
   switch (abschnitt) {
     case 'standortFruchtfolge': {
       const s = a.standortFruchtfolge;
-      const block = (titel: string, ids?: string[]) => {
-        const werte = (ids ?? []).map((id) => fachwertZu(id)).filter((x) => !!x && sichtbar(x.f, region));
-        return (
-          <section className="karte" aria-label={titel}>
-            <KartenKopf
-              titel={titel}
-              werte={werte.map((x) => ({ f: x!.f, titel: `${x!.f.region} · ${x!.f.bezeichnung}${x!.kultur.id === kultur.id ? '' : ` (Steckbrief ${x!.kultur.name})`}` }))}
-            />
-            {werte.length === 0 ? (
-              <div className="keine-angabe"><strong>Keine Angabe.</strong></div>
-            ) : (
-              <div className="werte">
-                {werte.map((x) => (
-                  <WertKachel
-                    key={x!.f.id}
-                    f={x!.f}
-                    titel={`${x!.f.region} · ${x!.f.bezeichnung}${x!.kultur.id === kultur.id ? '' : ` (Steckbrief ${x!.kultur.name})`}`}
-                  />
-                ))}
-              </div>
-            )}
-          </section>
-        );
-      };
       return (
         <>
           <Einleitung text={s.einleitung} />
-          {block('Vorfrucht: was passt, was nicht', s.vorfrucht)}
-          {block('Folgefrucht: was passt, was nicht', s.folgefrucht)}
+          <FruchtfolgeKarte titel="Vorfrucht" eignung={s.vorfrucht} region={region} />
+          <FruchtfolgeKarte titel="Folgefrucht" eignung={s.folgefrucht} region={region} />
           {s.angaben.map((x) => <AngabeKarte key={x.id} angabe={x} region={region} />)}
         </>
       );

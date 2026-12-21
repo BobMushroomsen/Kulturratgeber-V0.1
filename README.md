@@ -71,7 +71,9 @@ Es ist kein Code nötig. Jede JSON-Datei in `data/` (außer `quellen.json`) wird
 2. **Inhalte ergänzen:** `bearbeitung` auf `"in Arbeit"` setzen und ein Objekt `abschnitte` mit allen sieben Abschnitten anlegen. Am einfachsten `data/winterweizen.json` kopieren und die Werte ersetzen. Die sieben Abschnitte heißen:
    `standortFruchtfolge`, `bodenbearbeitung`, `aussaat`, `naehrstoffe`, `bbch`, `krankheitenSchaedlinge`, `ernteQualitaet`.
 
-   Im Abschnitt `standortFruchtfolge` verweisen zwei Listen `vorfrucht` und `folgefrucht` auf Fachwert-IDs, auch aus anderen Kulturen (z. B. `"ww.standort.vorfrucht.sh"` als Folgefrucht-Angabe beim Raps). Sie erscheinen in der Übersicht und oben in Abschnitt 1; ein Test meldet Verweise ohne Ziel.
+   Im Abschnitt `standortFruchtfolge` stehen `vorfrucht` und `folgefrucht`, jeweils mit den Listen `geeignet` und `ungeeignet`. Jeder Eintrag ist ein Fachwert, dessen Text nur Kulturen nennt (z. B. „Winterweizen“ oder „Silomais, Körnermais/CCM“); ein Grund steht höchstens als `bezeichnung`. Sie erscheinen in der Übersicht und oben in Abschnitt 1.
+
+   Einfacher: die Kultur als Spalte in `vorlage/Kultur-Steckbriefe_Daten.xlsx` ergänzen und importieren (siehe „Excel-Daten“).
 
 3. **Neue Quellen** in `data/quellen.json` eintragen und in den Werten über ihre `id` verweisen.
 
@@ -79,9 +81,9 @@ Es ist kein Code nötig. Jede JSON-Datei in `data/` (außer `quellen.json`) wird
 
 5. `npm run pruefliste` ausführen und die Werte fachlich prüfen.
 
-### Generator-Skripte (optional)
+### Generator-Skripte (nur noch Archiv)
 
-Die vorhandenen Kulturdateien werden aus Python-Skripten erzeugt, damit Quelle, URL und Stand je Quelle nur an einer Stelle stehen:
+Die Kulturdateien wurden ursprünglich aus Python-Skripten erzeugt. **Seit dem Excel-Import (12/2026) ist die Excel-Datei die Datengrundlage**; die Skripte erzeugen das alte Format und würden den Import überschreiben. Nicht mehr ausführen, sie bleiben nur zur Nachvollziehbarkeit:
 
 | Kultur | Skript |
 |---|---|
@@ -180,7 +182,22 @@ Schätzt den Winterweizenertrag für einen Kreis und ein Erntejahr. Zuerst wird 
 - Bausteine: Boden +0,27 dt/ha je Bodenpunkt gegenüber dem Kreis-Vergleichswert; Düngung −2,5 dt/ha je 30 kg N/ha unter Bedarf (LfL Bayern, Versuchsserie 103); Sorte als Prozentfaktor.
 - Als Annahmen gekennzeichnet, nicht aus Daten geschätzt: Streuung zwischen Feldern ±4 dt/ha, Ackerzahl im Kreis ±10 Punkte, Sorten ±4 %.
 
-## Excel-Datenvorlage
+## Excel-Daten
 
-`vorlage/Kultur-Steckbriefe_Datenvorlage.xlsx`: alle Kulturen als Spalten, einheitliche Merkmale als Zeilen, vorbefüllt mit den Werten aus `data/*.json`; dazu Belege im gleichen Raster, Krankheiten/Schädlinge, Beispielsorten und Quellen als Listen. Neu erzeugen: `python3 -I scripts/excel-vorlage.py data vorlage/Kultur-Steckbriefe_Datenvorlage.xlsx`. Ein Import zurück in `data/*.json` folgt, sobald die Vorlage überarbeitet ist.
+`vorlage/Kultur-Steckbriefe_Daten.xlsx` ist die Datengrundlage für die Abschnitte Standort und Fruchtfolge, Bodenbearbeitung, Aussaat, Nährstoffe, die Maßnahmen je BBCH-Makrostadium sowie Ernte und Qualität: alle Kulturen als Spalten, einheitliche Merkmale als Zeilen, Angaben als kurze Stichpunkte.
 
+- **Werte:** je Zeile `Region (Bezeichnung): Wert`, z. B. `DE (Saattiefe): 2–4 cm`. Vor- und Folgefrucht nur Kulturen: `NW: Silomais, Körnermais/CCM`.
+- **Belege:** gleiche Zeilenfolge, `Region: quellen-id · Fundstelle · Stand MM/JJJJ`.
+- **IDs** (ausgeblendet): verbindet jede Zeile mit ihrem Wert in der App. Neue Zeilen brauchen keine ID; der Import vergibt eine und trägt sie ein.
+- **Quellen:** neue Quellen unten anfügen; ohne öffentliche Adresse bei URL „Keine Angabe“ eintragen.
+
+Einlesen:
+
+```bash
+python3 -I scripts/excel-import.py vorlage/Kultur-Steckbriefe_Daten.xlsx data
+npm test && npm run pruefliste
+```
+
+Bekannte Zeilen behalten ihren Prüfstatus aus `data/*.json`; neue Zeilen sind „ungeprüft“. Zahlen mit bekannter Einheit (z. B. `2–4 cm`) werden als Zahl gelesen. Name, BBCH-Stadien mit Zeiträumen, Krankheiten/Schädlinge und Beispielsorten kommen weiterhin aus `data/*.json`.
+
+Die Excel-Datei neu aus den App-Daten aufbauen (verliert eigene Zusatzblätter): `python3 -I scripts/excel-vorlage.py data vorlage/Kultur-Steckbriefe_Daten.xlsx`.

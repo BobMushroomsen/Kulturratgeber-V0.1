@@ -47,16 +47,9 @@ export function ladeDaten(roh: Record<string, unknown> = dateien) {
     if (meldungen.length) fehler.push({ datei: `${k.id}.json`, meldungen });
   }
 
-  // Vor- und Folgefrucht verweisen auf Fachwerte, auch kulturübergreifend.
+  // Index aller Fachwerte (z. B. für Wetterbezüge).
   const index = new Map<string, { f: Fachwert; kultur: KulturT }>();
   for (const k of kulturen) for (const f of sammleFachwerte(k)) index.set(f.id, { f, kultur: k });
-  for (const k of kulturen) {
-    if (k.bearbeitung === 'in Vorbereitung') continue;
-    const s = k.abschnitte.standortFruchtfolge;
-    const fehlend = [...(s.vorfrucht ?? []), ...(s.folgefrucht ?? [])].filter((id) => !index.has(id));
-    if (fehlend.length) fehler.push({ datei: `${k.id}.json`, meldungen: fehlend.map((id) => `Vor-/Folgefrucht: Verweis „${id}“ findet keinen Fachwert`) });
-  }
-
   kulturen.sort((a, b) => a.reihenfolge - b.reihenfolge);
   return { kulturen, quellen, fehler, index };
 }

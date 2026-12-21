@@ -6,18 +6,37 @@
   "bearbeitung": "in Arbeit",
   "abschnitte": {
     "standortFruchtfolge": {
-      "einleitung": "Welche Böden, Klimabedingungen und Vorfrüchte zu Winterweizen passen.",
       "angaben": [
         {
+          "id": "ww.standort.nutzung",
+          "thema": "Nutzung",
+          "werte": [
+            {
+              "id": "ww.x.nutzung.1",
+              "bezeichnung": "Verwendung",
+              "wert": {
+                "typ": "text",
+                "text": "Qualitätsgruppen E, A, B, C, K; über 50 % Futter"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "lg-getreidefibel",
+              "fundstelle": "S. 32 Qualitätsgruppen",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
           "id": "ww.standort.boden",
-          "thema": "Bodenansprüche",
+          "thema": "Boden",
           "werte": [
             {
               "id": "ww.standort.boden.de",
               "bezeichnung": "Geeignete Böden",
               "wert": {
                 "typ": "text",
-                "text": "Hohe Ansprüche an Boden und Wasserversorgung: am besten nährstoffreiche, tiefgründige Böden, deren Wasservorrat über Herbst und Winter aufgefüllt wird."
+                "text": "nährstoffreich, tiefgründig; Wasservorrat über Winter aufgefüllt"
               },
               "einheit": null,
               "region": "DE",
@@ -32,7 +51,7 @@
               "bezeichnung": "Geeignete Böden",
               "wert": {
                 "typ": "text",
-                "text": "Kalkhaltige, nährstoffreiche und tiefgründige Böden. Hohe Erträge ab etwa 50 Bodenpunkten; Anbau auf Grenzstandorten ab etwa 25–30 Bodenpunkten."
+                "text": "kalkhaltig, nährstoffreich, tiefgründig; hohe Erträge ab ca. 50 Bodenpunkten, Grenzstandorte ab 25–30"
               },
               "einheit": null,
               "region": "SH",
@@ -45,62 +64,8 @@
           ]
         },
         {
-          "id": "ww.standort.klima",
-          "thema": "Klima und Winterhärte",
-          "werte": [
-            {
-              "id": "ww.standort.klima.de",
-              "bezeichnung": "Frostverträglichkeit ohne Schneedecke",
-              "wert": {
-                "typ": "zahl",
-                "zahl": -20
-              },
-              "einheit": "°C",
-              "region": "DE",
-              "quelle": "dwd-handbuch",
-              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
-              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
-              "stand": "2015",
-              "status": "geprüft",
-              "hinweis": "Kahlfrost bis etwa −20 °C wird ohne schützende Schneedecke vertragen; lange Schneedecke und Winternässe übersteht Weizen vergleichsweise gut."
-            },
-            {
-              "id": "ww.standort.klima.bw.temp",
-              "bezeichnung": "Optimale Temperatur während der Kornfüllung",
-              "wert": {
-                "typ": "spanne",
-                "von": 19,
-                "bis": 22
-              },
-              "einheit": "°C",
-              "region": "BW",
-              "quelle": "ltz-lsv-ww-2026",
-              "fundstelle": "Kapitel 2, Saison LSV-Winterweizen 2026 (S. 8)",
-              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E1317183165/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenbau/Sorten/Winterweizen_DL/Versuchsbericht%20Winterweizen%202026.pdf",
-              "stand": "2026-10-09",
-              "status": "geprüft",
-              "hinweis": "Laut Bericht (unter Verweis auf Untersuchungen aus Frankreich) kostet jeder Tag über 25 °C in der Kornfüllung etwa 0,8 g Tausendkornmasse und 0,15 t/ha Ertrag."
-            },
-            {
-              "id": "ww.standort.klima.bw.dauer",
-              "bezeichnung": "Dauer der Kornfüllung (Ende Ährenschieben bis Teigreife)",
-              "wert": {
-                "typ": "text",
-                "text": "42 ± 9 Tage."
-              },
-              "einheit": null,
-              "region": "BW",
-              "quelle": "ltz-lsv-ww-2026",
-              "fundstelle": "Kapitel 2, Saison LSV-Winterweizen 2026 (S. 8)",
-              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E1317183165/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenbau/Sorten/Winterweizen_DL/Versuchsbericht%20Winterweizen%202026.pdf",
-              "stand": "2026-10-09",
-              "status": "geprüft"
-            }
-          ]
-        },
-        {
           "id": "ww.standort.ph",
-          "thema": "pH-Wert des Bodens",
+          "thema": "pH-Wert",
           "werte": [
             {
               "id": "ww.standort.ph.sh",
@@ -189,36 +154,151 @@
           ]
         },
         {
-          "id": "ww.standort.vorfrucht",
-          "thema": "Günstige Vorfrüchte",
+          "id": "ww.standort.klima",
+          "thema": "Klima und Wärme",
           "werte": [
             {
-              "id": "ww.standort.vorfrucht.sh",
-              "bezeichnung": "Vorfrüchte",
+              "id": "ww.standort.klima.de",
+              "bezeichnung": "Frostverträglichkeit ohne Schneedecke",
+              "wert": {
+                "typ": "zahl",
+                "zahl": -20
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "dwd-handbuch",
+              "fundstelle": "Beschreibung der Pflanzen, Getreide (S. 92)",
+              "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+              "stand": "2015",
+              "status": "geprüft",
+              "hinweis": "Kahlfrost bis etwa −20 °C wird ohne schützende Schneedecke vertragen; lange Schneedecke und Winternässe übersteht Weizen vergleichsweise gut."
+            },
+            {
+              "id": "ww.standort.klima.bw.temp",
+              "bezeichnung": "Optimale Temperatur während der Kornfüllung",
+              "wert": {
+                "typ": "spanne",
+                "von": 19,
+                "bis": 22
+              },
+              "einheit": "°C",
+              "region": "BW",
+              "quelle": "ltz-lsv-ww-2026",
+              "fundstelle": "Kapitel 2, Saison LSV-Winterweizen 2026 (S. 8)",
+              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E1317183165/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenbau/Sorten/Winterweizen_DL/Versuchsbericht%20Winterweizen%202026.pdf",
+              "stand": "2026-10-09",
+              "status": "geprüft",
+              "hinweis": "Laut Bericht (unter Verweis auf Untersuchungen aus Frankreich) kostet jeder Tag über 25 °C in der Kornfüllung etwa 0,8 g Tausendkornmasse und 0,15 t/ha Ertrag."
+            },
+            {
+              "id": "ww.standort.klima.bw.dauer",
+              "bezeichnung": "Dauer Kornfüllung (Ende Ährenschieben bis Teigreife)",
               "wert": {
                 "typ": "text",
-                "text": "Gut: Blattfrüchte wie Raps, Rüben, Kartoffeln und Ackerfutter; auch Hafer ist geeignet. Nur bedingt geeignet: Sommergerste und Weizen."
+                "text": "42 ± 9 Tage"
               },
               "einheit": null,
-              "region": "SH",
-              "quelle": "lksh-anbautechnik",
-              "fundstelle": "Tabelle Anbautechnik, Zeile Vorfrucht",
-              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterweizen/Winterweizen_Anbautechnik.pdf",
-              "stand": "2022-03",
+              "region": "BW",
+              "quelle": "ltz-lsv-ww-2026",
+              "fundstelle": "Kapitel 2, Saison LSV-Winterweizen 2026 (S. 8)",
+              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E1317183165/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenbau/Sorten/Winterweizen_DL/Versuchsbericht%20Winterweizen%202026.pdf",
+              "stand": "2026-10-09",
               "status": "geprüft"
             }
           ]
         },
         {
-          "id": "ww.standort.selbstfolge",
-          "thema": "Weizen nach Weizen (Stoppelweizen)",
+          "id": "ww.standort.wasser",
+          "thema": "Wasser",
           "werte": [
             {
-              "id": "ww.standort.selbstfolge.sh",
-              "bezeichnung": "Ertragseinbuße gegenüber Weizen nach Raps",
+              "id": "ww.x.wasser.2",
+              "bezeichnung": "Transpirationskoeffizient",
               "wert": {
                 "typ": "text",
-                "text": "Auf Lehmböden bis etwa 10 %, in der Marsch etwa 5–8 % weniger Ertrag."
+                "text": "500 l/kg TS"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 40 (nach DLG 1979)",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.x.wasser.3",
+              "bezeichnung": "Transpirationskoeffizient Weichweizen",
+              "wert": {
+                "typ": "text",
+                "text": "500–600 l/kg TS"
+              },
+              "einheit": null,
+              "region": "INT",
+              "quelle": "kws-mais",
+              "fundstelle": "S. 19 (nach BOKU Wien)",
+              "stand": "2016-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.standort.frost",
+          "thema": "Winterhärte und Frost",
+          "werte": [
+            {
+              "id": "ww.x.frost.4",
+              "bezeichnung": "Winterhärte",
+              "wert": {
+                "typ": "text",
+                "text": "gut"
+              },
+              "einheit": null,
+              "region": "NW",
+              "quelle": "lwk-nrw-fruchtfolge",
+              "fundstelle": "Tab. 3 Winterungen",
+              "stand": "2015-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.x.frost.5",
+              "bezeichnung": "Kältefestigkeit",
+              "wert": {
+                "typ": "text",
+                "text": "bis −20 °C"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 40 (nach DLG 1979)",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.standort.pause",
+          "thema": "Anbaupause und Selbstverträglichkeit",
+          "werte": [
+            {
+              "id": "ww.x.pause.17",
+              "bezeichnung": "Stoppelweizen",
+              "wert": {
+                "typ": "text",
+                "text": "bis 10 % Minderertrag"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "lg-getreidefibel",
+              "fundstelle": "S. 5",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.standort.selbstfolge.sh",
+              "bezeichnung": "Weizen nach Weizen statt nach Raps",
+              "wert": {
+                "typ": "text",
+                "text": "Lehm bis ca. −10 %, Marsch ca. −5 bis −8 % Ertrag"
               },
               "einheit": null,
               "region": "SH",
@@ -230,10 +310,10 @@
             },
             {
               "id": "ww.standort.selbstfolge.by",
-              "bezeichnung": "Krankheitsrisiko bei Selbstfolge",
+              "bezeichnung": "Selbstfolge",
               "wert": {
                 "typ": "text",
-                "text": "Weizen nach Weizen erhöht das Risiko für Schwarzbeinigkeit, Halmbruch und DTR-Blattdürre. Nach einer Anbaupause der anfälligen Getreidearten sinkt das Risiko deutlich."
+                "text": "mehr Schwarzbeinigkeit, Halmbruch, DTR; Anbaupause senkt Risiko"
               },
               "einheit": null,
               "region": "BY",
@@ -241,96 +321,244 @@
               "fundstelle": "Steckbriefe Halmbruch, Schwarzbeinigkeit, DTR-Blattdürre",
               "url": "https://www.lfl.bayern.de/ips/getreide/118001/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.standort.ff-anteil",
+          "thema": "Maximaler Anteil in der Fruchtfolge",
+          "werte": [
+            {
+              "id": "ww.x.ff-anteil.18",
+              "bezeichnung": "max. Anbaukonzentration günstig / ungünstig",
+              "wert": {
+                "typ": "text",
+                "text": "33 % / 25 %"
+              },
+              "einheit": null,
+              "region": "NW",
+              "quelle": "lwk-nrw-fruchtfolge",
+              "fundstelle": "Tab. 1 (nach Baeumer 1990)",
+              "stand": "2015-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.x.ff-anteil.19",
+              "bezeichnung": "Richtwert",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 33.0
+              },
+              "einheit": "%",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.28, S. 385",
+              "stand": "2023",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.x.ff-anteil.20",
+              "bezeichnung": "Schweiz",
+              "wert": {
+                "typ": "text",
+                "text": "50 % (Weizen, Dinkel, Triticale), Anbaupause 1/2"
+              },
+              "einheit": null,
+              "region": "INT",
+              "quelle": "agroscope-fruchtfolge",
+              "fundstelle": "Tabelle 1",
+              "stand": "2019",
+              "status": "ungeprüft"
             }
           ]
         }
       ],
-      "vorfrucht": [
-        "ww.standort.vorfrucht.sh",
-        "wr.standort.vorfruchtwert.de",
-        "ma.standort.vorfruchtwert.fusarium"
-      ],
-      "folgefrucht": [
-        "zr.standort.fruchtfolge.rhizoctonia",
-        "wro.standort.fruchtfolge.sh",
-        "wg.standort.fruchtfolge.halmbruch"
-      ]
+      "vorfrucht": {
+        "geeignet": [
+          {
+            "id": "ww.x.vf-gut.6",
+            "bezeichnung": "gut",
+            "wert": {
+              "typ": "text",
+              "text": "Raps, Rüben, Kartoffeln, Ackerfutter, Hafer"
+            },
+            "einheit": null,
+            "region": "SH",
+            "quelle": "lksh-anbautechnik",
+            "fundstelle": "Tabelle Anbautechnik, Zeile Vorfrucht",
+            "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterweizen/Winterweizen_Anbautechnik.pdf",
+            "stand": "2022-03",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ww.x.vf-gut.7",
+            "bezeichnung": "Vorfrucht geeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Winterraps"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "dwd-handbuch",
+            "fundstelle": "Beschreibung der Pflanzen, Raps (S. 111)",
+            "url": "https://opendata.dwd.de/climate_environment/CDC/help/PH_Beobachtungskriterien_VuB_17_Handbuch.pdf",
+            "stand": "2015",
+            "status": "ungeprüft"
+          }
+        ],
+        "ungeeignet": [
+          {
+            "id": "ww.x.vf-schlecht.8",
+            "bezeichnung": "Fusariumrisiko",
+            "wert": {
+              "typ": "text",
+              "text": "Mais"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-fusarium",
+            "fundstelle": "Einleitung",
+            "url": "https://www.lfl.bayern.de/ips/getreide/072198/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ww.x.vf-schlecht.9",
+            "bezeichnung": "Vorfrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Winterweizen, Sommerweizen, Wintergerste, Sommergerste"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Zeichen −)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ww.x.vf-schlecht.10",
+            "bezeichnung": "mit Einschränkungen",
+            "wert": {
+              "typ": "text",
+              "text": "Winterroggen, Triticale"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Zeichen o)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ww.x.vf-schlecht.11",
+            "bezeichnung": "Vorfrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Sommergerste, Sommerweizen, Wintergerste, Winterroggen"
+            },
+            "einheit": null,
+            "region": "DE",
+            "quelle": "grundstufe-landwirt",
+            "fundstelle": "Tab. 4.27, S. 384",
+            "stand": "2023",
+            "status": "ungeprüft"
+          }
+        ]
+      },
+      "folgefrucht": {
+        "geeignet": [
+          {
+            "id": "ww.x.ff-gut.12",
+            "bezeichnung": "Folgefrucht geeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Zuckerrübe"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-spaete-ruebenfaeule",
+            "fundstelle": "Abschnitt Kontrollmöglichkeiten",
+            "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ww.x.ff-gut.13",
+            "bezeichnung": "Folgefrucht geeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Winterroggen"
+            },
+            "einheit": null,
+            "region": "SH",
+            "quelle": "lksh-anbautechnik-roggen",
+            "fundstelle": "Tabelle Anbautechnik",
+            "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
+            "stand": "2022-03",
+            "status": "ungeprüft"
+          }
+        ],
+        "ungeeignet": [
+          {
+            "id": "ww.x.ff-schlecht.14",
+            "bezeichnung": "Halmbruchrisiko",
+            "wert": {
+              "typ": "text",
+              "text": "Wintergerste"
+            },
+            "einheit": null,
+            "region": "BY",
+            "quelle": "lfl-gerstenkrankheiten",
+            "fundstelle": "Steckbrief Halmbruchkrankheit",
+            "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
+            "stand": "2026-12",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ww.x.ff-schlecht.15",
+            "bezeichnung": "Folgefrucht ungeeignet",
+            "wert": {
+              "typ": "text",
+              "text": "Winterweizen (Stoppelweizen)"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Spalte Winterweizen, Zeichen −)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          },
+          {
+            "id": "ww.x.ff-schlecht.16",
+            "bezeichnung": "mit Einschränkungen",
+            "wert": {
+              "typ": "text",
+              "text": "Triticale, Winterraps"
+            },
+            "einheit": null,
+            "region": "NW",
+            "quelle": "lwk-nrw-fruchtfolge",
+            "fundstelle": "Tab. 2 (Spalte Winterweizen, Zeichen o)",
+            "stand": "2015-02",
+            "status": "ungeprüft"
+          }
+        ]
+      }
     },
     "bodenbearbeitung": {
-      "einleitung": "Grundbodenbearbeitung und Saatbett, mit Blick auf Ernterückstände der Vorfrucht als Infektionsquelle.",
       "angaben": [
         {
-          "id": "ww.boden.grund",
-          "thema": "Grundbodenbearbeitung (Pflug oder Mulchsaat)",
-          "werte": [
-            {
-              "id": "ww.boden.grund.de",
-              "bezeichnung": "Pflug oder pfluglos nach Mais",
-              "wert": {
-                "typ": "text",
-                "text": "Einpflügen der Maisreste senkt den Infektionsdruck für Ährenfusarium im einzelnen Jahr, ist aber für Boden- und Erosionsschutz kritisch. Bei pflugloser Bestellung ist eine konsequente Rotteförderung nötig; Direktsaat von Weizen nach Körnermais vermeiden. Auch nach dem Pflug bleiben rottefördernde Maßnahmen nötig."
-              },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "ltz-fusarium-merkblatt",
-              "fundstelle": "Abschnitte 4.2 und 4.4",
-              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E-710662325/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenschutz/Schadorganismen/Krankheiten/Pilz-Krankheiten/Minderung_%C3%84hrenfusariosen_pfluglose_Bodenbearbeitung_DL/Merkblatt-Fusariumbekaempfung-internetversion.pdf",
-              "stand": "2010-09-30",
-              "status": "geprüft",
-              "hinweis": "Länderübergreifendes Merkblatt der Pflanzenschutzdienste, bereitgestellt vom LTZ Baden-Württemberg."
-            },
-            {
-              "id": "ww.boden.grund.by",
-              "bezeichnung": "Stroh und Bearbeitung nach der Ernte",
-              "wert": {
-                "typ": "text",
-                "text": "Stroh mit scharfen Messern häckseln und gleichmäßig verteilen. Sobald der Boden es zulässt, flach bearbeiten, um die Kapillarität zu brechen und Wasser zu sparen."
-              },
-              "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-ww-trockenheit",
-              "fundstelle": "Abschnitt Strohmanagement und Bodenbearbeitung",
-              "url": "https://www.lfl.bayern.de/ipz/getreide/407183/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "ww.boden.rueckstaende",
-          "thema": "Umgang mit Stoppeln und Ernterückständen",
-          "werte": [
-            {
-              "id": "ww.boden.rueckstaende.by",
-              "bezeichnung": "Ernterückstände",
-              "wert": {
-                "typ": "text",
-                "text": "Stoppeln und Stroh sorgfältig einarbeiten und die Rotte beschleunigen; aufgelaufenes Ausfallgetreide beseitigen. Befallene Rückstände an der Oberfläche sind Infektionsquelle für Halmbruch, DTR, Septoria und Rostpilze."
-              },
-              "einheit": null,
-              "region": "BY",
-              "quelle": "lfl-weizenkrankheiten",
-              "fundstelle": "Vorbeugende Bekämpfung in den Steckbriefen",
-              "url": "https://www.lfl.bayern.de/ips/getreide/118001/index.php",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "ww.boden.maisvorfrucht",
-          "thema": "Bodenbearbeitung nach Maisvorfrucht",
+          "id": "ww.boden.stoppel",
+          "thema": "Stoppelbearbeitung",
           "werte": [
             {
               "id": "ww.boden.maisvorfrucht.by",
               "bezeichnung": "Fusariumrisiko",
               "wert": {
                 "typ": "text",
-                "text": "Maisvorfrucht zusammen mit nicht wendender Bodenbearbeitung hat das höchste Risiko für Ährenfusarium. Eine Bearbeitung, die Maisstoppeln rasch zersetzt, senkt das Risiko."
+                "text": "am höchsten nach Mais ohne Pflug; schnelle Rotte der Maisstoppeln senkt Risiko"
               },
               "einheit": null,
               "region": "BY",
@@ -338,8 +566,7 @@
               "fundstelle": "Abschnitt Fruchtfolge und Bodenbearbeitung",
               "url": "https://www.lfl.bayern.de/ips/getreide/072198/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ww.boden.maisvorfrucht.tiefe",
@@ -361,15 +588,51 @@
           ]
         },
         {
+          "id": "ww.boden.grund",
+          "thema": "Grundbodenbearbeitung",
+          "werte": [
+            {
+              "id": "ww.boden.grund.de",
+              "bezeichnung": "nach Mais",
+              "wert": {
+                "typ": "text",
+                "text": "Pflug senkt Fusariumdruck, aber Erosionsrisiko; pfluglos nur mit Rotteförderung; keine Direktsaat nach Körnermais"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "ltz-fusarium-merkblatt",
+              "fundstelle": "Abschnitte 4.2 und 4.4",
+              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E-710662325/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenschutz/Schadorganismen/Krankheiten/Pilz-Krankheiten/Minderung_%C3%84hrenfusariosen_pfluglose_Bodenbearbeitung_DL/Merkblatt-Fusariumbekaempfung-internetversion.pdf",
+              "stand": "2010-09-30",
+              "status": "geprüft"
+            },
+            {
+              "id": "ww.boden.grund.by",
+              "bezeichnung": "nach der Ernte",
+              "wert": {
+                "typ": "text",
+                "text": "Stroh scharf häckseln, gleichmäßig verteilen; früh flach bearbeiten (Wasser sparen)"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-ww-trockenheit",
+              "fundstelle": "Abschnitt Strohmanagement und Bodenbearbeitung",
+              "url": "https://www.lfl.bayern.de/ipz/getreide/407183/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
           "id": "ww.boden.saatbett",
           "thema": "Saatbett",
           "werte": [
             {
               "id": "ww.boden.saatbett.sh",
-              "bezeichnung": "Anforderungen an das Saatbett",
+              "bezeichnung": "Saatbett",
               "wert": {
                 "typ": "text",
-                "text": "Unten fest, oben locker."
+                "text": "unten fest, oben locker"
               },
               "einheit": null,
               "region": "SH",
@@ -380,11 +643,85 @@
               "status": "geprüft"
             }
           ]
+        },
+        {
+          "id": "ww.boden.rueckstaende",
+          "thema": "Ernterückstände",
+          "werte": [
+            {
+              "id": "ww.boden.rueckstaende.by",
+              "bezeichnung": "Ernterückstände",
+              "wert": {
+                "typ": "text",
+                "text": "Stoppeln, Stroh einarbeiten, Rotte fördern, Ausfallgetreide beseitigen; Infektionsquelle für Halmbruch, DTR, Septoria, Roste"
+              },
+              "einheit": null,
+              "region": "BY",
+              "quelle": "lfl-weizenkrankheiten",
+              "fundstelle": "Vorbeugende Bekämpfung in den Steckbriefen",
+              "url": "https://www.lfl.bayern.de/ips/getreide/118001/index.php",
+              "stand": "2026-12",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.boden.unkraut",
+          "thema": "Unkraut und Ungras (ackerbaulich)",
+          "werte": [
+            {
+              "id": "ww.x.unkraut.21",
+              "bezeichnung": "Fruchtfolge",
+              "wert": {
+                "typ": "text",
+                "text": "Wintergetreide nach Wintergetreide fördert Windhalm, Ackerfuchsschwanz"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "S. 384",
+              "stand": "2023",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.x.unkraut.22",
+              "bezeichnung": "Stoppelbearbeitung",
+              "wert": {
+                "typ": "text",
+                "text": "Ausfall- und Unkrautsamen zum Keimen bringen"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 24",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.boden.verdichtung",
+          "thema": "Verdichtung, Staunässe, Erosion",
+          "werte": [
+            {
+              "id": "ww.x.verdichtung.23",
+              "bezeichnung": "Verdichtung",
+              "wert": {
+                "typ": "text",
+                "text": "nicht bei Nässe befahren, bodenschonende Bereifung, tief lockern, Humus und pH pflegen"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 25",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            }
+          ]
         }
       ]
     },
     "aussaat": {
-      "einleitung": "Sorte nach Verwertung und Standort wählen; Saatzeit, Saatstärke und Saattiefe hängen voneinander ab.",
       "angaben": [
         {
           "id": "ww.aussaat.saatzeit",
@@ -395,7 +732,7 @@
               "bezeichnung": "Östliches Hügelland",
               "wert": {
                 "typ": "text",
-                "text": "Frühsaat 15.–25. September, Normalsaat 25. September – 10. Oktober, Spätsaat ab 15. Oktober. Saaten ab November nur nach Zuckerrüben oder Mais."
+                "text": "Frühsaat 15.–25.09., Normalsaat 25.09.–10.10., Spätsaat ab 15.10.; ab November nur nach Zuckerrübe oder Mais"
               },
               "einheit": null,
               "region": "SH",
@@ -410,7 +747,7 @@
               "bezeichnung": "Marsch",
               "wert": {
                 "typ": "text",
-                "text": "Ab etwa 25. September."
+                "text": "ab ca. 25.09."
               },
               "einheit": null,
               "region": "SH",
@@ -425,7 +762,7 @@
               "bezeichnung": "Bayern",
               "wert": {
                 "typ": "text",
-                "text": "Meist passend ist ein Termin nach der ersten Oktoberdekade. Sehr frühe Saat erhöht das Risiko für Verzwergungsviren und frühen Septoria-Befall."
+                "text": "meist nach der ersten Oktoberdekade; Frühsaat: mehr Virus- und Septoriarisiko"
               },
               "einheit": null,
               "region": "BY",
@@ -433,31 +770,14 @@
               "fundstelle": "Abschnitt Saatgut",
               "url": "https://www.lfl.bayern.de/ipz/getreide/407183/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            },
-            {
-              "id": "ww.aussaat.saatzeit.bw",
-              "bezeichnung": "Baden-Württemberg",
-              "wert": {
-                "typ": "keineAngabe",
-                "grund": "Beim LTZ Augustenberg keine allgemeine Saatzeitempfehlung gefunden, nur Saattermine einzelner Versuchsstandorte."
-              },
-              "einheit": null,
-              "region": "BW",
-              "quelle": "ltz-kulturpflanzen",
-              "fundstelle": "Kulturpflanzen, Weizen",
-              "url": "https://ltz.landwirtschaft-bw.de/,Lde/Startseite/Kulturpflanzen",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ww.aussaat.saatzeit.de",
-              "bezeichnung": "Beobachtete Bestellung (DWD-Meldungen 2015–2024)",
+              "bezeichnung": "Bestellung laut DWD 2015–2024",
               "wert": {
                 "typ": "text",
-                "text": "Median 8. Oktober; die mittlere Hälfte der Meldungen lag zwischen 30. September und 15. Oktober."
+                "text": "Median 08.10.; mittlere Hälfte 30.09.–15.10."
               },
               "einheit": null,
               "region": "DE",
@@ -465,8 +785,35 @@
               "fundstelle": "Phase 10 „Bestellung“ (BBCH 00)",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "geprüft",
-              "hinweis": "Beobachtete Termine, keine Empfehlung. Eigene Auswertung der DWD-Rohdaten."
+              "status": "geprüft"
+            },
+            {
+              "id": "ww.x.saatzeit.24",
+              "bezeichnung": "Hauptsaatzeit",
+              "wert": {
+                "typ": "text",
+                "text": "Ende September bis letzte Oktoberwoche"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "lg-getreidefibel",
+              "fundstelle": "S. 6",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.x.saatzeit.25",
+              "bezeichnung": "Saatbeginn",
+              "wert": {
+                "typ": "text",
+                "text": "ab Mitte September"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 33",
+              "stand": "2019-02",
+              "status": "ungeprüft"
             }
           ]
         },
@@ -526,10 +873,10 @@
             },
             {
               "id": "ww.aussaat.saatstaerke.by.hybrid",
-              "bezeichnung": "Hybridweizen (Bayern)",
+              "bezeichnung": "Hybridweizen",
               "wert": {
                 "typ": "text",
-                "text": "In den bayerischen Landessortenversuchen mit 75 % der normalen Saatstärke geprüft. Niedrige Saatstärken passen nicht zu jeder Anbausituation; frühe Saat wegen Verzwergungsviren meiden."
+                "text": "in Landessortenversuchen mit 75 % der normalen Saatstärke geprüft; nicht für jede Lage; Frühsaat meiden"
               },
               "einheit": null,
               "region": "BY",
@@ -537,46 +884,42 @@
               "fundstelle": "Sortenbeschreibung SU Hybingo",
               "url": "https://www.lfl.bayern.de/ipz/getreide/384295/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
-              "id": "ww.aussaat.saatstaerke.by",
-              "bezeichnung": "Saatstärke in Körnern/m² (Bayern)",
+              "id": "ww.x.saatstaerke.26",
+              "bezeichnung": "Saatstärke",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "In den gelesenen LfL-Seiten keine Saatstärke in Körnern/m² gefunden."
+                "typ": "spanne",
+                "von": 350.0,
+                "bis": 450.0
               },
-              "einheit": "keimf. Körner/m²",
-              "region": "BY",
-              "quelle": "lfl-pflanzenbau",
-              "fundstelle": "Getreide, Winterweizen",
-              "url": "https://www.lfl.bayern.de/ipz/",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "einheit": "Körner/m²",
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 33",
+              "stand": "2019-02",
+              "status": "ungeprüft"
             },
             {
-              "id": "ww.aussaat.saatstaerke.bw",
-              "bezeichnung": "Saatstärke in Körnern/m² (Baden-Württemberg)",
+              "id": "ww.x.saatstaerke.27",
+              "bezeichnung": "nach Saatzeit",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "Beim LTZ Augustenberg keine allgemeine Saatstärkeempfehlung gefunden."
+                "typ": "text",
+                "text": "früh 250–300, mittel 310–350, spät 360–400 keimf. Körner/m²"
               },
-              "einheit": "keimf. Körner/m²",
-              "region": "BW",
-              "quelle": "ltz-kulturpflanzen",
-              "fundstelle": "Kulturpflanzen, Weizen",
-              "url": "https://ltz.landwirtschaft-bw.de/,Lde/Startseite/Kulturpflanzen",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "einheit": null,
+              "region": "DE",
+              "quelle": "lg-getreidefibel",
+              "fundstelle": "S. 6",
+              "stand": "2019-02",
+              "status": "ungeprüft"
             }
           ]
         },
         {
-          "id": "ww.aussaat.bestandesdichte",
-          "thema": "Angestrebte Bestandesdichte",
+          "id": "ww.aussaat.bestand",
+          "thema": "Bestandesdichte",
           "werte": [
             {
               "id": "ww.aussaat.bestandesdichte.by",
@@ -618,19 +961,81 @@
               "status": "geprüft"
             }
           ]
+        },
+        {
+          "id": "ww.aussaat.tkm",
+          "thema": "Tausendkornmasse",
+          "werte": [
+            {
+              "id": "ww.x.tkm.28",
+              "bezeichnung": "TKG",
+              "wert": {
+                "typ": "spanne",
+                "von": 41.0,
+                "bis": 65.0
+              },
+              "einheit": "g",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.2, S. 290",
+              "stand": "2023",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.aussaat.bodentemp",
+          "thema": "Bodentemperatur zur Saat",
+          "werte": [
+            {
+              "id": "ww.x.bodentemp.29",
+              "bezeichnung": "Keimtemperatur min.",
+              "wert": {
+                "typ": "spanne",
+                "von": 2.0,
+                "bis": 4.0
+              },
+              "einheit": "°C",
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "Tab. 4.4, S. 294",
+              "stand": "2023",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.aussaat.saatgut",
+          "thema": "Saat- und Pflanzgut",
+          "werte": [
+            {
+              "id": "ww.x.saatgut.30",
+              "bezeichnung": "Z-Saatgut",
+              "wert": {
+                "typ": "text",
+                "text": "Mindestkeimfähigkeit nach Saatgutverordnung; Bruch, Auswuchs, Überlagerung, heiße Trocknung mindern Keimfähigkeit"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "grundstufe-landwirt",
+              "fundstelle": "S. 294",
+              "stand": "2023",
+              "status": "ungeprüft"
+            }
+          ]
         }
       ],
       "sortenkriterien": [
         {
-          "id": "ww.sorte.qualitaet",
-          "thema": "Qualitätsgruppe (E, A, B, C)",
+          "id": "ww.aussaat.sortenkrit",
+          "thema": "Wichtige Kriterien",
           "werte": [
             {
               "id": "ww.sorte.qualitaet.de",
-              "bezeichnung": "Bedeutung der Gruppen",
+              "bezeichnung": "Qualitätsgruppen",
               "wert": {
                 "typ": "text",
-                "text": "E = Eliteweizen, A = Qualitätsweizen, B = Brotweizen, C = sonstiger Weizen (z. B. Futter). Die Gruppe richtet sich nach Backqualitätsmerkmalen wie Fallzahl, Sedimentationswert und Volumenausbeute."
+                "text": "E Elite, A Qualität, B Brot, C sonstiger (z. B. Futter); nach Fallzahl, Sedimentationswert, Volumenausbeute"
               },
               "einheit": null,
               "region": "DE",
@@ -639,19 +1044,13 @@
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "ww.sorte.krankheiten",
-          "thema": "Anfälligkeit für Krankheiten und Lager",
-          "werte": [
+            },
             {
               "id": "ww.sorte.krankheiten.de",
               "bezeichnung": "Notenskala",
               "wert": {
                 "typ": "text",
-                "text": "Noten 1–9: 1 = fehlend oder sehr gering, 5 = mittel, 9 = sehr stark. Niedrige Noten sind günstig."
+                "text": "1–9: 1 = fehlend/sehr gering, 5 = mittel, 9 = sehr stark; niedrig = günstig"
               },
               "einheit": null,
               "region": "DE",
@@ -660,19 +1059,13 @@
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "ww.sorte.fallzahl",
-          "thema": "Fallzahl und Auswuchs",
-          "werte": [
+            },
             {
               "id": "ww.sorte.fallzahl.de",
-              "bezeichnung": "Einstufung",
+              "bezeichnung": "Fallzahl in der Sortenliste",
               "wert": {
                 "typ": "text",
-                "text": "Ausprägungsstufen 1–9; höhere Stufen bedeuten höhere Fallzahl. Zusätzlich beschreibt die Liste die Fallzahlstabilität in 5 Abstufungen."
+                "text": "Stufen 1–9 (hoch = hohe Fallzahl), dazu Fallzahlstabilität in 5 Stufen"
               },
               "einheit": null,
               "region": "DE",
@@ -681,19 +1074,13 @@
               "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
               "stand": "2026-07-21",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "ww.sorte.ipsplus",
-          "thema": "Resistente Sorten als Vorgabe (Baden-Württemberg)",
-          "werte": [
+            },
             {
               "id": "ww.sorte.ipsplus.bw",
               "bezeichnung": "IPSplus",
               "wert": {
                 "typ": "text",
-                "text": "Der Anbau resistenter oder toleranter Sorten ist in Baden-Württemberg eine Wahlmaßnahme (A 1.2w) der landesspezifischen Vorgaben nach § 17c LLG (IPSplus). Grundlage für die Auswahl sind die Landessortenversuche."
+                "text": "resistente oder tolerante Sorten: Wahlmaßnahme A 1.2w (§ 17c LLG); Grundlage Landessortenversuche"
               },
               "einheit": null,
               "region": "BW",
@@ -702,19 +1089,13 @@
               "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E1317183165/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenbau/Sorten/Winterweizen_DL/Versuchsbericht%20Winterweizen%202026.pdf",
               "stand": "2026-10-09",
               "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "ww.sorte.lsv",
-          "thema": "Regionale Prüfung",
-          "werte": [
+            },
             {
               "id": "ww.sorte.lsv.sh",
               "bezeichnung": "Landessortenversuche",
               "wert": {
                 "typ": "text",
-                "text": "Die Landwirtschaftskammer veröffentlicht Ergebnisse der Landessortenversuche und Sortenempfehlungen, getrennt nach Marsch, Hügelland und Geest."
+                "text": "Ergebnisse und Empfehlungen getrennt für Marsch, Hügelland, Geest"
               },
               "einheit": null,
               "region": "SH",
@@ -722,8 +1103,7 @@
               "fundstelle": "Seite Winterweizen, Versuchsergebnisse",
               "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         }
@@ -1108,11 +1488,10 @@
       ]
     },
     "naehrstoffe": {
-      "einleitung": "Der N-Bedarfswert der Düngeverordnung ist der Ausgangspunkt der Düngebedarfsermittlung. P, K und Mg richten sich nach Bodenuntersuchung und Nährstoffabfuhr mit dem Korn, Schwefel nach Standort.",
       "nBedarf": {
         "ausgangswert": {
           "id": "ww.n.bedarf",
-          "thema": "N-Bedarfswert bei 80 dt/ha",
+          "thema": "N-Bedarfswert",
           "werte": [
             {
               "id": "ww.n.bedarf.ab",
@@ -1167,7 +1546,7 @@
         "hinweis": "Ausgangswert, keine Düngeempfehlung: Aus dem Bedarfswert ergibt sich der Düngebedarf erst nach den Zu- und Abschlägen unten. In nitratbelasteten Gebieten gelten zusätzliche Regeln.",
         "zuUndAbschlaege": [
           {
-            "id": "ww.n.ertrag",
+            "id": "ww.naehrstoffe.n-ertrag",
             "thema": "Abweichendes Ertragsniveau",
             "werte": [
               {
@@ -1204,7 +1583,7 @@
             ]
           },
           {
-            "id": "ww.n.nmin",
+            "id": "ww.naehrstoffe.n-nmin",
             "thema": "Verfügbarer Stickstoff im Boden (Nmin)",
             "werte": [
               {
@@ -1212,7 +1591,7 @@
                 "bezeichnung": "Abschlag",
                 "wert": {
                   "typ": "text",
-                  "text": "Der im Frühjahr gemessene oder nach Richtwerten angesetzte Nmin-Gehalt (0–90 cm) wird voll abgezogen."
+                  "text": "Nmin im Frühjahr (0–90 cm, gemessen oder Richtwert) voll abziehen"
                 },
                 "einheit": null,
                 "region": "DE",
@@ -1225,7 +1604,7 @@
             ]
           },
           {
-            "id": "ww.n.humus",
+            "id": "ww.naehrstoffe.n-humus",
             "thema": "Hoher Humusgehalt",
             "werte": [
               {
@@ -1246,7 +1625,7 @@
             ]
           },
           {
-            "id": "ww.n.organisch",
+            "id": "ww.naehrstoffe.n-org",
             "thema": "Organische Düngung im Vorjahr",
             "werte": [
               {
@@ -1268,8 +1647,8 @@
             ]
           },
           {
-            "id": "ww.n.vorfrucht",
-            "thema": "Vorfrucht und Zwischenfrucht (Mindestabschläge)",
+            "id": "ww.naehrstoffe.n-vf",
+            "thema": "Vorfrucht und Zwischenfrucht",
             "werte": [
               {
                 "id": "ww.n.vorfrucht.gruenland",
@@ -1318,10 +1697,10 @@
               },
               {
                 "id": "ww.n.vorfrucht.zf",
-                "bezeichnung": "Zwischenfrüchte",
+                "bezeichnung": "Zwischenfrüchte, kg N/ha",
                 "wert": {
                   "typ": "text",
-                  "text": "Nichtleguminosen: abgefroren 0, nicht abgefroren und im Frühjahr eingearbeitet 20, im Herbst eingearbeitet 0. Leguminosen: abgefroren 10, nicht abgefroren im Frühjahr 40, im Herbst 10. Futterleguminosen mit Nutzung 10, andere Zwischenfrüchte mit Nutzung 0 (jeweils kg N/ha)."
+                  "text": "Nichtleguminosen: abgefroren 0, Frühjahr eingearbeitet 20, Herbst 0; Leguminosen: abgefroren 10, Frühjahr 40, Herbst 10; Futterleguminosen genutzt 10, andere genutzt 0"
                 },
                 "einheit": null,
                 "region": "DE",
@@ -1337,8 +1716,50 @@
       },
       "angaben": [
         {
-          "id": "ww.naehr.n",
-          "thema": "N-Bedarf: Stickstoff im Korn",
+          "id": "ww.naehrstoffe.n-herbst",
+          "thema": "Stickstoff im Herbst",
+          "werte": [
+            {
+              "id": "ww.x.n-herbst.31",
+              "bezeichnung": "Herbstdüngung",
+              "wert": {
+                "typ": "text",
+                "text": "nicht zulässig nach Ernte der Vorfrucht"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "§ 6 Absatz 8 und 9",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.naehrstoffe.n-teilung",
+          "thema": "Aufteilung der N-Gaben",
+          "werte": [
+            {
+              "id": "ww.naehr.nteilung.sh",
+              "bezeichnung": "Gabenteilung",
+              "wert": {
+                "typ": "text",
+                "text": "1. Vegetationsbeginn 35–40 %, 2. BBCH 30–32 35–40 %, 3. BBCH 39–47 20–30 %"
+              },
+              "einheit": null,
+              "region": "SH",
+              "quelle": "lksh-anbautechnik",
+              "fundstelle": "Tabelle Anbautechnik, Zeile N-Düngung",
+              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterweizen/Winterweizen_Anbautechnik.pdf",
+              "stand": "2022-03",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.naehrstoffe.abfuhr-n",
+          "thema": "Stickstoff im Erntegut",
           "werte": [
             {
               "id": "ww.naehr.n.c",
@@ -1389,29 +1810,8 @@
           ]
         },
         {
-          "id": "ww.naehr.nteilung",
-          "thema": "N-Bedarf: Aufteilung der Gaben",
-          "werte": [
-            {
-              "id": "ww.naehr.nteilung.sh",
-              "bezeichnung": "Gabenteilung",
-              "wert": {
-                "typ": "text",
-                "text": "1. Gabe zu Vegetationsbeginn 35–40 %, 2. Gabe zu BBCH 30–32 35–40 %, 3. Gabe zu BBCH 39–47 20–30 % der Gesamtmenge."
-              },
-              "einheit": null,
-              "region": "SH",
-              "quelle": "lksh-anbautechnik",
-              "fundstelle": "Tabelle Anbautechnik, Zeile N-Düngung",
-              "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterweizen/Winterweizen_Anbautechnik.pdf",
-              "stand": "2022-03",
-              "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "ww.naehr.p",
-          "thema": "Phosphat (P₂O₅) im Korn",
+          "id": "ww.naehrstoffe.abfuhr-p",
+          "thema": "Phosphat (P₂O₅)",
           "werte": [
             {
               "id": "ww.naehr.p.by",
@@ -1432,8 +1832,8 @@
           ]
         },
         {
-          "id": "ww.naehr.k",
-          "thema": "Kalium (K₂O) im Korn",
+          "id": "ww.naehrstoffe.abfuhr-k",
+          "thema": "Kalium (K₂O)",
           "werte": [
             {
               "id": "ww.naehr.k.by",
@@ -1453,8 +1853,8 @@
           ]
         },
         {
-          "id": "ww.naehr.mg",
-          "thema": "Magnesium (MgO) im Korn",
+          "id": "ww.naehrstoffe.abfuhr-mg",
+          "thema": "Magnesium (MgO)",
           "werte": [
             {
               "id": "ww.naehr.mg.by",
@@ -1474,7 +1874,7 @@
           ]
         },
         {
-          "id": "ww.naehr.s",
+          "id": "ww.naehrstoffe.schwefel",
           "thema": "Schwefel (S)",
           "werte": [
             {
@@ -1525,13 +1925,7 @@
               "stand": "2022-08",
               "status": "geprüft",
               "hinweis": "Schwefel hat sich zusammen mit der ersten N-Gabe bewährt."
-            }
-          ]
-        },
-        {
-          "id": "ww.naehr.s.pflanze",
-          "thema": "Schwefel: ausreichende Versorgung der Pflanze",
-          "werte": [
+            },
             {
               "id": "ww.naehr.s.pflanze.by",
               "bezeichnung": "S-Gehalt in der Pflanze zu Schossbeginn bis 1-Knoten-Stadium",
@@ -1547,6 +1941,26 @@
               "stand": "2022-08",
               "status": "geprüft",
               "hinweis": "Werte über 0,30 % gelten als ausreichend."
+            }
+          ]
+        },
+        {
+          "id": "ww.naehrstoffe.spuren",
+          "thema": "Spurennährstoffe",
+          "werte": [
+            {
+              "id": "ww.x.spuren.32",
+              "bezeichnung": "Spurennährstoffe",
+              "wert": {
+                "typ": "text",
+                "text": "Cu, Mn, Zn; Blattdüngung BBCH 13–37, Kupfer bis BBCH 31"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 123–130",
+              "stand": "2025-11",
+              "status": "ungeprüft"
             }
           ]
         }
@@ -1595,7 +2009,7 @@
               "bezeichnung": "Aussaat",
               "wert": {
                 "typ": "text",
-                "text": "Saatbett unten fest, oben locker; Ablage 2–4 cm tief."
+                "text": "Saatbett unten fest, oben locker; Ablage 2–4 cm"
               },
               "einheit": null,
               "region": "SH",
@@ -1647,7 +2061,7 @@
               "bezeichnung": "Blattläuse im Herbst kontrollieren",
               "wert": {
                 "typ": "text",
-                "text": "Schwelle: 10 % befallene Pflanzen bei Saat bis 15. Oktober, 20 % bei Saat ab 16. Oktober. Eine Bekämpfung möglichst bei 2–3 Blättern (Virusübertragung)."
+                "text": "Schwelle 10 % befallene Pflanzen (Saat bis 15.10.), 20 % (ab 16.10.); Bekämpfung möglichst bei 2–3 Blättern"
               },
               "einheit": null,
               "region": "DE",
@@ -1655,8 +2069,7 @@
               "fundstelle": "Bekämpfungsrichtwerte Winterweizen",
               "url": "https://www.isip.de/isip/ackerbau/getreide/blattlaus",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1699,7 +2112,7 @@
               "bezeichnung": "1. N-Gabe",
               "wert": {
                 "typ": "text",
-                "text": "Zu Vegetationsbeginn etwa 35–40 % der geplanten N-Menge."
+                "text": "Vegetationsbeginn, ca. 35–40 % der N-Menge"
               },
               "einheit": null,
               "region": "SH",
@@ -1714,7 +2127,7 @@
               "bezeichnung": "Halmbruch-Risiko verfolgen",
               "wert": {
                 "typ": "text",
-                "text": "Das Halmbruch-Prognosemodell rechnet die Infektionsbedingungen ab BBCH 23 bis zum 2-Knoten-Stadium (BBCH 32)."
+                "text": "Prognosemodell ab BBCH 23 bis BBCH 32"
               },
               "einheit": null,
               "region": "DE",
@@ -1722,8 +2135,7 @@
               "fundstelle": "Modellbeschreibung",
               "url": "https://www.isip.de/isip/ackerbau/getreide/halmbruch",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1767,7 +2179,7 @@
               "bezeichnung": "2. N-Gabe",
               "wert": {
                 "typ": "text",
-                "text": "Zu BBCH 30–32 etwa 35–40 % der geplanten N-Menge."
+                "text": "BBCH 30–32, ca. 35–40 % der N-Menge"
               },
               "einheit": null,
               "region": "SH",
@@ -1779,10 +2191,10 @@
             },
             {
               "id": "ww.bbch.30.halmbruch",
-              "bezeichnung": "Halmbruch-Entscheidung",
+              "bezeichnung": "Halmbruch-Entscheidung (BBCH 32)",
               "wert": {
                 "typ": "text",
-                "text": "Zum 2-Knoten-Stadium (BBCH 32): Behandlung nach Prognose nicht nötig unter 25 % Starkbefall, erwägen bei 25–40 %, empfohlen über 40 %."
+                "text": "unter 25 % Starkbefall nicht nötig, 25–40 % erwägen, über 40 % empfohlen"
               },
               "einheit": null,
               "region": "DE",
@@ -1790,15 +2202,14 @@
               "fundstelle": "Handlungsempfehlungen",
               "url": "https://www.isip.de/isip/ackerbau/getreide/halmbruch",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ww.bbch.30.blatt",
               "bezeichnung": "Blattkrankheiten kontrollieren",
               "wert": {
                 "typ": "text",
-                "text": "Typische Behandlungstermine gegen Blattkrankheiten liegen bei BBCH 30–31 und 37–39; ob behandelt wird, richtet sich nach Warndienst und Befall."
+                "text": "typische Termine BBCH 30–31 und 37–39; nach Warndienst und Befall"
               },
               "einheit": null,
               "region": "SH",
@@ -1849,7 +2260,7 @@
               "bezeichnung": "3. N-Gabe",
               "wert": {
                 "typ": "text",
-                "text": "Zu BBCH 39–47 etwa 20–30 % der geplanten N-Menge."
+                "text": "BBCH 39–47, ca. 20–30 % der N-Menge"
               },
               "einheit": null,
               "region": "SH",
@@ -1898,10 +2309,10 @@
           "massnahmen": [
             {
               "id": "ww.bbch.50.gallmuecke",
-              "bezeichnung": "Weizengallmücken zählen",
+              "bezeichnung": "Weizengallmücken zählen (abends)",
               "wert": {
                 "typ": "text",
-                "text": "Abends Mücken an den Ähren zählen. Schwelle: zu Beginn des Ährenschiebens 1 Gelbe Weizengallmücke je Ähre, zum Ende 1 Orangerote Weizengallmücke je 2 Ähren."
+                "text": "Schwelle: Beginn Ährenschieben 1 Gelbe je Ähre; Ende 1 Orangerote je 2 Ähren"
               },
               "einheit": null,
               "region": "BY",
@@ -1909,15 +2320,14 @@
               "fundstelle": "Steckbrief Weizengallmücken",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ww.bbch.50.gallmuecke.lsv",
               "bezeichnung": "Orangerote Weizengallmücke (zweite Angabe)",
               "wert": {
                 "typ": "text",
-                "text": "Bei massenhaftem Auftreten am Abend Orientierungswert 1 Mücke je Pflanze; nach Blühbeginn ist eine Behandlung zwecklos."
+                "text": "massenhaft abends: 1 Mücke je Pflanze; nach Blühbeginn zwecklos"
               },
               "einheit": null,
               "region": "BY",
@@ -1925,15 +2335,14 @@
               "fundstelle": "Abschnitt Orangerote Weizengallmücke",
               "url": "https://www.lfl.bayern.de/ipz/getreide/019680/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ww.bbch.50.haehnchen",
               "bezeichnung": "Getreidehähnchen kontrollieren",
               "wert": {
                 "typ": "text",
-                "text": "Eier und Junglarven auf den Fahnenblättern zählen. Schwelle für Weizen: 0,5–1,0 Eier oder Larven je Fahnenblatt."
+                "text": "Eier, Junglarven auf Fahnenblättern; Schwelle 0,5–1,0 je Fahnenblatt"
               },
               "einheit": null,
               "region": "BY",
@@ -1941,8 +2350,7 @@
               "fundstelle": "Steckbrief Getreidehähnchen",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -1985,7 +2393,7 @@
               "bezeichnung": "Ährenfusarium beachten",
               "wert": {
                 "typ": "text",
-                "text": "Infektionen sind von der Mitte des Ährenschiebens bis Ende der Blüte bei wechselfeuchter Witterung über 16 °C möglich; Warndienst beachten."
+                "text": "Infektion Mitte Ährenschieben bis Blühende bei wechselfeuchtem Wetter über 16 °C; Warndienst"
               },
               "einheit": null,
               "region": "BY",
@@ -1993,15 +2401,14 @@
               "fundstelle": "Einleitung",
               "url": "https://www.lfl.bayern.de/ips/getreide/072198/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             },
             {
               "id": "ww.bbch.60.blattlaus",
-              "bezeichnung": "Blattläuse an Ähren zählen",
+              "bezeichnung": "Blattläuse an Ähren",
               "wert": {
                 "typ": "text",
-                "text": "Schwelle zum Ende der Blüte: 60–80 % der Ähren befallen."
+                "text": "Schwelle Ende Blüte: 60–80 % der Ähren befallen"
               },
               "einheit": null,
               "region": "BY",
@@ -2009,8 +2416,7 @@
               "fundstelle": "Steckbrief Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -2054,7 +2460,7 @@
               "bezeichnung": "Blattläuse",
               "wert": {
                 "typ": "text",
-                "text": "Schwelle zur Milchreife: 10 Läuse je Ähre."
+                "text": "Schwelle Milchreife: 10 Läuse je Ähre"
               },
               "einheit": null,
               "region": "BY",
@@ -2062,8 +2468,7 @@
               "fundstelle": "Steckbrief Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -2104,10 +2509,10 @@
           "massnahmen": [
             {
               "id": "ww.bbch.80.blattlaus",
-              "bezeichnung": "Keine Blattlausbehandlung mehr",
+              "bezeichnung": "Blattläuse",
               "wert": {
                 "typ": "text",
-                "text": "Ab der Teigreife ist keine Blattlausbehandlung mehr notwendig."
+                "text": "ab Teigreife keine Behandlung mehr nötig"
               },
               "einheit": null,
               "region": "BY",
@@ -2115,8 +2520,7 @@
               "fundstelle": "Steckbrief Blattläuse",
               "url": "https://www.lfl.bayern.de/ips/getreide/237079/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         },
@@ -2160,7 +2564,7 @@
               "bezeichnung": "Nach der Ernte",
               "wert": {
                 "typ": "text",
-                "text": "Stoppeln und Stroh sorgfältig einarbeiten und Ausfallgetreide beseitigen, um Krankheitserreger für die Folgefrucht zu reduzieren."
+                "text": "Stoppeln, Stroh einarbeiten; Ausfallgetreide beseitigen"
               },
               "einheit": null,
               "region": "BY",
@@ -2168,8 +2572,7 @@
               "fundstelle": "Vorbeugende Bekämpfung",
               "url": "https://www.lfl.bayern.de/ips/getreide/118001/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "status": "geprüft"
             }
           ]
         }
@@ -3458,18 +3861,17 @@
       ]
     },
     "ernteQualitaet": {
-      "einleitung": "Erntezeitpunkt und die Qualitätsmerkmale, nach denen Weizen beschrieben und vermarktet wird.",
       "angaben": [
         {
-          "id": "ww.ernte.zeitpunkt",
-          "thema": "Erntezeitpunkt",
+          "id": "ww.ernte.erntezeit",
+          "thema": "Erntezeitraum",
           "werte": [
             {
               "id": "ww.ernte.zeitpunkt.de",
-              "bezeichnung": "Beobachteter Erntetermin (DWD 2015–2024)",
+              "bezeichnung": "Ernte laut DWD 2015–2024",
               "wert": {
                 "typ": "text",
-                "text": "Median 30. Juli; die mittlere Hälfte der Meldungen lag zwischen 22. Juli und 7. August."
+                "text": "Median 30.07.; mittlere Hälfte 22.07.–07.08."
               },
               "einheit": null,
               "region": "DE",
@@ -3477,15 +3879,14 @@
               "fundstelle": "Phase Ernte",
               "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/annual_reporters/crops/",
               "stand": "2024",
-              "status": "geprüft",
-              "hinweis": "Beobachtete Termine, eigene Auswertung; regional und je Jahr verschieden."
+              "status": "geprüft"
             },
             {
               "id": "ww.ernte.reife.de",
               "bezeichnung": "Reifestadien",
               "wert": {
                 "typ": "text",
-                "text": "Gelbreife BBCH 87, Vollreife BBCH 89 (Korn hart), Totreife BBCH 92."
+                "text": "Gelbreife BBCH 87, Vollreife BBCH 89, Totreife BBCH 92"
               },
               "einheit": null,
               "region": "DE",
@@ -3498,37 +3899,145 @@
           ]
         },
         {
-          "id": "ww.ernte.kornfeuchte",
-          "thema": "Kornfeuchte für die Lagerung",
+          "id": "ww.ernte.erntereife",
+          "thema": "Erntereife",
           "werte": [
             {
-              "id": "ww.ernte.kornfeuchte.de",
-              "bezeichnung": "Maximale Kornfeuchte für die Lagerung",
+              "id": "ww.x.erntereife.33",
+              "bezeichnung": "Druschfeuchte",
               "wert": {
-                "typ": "keineAngabe",
-                "grund": "In den gelesenen Quellen keine Angabe gefunden."
+                "typ": "text",
+                "text": "optimal unter 14 %"
               },
-              "einheit": "%",
-              "region": "SH",
-              "quelle": "lksh-winterweizen",
-              "fundstelle": "Seite Winterweizen",
-              "url": "https://www.lksh.de/landwirtschaft/ackerkulturen-von-ackerbohnen-bis-zwischenfruechte/winterweizen/",
-              "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
+              "einheit": null,
+              "region": "DE",
+              "quelle": "lg-getreidefibel",
+              "fundstelle": "S. 31",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.ernte.ernteverf",
+          "thema": "Ernteverfahren",
+          "werte": [
+            {
+              "id": "ww.x.ernteverf.34",
+              "bezeichnung": "Ernte",
+              "wert": {
+                "typ": "text",
+                "text": "Mähdrusch, Druschfeuchte unter 14 %"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "lg-getreidefibel",
+              "fundstelle": "S. 31",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.ernte.ertrag",
+          "thema": "Ertragsniveau",
+          "werte": [
+            {
+              "id": "ww.x.ertrag.35",
+              "bezeichnung": "Ertragsniveau N-Bedarfswert",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 80.0
+              },
+              "einheit": "dt/ha",
+              "region": "DE",
+              "quelle": "duev",
+              "fundstelle": "Anlage 4, Tabelle 2",
+              "url": "https://www.gesetze-im-internet.de/d_v_2017/anlage_4.html",
+              "stand": "2024-12-11",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.x.ertrag.36",
+              "bezeichnung": "Praxis-Durchschnitt 2018",
+              "wert": {
+                "typ": "zahl",
+                "zahl": 78.9
+              },
+              "einheit": "dt/ha",
+              "region": "DE",
+              "quelle": "kws-getreide",
+              "fundstelle": "S. 96 (nach Destatis)",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            },
+            {
+              "id": "ww.x.ertrag.37",
+              "bezeichnung": "Ertragsziel Händlerratgeber (Wintergetreide)",
+              "wert": {
+                "typ": "spanne",
+                "von": 60.0,
+                "bis": 100.0
+              },
+              "einheit": "dt/ha",
+              "region": "DE",
+              "quelle": "bat-pflanzenbau-abc-2026",
+              "fundstelle": "S. 123–125",
+              "stand": "2025-11",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.ernte.lagerfeuchte",
+          "thema": "Lagerfeuchte",
+          "werte": [
+            {
+              "id": "ww.x.lagerfeuchte.38",
+              "bezeichnung": "Druschfeuchte",
+              "wert": {
+                "typ": "text",
+                "text": "unter 14 %"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "lg-getreidefibel",
+              "fundstelle": "S. 31",
+              "stand": "2019-02",
+              "status": "ungeprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.ernte.lagerung",
+          "thema": "Lagerung",
+          "werte": [
+            {
+              "id": "ww.x.lagerung.39",
+              "bezeichnung": "Lager",
+              "wert": {
+                "typ": "text",
+                "text": "scharf reinigen, trocken, gut belüftet (Mykotoxine)"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "lg-getreidefibel",
+              "fundstelle": "S. 20",
+              "stand": "2019-02",
+              "status": "ungeprüft"
             }
           ]
         },
         {
           "id": "ww.ernte.protein",
-          "thema": "Rohproteingehalt",
+          "thema": "Rohprotein",
           "werte": [
             {
               "id": "ww.ernte.protein.bsl",
-              "bezeichnung": "Rolle in der Sortenbeschreibung",
+              "bezeichnung": "In der Sortenbeschreibung",
               "wert": {
                 "typ": "text",
-                "text": "Rohprotein ist seit 2019 kein Kriterium mehr für die Einstufung in die Qualitätsgruppen, wird aber weiter beschrieben und ist für Handel und Export wichtig."
+                "text": "seit 2019 kein Kriterium für die Qualitätsgruppe; für Handel und Export wichtig"
               },
               "einheit": null,
               "region": "DE",
@@ -3586,10 +4095,10 @@
             },
             {
               "id": "ww.ernte.protein.by.markt",
-              "bezeichnung": "Vermarktung in Bayern",
+              "bezeichnung": "Vermarktung Bayern",
               "wert": {
                 "typ": "text",
-                "text": "Für Qualitätsweizen gilt im Handel meist ein Rohproteingehalt von 13 %, für Eliteweizen meist mindestens 14 % als Voraussetzung."
+                "text": "Qualitätsweizen meist 13 %, Eliteweizen mind. 14 %"
               },
               "einheit": null,
               "region": "BY",
@@ -3597,30 +4106,7 @@
               "fundstelle": "Abschnitte Produktionsziel Eliteweizen und Qualitätsweizen",
               "url": "https://www.lfl.bayern.de/ipz/getreide/384295/index.php",
               "stand": "2026-12",
-              "status": "geprüft",
-              "hinweis": "Stand = Abrufdatum; die Seite nennt kein eigenes Datum."
-            }
-          ]
-        },
-        {
-          "id": "ww.ernte.bedingungen",
-          "thema": "Erntebedingungen und Mykotoxine",
-          "werte": [
-            {
-              "id": "ww.ernte.bedingungen.de",
-              "bezeichnung": "Kornfeuchte bei der Ernte",
-              "wert": {
-                "typ": "text",
-                "text": "Lager und schlechte Erntebedingungen, etwa eine Kornfeuchte über 18 %, fördern Fusarium und die Bildung von Mykotoxinen. Auf Vorreinigung und Lagerbedingungen achten."
-              },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "ltz-fusarium-merkblatt",
-              "fundstelle": "Abschnitt 4.6 Weitere Einflussfaktoren",
-              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E-710662325/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenschutz/Schadorganismen/Krankheiten/Pilz-Krankheiten/Minderung_%C3%84hrenfusariosen_pfluglose_Bodenbearbeitung_DL/Merkblatt-Fusariumbekaempfung-internetversion.pdf",
-              "stand": "2010-09-30",
-              "status": "geprüft",
-              "hinweis": "Länderübergreifendes Merkblatt, bereitgestellt vom LTZ Baden-Württemberg. Kein Grenzwert für die Lagerung."
+              "status": "geprüft"
             }
           ]
         },
@@ -3630,10 +4116,10 @@
           "werte": [
             {
               "id": "ww.ernte.fallzahl.gruppen",
-              "bezeichnung": "Mindest-Ausprägungsstufe je Qualitätsgruppe",
+              "bezeichnung": "Mindeststufe je Gruppe",
               "wert": {
                 "typ": "text",
-                "text": "E: Stufe 6, A: Stufe 5, B: Stufe 4."
+                "text": "E 6, A 5, B 4"
               },
               "einheit": null,
               "region": "DE",
@@ -3662,44 +4148,7 @@
           ]
         },
         {
-          "id": "ww.ernte.sedi",
-          "thema": "Sedimentationswert",
-          "werte": [
-            {
-              "id": "ww.ernte.sedi.gruppen",
-              "bezeichnung": "Mindest-Ausprägungsstufe je Qualitätsgruppe",
-              "wert": {
-                "typ": "text",
-                "text": "E: Stufe 7, A: Stufe 5, B: Stufe 3."
-              },
-              "einheit": null,
-              "region": "DE",
-              "quelle": "bsa-bsl-getreide-2026",
-              "fundstelle": "Anforderungen Backqualitätsgruppen (S. 155)",
-              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
-              "stand": "2026-07-21",
-              "status": "geprüft"
-            },
-            {
-              "id": "ww.ernte.sedi.stufe5",
-              "bezeichnung": "Stufe 5 entspricht",
-              "wert": {
-                "typ": "spanne",
-                "von": 30,
-                "bis": 36
-              },
-              "einheit": "ml",
-              "region": "DE",
-              "quelle": "bsa-bsl-getreide-2026",
-              "fundstelle": "Stufenbeispiel (S. 156)",
-              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
-              "stand": "2026-07-21",
-              "status": "geprüft"
-            }
-          ]
-        },
-        {
-          "id": "ww.ernte.hl",
+          "id": "ww.ernte.hlg",
           "thema": "Hektolitergewicht",
           "werte": [
             {
@@ -3718,6 +4167,64 @@
               "stand": "2026-07-21",
               "status": "geprüft",
               "hinweis": "Ungefähre Spannweite („ca.“) laut Quelle."
+            }
+          ]
+        },
+        {
+          "id": "ww.ernte.quali-sonst",
+          "thema": "Weitere Qualitätsmerkmale",
+          "werte": [
+            {
+              "id": "ww.ernte.sedi.gruppen",
+              "bezeichnung": "Sedimentationswert, Mindeststufe je Gruppe",
+              "wert": {
+                "typ": "text",
+                "text": "E 7, A 5, B 3"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Anforderungen Backqualitätsgruppen (S. 155)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "geprüft"
+            },
+            {
+              "id": "ww.ernte.sedi.stufe5",
+              "bezeichnung": "Sedimentationswert, Stufe 5 entspricht",
+              "wert": {
+                "typ": "spanne",
+                "von": 30,
+                "bis": 36
+              },
+              "einheit": "ml",
+              "region": "DE",
+              "quelle": "bsa-bsl-getreide-2026",
+              "fundstelle": "Stufenbeispiel (S. 156)",
+              "url": "https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_getreide_2026.pdf",
+              "stand": "2026-07-21",
+              "status": "geprüft"
+            }
+          ]
+        },
+        {
+          "id": "ww.ernte.myko",
+          "thema": "Mykotoxine und Mutterkorn",
+          "werte": [
+            {
+              "id": "ww.ernte.bedingungen.de",
+              "bezeichnung": "Kornfeuchte bei Ernte",
+              "wert": {
+                "typ": "text",
+                "text": "über 18 %, Lager, schlechte Erntebedingungen fördern Fusarium-Mykotoxine; Vorreinigung, Lagerbedingungen beachten"
+              },
+              "einheit": null,
+              "region": "DE",
+              "quelle": "ltz-fusarium-merkblatt",
+              "fundstelle": "Abschnitt 4.6 Weitere Einflussfaktoren",
+              "url": "https://ltz.landwirtschaft-bw.de/site/pbs-bw-mlr-root/get/documents_E-710662325/MLR.LEL/PB5Documents/ltz_ka/Arbeitsfelder/Pflanzenschutz/Schadorganismen/Krankheiten/Pilz-Krankheiten/Minderung_%C3%84hrenfusariosen_pfluglose_Bodenbearbeitung_DL/Merkblatt-Fusariumbekaempfung-internetversion.pdf",
+              "stand": "2010-09-30",
+              "status": "geprüft"
             }
           ]
         }
