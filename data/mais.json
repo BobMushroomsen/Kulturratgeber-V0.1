@@ -323,7 +323,7 @@
               "text": "Rüben"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-maisschaedlinge",
             "fundstelle": "Steckbriefe Stängelälchen und Drahtwürmer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/179741/index.php",
@@ -338,7 +338,7 @@
               "text": "Silomais, Körnermais/CCM"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen o)",
             "stand": "2015-02",
@@ -370,7 +370,7 @@
               "text": "Winterroggen"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik-roggen",
             "fundstelle": "Tabelle Anbautechnik",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
@@ -387,7 +387,7 @@
               "text": "Weizen"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-fusarium",
             "fundstelle": "Einleitung",
             "url": "https://www.lfl.bayern.de/ips/getreide/072198/index.php",
@@ -402,7 +402,7 @@
               "text": "Triticale"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-triticale-ueberblick",
             "fundstelle": "Überblick aus der Praxis",
             "url": "https://www.lfl.bayern.de/ipz/getreide/049713/index.php",
@@ -417,7 +417,7 @@
               "text": "Zuckerrübe"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-spaete-ruebenfaeule",
             "fundstelle": "Abschnitt Kontrollmöglichkeiten",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
@@ -432,7 +432,7 @@
               "text": "Winterraps, Zuckerrüben"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte Silomais, Zeichen −)",
             "stand": "2015-02",
@@ -446,7 +446,7 @@
               "text": "Wintergerste, Winterraps, Zuckerrüben"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte CCM/Körnermais, Zeichen −)",
             "stand": "2015-02",

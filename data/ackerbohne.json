@@ -333,7 +333,7 @@
               "text": "alle Kulturen außer Leguminosen"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautelegramm-ab",
             "fundstelle": "Anbautelegramm",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
@@ -350,7 +350,7 @@
               "text": "Ackerbohnen, Erbsen"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen −)",
             "stand": "2015-02",
@@ -368,7 +368,7 @@
               "text": "Getreide, v. a. Winterweizen"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautelegramm-ab",
             "fundstelle": "Anbautelegramm",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbautechnik.pdf",
@@ -383,7 +383,7 @@
               "text": "Winterraps"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-ackerbohnen-2018",
             "fundstelle": "Abschnitt Aufnahme in die Fruchtfolge",
             "url": "https://www.lksh.de/fileadmin/user_upload/Ackerbohnen_Anbauinformationen.pdf",
@@ -398,7 +398,7 @@
               "text": "Winterroggen"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik-roggen",
             "fundstelle": "Tabelle Anbautechnik",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
@@ -415,7 +415,7 @@
               "text": "Ackerbohnen, Winterraps, Zuckerrüben"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte Ackerbohnen, Zeichen −)",
             "stand": "2015-02",

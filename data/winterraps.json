@@ -311,7 +311,7 @@
               "text": "keine besonderen Ansprüche"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautelegramm-raps",
             "fundstelle": "Zeile Fruchtfolge",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterraps/Winterraps_Anbautechnik.pdf",
@@ -328,7 +328,7 @@
               "text": "Kreuzblütler, Erbsen, Sonnenblumen, Kartoffeln"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-rapskrankheiten",
             "fundstelle": "Steckbriefe Kohlhernie und Weißstängeligkeit",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
@@ -343,7 +343,7 @@
               "text": "Silomais, Körnermais/CCM, Ackerbohnen, Spätkartoffeln, Winterraps, Zuckerrüben, Runkelrüben"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen −)",
             "stand": "2015-02",
@@ -357,7 +357,7 @@
               "text": "Winterweizen, Sommerweizen, Winterroggen, Triticale, Hafer"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen o)",
             "stand": "2015-02",
@@ -404,7 +404,7 @@
               "text": "Winterroggen"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik-roggen",
             "fundstelle": "Tabelle Anbautechnik",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
@@ -421,7 +421,7 @@
               "text": "Winterraps, Zuckerrüben"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte Winterraps, Zeichen −)",
             "stand": "2015-02",

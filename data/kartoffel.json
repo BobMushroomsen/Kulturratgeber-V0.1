@@ -270,7 +270,7 @@
               "text": "Grünland, Feldfutter, Zwischenfrüchte, Getreide mit Stroh auf dem Feld"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-drahtwurm-kartoffel",
             "fundstelle": "Einleitung",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/024000/index.php",
@@ -285,7 +285,7 @@
               "text": "Spätkartoffeln, Frühkartoffeln"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen −)",
             "stand": "2015-02",
@@ -299,7 +299,7 @@
               "text": "Silomais"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen o)",
             "stand": "2015-02",
@@ -345,7 +345,7 @@
               "text": "Winterweizen"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik",
             "fundstelle": "Tabelle Anbautechnik, Zeile Vorfrucht",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterweizen/Winterweizen_Anbautechnik.pdf",
@@ -362,7 +362,7 @@
               "text": "Winterraps"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-rapskrankheiten",
             "fundstelle": "Steckbriefe Kohlhernie und Weißstängeligkeit",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/123617/index.php",
@@ -377,7 +377,7 @@
               "text": "Wintergerste, Winterroggen, Triticale, Kartoffeln, Winterraps"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte Spätkartoffeln, Zeichen −)",
             "stand": "2015-02",
@@ -391,7 +391,7 @@
               "text": "Kartoffeln"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte Frühkartoffeln, Zeichen −)",
             "stand": "2015-02",

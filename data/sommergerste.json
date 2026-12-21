@@ -225,7 +225,7 @@
               "text": "Hafer"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik-sg",
             "fundstelle": "Tabelle Anbautechnik",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
@@ -240,7 +240,7 @@
               "text": "Vorfrüchte mit hoher N-Nachlieferung"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik-sg",
             "fundstelle": "Tabelle Anbautechnik",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Sommergerste/Anbautechnik_Sommergerste_2022.pdf",
@@ -255,7 +255,7 @@
               "text": "Wintergerste, Sommergerste"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen −)",
             "stand": "2015-02",
@@ -273,7 +273,7 @@
               "text": "Winterweizen"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik",
             "fundstelle": "Tabelle Anbautechnik, Zeile Vorfrucht",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterweizen/Winterweizen_Anbautechnik.pdf",
@@ -288,7 +288,7 @@
               "text": "Winterroggen"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik-roggen",
             "fundstelle": "Tabelle Anbautechnik",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
@@ -305,7 +305,7 @@
               "text": "Winterweizen, Wintergerste, Sommergerste"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte Sommergerste, Zeichen −)",
             "stand": "2015-02",

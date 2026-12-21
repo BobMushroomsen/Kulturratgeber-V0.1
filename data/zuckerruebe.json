@@ -320,7 +320,7 @@
               "text": "Winterweizen"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-spaete-ruebenfaeule",
             "fundstelle": "Abschnitt Kontrollmöglichkeiten",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
@@ -337,7 +337,7 @@
               "text": "Körnermais"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-spaete-ruebenfaeule",
             "fundstelle": "Abschnitt Kontrollmöglichkeiten",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
@@ -352,7 +352,7 @@
               "text": "Rüben"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-ruebenschaedlinge",
             "fundstelle": "Steckbrief Moosknopfkäfer",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/239783/index.php",
@@ -367,7 +367,7 @@
               "text": "Silomais, Körnermais/CCM, Ackerbohnen, Winterraps, Zuckerrüben, Runkelrüben"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen −)",
             "stand": "2015-02",
@@ -399,7 +399,7 @@
               "text": "Winterweizen"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik",
             "fundstelle": "Tabelle Anbautechnik, Zeile Vorfrucht",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterweizen/Winterweizen_Anbautechnik.pdf",
@@ -416,7 +416,7 @@
               "text": "Wintergerste, Winterroggen, Triticale, Winterraps, Zuckerrüben"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte Zuckerrüben, Zeichen −)",
             "stand": "2015-02",

@@ -221,7 +221,7 @@
               "text": "Weizen, Triticale (Pause mind. 2 Jahre)"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-weizenkrankheiten",
             "fundstelle": "Steckbrief Halmbruchkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/118001/index.php",
@@ -236,7 +236,7 @@
               "text": "Mais (Stoppeln an der Oberfläche)"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-triticale-ueberblick",
             "fundstelle": "Überblick aus der Praxis",
             "url": "https://www.lfl.bayern.de/ipz/getreide/049713/index.php",
@@ -251,7 +251,7 @@
               "text": "Spätkartoffeln, Zuckerrüben"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen −)",
             "stand": "2015-02",
@@ -265,7 +265,7 @@
               "text": "Winterweizen, Sommerweizen, Triticale, Körnermais/CCM"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen o)",
             "stand": "2015-02",
@@ -284,7 +284,7 @@
               "text": "Wintergerste"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-gerstenkrankheiten",
             "fundstelle": "Steckbrief Halmbruchkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
@@ -299,7 +299,7 @@
               "text": "Triticale"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte Triticale)",
             "stand": "2015-02",

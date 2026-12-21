@@ -321,7 +321,7 @@
               "text": "Wintergerste, Sommergerste, Körnermais/CCM, Spätkartoffeln, Zuckerrüben, Runkelrüben"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen −)",
             "stand": "2015-02",
@@ -335,7 +335,7 @@
               "text": "Silomais"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen o)",
             "stand": "2015-02",
@@ -367,7 +367,7 @@
               "text": "Winterroggen"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik-roggen",
             "fundstelle": "Tabelle Anbautechnik",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
@@ -384,7 +384,7 @@
               "text": "Winterweizen, Wintergerste, Sommergerste"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte Wintergerste, Zeichen −)",
             "stand": "2015-02",

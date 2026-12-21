@@ -186,7 +186,7 @@ Schätzt den Winterweizenertrag für einen Kreis und ein Erntejahr. Zuerst wird 
 
 `vorlage/Kultur-Steckbriefe_Daten.xlsx` ist die Datengrundlage für die Abschnitte Standort und Fruchtfolge, Bodenbearbeitung, Aussaat, Nährstoffe, die Maßnahmen je BBCH-Makrostadium sowie Ernte und Qualität: alle Kulturen als Spalten, einheitliche Merkmale als Zeilen, Angaben als kurze Stichpunkte.
 
-- **Werte:** je Zeile `Region (Bezeichnung): Wert`, z. B. `DE (Saattiefe): 2–4 cm`. Vor- und Folgefrucht nur Kulturen: `NW: Silomais, Körnermais/CCM`.
+- **Werte:** je Zeile `Region (Bezeichnung): Wert`, z. B. `DE (Saattiefe): 2–4 cm`. Vor- und Folgefrucht gelten bundesweit, daher ohne Regionskürzel und nur Kulturen: `Silomais, Körnermais/CCM` oder mit Grund `Halmbruch: Weizen, Triticale`; der Beleg dazu ohne Kürzel.
 - **Belege:** gleiche Zeilenfolge, `Region: quellen-id · Fundstelle · Stand MM/JJJJ`.
 - **IDs** (ausgeblendet): verbindet jede Zeile mit ihrem Wert in der App. Neue Zeilen brauchen keine ID; der Import vergibt eine und trägt sie ein.
 - **Quellen:** neue Quellen unten anfügen; ohne öffentliche Adresse bei URL „Keine Angabe“ eintragen.

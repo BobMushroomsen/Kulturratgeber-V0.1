@@ -117,8 +117,27 @@ def zeile_zerlegen(t):
             return reg, rest[2:i], rest[i + 3:].strip()
     raise ValueError(f'Klammer nicht geschlossen: {t!r}')
 
+def fruchtfolge_zerlegen(t):
+    """Vor-/Folgefrucht gilt bundesweit: „Kulturen“ oder „Grund: Kulturen“; ein Regionskürzel davor wird ignoriert."""
+    t = re.sub(r'^[A-Z]{2,3}(?=[ :])\s*', '', t.strip())
+    if t.startswith(': '):
+        t = t[2:]
+    if t.startswith('('):
+        tiefe = 0
+        for i, ch in enumerate(t):
+            tiefe += ch == '('
+            tiefe -= ch == ')'
+            if tiefe == 0:
+                if t[i + 1:i + 3] == ': ':
+                    return 'DE', t[1:i], t[i + 3:].strip()
+                break
+    if ': ' in t:
+        bez, _, text = t.partition(': ')
+        return 'DE', bez.strip(), text.strip()
+    return 'DE', '', t
+
 def beleg_zerlegen(t):
-    m = re.match(r'^([A-Z]{2,3}): (.*?) · (.*) · Stand (.*)$', t.strip())
+    m = re.match(r'^(?:([A-Z]{2,3}): )?(.*?) · (.*) · Stand (.*)$', t.strip())
     if not m:
         raise ValueError(f'Beleg nicht lesbar: {t!r}')
     return m.group(2), m.group(3), m.group(4)
@@ -213,7 +232,7 @@ def fachwerte(kid, key, prefix, ids_vergeben):
     neue_ids = []
     out = []
     for n, (wt, bt, fid) in enumerate(zip(w, b, i)):
-        reg, bez, text = zeile_zerlegen(wt)
+        reg, bez, text = fruchtfolge_zerlegen(wt) if key in FRUCHTFOLGE else zeile_zerlegen(wt)
         quelle, fundstelle, stand = beleg_zerlegen(bt)
         if quelle not in q_index:
             raise ValueError(f'{kid}/{key}: Quelle „{quelle}“ fehlt im Blatt Quellen')

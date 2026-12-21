@@ -131,6 +131,15 @@ describe.each(KULTUREN_V1)('%s', (id, name) => {
     expect(s.folgefrucht.geeignet.length + s.folgefrucht.ungeeignet.length).toBeGreaterThan(0);
   });
 
+  it('Vor- und Folgefrucht gelten bundesweit (Region DE)', () => {
+    for (const k of kulturen) {
+      if (k.bearbeitung === 'in Vorbereitung') continue;
+      const s = k.abschnitte.standortFruchtfolge;
+      const alle = [s.vorfrucht, s.folgefrucht].flatMap((e) => [...e.geeignet, ...e.ungeeignet]);
+      expect(alle.filter((f) => f.region !== 'DE').map((f) => `${k.id}: ${f.id}`)).toEqual([]);
+    }
+  });
+
   it('hat 3 bis 5 Beispielsorten', () => {
     const n = daten().abschnitte.aussaat.beispielsorten.length;
     expect(n).toBeGreaterThanOrEqual(3);

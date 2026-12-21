@@ -384,7 +384,7 @@
               "text": "Raps, Rüben, Kartoffeln, Ackerfutter, Hafer"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik",
             "fundstelle": "Tabelle Anbautechnik, Zeile Vorfrucht",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterweizen/Winterweizen_Anbautechnik.pdf",
@@ -416,7 +416,7 @@
               "text": "Mais"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-fusarium",
             "fundstelle": "Einleitung",
             "url": "https://www.lfl.bayern.de/ips/getreide/072198/index.php",
@@ -431,7 +431,7 @@
               "text": "Winterweizen, Sommerweizen, Wintergerste, Sommergerste"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen −)",
             "stand": "2015-02",
@@ -445,7 +445,7 @@
               "text": "Winterroggen, Triticale"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen o)",
             "stand": "2015-02",
@@ -477,7 +477,7 @@
               "text": "Zuckerrübe"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-spaete-ruebenfaeule",
             "fundstelle": "Abschnitt Kontrollmöglichkeiten",
             "url": "https://www.lfl.bayern.de/ips/blattfruechte/154766/index.php",
@@ -492,7 +492,7 @@
               "text": "Winterroggen"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik-roggen",
             "fundstelle": "Tabelle Anbautechnik",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
@@ -509,7 +509,7 @@
               "text": "Wintergerste"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-gerstenkrankheiten",
             "fundstelle": "Steckbrief Halmbruchkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
@@ -524,7 +524,7 @@
               "text": "Winterweizen (Stoppelweizen)"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte Winterweizen, Zeichen −)",
             "stand": "2015-02",
@@ -538,7 +538,7 @@
               "text": "Triticale, Winterraps"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte Winterweizen, Zeichen o)",
             "stand": "2015-02",

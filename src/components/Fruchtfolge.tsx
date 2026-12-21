@@ -16,7 +16,7 @@ function text(f: Fachwert) {
   return f.wert.typ === 'text' ? f.wert.text : formatiereWert(f.wert);
 }
 
-/** Eine Zeile: Kulturen, darunter knapp Grund, Region und Herausgeber. */
+/** Eine Zeile: Kulturen, darunter knapp Grund und Herausgeber (Vor-/Folgefrucht gilt bundesweit, daher ohne Region). */
 export function KulturListe({ werte, art }: { werte: Fachwert[]; art: 'geeignet' | 'ungeeignet' }) {
   return (
     <ul className={`fruchtfolge-liste fruchtfolge-liste--${art}`}>
@@ -31,7 +31,7 @@ export function KulturListe({ werte, art }: { werte: Fachwert[]; art: 'geeignet'
               <span className="fruchtfolge-kulturen">{text(f)}</span>
               <span className="punkt-meta">
                 {grund && `${grund} · `}
-                {f.region} · {q?.herausgeber.replace(/\s*\(.*\)$/, '') ?? f.quelle} <StatusAbzeichen status={f.status} />
+                {q?.herausgeber.replace(/\s*\(.*\)$/, '') ?? f.quelle} <StatusAbzeichen status={f.status} />
               </span>
             </li>
           );

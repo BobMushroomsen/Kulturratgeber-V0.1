@@ -166,9 +166,13 @@ def zeile_wert(f, mit_bez=True):
     bez = f" ({f['bezeichnung']})" if mit_bez and f.get('bezeichnung') else ''
     return f"{f['region']}{bez}: {wert_text(f)}"
 def zeile_beleg(f):
+    if f['id'] in FRUCHTFOLGE_IDS:
+        return f"{f['quelle']} · {f['fundstelle']} · Stand {stand(f['stand'])}"
     return f"{f['region']}: {f['quelle']} · {f['fundstelle']} · Stand {stand(f['stand'])}"
 
 ZEILEN = {z['key']: z for z in Z}
+FRUCHTFOLGE_IDS = {f['id'] for k in kulturen if 'abschnitte' in k for l in ('vorfrucht', 'folgefrucht')
+                   for e in ('geeignet', 'ungeeignet') for f in k['abschnitte']['standortFruchtfolge'][l][e]}
 inhalt = {(z['key'], k['id']): [] for z in Z for k in kulturen}
 hinweise = {}
 nicht = []
@@ -205,7 +209,8 @@ for k in kulturen:
                                 ('folgefrucht', 'geeignet', 'ff_gut'), ('folgefrucht', 'ungeeignet', 'ff_schlecht')):
         for f in a['standortFruchtfolge'][liste][eignung]:
             standard = re.match(r'^(Vor|Folge)frucht (geeignet|ungeeignet)$', f['bezeichnung'])
-            inhalt[(key, kid)].append(('', zeile_wert(f, mit_bez=not standard), f))
+            # bundesweit gültig: ohne Regionskürzel, nur „Grund: Kulturen“ bzw. „Kulturen“
+            inhalt[(key, kid)].append(('', (f"{f['bezeichnung']}: " if not standard else '') + wert_text(f), f))
     for st in a['bbch']['stadien']:
         m = re.match(r'(\d)', st['code'])
         if not m:
@@ -242,7 +247,7 @@ zeilen = [
     ('Kultur-Steckbriefe – Daten', None),
     ('', None),
     ('Zweck', 'Datengrundlage der App: jede Kultur hat dieselben Merkmale. Nach dem Bearbeiten liest scripts/excel-import.py die Datei ein und schreibt daraus data/*.json (Abschnitte 1–4, BBCH-Maßnahmen, Abschnitt 7).'),
-    ('Kurz schreiben', 'Stichpunkte statt Sätze. Vor- und Folgefrucht: nur Kulturen, Komma-getrennt; ein Grund darf als Bezeichnung in Klammern stehen.'),
+    ('Kurz schreiben', 'Stichpunkte statt Sätze. Vor- und Folgefrucht gelten bundesweit: ohne Regionskürzel, nur Kulturen, Komma-getrennt; ein Grund davor mit Doppelpunkt, z. B. „Halmbruch: Weizen, Triticale“. Beleg ohne Kürzel: „quellen-id · Fundstelle · Stand“.'),
     ('Blatt „IDs“ (ausgeblendet)', 'Verbindet jede Zeile mit ihrem Wert in der App. Beim Umstellen von Zeilen die IDs mitziehen; neue Zeilen brauchen keine ID.'),
     ('Blatt „Werte“', 'Kulturen als Spalten, Merkmale als Zeilen. Gelbe Zellen sind zum Ausfüllen. Spalten A–D (Abschnitt, Merkmal, Einheit, Hinweis) bitte nicht ändern, damit die Datei wieder eingelesen werden kann.'),
     ('Blatt „Belege“', 'Gleiches Raster wie „Werte“. Zu jeder Zeile im Werte-Feld gehört eine Zeile im Beleg-Feld, in derselben Reihenfolge.'),

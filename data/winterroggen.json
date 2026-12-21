@@ -307,7 +307,7 @@
               "text": "Raps, Mais, Ackerbohne, Erbse"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik-roggen",
             "fundstelle": "Tabelle Anbautechnik",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
@@ -322,7 +322,7 @@
               "text": "Weizen, Gerste, Hafer"
             },
             "einheit": null,
-            "region": "SH",
+            "region": "DE",
             "quelle": "lksh-anbautechnik-roggen",
             "fundstelle": "Tabelle Anbautechnik",
             "url": "https://www.lksh.de/fileadmin/PDFs/Landwirtschaft/Ackerkulturen/Getreide/Winterroggen/Winterroggen_Anbautechnik.pdf",
@@ -339,7 +339,7 @@
               "text": "Wintergetreide eng, Gerste"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-roggenkrankheiten",
             "fundstelle": "Steckbriefe Halmbruchkrankheit und Rhynchosporium-Blattfleckenkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/100979/index.php",
@@ -354,7 +354,7 @@
               "text": "Spätkartoffeln, Zuckerrüben"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen −)",
             "stand": "2015-02",
@@ -368,7 +368,7 @@
               "text": "Winterroggen, Triticale, Körnermais/CCM"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Zeichen o)",
             "stand": "2015-02",
@@ -387,7 +387,7 @@
               "text": "Wintergerste"
             },
             "einheit": null,
-            "region": "BY",
+            "region": "DE",
             "quelle": "lfl-gerstenkrankheiten",
             "fundstelle": "Steckbrief Halmbruchkrankheit",
             "url": "https://www.lfl.bayern.de/ips/getreide/129548/index.php",
@@ -402,7 +402,7 @@
               "text": "Winterweizen, Winterroggen, Winterraps"
             },
             "einheit": null,
-            "region": "NW",
+            "region": "DE",
             "quelle": "lwk-nrw-fruchtfolge",
             "fundstelle": "Tab. 2 (Spalte Winterroggen, Zeichen o)",
             "stand": "2015-02",
