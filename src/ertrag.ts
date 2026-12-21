@@ -3,6 +3,8 @@
  *
  * Grundmodell: lineares Panelmodell
  *   Ertrag = Kreisniveau + Trend · (Jahr − 2015) + β · Wettermerkmale
+ * Das bundesweite Modell hat zusätzlich einen eigenen Trend je Kreis (KreisDaten.t) und Regen April–Juni
+ * mit Optimum (β linear + β quadratisch, Schlüssel Regen_AprJun_q).
  * Zwei Modelldateien, beide mit Quellen, Stand und Prüfstatus:
  *  - data/ertragsmodelle/winterweizen-hessen.json: das Modell des Nutzers für 18 hessische Landkreise
  *    (Artefakt „Weizen-Ertragsschätzer Hessen“, Daten unverändert). Gilt für diese 18 Kreise.
@@ -17,21 +19,30 @@ import deutschlandDatei from '../data/ertragsmodelle/winterweizen-deutschland.js
 
 export { ERTRAGSPROGNOSEN, hatErtragsprognose } from './ertrag-liste';
 
-export type WetterMerkmal = 'Tmin_Winter' | 'T_MaiJuni' | 'Kahlfrost_Tage';
-export const WETTERMERKMALE: WetterMerkmal[] = ['Tmin_Winter', 'T_MaiJuni', 'Kahlfrost_Tage'];
+export type WetterMerkmal = 'Tmin_Winter' | 'T_MaiJuni' | 'Kahlfrost_Tage' | 'Regen_AprJun';
+export const WETTERMERKMALE: WetterMerkmal[] = ['Tmin_Winter', 'T_MaiJuni', 'Kahlfrost_Tage', 'Regen_AprJun'];
 export const MERKMAL_NAME: Record<WetterMerkmal, string> = {
   Tmin_Winter: 'Winterfrost',
   T_MaiJuni: 'Temperatur Mai–Juni',
   Kahlfrost_Tage: 'Kahlfrost',
+  Regen_AprJun: 'Regen April–Juni',
 };
+/** Merkmal, das zusätzlich quadratisch eingeht (Optimum); Koeffizient unter `${QUADRAT}_q`. */
+const QUADRAT = 'Regen_AprJun' as const;
+const Q = `${QUADRAT}_q` as const;
+/** Merkmale, die das Modell eines Kreises nutzt (das hessische Original hat keinen Regen). */
+export const merkmaleVon = (M: Modell) => WETTERMERKMALE.filter((m) => M.beta[m] != null);
 
+type MitQuadrat<T> = Partial<Record<WetterMerkmal | typeof Q, T>> & Record<'Tmin_Winter' | 'T_MaiJuni' | 'Kahlfrost_Tage', T>;
 export interface KreisDaten {
   c: number;
+  /** eigener Trend des Kreises (dt/ha je Jahr); fehlt = gemeinsamer Trend des Modells */
+  t?: number;
   /** mittlere Bodenpunkte im Kreis; null = keine Angabe (außerhalb Hessens) */
   emz: number | null;
-  m: Record<WetterMerkmal, number>;
-  s: Record<WetterMerkmal, number>;
-  /** Wetter je Erntejahr: [Tmin_Winter, T_MaiJuni, Kahlfrost_Tage] */
+  m: MitQuadrat<number>;
+  s: MitQuadrat<number>;
+  /** Wetter je Erntejahr: [Tmin_Winter, T_MaiJuni, Kahlfrost_Tage, Regen_AprJun (nur bundesweit)] */
   j: Record<string, (number | null)[]>;
   /** amtliche Kreiserträge in dt/ha */
   e: Record<string, number>;
@@ -39,7 +50,9 @@ export interface KreisDaten {
 export interface Modell {
   trend: number;
   bezug: number;
-  beta: Record<WetterMerkmal, number>;
+  beta: MitQuadrat<number>;
+  /** Modellvergleich (nur bundesweit): Prüffehler je Variante */
+  vergleich?: { variante: string; rmse: number; rmseVorwaerts?: number; kreisjahre: number }[];
   rmseK: number;
   rmseU: number;
   emzS: number | null;
@@ -159,8 +172,8 @@ export interface Eingabe {
   /** amtlicher Kreisschlüssel (5 Stellen) */
   kreis: string;
   erntejahr: number;
-  /** null = unbekannt, dann Normalwert des Kreises */
-  wetter: Record<WetterMerkmal, number | null>;
+  /** null oder fehlend = unbekannt, dann Normalwert des Kreises */
+  wetter: Record<'Tmin_Winter' | 'T_MaiJuni' | 'Kahlfrost_Tage', number | null> & { Regen_AprJun?: number | null };
   ackerzahl: number | null;
   /** Vergleichswert im Kreis; null = Bodenpunkte des Kreises */
   ackerzahlKreis: number | null;
@@ -182,9 +195,16 @@ export interface Ergebnis {
   duengAbzug: number;
 }
 
+/** Regenmenge April–Juni mit dem höchsten Schätzwert (Scheitel der Parabel), mm; null ohne Regen im Modell. */
+export function regenOptimum(M: Modell): number | null {
+  const b = M.beta[QUADRAT];
+  const q = M.beta[Q];
+  return b != null && q != null && q < 0 ? -b / (2 * q) : null;
+}
+
 export function wetterAusJahr(kreis: string, jahr: number): Record<WetterMerkmal, number | null> {
   const a = KREISE[kreis]?.daten.j[String(jahr)] ?? [];
-  return { Tmin_Winter: a[0] ?? null, T_MaiJuni: a[1] ?? null, Kahlfrost_Tage: a[2] ?? null };
+  return { Tmin_Winter: a[0] ?? null, T_MaiJuni: a[1] ?? null, Kahlfrost_Tage: a[2] ?? null, Regen_AprJun: a[3] ?? null };
 }
 
 export function schaetze(e: Eingabe): Ergebnis {
@@ -192,19 +212,23 @@ export function schaetze(e: Eingabe): Ergebnis {
   if (!kreis) throw new Error(`Unbekannter Kreis: ${e.kreis}`);
   const k = kreis.daten;
   const M = kreis.modell;
-  let mittel = k.c + M.trend * (e.erntejahr - M.bezug);
+  let mittel = k.c + (k.t ?? M.trend) * (e.erntejahr - M.bezug);
   const v: { name: string; v: number; modell?: boolean }[] = [{ name: 'Modellfehler', v: kreis.rmse ** 2, modell: true }];
   const bekannt: string[] = [];
   const unbekannt: string[] = [];
   let wetterVar = 0;
-  for (const m of WETTERMERKMALE) {
+  for (const m of merkmaleVon(M)) {
+    const b = M.beta[m] ?? 0;
+    const bq = m === QUADRAT ? (M.beta[Q] ?? 0) : 0;
     const x = e.wetter[m];
+    const mw = k.m[m] ?? 0;
     if (x == null || !Number.isFinite(x)) {
-      mittel += M.beta[m] * k.m[m];
-      wetterVar += (M.beta[m] * k.s[m]) ** 2;
+      // Normalwert: Mittel von β·x + βq·x² über die Jahre; Streuung linearisiert um den Mittelwert
+      mittel += b * mw + bq * (k.m[Q] ?? mw * mw);
+      wetterVar += ((b + 2 * bq * mw) * (k.s[m] ?? 0)) ** 2;
       unbekannt.push(MERKMAL_NAME[m]);
     } else {
-      mittel += M.beta[m] * x;
+      mittel += b * x + bq * x * x;
       bekannt.push(MERKMAL_NAME[m]);
     }
   }

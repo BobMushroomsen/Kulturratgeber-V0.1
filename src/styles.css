@@ -1522,3 +1522,9 @@ a.kachel:focus-visible {
   font-size: 12px;
   padding: 6px 8px;
 }
+
+/* Ertrag: Tabelle der geprüften Modellvarianten */
+.ertrag-vergleich summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.ertrag-vergleich table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 4px 0 8px; table-layout: fixed; }
+.ertrag-vergleich th, .ertrag-vergleich td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--linie); vertical-align: top; overflow-wrap: anywhere; }
+.ertrag-vergleich th:not(:first-child), .ertrag-vergleich td:not(:first-child) { width: 76px; text-align: right; font-variant-numeric: tabular-nums; }

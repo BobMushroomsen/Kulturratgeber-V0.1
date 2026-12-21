@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  agsHessen, EMZ_S, KREISE, LAENDER, LAENDER_OHNE_DATEN, MODELL, MODELL_DEUTSCHLAND, MODELL_INFO, MODELL_INFO_DEUTSCHLAND, schaetze, wetterAusJahr,
+  agsHessen, EMZ_S, KREISE, LAENDER, LAENDER_OHNE_DATEN, MODELL, MODELL_DEUTSCHLAND, MODELL_INFO, MODELL_INFO_DEUTSCHLAND, regenOptimum, schaetze, wetterAusJahr,
   type Eingabe,
 } from '../src/ertrag';
 import { ERTRAGSPROGNOSEN as LISTE } from '../src/ertrag-liste';
@@ -128,5 +128,55 @@ describe('Navigation mit Ertragsprognose', () => {
     expect(hatErtragsprognose('winterweizen')).toBe(true);
     expect(hatErtragsprognose('mais')).toBe(false);
     expect(Object.keys(ERTRAGSPROGNOSEN)).toEqual(['winterweizen']);
+  });
+});
+
+describe('Bundesweites Modell: Kreistrend, Regen und Bodenfeuchte-Vergleich', () => {
+  const ags = '09162'; // München, Landkreis oder Stadt: beliebiger Nicht-Hessen-Kreis mit Daten
+  const kreis = KREISE[ags] ?? Object.values(KREISE).find((k) => k.quelle === 'deutschland')!;
+  const basis: Eingabe = { ...leer, kreis: kreis.ags };
+
+  it('nutzt für jeden Kreis außerhalb der 18 hessischen einen eigenen, begrenzten Trend', () => {
+    for (const k of Object.values(KREISE).filter((x) => x.quelle === 'deutschland')) {
+      expect(k.daten.t, k.name).toBeTypeOf('number');
+      expect(Math.abs(k.daten.t!), k.name).toBeLessThan(1.5);
+    }
+    const a = schaetze({ ...basis, erntejahr: 2026 }).mittel;
+    const b = schaetze({ ...basis, erntejahr: 2027 }).mittel;
+    expect(b - a).toBeCloseTo(kreis.daten.t!, 6);
+  });
+
+  it('hat beim Regen April–Juni ein Optimum zwischen 120 und 260 mm', () => {
+    const opt = regenOptimum(MODELL_DEUTSCHLAND)!;
+    expect(opt).toBeGreaterThan(120);
+    expect(opt).toBeLessThan(260);
+    const w = (r: number) => ({ Tmin_Winter: null, T_MaiJuni: null, Kahlfrost_Tage: null, Regen_AprJun: r });
+    const beiOpt = schaetze({ ...basis, wetter: w(opt) }).mittel;
+    expect(schaetze({ ...basis, wetter: w(opt - 80) }).mittel).toBeLessThan(beiOpt);
+    expect(schaetze({ ...basis, wetter: w(opt + 80) }).mittel).toBeLessThan(beiOpt);
+    expect(regenOptimum(MODELL)).toBeNull();
+  });
+
+  it('macht das Band mit bekanntem Regen schmaler und liefert Regen aus Vorjahren', () => {
+    const ohne = schaetze(basis);
+    const mit = schaetze({ ...basis, wetter: { ...basis.wetter, Regen_AprJun: kreis.daten.m.Regen_AprJun! } });
+    expect(mit.sd).toBeLessThan(ohne.sd);
+    expect(mit.bekannt).toContain('Regen April–Juni');
+    expect(wetterAusJahr(kreis.ags, 2025).Regen_AprJun).toBeTypeOf('number');
+    // Hessen-Original kennt keinen Regen: kein Eintrag als unbekannt
+    expect(schaetze(leer).unbekannt).not.toContain('Regen April–Juni');
+  });
+
+  it('dokumentiert den Vergleich: gewähltes Modell besser als das bisherige, Bodenfeuchte ohne Gewinn', () => {
+    const v = MODELL_DEUTSCHLAND.vergleich!;
+    const gewaehlt = v.find((x) => x.variante.startsWith('Gewähltes'))!;
+    const bisher = v.find((x) => x.variante.startsWith('Bisheriges'))!;
+    expect(gewaehlt.rmse).toBe(MODELL_DEUTSCHLAND.rmseK);
+    expect(gewaehlt.rmse).toBeLessThan(bisher.rmse);
+    expect(gewaehlt.rmseVorwaerts!).toBeLessThan(bisher.rmseVorwaerts!);
+    const boden = v.filter((x) => /Bodenfeuchte|Trockentage|Verdunstung/.test(x.variante));
+    expect(boden.length).toBeGreaterThanOrEqual(4);
+    for (const b of boden) expect(b.rmse, b.variante).toBeGreaterThanOrEqual(gewaehlt.rmse);
+    expect(MODELL_INFO_DEUTSCHLAND.quellen.some((q) => /Bodenfeuchte/.test(q.titel))).toBe(true);
   });
 });

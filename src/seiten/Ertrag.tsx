@@ -3,7 +3,7 @@ import { Hauptnav } from '../components/Hauptnav';
 import { link } from '../route';
 import {
   ANNAHMEN, EMZ_S, JAHRE, KREISE, LAENDER, LAENDER_OHNE_DATEN, MODELL_DEUTSCHLAND, MODELL_INFO, MODELL_INFO_DEUTSCHLAND,
-  schaetze, wetterAusJahr, type Duengung, type Eingabe,
+  regenOptimum, schaetze, wetterAusJahr, type Duengung, type Eingabe,
 } from '../ertrag';
 import { Runter, Zurueck } from '../symbole';
 
@@ -18,6 +18,7 @@ interface Formular {
   tmin: string;
   kahl: string;
   tmj: string;
+  regen: string;
   ackerzahl: string;
   vergleich: string;
   sorte: string;
@@ -35,6 +36,7 @@ const STANDARD: Formular = {
   tmin: '',
   kahl: '',
   tmj: '',
+  regen: '',
   ackerzahl: '',
   vergleich: '',
   sorte: '',
@@ -86,7 +88,7 @@ export function ErtragSeite({ kulturId, kulturName }: { kulturId?: string; kultu
   const ergebnis = useMemo(() => {
     let wetter: Eingabe['wetter'] = { Tmin_Winter: null, T_MaiJuni: null, Kahlfrost_Tage: null };
     if (f.modus === 'jahr') wetter = wetterAusJahr(f.kreis, Number(f.wetterjahr));
-    if (f.modus === 'eingabe') wetter = { Tmin_Winter: zahl(f.tmin), T_MaiJuni: zahl(f.tmj), Kahlfrost_Tage: zahl(f.kahl) };
+    if (f.modus === 'eingabe') wetter = { Tmin_Winter: zahl(f.tmin), T_MaiJuni: zahl(f.tmj), Kahlfrost_Tage: zahl(f.kahl), Regen_AprJun: zahl(f.regen) };
     const duengung: Duengung = f.duengung === 'kg' ? { art: 'kg', kgUnterBedarf: zahl(f.kg) ?? 0 } : { art: f.duengung };
     const jahr = Math.min(JAHRE.bis, Math.max(JAHRE.von, Math.round(zahl(f.erntejahr) ?? 2027)));
     return {
@@ -182,6 +184,10 @@ export function ErtragSeite({ kulturId, kulturName }: { kulturId?: string; kultu
                   <input inputMode="numeric" placeholder={dez(kreis.m.Kahlfrost_Tage)} value={f.kahl} onChange={(e) => setze('kahl', e.target.value)} /></label>
                 <label className="ertrag-feld"><span>Mittel Mai–Juni, °C</span>
                   <input inputMode="decimal" placeholder={dez(kreis.m.T_MaiJuni)} value={f.tmj} onChange={(e) => setze('tmj', e.target.value)} /></label>
+                {kreis.m.Regen_AprJun != null && eintrag.modell.beta.Regen_AprJun != null && (
+                  <label className="ertrag-feld"><span>Regen April–Juni, mm</span>
+                    <input inputMode="numeric" placeholder={dez(kreis.m.Regen_AprJun, 0)} value={f.regen} onChange={(e) => setze('regen', e.target.value)} /></label>
+                )}
               </div>
               <p className="gedaempft ertrag-hinweis">
                 Jedes Feld ist freiwillig; der graue Wert ist der Normalwert des Kreises. Kahlfrost-Tage sind Tage mit Tiefstwert ≤ −10 °C
@@ -268,21 +274,43 @@ export function ErtragSeite({ kulturId, kulturName }: { kulturId?: string; kultu
           ) : (
             <p style={{ margin: 0 }}>
               Ein gemeinsames Modell für {Object.keys(MODELL_DEUTSCHLAND.kreise).length} Kreise in Deutschland, gelernt aus{' '}
-              {MODELL_DEUTSCHLAND.kreisjahre} Kreisjahren (2005–2025, Kreise mit mindestens 8 Ertragsjahren). Gleiche Methode wie das
-              hessische Modell: Jeder Kreis hat sein eigenes Ertragsniveau, Trend und Wetterwirkung gelten für alle Kreise.
+              {MODELL_DEUTSCHLAND.kreisjahre} Kreisjahren (2005–2025, Kreise mit mindestens 8 Ertragsjahren). Jeder Kreis hat sein
+              eigenes Ertragsniveau und einen eigenen Trend, der zum gemeinsamen Trend hin gezogen wird. Die Wetterwirkung gilt für
+              alle Kreise; Regen April–Juni wirkt mit einem Optimum.
             </p>
           )}
           <ul className="ertrag-liste ertrag-liste--fakten">
-            <li>Trend: {dez(eintrag.modell.trend, 2)} dt/ha je Jahr</li>
+            <li>Trend: {dez(kreis.t ?? eintrag.modell.trend, 2)} dt/ha je Jahr{kreis.t != null ? ` in diesem Kreis (Mitte aller Kreise ${dez(eintrag.modell.trend, 2)})` : ''}</li>
             <li>Kältester Wintertag: +{dez(eintrag.modell.beta.Tmin_Winter, 2)} dt/ha je °C milder</li>
             <li>Kahlfrost: {dez(eintrag.modell.beta.Kahlfrost_Tage, 2)} dt/ha je Tag</li>
             <li>Mai–Juni: {dez(eintrag.modell.beta.T_MaiJuni, 2)} dt/ha je °C wärmer</li>
+            {regenOptimum(eintrag.modell) != null && (
+              <li>Regen April–Juni: höchster Schätzwert bei etwa {dez(regenOptimum(eintrag.modell)!, 0)} mm, darunter und darüber weniger</li>
+            )}
           </ul>
           <p style={{ margin: 0 }}>
             Getestet, indem jedes Jahr für alle Kreise weggelassen und vorhergesagt wurde: Fehler {dez(eintrag.rmse)} dt/ha mit Wetter,{' '}
             {dez(eintrag.rmseOhneWetter)} dt/ha ohne Wetter{hessen ? '' : ` (Kreise in ${eintrag.landName}; bundesweit ${dez(MODELL_DEUTSCHLAND.rmseK)} und ${dez(MODELL_DEUTSCHLAND.rmseU)} dt/ha)`}.
             {hessen && ' Trockenheit und Hitze verbesserten die Vorhersage auf Kreisebene nicht und fehlen deshalb.'}
           </p>
+          {!hessen && MODELL_DEUTSCHLAND.vergleich && (
+            <details className="ertrag-vergleich">
+              <summary>Geprüfte Varianten, auch DWD-Bodenfeuchte</summary>
+              <table>
+                <thead><tr><th>Variante</th><th>Fehler¹</th><th>Prognose²</th></tr></thead>
+                <tbody>
+                  {MODELL_DEUTSCHLAND.vergleich.map((v) => (
+                    <tr key={v.variante}><td>{v.variante}</td><td>{dez(v.rmse, 2)}</td><td>{v.rmseVorwaerts != null ? dez(v.rmseVorwaerts, 2) : '–'}</td></tr>
+                  ))}
+                </tbody>
+              </table>
+              <p className="gedaempft" style={{ margin: 0, fontSize: 12 }}>
+                ¹ dt/ha, jedes Jahr weggelassen und vorhergesagt. ² dt/ha, 2019–2025 nur aus den Jahren davor vorhergesagt. Die
+                Bodenfeuchte des DWD (Modell AMBAV, unter Wintergetreide, 0–60 cm) senkt den Fehler in keiner Form und geht deshalb nicht
+                in die Schätzung ein.
+              </p>
+            </details>
+          )}
           <p style={{ margin: 0 }}>
             <strong>Annahmen</strong> (nicht aus den Daten geschätzt): Felder gleicher Ackerzahl streuen um ±{ANNAHMEN.feldSd} dt/ha, die
             Ackerzahl im Kreis um ±{ANNAHMEN.ackerzahlSd} Punkte, Sorten um ±{ANNAHMEN.sorteSdUnbekannt * 100} %. Boden: +{dez(EMZ_S, 2)} dt/ha
