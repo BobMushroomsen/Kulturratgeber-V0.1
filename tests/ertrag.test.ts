@@ -53,8 +53,8 @@ describe('Ertragsschätzung', () => {
   it('bundesweites Modell: Quellen, Status und Wetterwirkung mit gleichem Vorzeichen wie in Hessen', () => {
     expect(MODELL_INFO_DEUTSCHLAND.status).toBe('ungeprüft');
     expect(MODELL_INFO_DEUTSCHLAND.quellen.length).toBeGreaterThanOrEqual(4);
-    expect(LISTE.winterweizen.status).toBe(MODELL_INFO_DEUTSCHLAND.status);
-    expect(MODELL_INFO.status).toBe(LISTE.winterweizen.status);
+    expect(LISTE.winterweizen[0].status).toBe(MODELL_INFO_DEUTSCHLAND.status);
+    expect(MODELL_INFO.status).toBe(LISTE.winterweizen[0].status);
     for (const m of ['Tmin_Winter', 'T_MaiJuni', 'Kahlfrost_Tage'] as const) {
       expect(Math.sign(MODELL_DEUTSCHLAND.beta[m]), m).toBe(Math.sign(MODELL.beta[m]));
     }
@@ -126,8 +126,11 @@ describe('Navigation mit Ertragsprognose', () => {
   it('nur Kulturen mit Modell bekommen die Auswahl Steckbrief / Ertragsprognose', async () => {
     const { hatErtragsprognose, ERTRAGSPROGNOSEN } = await import('../src/ertrag');
     expect(hatErtragsprognose('winterweizen')).toBe(true);
-    expect(hatErtragsprognose('mais')).toBe(false);
-    expect(Object.keys(ERTRAGSPROGNOSEN)).toEqual(['winterweizen']);
+    expect(hatErtragsprognose('mais')).toBe(true);
+    expect(hatErtragsprognose('winterraps')).toBe(false);
+    expect(Object.keys(ERTRAGSPROGNOSEN).sort()).toEqual(['mais', 'winterroggen', 'winterweizen', 'zuckerruebe']);
+    // Mais: Silomais verfügbar, Körnermais ohne Kreisdaten gesperrt
+    expect(ERTRAGSPROGNOSEN.mais.map((p) => [p.variante, p.modell])).toEqual([['silomais', 'silomais'], ['koernermais', null]]);
   });
 });
 

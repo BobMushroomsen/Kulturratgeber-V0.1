@@ -9,7 +9,7 @@ import type { Thema } from '../zustand';
 
 /** Nach der Kulturwahl, wenn eine Ertragsprognose vorliegt: oben Steckbrief (Kulturführung), unten Ertragsprognose. */
 export function KulturAuswahl({ kultur, thema, umschalten }: { kultur: KulturMitDaten; thema: Thema; umschalten: () => void }) {
-  const prognose = ERTRAGSPROGNOSEN[kultur.id];
+  const prognosen = ERTRAGSPROGNOSEN[kultur.id] ?? [];
   return (
     <>
       <header className="kopf">
@@ -35,16 +35,31 @@ export function KulturAuswahl({ kultur, thema, umschalten }: { kultur: KulturMit
             </span>
             <Pfeil />
           </a>
-          <a className="wahl-kachel" href={link.kulturErtrag(kultur.id)}>
-            <span className="wahl-kachel-symbol wahl-kachel-symbol--linie"><Ertrag groesse={52} /></span>
-            <span className="wahl-kachel-text">
-              <span className="marke">{prognose.gebiet}</span>
-              <span className="wahl-kachel-titel">Ertrags&shy;prognose</span>
-              <span className="gedaempft">{prognose.beschreibung}</span>
-              {prognose.status === 'ungeprüft' && <span className="abzeichen abzeichen--ungeprueft" style={{ alignSelf: 'flex-start' }}>Modell · ungeprüft</span>}
-            </span>
-            <Pfeil />
-          </a>
+          {prognosen.map((p) => {
+            const inhalt = (
+              <>
+                <span className="wahl-kachel-symbol wahl-kachel-symbol--linie"><Ertrag groesse={52} /></span>
+                <span className="wahl-kachel-text">
+                  <span className="marke">{p.gebiet}</span>
+                  <span className="wahl-kachel-titel">{p.titel.replace('Ertragsprognose', 'Ertrags\u00adprognose')}</span>
+                  <span className="gedaempft">{p.beschreibung}</span>
+                  {p.modell && p.status === 'ungeprüft' && (
+                    <span className="abzeichen abzeichen--ungeprueft" style={{ alignSelf: 'flex-start' }}>Modell · ungeprüft</span>
+                  )}
+                </span>
+              </>
+            );
+            return p.modell ? (
+              <a key={p.titel} className="wahl-kachel" href={link.kulturErtrag(kultur.id, p.variante)}>
+                {inhalt}
+                <Pfeil />
+              </a>
+            ) : (
+              <div key={p.titel} className="wahl-kachel wahl-kachel--gesperrt" aria-disabled="true">
+                {inhalt}
+              </div>
+            );
+          })}
         </nav>
       </main>
       <Hauptnav aktiv="start" />

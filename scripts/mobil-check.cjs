@@ -18,7 +18,7 @@ const PORT = 4173;
 const BASIS = `http://localhost:${PORT}/`;
 const ABSCHNITTE = ['standort', 'boden', 'aussaat', 'naehrstoffe', 'bbch', 'krankheiten', 'ernte'];
 const KULTUREN = ['winterweizen', 'winterraps', 'mais', 'winterroggen', 'kartoffel', 'zuckerruebe', 'wintergerste', 'sommergerste', 'hafer', 'wintertriticale', 'ackerbohne'];
-const SEITEN = ['#/', '#/?q=rost', '#/ertrag', '#/kultur/winterweizen/uebersicht', '#/kultur/winterweizen/ertrag', '#/wetter', '#/quellen', '#/info', ...KULTUREN.flatMap((k) => [`#/kultur/${k}`, ...ABSCHNITTE.map((a) => `#/kultur/${k}/${a}`)])];
+const SEITEN = ['#/', '#/?q=rost', '#/ertrag', '#/kultur/winterweizen/uebersicht', '#/kultur/winterweizen/ertrag', '#/kultur/winterroggen/ertrag', '#/kultur/mais/ertrag/silomais', '#/kultur/zuckerruebe/ertrag', '#/wetter', '#/quellen', '#/info', ...KULTUREN.flatMap((k) => [`#/kultur/${k}`, ...ABSCHNITTE.map((a) => `#/kultur/${k}/${a}`)])];
 
 async function warteAufServer(url, versuche = 50) {
   for (let i = 0; i < versuche; i++) {
@@ -48,6 +48,7 @@ async function warteAufServer(url, versuche = 50) {
         await page.goto(BASIS + s);
         await page.waitForSelector('.app');
         await page.waitForLoadState('networkidle');
+        if (s.includes('/ertrag')) await page.waitForSelector('.ertrag-leiste', { timeout: 15000 }); // Modell wird nachgeladen
         // Alle aufklappbaren Bereiche öffnen, damit auch deren Inhalt geprüft wird.
         await page.evaluate(() => document.querySelectorAll('details').forEach((d) => (d.open = true)));
         const m = await page.evaluate(() => ({

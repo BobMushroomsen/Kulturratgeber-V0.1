@@ -47,7 +47,7 @@ describe('Laden', () => {
 
 describe('Routing', () => {
   it('liest Kultur und Abschnitt aus dem Hash', () => {
-    expect(parseHash('#/kultur/winterweizen/bbch')).toEqual({ seite: 'kultur', id: 'winterweizen', abschnitt: 'bbch' });
+    expect(parseHash('#/kultur/winterweizen/bbch')).toEqual({ seite: 'kultur', id: 'winterweizen', abschnitt: 'bbch', variante: null });
     expect(parseHash('')).toEqual({ seite: 'start', suche: '' });
     expect(parseHash('#/?q=rost')).toEqual({ seite: 'start', suche: 'rost' });
   });

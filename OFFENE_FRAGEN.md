@@ -317,3 +317,14 @@ Die überarbeitete Excel-Datei ist eingelesen (`vorlage/Kultur-Steckbriefe_Daten
 - **Ackerbohne:** Klima- und Wärmeansprüche; Stoppelbearbeitung nach der Vorfrucht; Umgang mit Ernterückständen; Verdichtung, Staunässe, Erosionsschutz; Kalkung und organische Dünger vor der Saat; Angestrebte Bestandesdichte; Tausendkornmasse; Abschlag Nmin im Frühjahr; Abschlag hoher Humusgehalt; Abschlag organische Düngung im Vorjahr; Abschlag Vorfrucht / Zwischenfrucht; Stickstoff im Herbst; Organische Düngung (Eignung, Zeitpunkt); BBCH 2x Bestockung / Seitentriebe: Maßnahmen; BBCH 4x Entwicklung der Ernteorgane (Knolle, Rübe): Maßnahmen; Lagerung; Fallzahl; Hektolitergewicht; Öl-, Stärke- bzw. Zuckergehalt; Mykotoxine, Mutterkorn, Höchstgehalte
 
 **Offen zur Fruchtfolge:** Für Wintergerste, Sommergerste, Hafer, Wintertriticale, Kartoffel und Mais nennen die Quellen keine ausdrücklich *geeigneten* Vorfrüchte, nur ungeeignete; bei Winterroggen und Wintertriticale fehlt eine geeignete Folgefrucht.
+
+## Ertragsprognosen Roggen, Mais, Zuckerrübe (21.12.2026)
+
+- **Körnermais: keine Prognose.** Die Regionaldatenbank (Tabelle 41241-01-03-4) enthält je Kreis nur Silomais, keinen Körnermais. Destatis-GENESIS (genesis.destatis.de), wo Körnermais auf Landesebene stehen könnte, ist in dieser Sitzung nicht freigegeben. Offen: Quelle für Körnermais-Erträge je Kreis oder wenigstens je Bundesland.
+- **Roggen = „Roggen und Wintermenggetreide“:** Die Statistik trennt Winterroggen nicht vom Wintermenggetreide.
+- **Silomais in Frischmasse:** Die Statistik gibt den Grünmaisertrag als Frischmasse an, nicht als Trockenmasse.
+- **Hitzetage:** Schwelle 30 °C Tageshöchsttemperatur an der Station; nicht aus einer Fachquelle, sondern übliche meteorologische Definition. Bitte prüfen.
+- **Wetter 2026:** Die Stationsdaten reichen bis 31.07.2026. Für Silomais und Zuckerrübe fehlt deshalb 2026 unter „Wie ein Vorjahr“.
+- **Einzelne Kreise mit lückenhaften Reihen** (z. B. Zuckerrübe Coesfeld: 9 Jahre, Sprung von ~550 auf ~1.150 dt/ha) bekommen steile Trends; die Schätzung für 2027 liegt dort über 1.100 dt/ha.
+- **Alle drei Modelle „ungeprüft“** (eigene Auswertung, keine Fachquelle).
+

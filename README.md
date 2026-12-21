@@ -182,6 +182,21 @@ Schätzt den Winterweizenertrag für einen Kreis und ein Erntejahr. Zuerst wird 
 - Bausteine: Boden +0,27 dt/ha je Bodenpunkt gegenüber dem Kreis-Vergleichswert; Düngung −2,5 dt/ha je 30 kg N/ha unter Bedarf (LfL Bayern, Versuchsserie 103); Sorte als Prozentfaktor.
 - Als Annahmen gekennzeichnet, nicht aus Daten geschätzt: Streuung zwischen Feldern ±4 dt/ha, Ackerzahl im Kreis ±10 Punkte, Sorten ±4 %.
 
+### Winterroggen, Silomais, Zuckerrübe (seit 21.12.2026)
+
+- **Navigation:** Eine Kultur kann mehrere Prognosen haben (`ERTRAGSPROGNOSEN` ist eine Liste je Kultur). Mais zeigt zwei Kacheln: **Silomais** (`#/kultur/mais/ertrag/silomais`) und **Körnermais** als gesperrte Kachel, weil die Regionalstatistik keine Körnermais-Erträge je Kreis enthält.
+- **Rechnung:** `src/ertrag-kulturen.ts`, Seite `src/seiten/ErtragKultur.tsx`, Tests `tests/ertrag-kulturen.test.ts`. Jede Modelldatei (`data/ertragsmodelle/<modell>-deutschland.json`) wird erst beim Öffnen ihrer Seite geladen. Die Merkmale stehen in der Datei (`modell.merkmale`), die Seite baut die Eingabefelder daraus.
+- **Ergebnis ist der Kreisdurchschnitt.** Boden, Sorte und Düngung gehen nicht ein, weil für diese Kulturen keine belegten Zu- und Abschläge vorliegen.
+- **Neu erzeugen:** `scripts/ertragsmodell-kulturen.py` (Ablauf im Kopf der Datei). Gleiche Kreis- und Stationsdaten wie beim Weizen; der Unterbefehl `dwd` in `scripts/ertragsmodell-deutschland.py` speichert dafür zusätzlich die Tageshöchsttemperatur (TXK).
+
+| Modell | Wettermerkmale | Kreise | Fehler¹ mit / ohne Wetter | Prognose 2019–2025² mit / ohne Wetter |
+|---|---|---|---|---|
+| Winterroggen | kältester Wintertag, Temperatur Mai–Juni, Regen April–Juni (Optimum) | 280 | 8,4 / 8,4 dt/ha | 8,0 / 8,2 dt/ha |
+| Silomais | Hitzetage (≥ 30 °C) Juni–September, Regen Juni–Juli (Optimum) | 318 | 45 / 61 dt/ha | 47 / 65 dt/ha |
+| Zuckerrübe | Temperatur Juni–August, Regen Juni–August (Optimum) | 242 | 70 / 86 dt/ha | 83 / 91 dt/ha |
+
+¹ jedes Jahr weggelassen und vorhergesagt. ² nur aus früheren Jahren vorhergesagt. Beim Roggen bringt das Wetter kaum etwas; Niveau und Trend des Kreises tragen die Schätzung.
+
 ## Excel-Daten
 
 `vorlage/Kultur-Steckbriefe_Daten.xlsx` ist die Datengrundlage für die Abschnitte Standort und Fruchtfolge, Bodenbearbeitung, Aussaat, Nährstoffe, die Maßnahmen je BBCH-Makrostadium sowie Ernte und Qualität: alle Kulturen als Spalten, einheitliche Merkmale als Zeilen, Angaben als kurze Stichpunkte.

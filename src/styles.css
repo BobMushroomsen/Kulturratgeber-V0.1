@@ -1564,3 +1564,13 @@ a.kachel:focus-visible {
 .fruchtfolge-liste > li.gedaempft::before { content: ''; }
 .fruchtfolge-kulturen { font-weight: 500; }
 .fruchtfolge-paar { display: grid; gap: 6px; }
+
+/* Nicht verfügbare Prognose (z. B. Körnermais ohne Kreisdaten) */
+.wahl-kachel--gesperrt {
+  opacity: 0.55;
+  cursor: default;
+  border-style: dashed;
+}
+.wahl-kachel--gesperrt:hover {
+  border-color: var(--linie);
+}

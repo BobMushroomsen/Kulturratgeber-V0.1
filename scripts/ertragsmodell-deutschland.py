@@ -103,12 +103,12 @@ def station_tage(sid, histname, hatrec):
         z = zipfile.ZipFile(io.BytesIO(holen(url)))
         zeilen = z.read([n for n in z.namelist() if n.startswith('produkt_klima_tag')][0]).decode('latin-1').splitlines()
         h = [c.strip() for c in zeilen[0].split(';')]
-        iD, iT, iN, iS, iR = (h.index(x) for x in ('MESS_DATUM', 'TMK', 'TNK', 'SHK_TAG', 'RSK'))
+        iD, iT, iN, iS, iR, iX = (h.index(x) for x in ('MESS_DATUM', 'TMK', 'TNK', 'SHK_TAG', 'RSK', 'TXK'))
         f = lambda v: None if v in ('-999', '') else float(v)
         for l in zeilen[1:]:
             p = [c.strip() for c in l.split(';')]
             if len(p) >= len(h) and '20041101' <= p[iD] <= '20260731':
-                daten[p[iD]] = [f(p[iT]), f(p[iN]), f(p[iS]), f(p[iR])]
+                daten[p[iD]] = [f(p[iT]), f(p[iN]), f(p[iS]), f(p[iR]), f(p[iX])]  # TXK für scripts/ertragsmodell-kulturen.py
     return daten
 
 

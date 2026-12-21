@@ -7,13 +7,16 @@ import { QuellenSeite } from './seiten/Quellen';
 import { InfoSeite } from './seiten/Info';
 import { WetterSeite } from './seiten/Wetter';
 import { KulturAuswahl } from './seiten/KulturAuswahl';
-import { hatErtragsprognose } from './ertrag-liste';
+import { hatErtragsprognose, prognoseFuer } from './ertrag-liste';
 import { Hauptnav } from './components/Hauptnav';
 import { link } from './route';
 import { lazy, Suspense } from 'react';
 
 // Die Ertragsseite bringt die Kreisdaten mit (rund 350 KB) und wird erst bei Bedarf geladen.
 const ErtragSeite = lazy(() => import('./seiten/Ertrag').then((m) => ({ default: m.ErtragSeite })));
+// Roggen, Silomais, Zuckerrübe: gemeinsame Seite, Modelldatei wird je Kultur nachgeladen.
+const ErtragKulturSeite = lazy(() => import('./seiten/ErtragKultur').then((m) => ({ default: m.ErtragKulturSeite })));
+const laedt = <main className="inhalt"><p className="gedaempft">Lade Ertragsmodell …</p></main>;
 
 export function App() {
   const route = useRoute();
@@ -25,8 +28,14 @@ export function App() {
     const k = daten.kulturen.find((x) => x.id === route.id);
     if (k && k.bearbeitung !== 'in Vorbereitung' && hatErtragsprognose(k.id) && route.abschnitt === null) {
       inhalt = <KulturAuswahl kultur={k} thema={thema} umschalten={umschalten} />;
-    } else if (k && k.bearbeitung !== 'in Vorbereitung' && hatErtragsprognose(k.id) && route.abschnitt === 'ertrag') {
-      inhalt = <Suspense fallback={<main className="inhalt"><p className="gedaempft">Lade Ertragsmodell …</p></main>}><ErtragSeite kulturId={k.id} kulturName={k.name} /></Suspense>;
+    } else if (k && k.bearbeitung !== 'in Vorbereitung' && route.abschnitt === 'ertrag' && prognoseFuer(k.id, route.variante)) {
+      const p = prognoseFuer(k.id, route.variante)!;
+      inhalt =
+        p.modell === 'winterweizen' ? (
+          <Suspense fallback={laedt}><ErtragSeite kulturId={k.id} kulturName={k.name} /></Suspense>
+        ) : (
+          <Suspense fallback={laedt}><ErtragKulturSeite key={p.modell} modellId={p.modell!} kulturId={k.id} kulturName={k.name} /></Suspense>
+        );
     } else if (k && k.bearbeitung !== 'in Vorbereitung') {
       inhalt = (
         <KulturSeite kultur={k} abschnittSlug={route.abschnitt} region={region} setRegion={setRegion} thema={thema} umschalten={umschalten} />
@@ -45,7 +54,7 @@ export function App() {
   } else if (route.seite === 'quellen') {
     inhalt = <QuellenSeite />;
   } else if (route.seite === 'ertrag') {
-    inhalt = <Suspense fallback={<main className="inhalt"><p className="gedaempft">Lade Ertragsmodell …</p></main>}><ErtragSeite /></Suspense>;
+    inhalt = <Suspense fallback={laedt}><ErtragSeite /></Suspense>;
   } else if (route.seite === 'wetter') {
     inhalt = <WetterSeite />;
   } else if (route.seite === 'info') {
